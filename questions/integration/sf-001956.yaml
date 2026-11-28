@@ -1,0 +1,19 @@
+id: sf-001956
+product_area: integration
+true_statement: The mcp_api OAuth scope for Salesforce Hosted MCP Servers grants MCP access only and doesn't open the org's REST APIs to the client app.
+false_statement: The mcp_api OAuth scope for Salesforce Hosted MCP Servers grants MCP access and also opens the org's REST APIs to the client app.
+explanation: 'The external client app needs mcp_api plus refresh_token, and mcp_api is deliberately narrow: it reaches the MCP servers, not the existing REST endpoints.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/salesforce-hosted-mcp-servers.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: cb8a26f5fbbe44af51b56b08a5d04f4a4e2b5577
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-hosted-mcp-servers
+- kt:oauth-scopes
+- kt:external-client-apps
+difficulty: 2
+created: '2026-11-28'
+status: active

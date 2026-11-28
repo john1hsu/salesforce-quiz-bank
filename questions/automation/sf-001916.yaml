@@ -1,0 +1,18 @@
+id: sf-001916
+product_area: automation
+true_statement: Custom Workflow Builder steps can't be built on Slack's Free plan and can't be listed in the Slack Marketplace.
+false_statement: Custom Workflow Builder steps can be built on Slack's Free plan and can be distributed publicly through the Slack Marketplace.
+explanation: Custom steps are app functions limited to paid plans and to the organization that builds them; they can't be shared publicly or listed in the Marketplace.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/slack-workflow-builder.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 44122e321103ff65208bd9cd8256da49109ad79c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:slack-workflow-builder
+- kt:slack-platform
+difficulty: 2
+created: '2026-11-28'
+status: active

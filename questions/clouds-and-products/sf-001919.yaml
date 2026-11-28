@@ -1,0 +1,18 @@
+id: sf-001919
+product_area: clouds-and-products
+true_statement: Validate Syntax on a Marketing Cloud SQL query checks structure and that sources exist, but doesn't catch mismatches between selected columns and target fields.
+false_statement: Validate Syntax on a Marketing Cloud SQL query checks structure, that sources exist, and that every selected column matches a field in the target data extension.
+explanation: 'Validation is partial: a query can pass and still fail at run time because its columns don''t line up with the target. Column-to-field mapping isn''t part of the check.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/marketing-cloud-sql.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 7938b06f3e8d38c9d58909a846972741980aec08
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:marketing-cloud-sql
+- kt:automation-studio
+difficulty: 3
+created: '2026-11-28'
+status: active

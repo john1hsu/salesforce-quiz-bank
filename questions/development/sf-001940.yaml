@@ -1,0 +1,18 @@
+id: sf-001940
+product_area: development
+true_statement: In ApexMocks, a test declares a mock's return values between startStubbing() and stopStubbing(), then checks calls afterward with verify().
+false_statement: In ApexMocks, a test declares a mock's return values between Test.startTest() and Test.stopTest(), then checks calls afterward with System.assert().
+explanation: ApexMocks has its own stubbing phase bracketed by startStubbing() and stopStubbing(), and its verify() asserts how often a method was called. Test.startTest() governs limits and async work, not mock setup.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-mocks.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 02ea959fb3578ea8ba2f94efd4064621b38bfa4e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-mocks
+- kt:apex-testing
+difficulty: 2
+created: '2026-11-28'
+status: active

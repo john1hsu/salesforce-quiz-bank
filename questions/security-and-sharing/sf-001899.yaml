@@ -1,0 +1,19 @@
+id: sf-001899
+product_area: security-and-sharing
+true_statement: Since Winter '23, Read and Create are the only object permissions that can be granted on a site's guest user profile.
+false_statement: Since Winter '23, Read, Create and Edit are the only object permissions that can be granted on a site's guest user profile.
+explanation: Salesforce stripped Edit, Delete, View All and Modify All from guest profiles, leaving only Read and Create. Guest updates must go through validated system-context server code instead.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/guest-user-record-access.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 6df48e10d40be0c80a56790be187c324fdfd80e8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:guest-user-record-access
+- kt:profiles
+- kt:view-all-and-modify-all-permissions
+difficulty: 2
+created: '2026-11-28'
+status: active

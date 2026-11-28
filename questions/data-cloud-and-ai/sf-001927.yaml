@@ -1,0 +1,18 @@
+id: sf-001927
+product_area: data-cloud-and-ai
+true_statement: In Agentforce multi-agent orchestration, routing is re-evaluated on every message, so a follow-up in one conversation can reach a different specialist.
+false_statement: In Agentforce multi-agent orchestration, routing is decided once per conversation, so every follow-up stays with the specialist first chosen.
+explanation: The orchestrator's Agent Router sees each utterance and picks the best Connected Subagent each time. A conversation is not pinned to its first specialist.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/multi-agent-orchestration.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 5c92b20789917d5641f5d34a5d7197fd2fefa366
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:multi-agent-orchestration
+- kt:agent-script
+difficulty: 2
+created: '2026-11-28'
+status: active

@@ -1,0 +1,19 @@
+id: sf-001917
+product_area: clouds-and-products
+true_statement: In a Marketing Cloud SQL Query activity, the Update data action changes existing rows in the target and appends new ones, matching on its primary key.
+false_statement: In a Marketing Cloud SQL Query activity, the Update data action replaces the target's whole contents with the new result, ignoring its primary key.
+explanation: Update upserts by the target data extension's primary key, while Overwrite is the action that replaces everything and Append simply adds rows.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/marketing-cloud-sql.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 7938b06f3e8d38c9d58909a846972741980aec08
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:marketing-cloud-sql
+- kt:data-extensions
+- kt:automation-studio
+difficulty: 2
+created: '2026-11-28'
+status: active

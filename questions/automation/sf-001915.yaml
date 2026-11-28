@@ -1,0 +1,18 @@
+id: sf-001915
+product_area: automation
+true_statement: The Send a Slack Message action in a record-triggered flow runs only on the asynchronous path and needs the target conversation ID.
+false_statement: The Send a Slack Message action in a record-triggered flow runs only on the before-save path and needs the target conversation ID.
+explanation: Posting to Slack is a callout, so the action belongs on the asynchronous path after the save, and it must be given the conversation's ID. Before-save paths can only change fields on the triggering record.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/slack-workflow-builder.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 44122e321103ff65208bd9cd8256da49109ad79c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:slack-workflow-builder
+- kt:record-triggered-flow
+difficulty: 2
+created: '2026-11-28'
+status: active

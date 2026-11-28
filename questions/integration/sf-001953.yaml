@@ -1,0 +1,17 @@
+id: sf-001953
+product_area: integration
+true_statement: MCP's 2026-07-28 revision removed the initialize handshake and protocol-level sessions, so every request carries its own protocol version and capabilities.
+false_statement: MCP's 2026-07-28 revision made the initialize handshake mandatory and tracks state through an Mcp-Session-Id header on every request.
+explanation: 'The latest revision went stateless: no initialize step, no sessions, and cross-call state is passed as explicit handles in tool arguments. The session header is what it moved away from.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/model-context-protocol.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 6d5210b681a0614a3e9189e563bab070735383d1
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:model-context-protocol
+difficulty: 3
+created: '2026-11-28'
+status: active

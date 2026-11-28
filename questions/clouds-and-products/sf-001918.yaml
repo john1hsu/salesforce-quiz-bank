@@ -1,0 +1,19 @@
+id: sf-001918
+product_area: clouds-and-products
+true_statement: Marketing Cloud SQL references a data extension shared from the parent business unit with an ent. prefix on its name.
+false_statement: Marketing Cloud SQL references a data extension shared from the parent business unit with a parent. prefix on its name.
+explanation: Shared data extensions from the enterprise-level parent are reached as ent.<name>. There is no parent. prefix; names with spaces also go in square brackets.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/marketing-cloud-sql.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 7938b06f3e8d38c9d58909a846972741980aec08
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:marketing-cloud-sql
+- kt:data-extensions
+- kt:contact-builder
+difficulty: 2
+created: '2026-11-28'
+status: active

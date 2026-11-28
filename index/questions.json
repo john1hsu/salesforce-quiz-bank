@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 1872,
- "active": 1872,
+ "count": 1959,
+ "active": 1959,
  "questions": [
   {
    "id": "sf-000001",
@@ -32167,6 +32167,1494 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/agent-to-agent-protocol.md"
+  },
+  {
+   "id": "sf-001884",
+   "area": "integration",
+   "t": "A Slack app may post no more than one message per second to a given channel, whichever posting method it uses.",
+   "f": "A Slack app may post no more than ten messages per second to a given channel, whichever posting method it uses.",
+   "x": "Slack caps posting at roughly one message per second per channel across chat.postMessage, incoming webhooks and other methods, tolerating only short bursts. Ten per second would be far above the documented ceiling.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:slack-api-rate-limits",
+    "kt:slack-platform"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/slack-api-rate-limits.md"
+  },
+  {
+   "id": "sf-001885",
+   "area": "integration",
+   "t": "When a Slack API method returns HTTP 429, the block applies only to that method for that workspace and token, so other methods keep working.",
+   "f": "When a Slack API method returns HTTP 429, the block applies to every method the app calls in every workspace until the Retry-After period ends.",
+   "x": "Slack throttles per method, per workspace, per app, so a 429 on one method leaves other methods and other workspaces unaffected. That is why retries should back off per method rather than globally.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:slack-api-rate-limits"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/slack-api-rate-limits.md"
+  },
+  {
+   "id": "sf-001886",
+   "area": "integration",
+   "t": "Since May 2025, unlisted commercial Slack apps on new installs get one conversations.history request per minute with pages of at most 15 objects.",
+   "f": "Since May 2025, unlisted commercial Slack apps on new installs get one conversations.history request per minute with pages of at most 1,000 objects.",
+   "x": "The 2025 change moved history and replies to Tier 1 for non-Marketplace commercial apps and cut the page size to 15. The 1,000-object page size is what Marketplace and internal apps kept.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:slack-api-rate-limits",
+    "kt:slack-platform"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/slack-api-rate-limits.md"
+  },
+  {
+   "id": "sf-001887",
+   "area": "platform-architecture",
+   "t": "The 1989 ACM task force described computing as three intertwined paradigms: theory, abstraction (modelling) and design.",
+   "f": "The 1989 ACM task force described computing as three intertwined paradigms: theory, programming and hardware.",
+   "x": "The report traced theory to mathematics, abstraction to the experimental scientific method and design to engineering. Programming and hardware are subject areas, not the paradigms it named.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:computer-science"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/computer-science.md"
+  },
+  {
+   "id": "sf-001888",
+   "area": "platform-architecture",
+   "t": "The CS2023 curriculum guidelines for computer science degrees were published jointly by the ACM, the IEEE Computer Society and AAAI.",
+   "f": "The CS2023 curriculum guidelines for computer science degrees were published by the ACM alone, without the IEEE Computer Society or AAAI.",
+   "x": "CS2023 was a three-society effort, and AAAI's role as a co-publisher signals how central artificial intelligence has become. It was not an ACM-only document.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:computer-science",
+    "kt:generative-ai"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/computer-science.md"
+  },
+  {
+   "id": "sf-001889",
+   "area": "platform-architecture",
+   "t": "Turing's 1936 paper 'On Computable Numbers' concluded that Hilbert's decision problem, the Entscheidungsproblem, has no solution.",
+   "f": "Turing's 1936 paper 'On Computable Numbers' gave a general procedure that solves Hilbert's decision problem, the Entscheidungsproblem.",
+   "x": "Turing showed no general procedure can decide whether an arbitrary machine behaves in a certain way, so the decision problem is unsolvable. The paper disproved, rather than supplied, such a procedure.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:computer-science"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/computer-science.md"
+  },
+  {
+   "id": "sf-001890",
+   "area": "platform-architecture",
+   "t": "Hyperforce Assistant's Prepare phase is a six-step checklist in which three steps run automatically from a Verify button and three are manual.",
+   "f": "Hyperforce Assistant's Prepare phase is a six-step checklist in which all six steps run automatically from a Verify button.",
+   "x": "Verify automates three checks: hard-coded instance references, connectivity to the target instance and enhanced domains. The other three steps come with instructions for the admin to do by hand.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:hyperforce-assistant",
+    "kt:hyperforce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/hyperforce-assistant.md"
+  },
+  {
+   "id": "sf-001891",
+   "area": "platform-architecture",
+   "t": "Salesforce sends a Hyperforce migration notice 30 days before the move and a reminder 15 days before it.",
+   "f": "Salesforce sends a Hyperforce migration notice 90 days before the move and a reminder 30 days before it.",
+   "x": "The migration notice arrives a month ahead, followed by a reminder two weeks out. The 90- and 30-day figures overstate the lead time.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:hyperforce-assistant",
+    "kt:instance-refresh-and-org-migration"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/hyperforce-assistant.md"
+  },
+  {
+   "id": "sf-001892",
+   "area": "platform-architecture",
+   "t": "Hyperforce migration maintenance isn't posted on the Trust site; notices arrive through Product and Service notifications instead.",
+   "f": "Hyperforce migration maintenance is posted on the Trust site like other scheduled maintenance, rather than through Product and Service notifications.",
+   "x": "Unlike routine maintenance, a 1P-to-Hyperforce migration window doesn't appear on Trust. Admins have to watch Product and Service notifications to see it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:hyperforce-assistant",
+    "kt:trust-and-status-site"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/hyperforce-assistant.md"
+  },
+  {
+   "id": "sf-001893",
+   "area": "public-sector-and-compliance",
+   "t": "CMMC Level 1 covers Federal Contract Information only, is self-assessed every year, and does not allow a plan of action and milestones.",
+   "f": "CMMC Level 1 covers Federal Contract Information only, is self-assessed every three years, and allows a plan of action and milestones.",
+   "x": "Level 1 is an annual self-assessment posted to SPRS, and open items can't be deferred on a POA&M. The three-year cycle and POA&M option belong to Level 2 and Level 3.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:cmmc"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/cmmc.md"
+  },
+  {
+   "id": "sf-001894",
+   "area": "public-sector-and-compliance",
+   "t": "Under CMMC, a contractor scoring at least 80 percent can get Conditional status, but its POA&M items must be closed within 180 days.",
+   "f": "Under CMMC, a contractor scoring at least 80 percent can get Conditional status, and its POA&M items may stay open until the next three-year assessment.",
+   "x": "Conditional status lets remaining NOT MET items go on a POA&M, but a closeout assessment must confirm them within 180 days or the status expires. They can't wait for the next cycle.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:cmmc"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/cmmc.md"
+  },
+  {
+   "id": "sf-001895",
+   "area": "public-sector-and-compliance",
+   "t": "CMMC Level 3 is assessed by DCMA's DIBCAC and requires a current Level 2 (C3PAO) status for the same scope first.",
+   "f": "CMMC Level 3 is assessed by an authorized C3PAO and can be pursued without first holding Level 2 status for the same scope.",
+   "x": "Level 3 adds 24 NIST SP 800-172 requirements and is assessed by the government's DIBCAC, building on an existing Level 2 C3PAO certification. C3PAOs assess Level 2, not Level 3.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:cmmc",
+    "kt:nist-sp-800-171"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/cmmc.md"
+  },
+  {
+   "id": "sf-001896",
+   "area": "public-sector-and-compliance",
+   "t": "PCI DSS v4.0.1 was a limited revision that clarified guidance and fixed errors without adding or removing any requirements.",
+   "f": "PCI DSS v4.0.1 was a major revision that added new requirements and removed several existing ones from v4.0.",
+   "x": "The Council published v4.0.1 in June 2024 to correct typos and clarify wording, and it states that no requirements were added or removed. It was not a major rewrite.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:pci-dss",
+    "kt:security-compliance-frameworks"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/pci-dss.md"
+  },
+  {
+   "id": "sf-001897",
+   "area": "public-sector-and-compliance",
+   "t": "PCI DSS v4.0.1 restored the rule that the 30-day patching expectation applies only to critical vulnerabilities.",
+   "f": "PCI DSS v4.0.1 extended the 30-day patching expectation to cover high and medium vulnerabilities as well as critical ones.",
+   "x": "One of v4.0.1's clarifications brought back the earlier scope, limiting the 30-day patch window to critical vulnerabilities. It did not widen the window to lower severities.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:pci-dss"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/pci-dss.md"
+  },
+  {
+   "id": "sf-001898",
+   "area": "public-sector-and-compliance",
+   "t": "Salesforce's Secure Coding Guide says Named Credentials are for authentication data and advises against storing credit card information in them.",
+   "f": "Salesforce's Secure Coding Guide recommends Named Credentials as the preferred place to store credit card numbers in an org.",
+   "x": "The guide reserves Named Credentials for authentication secrets and steers card data elsewhere, such as Classic encrypted fields or, better, gateway tokens. Named Credentials are not meant for card numbers.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:pci-dss",
+    "kt:named-credentials"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/pci-dss.md"
+  },
+  {
+   "id": "sf-001899",
+   "area": "security-and-sharing",
+   "t": "Since Winter '23, Read and Create are the only object permissions that can be granted on a site's guest user profile.",
+   "f": "Since Winter '23, Read, Create and Edit are the only object permissions that can be granted on a site's guest user profile.",
+   "x": "Salesforce stripped Edit, Delete, View All and Modify All from guest profiles, leaving only Read and Create. Guest updates must go through validated system-context server code instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:guest-user-record-access",
+    "kt:profiles",
+    "kt:view-all-and-modify-all-permissions"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/guest-user-record-access.md"
+  },
+  {
+   "id": "sf-001900",
+   "area": "security-and-sharing",
+   "t": "Records created by a site guest user are assigned to a designated default owner in the org, a setting that can't be disabled.",
+   "f": "Records created by a site guest user stay owned by the guest user unless an admin enables a setting to reassign them to a default owner.",
+   "x": "Since Winter '21, assigning guest-created records to a default internal owner is enforced and can't be turned off, so the guest user never owns data. It is not an optional setting.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:guest-user-record-access",
+    "kt:experience-cloud",
+    "kt:salesforce-sites"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/guest-user-record-access.md"
+  },
+  {
+   "id": "sf-001901",
+   "area": "security-and-sharing",
+   "t": "Guest user sharing rules take effect only after the transaction commits, so a with sharing method can't insert a record and then read it back.",
+   "f": "Guest user sharing rules take effect within the same transaction, so a with sharing method can insert a record and then read it back.",
+   "x": "Sharing for the new record is calculated after commit, so a guest's with sharing query in the same transaction won't see it. Designs that need the record back must account for that delay.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:guest-user-record-access",
+    "kt:sharing-rules",
+    "kt:apex-security-with-sharing"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/guest-user-record-access.md"
+  },
+  {
+   "id": "sf-001902",
+   "area": "security-and-sharing",
+   "t": "Granting Modify All Records on an object requires Read, Edit, Delete and View All Records on that same object.",
+   "f": "Granting Modify All Records on an object requires only Read and Edit on that same object, not Delete or View All Records.",
+   "x": "The ObjectPermissions dependencies make Modify All pull in Read, Edit, Delete and View All. A user can't hold Modify All without also being able to delete and see every record.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:view-all-and-modify-all-permissions",
+    "kt:permission-sets"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/view-all-and-modify-all-permissions.md"
+  },
+  {
+   "id": "sf-001903",
+   "area": "security-and-sharing",
+   "t": "Modify All on an object lets a user mass transfer, mass update and mass delete its records, and approve them without being a designated approver.",
+   "f": "Modify All on an object lets a user edit every record, but mass transfer and approving records without being a designated approver need Modify All Data.",
+   "x": "The object-level Modify All already unlocks bulk operations and approvals for that object's records. The org-wide Modify All Data isn't needed for those actions on a single object.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:view-all-and-modify-all-permissions",
+    "kt:view-all-data-and-modify-all-data"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/view-all-and-modify-all-permissions.md"
+  },
+  {
+   "id": "sf-001904",
+   "area": "security-and-sharing",
+   "t": "The View All Fields object permission grants access to every field on the object, including fields created after it was granted.",
+   "f": "The View All Fields object permission grants access to every field on the object that existed when it was granted, but not to fields created later.",
+   "x": "View All Fields covers the object's fields and their data as a whole, so new fields are included automatically. That is also why it should be assigned deliberately through permission sets.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:view-all-and-modify-all-permissions",
+    "kt:field-level-security"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/view-all-and-modify-all-permissions.md"
+  },
+  {
+   "id": "sf-001905",
+   "area": "architecture-practice",
+   "t": "Collaboration with Stakeholders is the most heavily weighted section of the Salesforce Business Analyst exam, at 23%.",
+   "f": "Business Process Mapping is the most heavily weighted section of the Salesforce Business Analyst exam, at 23%.",
+   "x": "Stakeholder collaboration carries 23% of the exam, more than any other area. Business Process Mapping is one of the lightest sections at 12%.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:business-analyst-certification"
+   ],
+   "concepts": [
+    "kt:business-analyst",
+    "kt:business-analyst-certification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-analyst.md"
+  },
+  {
+   "id": "sf-001906",
+   "area": "architecture-practice",
+   "t": "Salesforce frames the business analyst as a project-based role and the admin as an operational role that keeps the org healthy.",
+   "f": "Salesforce frames the admin as a project-based role and the business analyst as an operational role that keeps the org healthy.",
+   "x": "Admins set up users, security, objects and automation and maintain the org day to day, while BAs plan and oversee change project by project. The false statement swaps the two roles.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:business-analyst-certification"
+   ],
+   "concepts": [
+    "kt:business-analyst",
+    "kt:salesforce-ecosystem-roles"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-analyst.md"
+  },
+  {
+   "id": "sf-001907",
+   "area": "architecture-practice",
+   "t": "Salesforce says configuring the org is optional for a business analyst, who needs a working understanding of the platform rather than deep expertise.",
+   "f": "Salesforce says configuring the org is a core expectation for a business analyst, who needs deep technical expertise in the platform.",
+   "x": "Among the misconceptions Salesforce corrects are that a BA must be highly technical and must configure the org. The role calls for working platform knowledge, not deep build skills.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:business-analyst-certification"
+   ],
+   "concepts": [
+    "kt:business-analyst"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-analyst.md"
+  },
+  {
+   "id": "sf-001908",
+   "area": "architecture-practice",
+   "t": "Salesforce Health Insights, available with Winter '27, is offered to Signature Success Plan customers and ranks findings from Critical to Compliant.",
+   "f": "Salesforce Health Insights, available with Winter '27, is offered to every Salesforce customer at no extra cost and ranks findings from Critical to Compliant.",
+   "x": "Health Insights is a Signature Success Plan benefit for core products, not a universal free feature. It scans on demand and prioritises what it finds by severity.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:org-health-assessment",
+    "kt:salesforce-health-insights"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/org-health-assessment.md"
+  },
+  {
+   "id": "sf-001909",
+   "area": "architecture-practice",
+   "t": "Salesforce Optimizer flags orgs where too many users hold both the Modify All Data and Customize Application permissions.",
+   "f": "Salesforce Optimizer flags orgs where too many users hold both the View Setup and Configuration and Run Reports permissions.",
+   "x": "Optimizer's findings include broad administrative access, measured by users who combine Modify All Data with Customize Application. View Setup and Run Reports are not the combination it checks.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:org-health-assessment",
+    "kt:salesforce-optimizer"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/org-health-assessment.md"
+  },
+  {
+   "id": "sf-001910",
+   "area": "architecture-practice",
+   "t": "Salesforce contrasts its in-app Health Insights scan with a manual org review that can take up to three weeks.",
+   "f": "Salesforce contrasts its in-app Health Insights scan with a manual org review that can take up to six months.",
+   "x": "Salesforce cites up to three weeks for a manual review, which is the main argument for starting an assessment from tool output. Six months overstates that comparison.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:org-health-assessment",
+    "kt:salesforce-health-insights"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/org-health-assessment.md"
+  },
+  {
+   "id": "sf-001911",
+   "area": "automation",
+   "t": "To save Repeater rows as an upsert, Trailhead uses one Create Records element with Update Existing Records turned on and Record ID as the matching field.",
+   "f": "To save Repeater rows as an upsert, Trailhead uses one Update Records element with Create Missing Records turned on and Name as the matching field.",
+   "x": "After looping over All Items into a record collection, a Create Records element with Update Existing Records matched on Record ID inserts new rows and updates existing ones. Without the carried-over ID every row would insert as a duplicate.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:repeater-screen-component",
+    "kt:flow-data-elements",
+    "kt:flow-loop-element"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/repeater-screen-component.md"
+  },
+  {
+   "id": "sf-001912",
+   "area": "automation",
+   "t": "A Repeater's All Items output is null, not an empty collection, when conditional visibility hides every child component.",
+   "f": "A Repeater's All Items output is always an empty collection, never null, even when conditional visibility hides every child component.",
+   "x": "With all children hidden, All Items comes back null, while it is merely empty when the user adds nothing. Flows should null-check it before looping.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:repeater-screen-component",
+    "kt:screen-flow"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/repeater-screen-component.md"
+  },
+  {
+   "id": "sf-001913",
+   "area": "automation",
+   "t": "Action Buttons can't be placed inside a Repeater screen component, though most standard GA screen components can be.",
+   "f": "Action Buttons can be placed inside a Repeater screen component, though Email and Phone input components can't be.",
+   "x": "Action Buttons are one of the unsupported children, while ordinary inputs such as Name, Text, Email and Phone are the classic repeated fields. The false statement reverses which components are allowed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:repeater-screen-component",
+    "kt:screen-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/repeater-screen-component.md"
+  },
+  {
+   "id": "sf-001914",
+   "area": "automation",
+   "t": "Slack Workflow Builder's Run a Flow step can call only active autolaunched Salesforce flows, mapping Slack variables to the flow's inputs.",
+   "f": "Slack Workflow Builder's Run a Flow step can call active screen flows as well as autolaunched flows, mapping Slack variables to the flow's inputs.",
+   "x": "The connector step passes Slack variables into input variables of an active autolaunched flow and can post its outputs back. Screen flows need a user interface and aren't callable from it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:slack-workflow-builder",
+    "kt:autolaunched-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/slack-workflow-builder.md"
+  },
+  {
+   "id": "sf-001915",
+   "area": "automation",
+   "t": "The Send a Slack Message action in a record-triggered flow runs only on the asynchronous path and needs the target conversation ID.",
+   "f": "The Send a Slack Message action in a record-triggered flow runs only on the before-save path and needs the target conversation ID.",
+   "x": "Posting to Slack is a callout, so the action belongs on the asynchronous path after the save, and it must be given the conversation's ID. Before-save paths can only change fields on the triggering record.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:slack-workflow-builder",
+    "kt:record-triggered-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/slack-workflow-builder.md"
+  },
+  {
+   "id": "sf-001916",
+   "area": "automation",
+   "t": "Custom Workflow Builder steps can't be built on Slack's Free plan and can't be listed in the Slack Marketplace.",
+   "f": "Custom Workflow Builder steps can be built on Slack's Free plan and can be distributed publicly through the Slack Marketplace.",
+   "x": "Custom steps are app functions limited to paid plans and to the organization that builds them; they can't be shared publicly or listed in the Marketplace.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:slack-workflow-builder",
+    "kt:slack-platform"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/slack-workflow-builder.md"
+  },
+  {
+   "id": "sf-001917",
+   "area": "clouds-and-products",
+   "t": "In a Marketing Cloud SQL Query activity, the Update data action changes existing rows in the target and appends new ones, matching on its primary key.",
+   "f": "In a Marketing Cloud SQL Query activity, the Update data action replaces the target's whole contents with the new result, ignoring its primary key.",
+   "x": "Update upserts by the target data extension's primary key, while Overwrite is the action that replaces everything and Append simply adds rows.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:marketing-cloud-sql",
+    "kt:data-extensions",
+    "kt:automation-studio"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/marketing-cloud-sql.md"
+  },
+  {
+   "id": "sf-001918",
+   "area": "clouds-and-products",
+   "t": "Marketing Cloud SQL references a data extension shared from the parent business unit with an ent. prefix on its name.",
+   "f": "Marketing Cloud SQL references a data extension shared from the parent business unit with a parent. prefix on its name.",
+   "x": "Shared data extensions from the enterprise-level parent are reached as ent.<name>. There is no parent. prefix; names with spaces also go in square brackets.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:marketing-cloud-sql",
+    "kt:data-extensions",
+    "kt:contact-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/marketing-cloud-sql.md"
+  },
+  {
+   "id": "sf-001919",
+   "area": "clouds-and-products",
+   "t": "Validate Syntax on a Marketing Cloud SQL query checks structure and that sources exist, but doesn't catch mismatches between selected columns and target fields.",
+   "f": "Validate Syntax on a Marketing Cloud SQL query checks structure, that sources exist, and that every selected column matches a field in the target data extension.",
+   "x": "Validation is partial: a query can pass and still fail at run time because its columns don't line up with the target. Column-to-field mapping isn't part of the check.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:marketing-cloud-sql",
+    "kt:automation-studio"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/marketing-cloud-sql.md"
+  },
+  {
+   "id": "sf-001920",
+   "area": "clouds-and-products",
+   "t": "A 2025 study guide for the Service Cloud Consultant exam puts Service Cloud solution design as its largest section, at 20%.",
+   "f": "A 2025 study guide for the Service Cloud Consultant exam puts knowledge management as its largest section, at 20%.",
+   "x": "Solution design leads at 20%, ahead of case management at 18%. Knowledge management is one of the smaller areas the guide lists without a weight.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:service-cloud-consultant-certification",
+    "kt:service-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/service-cloud-consultant-certification.md"
+  },
+  {
+   "id": "sf-001921",
+   "area": "clouds-and-products",
+   "t": "In June 2026 Salesforce announced a second certification rename wave covering 16 credentials, effective July 24, 2026.",
+   "f": "In June 2026 Salesforce announced a second certification rename wave covering 60 credentials, effective January 1, 2027.",
+   "x": "The certification team's second round renamed 16 certifications from July 24, 2026, which is how Service Cloud Consultant became Agentforce Service Consultant. The 60-credential, 2027 figures are invented.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:service-cloud-consultant-certification",
+    "kt:salesforce-certification-program"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/service-cloud-consultant-certification.md"
+  },
+  {
+   "id": "sf-001922",
+   "area": "clouds-and-products",
+   "t": "Salesforce told holders of renamed certifications they need not re-earn them, because profiles and verification records update automatically.",
+   "f": "Salesforce told holders of renamed certifications they must pass a short bridge exam before profiles and verification records show the new name.",
+   "x": "A certification rename is cosmetic for holders: Trailhead profiles and verification update on their own. No bridge exam or re-certification is required.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:service-cloud-consultant-certification",
+    "kt:salesforce-certification-program"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/service-cloud-consultant-certification.md"
+  },
+  {
+   "id": "sf-001923",
+   "area": "data-cloud-and-ai",
+   "t": "NIST AI 600-1, the Generative AI Profile published in July 2024, lists twelve risks that are unique to or worsened by generative AI.",
+   "f": "NIST AI 600-1, the Generative AI Profile published in July 2024, lists five risks that are unique to or worsened by generative AI.",
+   "x": "The profile, a companion to AI RMF 1.0, catalogues twelve risks including confabulation, data privacy, information security and intellectual property. Five is far short of that list.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:generative-ai",
+    "kt:artificial-intelligence"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/generative-ai.md"
+  },
+  {
+   "id": "sf-001924",
+   "area": "data-cloud-and-ai",
+   "t": "The 2017 transformer architecture relies entirely on attention mechanisms, dropping the recurrence and convolution of earlier sequence models.",
+   "f": "The 2017 transformer architecture combines attention mechanisms with recurrence, keeping the recurrent layers of earlier sequence models.",
+   "x": "Vaswani and co-authors built the transformer on attention alone, without recurrent or convolutional layers. That design parallelises well, which made training on huge corpora practical.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:generative-ai",
+    "kt:large-language-models"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/generative-ai.md"
+  },
+  {
+   "id": "sf-001925",
+   "area": "data-cloud-and-ai",
+   "t": "Fine-tuning adapts a pre-trained language model with a smaller task-specific dataset, needing far less data and compute than training from scratch.",
+   "f": "Fine-tuning adapts a pre-trained language model with a larger dataset than the original, needing more data and compute than training from scratch.",
+   "x": "Fine-tuning reuses what the model already learned and specialises it on a modest dataset. Its whole appeal is that it costs much less than pre-training a new model.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:generative-ai",
+    "kt:large-language-models"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/generative-ai.md"
+  },
+  {
+   "id": "sf-001926",
+   "area": "data-cloud-and-ai",
+   "t": "Salesforce recommends no more than 7 Connected Subagents per Agentforce orchestrator, as guidance rather than an enforced limit.",
+   "f": "Salesforce enforces a hard limit of 7 Connected Subagents per Agentforce orchestrator, and the builder blocks adding an eighth.",
+   "x": "Seven is a recommendation to keep routing accurate, not a platform limit the builder enforces. Too many specialists makes their descriptions overlap and misroute.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:multi-agent-orchestration",
+    "kt:agentforce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/multi-agent-orchestration.md"
+  },
+  {
+   "id": "sf-001927",
+   "area": "data-cloud-and-ai",
+   "t": "In Agentforce multi-agent orchestration, routing is re-evaluated on every message, so a follow-up in one conversation can reach a different specialist.",
+   "f": "In Agentforce multi-agent orchestration, routing is decided once per conversation, so every follow-up stays with the specialist first chosen.",
+   "x": "The orchestrator's Agent Router sees each utterance and picks the best Connected Subagent each time. A conversation is not pinned to its first specialist.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:multi-agent-orchestration",
+    "kt:agent-script"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/multi-agent-orchestration.md"
+  },
+  {
+   "id": "sf-001928",
+   "area": "data-cloud-and-ai",
+   "t": "In Salesforce's worked example, routing Agentforce specialists by description alone was right about 80% of the time.",
+   "f": "In Salesforce's worked example, routing Agentforce specialists by description alone was right about 99% of the time.",
+   "x": "Description-only routing got roughly four in five requests right; the remainder needed deterministic variable conditions and negative guardrails. It was far from near-perfect.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:multi-agent-orchestration",
+    "kt:agentforce-subagents"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/multi-agent-orchestration.md"
+  },
+  {
+   "id": "sf-001929",
+   "area": "data-model",
+   "t": "Reports and list view filters show checkbox values as True and False, while the Data Import Wizard and weekly data export use 1 and 0.",
+   "f": "Reports and list view filters show checkbox values as 1 and 0, while the Data Import Wizard and weekly data export use True and False.",
+   "x": "Filters speak in True/False, whereas import and export files represent checked as 1 and unchecked as 0. The false statement swaps the two representations.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:checkbox-fields",
+    "kt:data-import-wizard"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/checkbox-fields.md"
+  },
+  {
+   "id": "sf-001930",
+   "area": "data-model",
+   "t": "A checkbox field can't be marked as an External ID, because that attribute is limited to auto-number, email, number and text fields.",
+   "f": "A checkbox field can be marked as an External ID, since that attribute is available on every custom field type except formulas.",
+   "x": "External IDs must be auto-number, email, number or text, so a checkbox can never serve as an upsert key. Most field types, not just formulas, are excluded.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:checkbox-fields",
+    "kt:external-id-fields"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/checkbox-fields.md"
+  },
+  {
+   "id": "sf-001931",
+   "area": "data-model",
+   "t": "A checkbox field's default value is applied once at record creation, so requiring the box to be checked belongs in a validation rule.",
+   "f": "A checkbox field's default value is enforced on every save, so setting it to Checked prevents users from unchecking the box.",
+   "x": "Defaults only set the starting state of a new record; users can change the value afterward. A rule that the box must be checked needs a validation rule.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:checkbox-fields",
+    "kt:validation-rules"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/checkbox-fields.md"
+  },
+  {
+   "id": "sf-001932",
+   "area": "data-model",
+   "t": "Lead Source on Lead and Account Source on Account share one standard value set, so editing the values of one edits the other.",
+   "f": "Lead Source on Lead and Account Source on Account each have their own standard value set, so editing the values of one leaves the other unchanged.",
+   "x": "Some standard value sets are shared across objects, and Lead Source and Account Source are a pair. Changing values on either field changes both.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:picklist-fields",
+    "kt:picklist-value-sets",
+    "kt:standard-objects"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/picklist-fields.md"
+  },
+  {
+   "id": "sf-001933",
+   "area": "data-model",
+   "t": "An unrestricted picklist blocks new values in the UI, but the API, automation and integrations can still write values that aren't in its list.",
+   "f": "An unrestricted picklist lets users type new values in the UI, while the API, automation and integrations can write only values that are in its list.",
+   "x": "Both kinds of picklist keep the UI to defined values; the difference is that an unrestricted one lets off-list values in through the API and automation. Only restriction stops those.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:picklist-fields",
+    "kt:data-quality"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/picklist-fields.md"
+  },
+  {
+   "id": "sf-001934",
+   "area": "data-model",
+   "t": "Only custom picklists can be made restricted; standard picklists can't be restricted, deleted or given formula defaults.",
+   "f": "Both standard and custom picklists can be made restricted, but only standard picklists can be given formula defaults.",
+   "x": "Restriction is a custom-picklist option, and standard picklists also can't take formula defaults or be deleted. The false statement credits standard picklists with abilities they lack.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:picklist-fields",
+    "kt:custom-fields"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/picklist-fields.md"
+  },
+  {
+   "id": "sf-001935",
+   "area": "development",
+   "t": "Once a class is uploaded in a Managed - Released package version, you can no longer add a method to a global Apex interface it contains.",
+   "f": "Once a class is uploaded in a Managed - Released package version, you can still add methods to a global Apex interface as long as existing ones are kept.",
+   "x": "Adding a method would break subscriber classes that implement the released global interface, so the platform forbids it. Keeping the old methods doesn't make the change safe.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-interfaces",
+    "kt:second-generation-managed-packages"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-interfaces.md"
+  },
+  {
+   "id": "sf-001936",
+   "area": "development",
+   "t": "The System.Callable interface has one method, call(String action, Map<String,Object> args), which returns an Object.",
+   "f": "The System.Callable interface has one method, call(String action, List<Object> args), which returns a Boolean.",
+   "x": "Callable takes an action name plus a map of named arguments and returns an Object, which lets callers invoke code in other packages without compiling against it. It doesn't take a list or return a Boolean.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-interfaces",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-interfaces.md"
+  },
+  {
+   "id": "sf-001937",
+   "area": "development",
+   "t": "From API version 65.0, an Apex abstract or override method without a protected, public or global modifier defaults to private and fails to compile.",
+   "f": "From API version 65.0, an Apex abstract or override method without an access modifier defaults to public and compiles normally.",
+   "x": "Starting at API 65.0 these methods need an explicit non-private modifier; leaving it off makes them private, which can't be abstract or overridden, so compilation fails.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-interfaces",
+    "kt:apex"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-interfaces.md"
+  },
+  {
+   "id": "sf-001938",
+   "area": "development",
+   "t": "The Apex Stub API can mock only types in the same namespace as the Test.createStub() call that creates the stub.",
+   "f": "The Apex Stub API can mock types from any namespace, including classes in installed managed packages, through Test.createStub().",
+   "x": "Stubs are generated as subclasses of the mocked type, and the platform restricts that to the caller's own namespace. ApexMocks inherits the same rule.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-mocks",
+    "kt:apex-stub-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-mocks.md"
+  },
+  {
+   "id": "sf-001939",
+   "area": "development",
+   "t": "The Apex Stub API can't mock static methods, private methods, properties, triggers, inner classes or Batchable classes.",
+   "f": "The Apex Stub API can mock static and private methods, but it can't mock public instance methods on interfaces.",
+   "x": "Stubbing works on overridable instance methods of eligible classes and interfaces; statics, privates, properties, triggers, inner and Batchable classes are excluded. Interface methods are the normal mocking target.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-mocks",
+    "kt:apex-stub-api",
+    "kt:apex-interfaces"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-mocks.md"
+  },
+  {
+   "id": "sf-001940",
+   "area": "development",
+   "t": "In ApexMocks, a test declares a mock's return values between startStubbing() and stopStubbing(), then checks calls afterward with verify().",
+   "f": "In ApexMocks, a test declares a mock's return values between Test.startTest() and Test.stopTest(), then checks calls afterward with System.assert().",
+   "x": "ApexMocks has its own stubbing phase bracketed by startStubbing() and stopStubbing(), and its verify() asserts how often a method was called. Test.startTest() governs limits and async work, not mock setup.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-mocks",
+    "kt:apex-testing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-mocks.md"
+  },
+  {
+   "id": "sf-001941",
+   "area": "devops-and-alm",
+   "t": "A Feature Management App feature parameter holds a Boolean, Integer or Date value; String values are excluded so no personal data can pass between orgs.",
+   "f": "A Feature Management App feature parameter holds a Boolean, Integer, Date or String value, so subscriber names and emails can be sent back to the LMO.",
+   "x": "Feature parameters deliberately omit strings to keep personally identifiable information from moving between subscriber orgs and the LMO. Only Boolean, Integer and Date are allowed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:feature-management-app",
+    "kt:license-management-app"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/feature-management-app.md"
+  },
+  {
+   "id": "sf-001942",
+   "area": "devops-and-alm",
+   "t": "Once a feature parameter ships in a released package version, its data flow direction can't be changed.",
+   "f": "A feature parameter's data flow direction can be switched between LMO-to-subscriber and subscriber-to-LMO in any later package version.",
+   "x": "Direction is fixed after release, because the LMO junction records and subscriber code depend on it. Choosing the direction correctly before release matters.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:feature-management-app",
+    "kt:second-generation-managed-packages"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/feature-management-app.md"
+  },
+  {
+   "id": "sf-001943",
+   "area": "devops-and-alm",
+   "t": "Subscriber-to-LMO feature parameter values written by package Apex can take up to 24 hours to reach the License Management Org.",
+   "f": "Subscriber-to-LMO feature parameter values written by package Apex reach the License Management Org in real time, within a few seconds.",
+   "x": "Activation metrics travel back asynchronously and can lag by up to a day, which is why the FMA isn't suitable for real-time usage billing. LMO-to-subscriber edits take several minutes.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:feature-management-app",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/feature-management-app.md"
+  },
+  {
+   "id": "sf-001944",
+   "area": "devops-and-alm",
+   "t": "Salesforce deletes a package uninstall's data export file two days after the uninstall completes.",
+   "f": "Salesforce deletes a package uninstall's data export file 30 days after the uninstall completes.",
+   "x": "The export is downloadable from the emailed link or Installed Packages for only two days, so it should be copied elsewhere promptly. Thirty days overstates the window.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:package-uninstall",
+    "kt:first-generation-managed-packages"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/package-uninstall.md"
+  },
+  {
+   "id": "sf-001945",
+   "area": "devops-and-alm",
+   "t": "The sf package uninstall command's --wait flag defaults to 0, so it returns at once while the uninstall continues in the background.",
+   "f": "The sf package uninstall command's --wait flag defaults to 10 minutes, so it blocks until the uninstall finishes or that time passes.",
+   "x": "With no wait set, the CLI hands off and returns immediately; pipelines that need the result should pass a non-zero --wait.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:package-uninstall",
+    "kt:salesforce-cli",
+    "kt:second-generation-managed-packages"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/package-uninstall.md"
+  },
+  {
+   "id": "sf-001946",
+   "area": "devops-and-alm",
+   "t": "First-generation managed packages are uninstalled from Setup, since the sf package uninstall CLI command handles only second-generation packages.",
+   "f": "First-generation managed packages can be uninstalled with the sf package uninstall CLI command by passing their 04t package version ID.",
+   "x": "The CLI reference limits sf package uninstall to second-generation packages, including unlocked ones; 1GP removals go through Installed Packages in Setup.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:package-uninstall",
+    "kt:first-generation-managed-packages",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/package-uninstall.md"
+  },
+  {
+   "id": "sf-001947",
+   "area": "identity",
+   "t": "In JSON Web Signature, alg is the only mandatory header parameter; kid, jwk, x5c and typ are optional hints.",
+   "f": "In JSON Web Signature, alg and kid are both mandatory header parameters; jwk, x5c and typ are optional hints.",
+   "x": "RFC 7515 requires only alg, which the recipient must understand. kid is a helpful key identifier but optional, like the other registered parameters.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:json-web-signature",
+    "kt:json-web-token"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/json-web-signature.md"
+  },
+  {
+   "id": "sf-001948",
+   "area": "identity",
+   "t": "RFC 7518 lists HS256 as Required for JWS implementations, while RS256 is only Recommended.",
+   "f": "RFC 7518 lists RS256 as Required for JWS implementations, while HS256 is only Recommended.",
+   "x": "HMAC with SHA-256 is the one Required algorithm; RSASSA-PKCS1-v1_5 with SHA-256 is Recommended and ES256 is Recommended+. The false statement swaps the first two levels.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:json-web-signature"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/json-web-signature.md"
+  },
+  {
+   "id": "sf-001949",
+   "area": "identity",
+   "t": "The JWS compact serialization carries a single signature and has no unprotected header, while the JSON serialization can carry several signatures.",
+   "f": "The JWS compact serialization can carry several signatures and an unprotected header, while the JSON serialization carries only one signature.",
+   "x": "Compact form is three dot-separated segments with one signature and only a protected header. Multiple signatures and unprotected headers need the JSON serialization.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:json-web-signature",
+    "kt:jwt-bearer-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/json-web-signature.md"
+  },
+  {
+   "id": "sf-001950",
+   "area": "identity",
+   "t": "When Salesforce reads MFA signals from an SSO provider, SAML AMR values are matched case-insensitively but OIDC AMR values are case-sensitive.",
+   "f": "When Salesforce reads MFA signals from an SSO provider, OIDC AMR values are matched case-insensitively but SAML AMR values are case-sensitive.",
+   "x": "SAML AMR matching ignores case, whereas OIDC AMR values must match exactly, a common reason privileged users are unexpectedly asked for a passkey. The false statement reverses the two protocols.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:passkeys",
+    "kt:single-sign-on-saml",
+    "kt:multi-factor-authentication"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/passkeys.md"
+  },
+  {
+   "id": "sf-001951",
+   "area": "identity",
+   "t": "A temporary verification code for a locked-out Salesforce user can last 1 to 24 hours, and only one can be active per user at a time.",
+   "f": "A temporary verification code for a locked-out Salesforce user can last up to 7 days, and several can be active per user at a time.",
+   "x": "Admins can set a temporary code's lifetime between 1 and 24 hours, with a single active code per user and at most six issued per hour. Multi-day or concurrent codes aren't allowed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:passkeys",
+    "kt:identity-verification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/passkeys.md"
+  },
+  {
+   "id": "sf-001952",
+   "area": "identity",
+   "t": "Turning on built-in authenticators (passkeys) under Identity Verification in Setup requires both Customize Application and Manage Users.",
+   "f": "Turning on built-in authenticators (passkeys) under Identity Verification in Setup requires only the View Setup and Configuration permission.",
+   "x": "Enabling the passkey option is an identity setting change that needs Customize Application together with Manage Users. View Setup alone only lets an admin look at settings.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:passkeys",
+    "kt:identity-verification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/passkeys.md"
+  },
+  {
+   "id": "sf-001953",
+   "area": "integration",
+   "t": "MCP's 2026-07-28 revision removed the initialize handshake and protocol-level sessions, so every request carries its own protocol version and capabilities.",
+   "f": "MCP's 2026-07-28 revision made the initialize handshake mandatory and tracks state through an Mcp-Session-Id header on every request.",
+   "x": "The latest revision went stateless: no initialize step, no sessions, and cross-call state is passed as explicit handles in tool arguments. The session header is what it moved away from.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:model-context-protocol"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/model-context-protocol.md"
+  },
+  {
+   "id": "sf-001954",
+   "area": "integration",
+   "t": "In MCP, an HTTP-based server should follow the OAuth-based Authorization specification, while a local STDIO server should read credentials from its environment.",
+   "f": "In MCP, a local STDIO server should follow the OAuth-based Authorization specification, while an HTTP-based server should read credentials from its environment.",
+   "x": "The authorization rules target HTTP transports, which use OAuth. A STDIO server is launched as a local subprocess and takes credentials from environment variables instead.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:model-context-protocol",
+    "kt:oauth-2-0"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/model-context-protocol.md"
+  },
+  {
+   "id": "sf-001955",
+   "area": "integration",
+   "t": "Anthropic contributed MCP to the Agentic AI Foundation under the Linux Foundation in December 2025, while MCP's maintainers kept technical control.",
+   "f": "Anthropic contributed MCP to the Agentic AI Foundation under the Linux Foundation in December 2025, handing technical control of the spec to the foundation's board.",
+   "x": "The foundation's board handles budget and membership, but MCP's maintainers still run the specification through the SEP process. Technical control did not move to the board.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:model-context-protocol",
+    "kt:generative-ai"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/model-context-protocol.md"
+  },
+  {
+   "id": "sf-001956",
+   "area": "integration",
+   "t": "The mcp_api OAuth scope for Salesforce Hosted MCP Servers grants MCP access only and doesn't open the org's REST APIs to the client app.",
+   "f": "The mcp_api OAuth scope for Salesforce Hosted MCP Servers grants MCP access and also opens the org's REST APIs to the client app.",
+   "x": "The external client app needs mcp_api plus refresh_token, and mcp_api is deliberately narrow: it reaches the MCP servers, not the existing REST endpoints.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-hosted-mcp-servers",
+    "kt:oauth-scopes",
+    "kt:external-client-apps"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/salesforce-hosted-mcp-servers.md"
+  },
+  {
+   "id": "sf-001957",
+   "area": "integration",
+   "t": "Salesforce recommends platform/sobject-reads, which allows read and query only, as the first Hosted MCP Server to deploy.",
+   "f": "Salesforce recommends platform/sobject-all, which allows create, read, update and delete, as the first Hosted MCP Server to deploy.",
+   "x": "SObject access is split into four servers so access can be granted narrowly, and the read-only one is the suggested starting point. The all-access server is the broadest option, not the recommended first step.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-hosted-mcp-servers"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/salesforce-hosted-mcp-servers.md"
+  },
+  {
+   "id": "sf-001958",
+   "area": "integration",
+   "t": "Standard Salesforce Hosted MCP Servers are disabled by default and can't be edited, so custom logic needs a custom server.",
+   "f": "Standard Salesforce Hosted MCP Servers are enabled by default and can be edited to add custom Apex or flow tools.",
+   "x": "Standard servers ship off and immutable. To expose your own flows, Apex or API Catalog entries as tools, you build a custom server, which can also combine standard tools.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-hosted-mcp-servers",
+    "kt:autolaunched-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/salesforce-hosted-mcp-servers.md"
+  },
+  {
+   "id": "sf-001959",
+   "area": "platform-architecture",
+   "t": "Core Salesforce system maintenance is scheduled, when needed, on the first and third weekends of a month in a fixed four-hour slot per instance group.",
+   "f": "Core Salesforce system maintenance is scheduled, when needed, on the second and fourth weekends of a month in a fixed eight-hour slot per instance group.",
+   "x": "Preferred system maintenance windows fall on the first and third weekends, using full weekends when a month starts on Sunday, and each instance group has a four-hour Pacific Time slot.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:planned-maintenance-windows",
+    "kt:pod-and-instance-architecture"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/planned-maintenance-windows.md"
+  },
+  {
+   "id": "sf-001960",
+   "area": "platform-architecture",
+   "t": "Salesforce patch releases are scheduled weekly, usually on a Tuesday, Wednesday or Thursday, with Asia-Pacific instances a day later.",
+   "f": "Salesforce patch releases are scheduled monthly, always on a Saturday night, with Asia-Pacific instances a day earlier.",
+   "x": "Patches ship weekly midweek and are normally deployed without downtime, with Asia-Pacific following a day behind. Weekend slots are for system maintenance, not patches.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:planned-maintenance-windows",
+    "kt:patch-releases"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/planned-maintenance-windows.md"
+  },
+  {
+   "id": "sf-001961",
+   "area": "platform-architecture",
+   "t": "On Hyperforce, each production major release runs in a 30-minute window announced 60 days ahead and needs no downtime.",
+   "f": "On Hyperforce, each production major release runs in a four-hour window announced 10 days ahead and makes the instance unavailable throughout.",
+   "x": "Hyperforce releases are downtime-free, only prompting online users to log in again, in a half-hour window published two months in advance. Four-hour slots and 10-day notices belong to system maintenance.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:planned-maintenance-windows",
+    "kt:hyperforce",
+    "kt:salesforce-seasonal-releases"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/planned-maintenance-windows.md"
+  },
+  {
+   "id": "sf-001962",
+   "area": "platform-architecture",
+   "t": "In read-only mode, Lightning Experience shows no banner and only surfaces an error when a user tries to save, unlike Salesforce Classic.",
+   "f": "In read-only mode, Lightning Experience shows a maintenance banner on every page, while Salesforce Classic shows an error only when a user tries to save.",
+   "x": "Classic and mobile-browser users see a banner, but Lightning users get no warning until a save fails. The false statement reverses the two interfaces.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:read-only-mode",
+    "kt:salesforce-platform"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/read-only-mode.md"
+  },
+  {
+   "id": "sf-001963",
+   "area": "platform-architecture",
+   "t": "Email-to-X and Web-to-X submissions that arrive while an org is in read-only mode are queued and processed after maintenance ends.",
+   "f": "Email-to-X and Web-to-X submissions that arrive while an org is in read-only mode are rejected and must be resent after maintenance ends.",
+   "x": "Inbound email and web form submissions aren't lost during read-only periods; Salesforce holds them and processes them once writes are allowed again.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:read-only-mode",
+    "kt:planned-maintenance-windows"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/read-only-mode.md"
+  },
+  {
+   "id": "sf-001964",
+   "area": "platform-architecture",
+   "t": "During a first-party instance refresh, the production org is read-only for up to 4 hours, while a sandbox on the same refresh has downtime instead.",
+   "f": "During a first-party instance refresh, the production org is fully unavailable for up to 4 hours, while a sandbox on the same refresh stays read-only.",
+   "x": "Production keeps read access through the refresh window, whereas sandboxes don't support read-only mode and simply go down. The false statement swaps the two environments.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:read-only-mode",
+    "kt:instance-refresh-and-org-migration"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/read-only-mode.md"
+  },
+  {
+   "id": "sf-001965",
+   "area": "public-sector-and-compliance",
+   "t": "Since January 1, 2025, the CCPA's revenue threshold is gross annual revenue of $26.625 million or more, adjusted for inflation from the original $25 million.",
+   "f": "Since January 1, 2025, the CCPA's revenue threshold is gross annual revenue of $50 million or more, doubled from the original $25 million.",
+   "x": "The inflation-adjusted figure is $26.625 million; older sources, including a 2021 Salesforce FAQ, still quote $25 million. There was no doubling to $50 million.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:ccpa-and-cpra",
+    "kt:security-compliance-frameworks"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/ccpa-and-cpra.md"
+  },
+  {
+   "id": "sf-001966",
+   "area": "public-sector-and-compliance",
+   "t": "The CCPA's temporary exemptions for employee and business-to-business data expired on December 31, 2022, bringing typical CRM contact data into scope.",
+   "f": "The CCPA's exemptions for employee and business-to-business data were made permanent by the CPRA, keeping typical CRM contact data out of scope.",
+   "x": "Those carve-outs lapsed at the end of 2022, so personal information about employees and B2B contacts is now covered. The CPRA did not make them permanent.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:ccpa-and-cpra"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/ccpa-and-cpra.md"
+  },
+  {
+   "id": "sf-001967",
+   "area": "public-sector-and-compliance",
+   "t": "A Privacy Center portability policy compiles a data subject's personal data into JSON that can be retrieved from the Portability Log for 60 days.",
+   "f": "A Privacy Center portability policy compiles a data subject's personal data into a CSV file that can be retrieved from the Portability Log for 7 days.",
+   "x": "Portability output is JSON and stays retrievable for 60 days in the Portability Log. Neither the CSV format nor a 7-day window matches Privacy Center's behaviour.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:ccpa-and-cpra",
+    "kt:privacy-center"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/ccpa-and-cpra.md"
+  },
+  {
+   "id": "sf-001968",
+   "area": "public-sector-and-compliance",
+   "t": "NIST SP 800-171 Revision 3, final since May 2024, groups its CUI security requirements into 17 families numbered in a 03.xx.yy scheme.",
+   "f": "NIST SP 800-171 Revision 3, final since May 2024, groups its CUI security requirements into 20 families numbered in a 03.xx.yy scheme.",
+   "x": "Revision 3 uses 17 families, adding Planning, System and Services Acquisition and Supply Chain Risk Management. Twenty is the family count of the full SP 800-53 catalog it is tailored from.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:nist-sp-800-171",
+    "kt:nist-sp-800-53"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/nist-sp-800-171.md"
+  },
+  {
+   "id": "sf-001969",
+   "area": "public-sector-and-compliance",
+   "t": "NIST SP 800-171 leaves out the contingency planning family because it addresses availability rather than the confidentiality of CUI.",
+   "f": "NIST SP 800-171 leaves out the access control family because it addresses availability rather than the confidentiality of CUI.",
+   "x": "Requirements are tailored from the moderate baseline to focus on CUI confidentiality, so contingency planning, PII processing and program management drop out. Access control is central to the publication.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:nist-sp-800-171",
+    "kt:nist-sp-800-53b",
+    "kt:controlled-unclassified-information"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/nist-sp-800-171.md"
+  },
+  {
+   "id": "sf-001970",
+   "area": "public-sector-and-compliance",
+   "t": "DFARS 252.204-7012 requires a contractor's covered systems to meet the SP 800-171 revision in effect when the solicitation was issued.",
+   "f": "DFARS 252.204-7012 requires a contractor's covered systems to meet the latest SP 800-171 revision as soon as NIST publishes it.",
+   "x": "The clause ties compliance to the revision current at solicitation unless the contracting officer says otherwise, so a new NIST revision doesn't automatically apply to existing contracts.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:nist-sp-800-171",
+    "kt:dfars-252-204-7012"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/nist-sp-800-171.md"
   }
  ]
 }

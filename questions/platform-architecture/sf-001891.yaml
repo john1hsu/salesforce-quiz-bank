@@ -1,0 +1,18 @@
+id: sf-001891
+product_area: platform-architecture
+true_statement: Salesforce sends a Hyperforce migration notice 30 days before the move and a reminder 15 days before it.
+false_statement: Salesforce sends a Hyperforce migration notice 90 days before the move and a reminder 30 days before it.
+explanation: The migration notice arrives a month ahead, followed by a reminder two weeks out. The 90- and 30-day figures overstate the lead time.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/hyperforce-assistant.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 07f3a56ebeb79f0a7707074e09afecbf73e9453c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:hyperforce-assistant
+- kt:instance-refresh-and-org-migration
+difficulty: 2
+created: '2026-11-28'
+status: active

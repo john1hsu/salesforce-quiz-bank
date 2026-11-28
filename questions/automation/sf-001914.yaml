@@ -1,0 +1,18 @@
+id: sf-001914
+product_area: automation
+true_statement: Slack Workflow Builder's Run a Flow step can call only active autolaunched Salesforce flows, mapping Slack variables to the flow's inputs.
+false_statement: Slack Workflow Builder's Run a Flow step can call active screen flows as well as autolaunched flows, mapping Slack variables to the flow's inputs.
+explanation: The connector step passes Slack variables into input variables of an active autolaunched flow and can post its outputs back. Screen flows need a user interface and aren't callable from it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/slack-workflow-builder.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 44122e321103ff65208bd9cd8256da49109ad79c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:slack-workflow-builder
+- kt:autolaunched-flow
+difficulty: 2
+created: '2026-11-28'
+status: active

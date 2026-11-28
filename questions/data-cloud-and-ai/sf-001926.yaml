@@ -1,0 +1,18 @@
+id: sf-001926
+product_area: data-cloud-and-ai
+true_statement: Salesforce recommends no more than 7 Connected Subagents per Agentforce orchestrator, as guidance rather than an enforced limit.
+false_statement: Salesforce enforces a hard limit of 7 Connected Subagents per Agentforce orchestrator, and the builder blocks adding an eighth.
+explanation: Seven is a recommendation to keep routing accurate, not a platform limit the builder enforces. Too many specialists makes their descriptions overlap and misroute.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/multi-agent-orchestration.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 5c92b20789917d5641f5d34a5d7197fd2fefa366
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:multi-agent-orchestration
+- kt:agentforce
+difficulty: 2
+created: '2026-11-28'
+status: active

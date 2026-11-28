@@ -1,0 +1,18 @@
+id: sf-001902
+product_area: security-and-sharing
+true_statement: Granting Modify All Records on an object requires Read, Edit, Delete and View All Records on that same object.
+false_statement: Granting Modify All Records on an object requires only Read and Edit on that same object, not Delete or View All Records.
+explanation: The ObjectPermissions dependencies make Modify All pull in Read, Edit, Delete and View All. A user can't hold Modify All without also being able to delete and see every record.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/view-all-and-modify-all-permissions.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: ef15e0524a810b66b25163167f1a66eefe133ca4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:view-all-and-modify-all-permissions
+- kt:permission-sets
+difficulty: 2
+created: '2026-11-28'
+status: active

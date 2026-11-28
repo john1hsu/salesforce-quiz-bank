@@ -1,0 +1,19 @@
+id: sf-001961
+product_area: platform-architecture
+true_statement: On Hyperforce, each production major release runs in a 30-minute window announced 60 days ahead and needs no downtime.
+false_statement: On Hyperforce, each production major release runs in a four-hour window announced 10 days ahead and makes the instance unavailable throughout.
+explanation: Hyperforce releases are downtime-free, only prompting online users to log in again, in a half-hour window published two months in advance. Four-hour slots and 10-day notices belong to system maintenance.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/planned-maintenance-windows.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 4f810c5e798871968c85b4c3049b1f8f7128e737
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:planned-maintenance-windows
+- kt:hyperforce
+- kt:salesforce-seasonal-releases
+difficulty: 2
+created: '2026-11-28'
+status: active

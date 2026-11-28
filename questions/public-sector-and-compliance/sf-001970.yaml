@@ -1,0 +1,18 @@
+id: sf-001970
+product_area: public-sector-and-compliance
+true_statement: DFARS 252.204-7012 requires a contractor's covered systems to meet the SP 800-171 revision in effect when the solicitation was issued.
+false_statement: DFARS 252.204-7012 requires a contractor's covered systems to meet the latest SP 800-171 revision as soon as NIST publishes it.
+explanation: The clause ties compliance to the revision current at solicitation unless the contracting officer says otherwise, so a new NIST revision doesn't automatically apply to existing contracts.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/nist-sp-800-171.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 8df9e57cf36a9e084e02ef783035fa02b6fdc06d
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:nist-sp-800-171
+- kt:dfars-252-204-7012
+difficulty: 3
+created: '2026-11-28'
+status: active

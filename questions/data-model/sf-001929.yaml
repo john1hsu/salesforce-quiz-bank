@@ -1,0 +1,18 @@
+id: sf-001929
+product_area: data-model
+true_statement: Reports and list view filters show checkbox values as True and False, while the Data Import Wizard and weekly data export use 1 and 0.
+false_statement: Reports and list view filters show checkbox values as 1 and 0, while the Data Import Wizard and weekly data export use True and False.
+explanation: Filters speak in True/False, whereas import and export files represent checked as 1 and unchecked as 0. The false statement swaps the two representations.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/checkbox-fields.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: d387082ae082ae392b9aeba227e71eda254f4ef7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:checkbox-fields
+- kt:data-import-wizard
+difficulty: 2
+created: '2026-11-28'
+status: active

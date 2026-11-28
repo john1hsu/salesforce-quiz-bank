@@ -1,0 +1,18 @@
+id: sf-001959
+product_area: platform-architecture
+true_statement: Core Salesforce system maintenance is scheduled, when needed, on the first and third weekends of a month in a fixed four-hour slot per instance group.
+false_statement: Core Salesforce system maintenance is scheduled, when needed, on the second and fourth weekends of a month in a fixed eight-hour slot per instance group.
+explanation: Preferred system maintenance windows fall on the first and third weekends, using full weekends when a month starts on Sunday, and each instance group has a four-hour Pacific Time slot.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/planned-maintenance-windows.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 4f810c5e798871968c85b4c3049b1f8f7128e737
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:planned-maintenance-windows
+- kt:pod-and-instance-architecture
+difficulty: 2
+created: '2026-11-28'
+status: active

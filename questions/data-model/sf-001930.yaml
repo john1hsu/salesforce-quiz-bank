@@ -1,0 +1,18 @@
+id: sf-001930
+product_area: data-model
+true_statement: A checkbox field can't be marked as an External ID, because that attribute is limited to auto-number, email, number and text fields.
+false_statement: A checkbox field can be marked as an External ID, since that attribute is available on every custom field type except formulas.
+explanation: External IDs must be auto-number, email, number or text, so a checkbox can never serve as an upsert key. Most field types, not just formulas, are excluded.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/checkbox-fields.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: d387082ae082ae392b9aeba227e71eda254f4ef7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:checkbox-fields
+- kt:external-id-fields
+difficulty: 2
+created: '2026-11-28'
+status: active

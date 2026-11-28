@@ -1,0 +1,18 @@
+id: sf-001909
+product_area: architecture-practice
+true_statement: Salesforce Optimizer flags orgs where too many users hold both the Modify All Data and Customize Application permissions.
+false_statement: Salesforce Optimizer flags orgs where too many users hold both the View Setup and Configuration and Run Reports permissions.
+explanation: Optimizer's findings include broad administrative access, measured by users who combine Modify All Data with Customize Application. View Setup and Run Reports are not the combination it checks.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/org-health-assessment.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 896651af2e45959cf75ddc65fdc78e5f5fd6bd2e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:org-health-assessment
+- kt:salesforce-optimizer
+difficulty: 2
+created: '2026-11-28'
+status: active

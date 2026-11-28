@@ -1,0 +1,19 @@
+id: sf-001911
+product_area: automation
+true_statement: To save Repeater rows as an upsert, Trailhead uses one Create Records element with Update Existing Records turned on and Record ID as the matching field.
+false_statement: To save Repeater rows as an upsert, Trailhead uses one Update Records element with Create Missing Records turned on and Name as the matching field.
+explanation: After looping over All Items into a record collection, a Create Records element with Update Existing Records matched on Record ID inserts new rows and updates existing ones. Without the carried-over ID every row would insert as a duplicate.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/repeater-screen-component.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 55185ad5264b9757c31c5bab4789b038facbdad6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:repeater-screen-component
+- kt:flow-data-elements
+- kt:flow-loop-element
+difficulty: 3
+created: '2026-11-28'
+status: active

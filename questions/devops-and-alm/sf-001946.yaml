@@ -1,0 +1,19 @@
+id: sf-001946
+product_area: devops-and-alm
+true_statement: First-generation managed packages are uninstalled from Setup, since the sf package uninstall CLI command handles only second-generation packages.
+false_statement: First-generation managed packages can be uninstalled with the sf package uninstall CLI command by passing their 04t package version ID.
+explanation: The CLI reference limits sf package uninstall to second-generation packages, including unlocked ones; 1GP removals go through Installed Packages in Setup.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/package-uninstall.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 4675525fc2783da255ba48e5a1a16124614aeebd
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:package-uninstall
+- kt:first-generation-managed-packages
+- kt:salesforce-cli
+difficulty: 2
+created: '2026-11-28'
+status: active

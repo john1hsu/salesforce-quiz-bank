@@ -1,0 +1,18 @@
+id: sf-001935
+product_area: development
+true_statement: Once a class is uploaded in a Managed - Released package version, you can no longer add a method to a global Apex interface it contains.
+false_statement: Once a class is uploaded in a Managed - Released package version, you can still add methods to a global Apex interface as long as existing ones are kept.
+explanation: Adding a method would break subscriber classes that implement the released global interface, so the platform forbids it. Keeping the old methods doesn't make the change safe.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-interfaces.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 3b2b5e1c5ea5e5f47e811c86075695b4f740d5a7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-interfaces
+- kt:second-generation-managed-packages
+difficulty: 3
+created: '2026-11-28'
+status: active

@@ -1,0 +1,18 @@
+id: sf-001886
+product_area: integration
+true_statement: Since May 2025, unlisted commercial Slack apps on new installs get one conversations.history request per minute with pages of at most 15 objects.
+false_statement: Since May 2025, unlisted commercial Slack apps on new installs get one conversations.history request per minute with pages of at most 1,000 objects.
+explanation: The 2025 change moved history and replies to Tier 1 for non-Marketplace commercial apps and cut the page size to 15. The 1,000-object page size is what Marketplace and internal apps kept.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/slack-api-rate-limits.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 5a37eee789789a68d70555554fcc23dbf88c0ca8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:slack-api-rate-limits
+- kt:slack-platform
+difficulty: 3
+created: '2026-11-28'
+status: active

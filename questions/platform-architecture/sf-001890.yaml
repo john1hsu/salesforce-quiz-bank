@@ -1,0 +1,18 @@
+id: sf-001890
+product_area: platform-architecture
+true_statement: Hyperforce Assistant's Prepare phase is a six-step checklist in which three steps run automatically from a Verify button and three are manual.
+false_statement: Hyperforce Assistant's Prepare phase is a six-step checklist in which all six steps run automatically from a Verify button.
+explanation: 'Verify automates three checks: hard-coded instance references, connectivity to the target instance and enhanced domains. The other three steps come with instructions for the admin to do by hand.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/hyperforce-assistant.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 07f3a56ebeb79f0a7707074e09afecbf73e9453c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:hyperforce-assistant
+- kt:hyperforce
+difficulty: 2
+created: '2026-11-28'
+status: active

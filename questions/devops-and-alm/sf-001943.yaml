@@ -1,0 +1,18 @@
+id: sf-001943
+product_area: devops-and-alm
+true_statement: Subscriber-to-LMO feature parameter values written by package Apex can take up to 24 hours to reach the License Management Org.
+false_statement: Subscriber-to-LMO feature parameter values written by package Apex reach the License Management Org in real time, within a few seconds.
+explanation: Activation metrics travel back asynchronously and can lag by up to a day, which is why the FMA isn't suitable for real-time usage billing. LMO-to-subscriber edits take several minutes.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/feature-management-app.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 388795a03294896255a11d61155e9ffe873303b4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:feature-management-app
+- kt:apex
+difficulty: 2
+created: '2026-11-28'
+status: active

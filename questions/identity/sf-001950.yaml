@@ -1,0 +1,19 @@
+id: sf-001950
+product_area: identity
+true_statement: When Salesforce reads MFA signals from an SSO provider, SAML AMR values are matched case-insensitively but OIDC AMR values are case-sensitive.
+false_statement: When Salesforce reads MFA signals from an SSO provider, OIDC AMR values are matched case-insensitively but SAML AMR values are case-sensitive.
+explanation: SAML AMR matching ignores case, whereas OIDC AMR values must match exactly, a common reason privileged users are unexpectedly asked for a passkey. The false statement reverses the two protocols.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/passkeys.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 7801ec3a492be20801ecd529922696751a61ef37
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:passkeys
+- kt:single-sign-on-saml
+- kt:multi-factor-authentication
+difficulty: 3
+created: '2026-11-28'
+status: active

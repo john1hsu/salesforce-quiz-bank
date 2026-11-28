@@ -1,0 +1,18 @@
+id: sf-001952
+product_area: identity
+true_statement: Turning on built-in authenticators (passkeys) under Identity Verification in Setup requires both Customize Application and Manage Users.
+false_statement: Turning on built-in authenticators (passkeys) under Identity Verification in Setup requires only the View Setup and Configuration permission.
+explanation: Enabling the passkey option is an identity setting change that needs Customize Application together with Manage Users. View Setup alone only lets an admin look at settings.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/passkeys.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 7801ec3a492be20801ecd529922696751a61ef37
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:passkeys
+- kt:identity-verification
+difficulty: 2
+created: '2026-11-28'
+status: active

@@ -1,0 +1,18 @@
+id: sf-001937
+product_area: development
+true_statement: From API version 65.0, an Apex abstract or override method without a protected, public or global modifier defaults to private and fails to compile.
+false_statement: From API version 65.0, an Apex abstract or override method without an access modifier defaults to public and compiles normally.
+explanation: Starting at API 65.0 these methods need an explicit non-private modifier; leaving it off makes them private, which can't be abstract or overridden, so compilation fails.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-interfaces.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 3b2b5e1c5ea5e5f47e811c86075695b4f740d5a7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-interfaces
+- kt:apex
+difficulty: 3
+created: '2026-11-28'
+status: active

@@ -1,0 +1,18 @@
+id: sf-001936
+product_area: development
+true_statement: The System.Callable interface has one method, call(String action, Map<String,Object> args), which returns an Object.
+false_statement: The System.Callable interface has one method, call(String action, List<Object> args), which returns a Boolean.
+explanation: Callable takes an action name plus a map of named arguments and returns an Object, which lets callers invoke code in other packages without compiling against it. It doesn't take a list or return a Boolean.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-interfaces.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 3b2b5e1c5ea5e5f47e811c86075695b4f740d5a7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-interfaces
+- kt:apex
+difficulty: 2
+created: '2026-11-28'
+status: active

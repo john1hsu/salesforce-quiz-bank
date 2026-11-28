@@ -1,0 +1,18 @@
+id: sf-001903
+product_area: security-and-sharing
+true_statement: Modify All on an object lets a user mass transfer, mass update and mass delete its records, and approve them without being a designated approver.
+false_statement: Modify All on an object lets a user edit every record, but mass transfer and approving records without being a designated approver need Modify All Data.
+explanation: The object-level Modify All already unlocks bulk operations and approvals for that object's records. The org-wide Modify All Data isn't needed for those actions on a single object.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/view-all-and-modify-all-permissions.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: ef15e0524a810b66b25163167f1a66eefe133ca4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:view-all-and-modify-all-permissions
+- kt:view-all-data-and-modify-all-data
+difficulty: 2
+created: '2026-11-28'
+status: active

@@ -1,0 +1,18 @@
+id: sf-001958
+product_area: integration
+true_statement: Standard Salesforce Hosted MCP Servers are disabled by default and can't be edited, so custom logic needs a custom server.
+false_statement: Standard Salesforce Hosted MCP Servers are enabled by default and can be edited to add custom Apex or flow tools.
+explanation: Standard servers ship off and immutable. To expose your own flows, Apex or API Catalog entries as tools, you build a custom server, which can also combine standard tools.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/salesforce-hosted-mcp-servers.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: cb8a26f5fbbe44af51b56b08a5d04f4a4e2b5577
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-hosted-mcp-servers
+- kt:autolaunched-flow
+difficulty: 2
+created: '2026-11-28'
+status: active

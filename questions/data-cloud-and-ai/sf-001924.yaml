@@ -1,0 +1,18 @@
+id: sf-001924
+product_area: data-cloud-and-ai
+true_statement: The 2017 transformer architecture relies entirely on attention mechanisms, dropping the recurrence and convolution of earlier sequence models.
+false_statement: The 2017 transformer architecture combines attention mechanisms with recurrence, keeping the recurrent layers of earlier sequence models.
+explanation: Vaswani and co-authors built the transformer on attention alone, without recurrent or convolutional layers. That design parallelises well, which made training on huge corpora practical.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/generative-ai.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 9ddca67bdcd03e4ee6fc75fb8912ab2405ba053f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:generative-ai
+- kt:large-language-models
+difficulty: 2
+created: '2026-11-28'
+status: active

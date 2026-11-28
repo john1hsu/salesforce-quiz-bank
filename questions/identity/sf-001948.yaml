@@ -1,0 +1,17 @@
+id: sf-001948
+product_area: identity
+true_statement: RFC 7518 lists HS256 as Required for JWS implementations, while RS256 is only Recommended.
+false_statement: RFC 7518 lists RS256 as Required for JWS implementations, while HS256 is only Recommended.
+explanation: HMAC with SHA-256 is the one Required algorithm; RSASSA-PKCS1-v1_5 with SHA-256 is Recommended and ES256 is Recommended+. The false statement swaps the first two levels.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/json-web-signature.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 81e668f8534de51519432d497ba9bc53fc90bd5d
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:json-web-signature
+difficulty: 3
+created: '2026-11-28'
+status: active

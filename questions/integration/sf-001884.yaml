@@ -1,0 +1,18 @@
+id: sf-001884
+product_area: integration
+true_statement: A Slack app may post no more than one message per second to a given channel, whichever posting method it uses.
+false_statement: A Slack app may post no more than ten messages per second to a given channel, whichever posting method it uses.
+explanation: Slack caps posting at roughly one message per second per channel across chat.postMessage, incoming webhooks and other methods, tolerating only short bursts. Ten per second would be far above the documented ceiling.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/slack-api-rate-limits.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 5a37eee789789a68d70555554fcc23dbf88c0ca8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:slack-api-rate-limits
+- kt:slack-platform
+difficulty: 2
+created: '2026-11-28'
+status: active

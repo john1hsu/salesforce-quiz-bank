@@ -1,0 +1,18 @@
+id: sf-001951
+product_area: identity
+true_statement: A temporary verification code for a locked-out Salesforce user can last 1 to 24 hours, and only one can be active per user at a time.
+false_statement: A temporary verification code for a locked-out Salesforce user can last up to 7 days, and several can be active per user at a time.
+explanation: Admins can set a temporary code's lifetime between 1 and 24 hours, with a single active code per user and at most six issued per hour. Multi-day or concurrent codes aren't allowed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/passkeys.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 7801ec3a492be20801ecd529922696751a61ef37
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:passkeys
+- kt:identity-verification
+difficulty: 2
+created: '2026-11-28'
+status: active

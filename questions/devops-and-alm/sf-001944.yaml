@@ -1,0 +1,18 @@
+id: sf-001944
+product_area: devops-and-alm
+true_statement: Salesforce deletes a package uninstall's data export file two days after the uninstall completes.
+false_statement: Salesforce deletes a package uninstall's data export file 30 days after the uninstall completes.
+explanation: The export is downloadable from the emailed link or Installed Packages for only two days, so it should be copied elsewhere promptly. Thirty days overstates the window.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/package-uninstall.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 4675525fc2783da255ba48e5a1a16124614aeebd
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:package-uninstall
+- kt:first-generation-managed-packages
+difficulty: 2
+created: '2026-11-28'
+status: active

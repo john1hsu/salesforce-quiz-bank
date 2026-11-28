@@ -1,0 +1,18 @@
+id: sf-001934
+product_area: data-model
+true_statement: Only custom picklists can be made restricted; standard picklists can't be restricted, deleted or given formula defaults.
+false_statement: Both standard and custom picklists can be made restricted, but only standard picklists can be given formula defaults.
+explanation: Restriction is a custom-picklist option, and standard picklists also can't take formula defaults or be deleted. The false statement credits standard picklists with abilities they lack.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/picklist-fields.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: e308dc33d2d57442145da32a76dd2422bf2de532
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:picklist-fields
+- kt:custom-fields
+difficulty: 2
+created: '2026-11-28'
+status: active

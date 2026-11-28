@@ -1,0 +1,18 @@
+id: sf-001963
+product_area: platform-architecture
+true_statement: Email-to-X and Web-to-X submissions that arrive while an org is in read-only mode are queued and processed after maintenance ends.
+false_statement: Email-to-X and Web-to-X submissions that arrive while an org is in read-only mode are rejected and must be resent after maintenance ends.
+explanation: Inbound email and web form submissions aren't lost during read-only periods; Salesforce holds them and processes them once writes are allowed again.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/read-only-mode.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 1f69837e9f32ebea25411ddb8a7d8c63d62ca28b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:read-only-mode
+- kt:planned-maintenance-windows
+difficulty: 2
+created: '2026-11-28'
+status: active

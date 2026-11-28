@@ -1,0 +1,18 @@
+id: sf-001938
+product_area: development
+true_statement: The Apex Stub API can mock only types in the same namespace as the Test.createStub() call that creates the stub.
+false_statement: The Apex Stub API can mock types from any namespace, including classes in installed managed packages, through Test.createStub().
+explanation: Stubs are generated as subclasses of the mocked type, and the platform restricts that to the caller's own namespace. ApexMocks inherits the same rule.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-mocks.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 02ea959fb3578ea8ba2f94efd4064621b38bfa4e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-mocks
+- kt:apex-stub-api
+difficulty: 3
+created: '2026-11-28'
+status: active

@@ -1,0 +1,18 @@
+id: sf-001931
+product_area: data-model
+true_statement: A checkbox field's default value is applied once at record creation, so requiring the box to be checked belongs in a validation rule.
+false_statement: A checkbox field's default value is enforced on every save, so setting it to Checked prevents users from unchecking the box.
+explanation: Defaults only set the starting state of a new record; users can change the value afterward. A rule that the box must be checked needs a validation rule.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/checkbox-fields.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: d387082ae082ae392b9aeba227e71eda254f4ef7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:checkbox-fields
+- kt:validation-rules
+difficulty: 1
+created: '2026-11-28'
+status: active

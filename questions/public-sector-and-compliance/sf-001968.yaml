@@ -1,0 +1,18 @@
+id: sf-001968
+product_area: public-sector-and-compliance
+true_statement: NIST SP 800-171 Revision 3, final since May 2024, groups its CUI security requirements into 17 families numbered in a 03.xx.yy scheme.
+false_statement: NIST SP 800-171 Revision 3, final since May 2024, groups its CUI security requirements into 20 families numbered in a 03.xx.yy scheme.
+explanation: Revision 3 uses 17 families, adding Planning, System and Services Acquisition and Supply Chain Risk Management. Twenty is the family count of the full SP 800-53 catalog it is tailored from.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/nist-sp-800-171.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 8df9e57cf36a9e084e02ef783035fa02b6fdc06d
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:nist-sp-800-171
+- kt:nist-sp-800-53
+difficulty: 2
+created: '2026-11-28'
+status: active

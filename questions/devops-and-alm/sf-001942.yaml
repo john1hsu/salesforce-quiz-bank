@@ -1,0 +1,18 @@
+id: sf-001942
+product_area: devops-and-alm
+true_statement: Once a feature parameter ships in a released package version, its data flow direction can't be changed.
+false_statement: A feature parameter's data flow direction can be switched between LMO-to-subscriber and subscriber-to-LMO in any later package version.
+explanation: Direction is fixed after release, because the LMO junction records and subscriber code depend on it. Choosing the direction correctly before release matters.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/feature-management-app.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 388795a03294896255a11d61155e9ffe873303b4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:feature-management-app
+- kt:second-generation-managed-packages
+difficulty: 2
+created: '2026-11-28'
+status: active

@@ -1,0 +1,18 @@
+id: sf-001964
+product_area: platform-architecture
+true_statement: During a first-party instance refresh, the production org is read-only for up to 4 hours, while a sandbox on the same refresh has downtime instead.
+false_statement: During a first-party instance refresh, the production org is fully unavailable for up to 4 hours, while a sandbox on the same refresh stays read-only.
+explanation: Production keeps read access through the refresh window, whereas sandboxes don't support read-only mode and simply go down. The false statement swaps the two environments.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/read-only-mode.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 1f69837e9f32ebea25411ddb8a7d8c63d62ca28b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:read-only-mode
+- kt:instance-refresh-and-org-migration
+difficulty: 2
+created: '2026-11-28'
+status: active

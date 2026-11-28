@@ -1,0 +1,18 @@
+id: sf-001895
+product_area: public-sector-and-compliance
+true_statement: CMMC Level 3 is assessed by DCMA's DIBCAC and requires a current Level 2 (C3PAO) status for the same scope first.
+false_statement: CMMC Level 3 is assessed by an authorized C3PAO and can be pursued without first holding Level 2 status for the same scope.
+explanation: Level 3 adds 24 NIST SP 800-172 requirements and is assessed by the government's DIBCAC, building on an existing Level 2 C3PAO certification. C3PAOs assess Level 2, not Level 3.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/cmmc.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 955cf9acbc01e2c387da78dcda3b25304ffbed15
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:cmmc
+- kt:nist-sp-800-171
+difficulty: 3
+created: '2026-11-28'
+status: active

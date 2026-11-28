@@ -1,0 +1,17 @@
+id: sf-001957
+product_area: integration
+true_statement: Salesforce recommends platform/sobject-reads, which allows read and query only, as the first Hosted MCP Server to deploy.
+false_statement: Salesforce recommends platform/sobject-all, which allows create, read, update and delete, as the first Hosted MCP Server to deploy.
+explanation: SObject access is split into four servers so access can be granted narrowly, and the read-only one is the suggested starting point. The all-access server is the broadest option, not the recommended first step.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/salesforce-hosted-mcp-servers.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: cb8a26f5fbbe44af51b56b08a5d04f4a4e2b5577
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-hosted-mcp-servers
+difficulty: 2
+created: '2026-11-28'
+status: active

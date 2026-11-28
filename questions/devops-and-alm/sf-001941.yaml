@@ -1,0 +1,18 @@
+id: sf-001941
+product_area: devops-and-alm
+true_statement: A Feature Management App feature parameter holds a Boolean, Integer or Date value; String values are excluded so no personal data can pass between orgs.
+false_statement: A Feature Management App feature parameter holds a Boolean, Integer, Date or String value, so subscriber names and emails can be sent back to the LMO.
+explanation: Feature parameters deliberately omit strings to keep personally identifiable information from moving between subscriber orgs and the LMO. Only Boolean, Integer and Date are allowed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/feature-management-app.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 388795a03294896255a11d61155e9ffe873303b4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:feature-management-app
+- kt:license-management-app
+difficulty: 2
+created: '2026-11-28'
+status: active

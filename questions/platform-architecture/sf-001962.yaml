@@ -1,0 +1,18 @@
+id: sf-001962
+product_area: platform-architecture
+true_statement: In read-only mode, Lightning Experience shows no banner and only surfaces an error when a user tries to save, unlike Salesforce Classic.
+false_statement: In read-only mode, Lightning Experience shows a maintenance banner on every page, while Salesforce Classic shows an error only when a user tries to save.
+explanation: Classic and mobile-browser users see a banner, but Lightning users get no warning until a save fails. The false statement reverses the two interfaces.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/read-only-mode.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 1f69837e9f32ebea25411ddb8a7d8c63d62ca28b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:read-only-mode
+- kt:salesforce-platform
+difficulty: 2
+created: '2026-11-28'
+status: active

@@ -1,0 +1,17 @@
+id: sf-001885
+product_area: integration
+true_statement: When a Slack API method returns HTTP 429, the block applies only to that method for that workspace and token, so other methods keep working.
+false_statement: When a Slack API method returns HTTP 429, the block applies to every method the app calls in every workspace until the Retry-After period ends.
+explanation: Slack throttles per method, per workspace, per app, so a 429 on one method leaves other methods and other workspaces unaffected. That is why retries should back off per method rather than globally.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/slack-api-rate-limits.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 5a37eee789789a68d70555554fcc23dbf88c0ca8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:slack-api-rate-limits
+difficulty: 2
+created: '2026-11-28'
+status: active

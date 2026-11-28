@@ -1,0 +1,18 @@
+id: sf-001925
+product_area: data-cloud-and-ai
+true_statement: Fine-tuning adapts a pre-trained language model with a smaller task-specific dataset, needing far less data and compute than training from scratch.
+false_statement: Fine-tuning adapts a pre-trained language model with a larger dataset than the original, needing more data and compute than training from scratch.
+explanation: Fine-tuning reuses what the model already learned and specialises it on a modest dataset. Its whole appeal is that it costs much less than pre-training a new model.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/generative-ai.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 9ddca67bdcd03e4ee6fc75fb8912ab2405ba053f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:generative-ai
+- kt:large-language-models
+difficulty: 1
+created: '2026-11-28'
+status: active

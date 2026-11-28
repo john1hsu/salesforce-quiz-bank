@@ -1,0 +1,18 @@
+id: sf-001898
+product_area: public-sector-and-compliance
+true_statement: Salesforce's Secure Coding Guide says Named Credentials are for authentication data and advises against storing credit card information in them.
+false_statement: Salesforce's Secure Coding Guide recommends Named Credentials as the preferred place to store credit card numbers in an org.
+explanation: The guide reserves Named Credentials for authentication secrets and steers card data elsewhere, such as Classic encrypted fields or, better, gateway tokens. Named Credentials are not meant for card numbers.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/pci-dss.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 8ed7fde484437e3125f8ad47669ec0b1cfeaad59
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:pci-dss
+- kt:named-credentials
+difficulty: 2
+created: '2026-11-28'
+status: active

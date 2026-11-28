@@ -1,0 +1,18 @@
+id: sf-001928
+product_area: data-cloud-and-ai
+true_statement: In Salesforce's worked example, routing Agentforce specialists by description alone was right about 80% of the time.
+false_statement: In Salesforce's worked example, routing Agentforce specialists by description alone was right about 99% of the time.
+explanation: Description-only routing got roughly four in five requests right; the remainder needed deterministic variable conditions and negative guardrails. It was far from near-perfect.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/multi-agent-orchestration.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 5c92b20789917d5641f5d34a5d7197fd2fefa366
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:multi-agent-orchestration
+- kt:agentforce-subagents
+difficulty: 3
+created: '2026-11-28'
+status: active

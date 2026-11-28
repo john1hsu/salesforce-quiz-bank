@@ -1,0 +1,18 @@
+id: sf-001913
+product_area: automation
+true_statement: Action Buttons can't be placed inside a Repeater screen component, though most standard GA screen components can be.
+false_statement: Action Buttons can be placed inside a Repeater screen component, though Email and Phone input components can't be.
+explanation: Action Buttons are one of the unsupported children, while ordinary inputs such as Name, Text, Email and Phone are the classic repeated fields. The false statement reverses which components are allowed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/repeater-screen-component.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 55185ad5264b9757c31c5bab4789b038facbdad6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:repeater-screen-component
+- kt:screen-flow
+difficulty: 2
+created: '2026-11-28'
+status: active

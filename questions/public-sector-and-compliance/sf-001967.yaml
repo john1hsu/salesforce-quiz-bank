@@ -1,0 +1,18 @@
+id: sf-001967
+product_area: public-sector-and-compliance
+true_statement: A Privacy Center portability policy compiles a data subject's personal data into JSON that can be retrieved from the Portability Log for 60 days.
+false_statement: A Privacy Center portability policy compiles a data subject's personal data into a CSV file that can be retrieved from the Portability Log for 7 days.
+explanation: Portability output is JSON and stays retrievable for 60 days in the Portability Log. Neither the CSV format nor a 7-day window matches Privacy Center's behaviour.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/ccpa-and-cpra.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 31739c09096f02ceb5f19a17f2e72accf23ffa6e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:ccpa-and-cpra
+- kt:privacy-center
+difficulty: 2
+created: '2026-11-28'
+status: active

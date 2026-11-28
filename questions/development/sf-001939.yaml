@@ -1,0 +1,19 @@
+id: sf-001939
+product_area: development
+true_statement: The Apex Stub API can't mock static methods, private methods, properties, triggers, inner classes or Batchable classes.
+false_statement: The Apex Stub API can mock static and private methods, but it can't mock public instance methods on interfaces.
+explanation: Stubbing works on overridable instance methods of eligible classes and interfaces; statics, privates, properties, triggers, inner and Batchable classes are excluded. Interface methods are the normal mocking target.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-mocks.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 02ea959fb3578ea8ba2f94efd4064621b38bfa4e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-mocks
+- kt:apex-stub-api
+- kt:apex-interfaces
+difficulty: 2
+created: '2026-11-28'
+status: active

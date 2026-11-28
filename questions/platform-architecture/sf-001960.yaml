@@ -1,0 +1,18 @@
+id: sf-001960
+product_area: platform-architecture
+true_statement: Salesforce patch releases are scheduled weekly, usually on a Tuesday, Wednesday or Thursday, with Asia-Pacific instances a day later.
+false_statement: Salesforce patch releases are scheduled monthly, always on a Saturday night, with Asia-Pacific instances a day earlier.
+explanation: Patches ship weekly midweek and are normally deployed without downtime, with Asia-Pacific following a day behind. Weekend slots are for system maintenance, not patches.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/planned-maintenance-windows.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 4f810c5e798871968c85b4c3049b1f8f7128e737
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:planned-maintenance-windows
+- kt:patch-releases
+difficulty: 2
+created: '2026-11-28'
+status: active

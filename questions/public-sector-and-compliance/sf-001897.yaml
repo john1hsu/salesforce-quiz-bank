@@ -1,0 +1,17 @@
+id: sf-001897
+product_area: public-sector-and-compliance
+true_statement: PCI DSS v4.0.1 restored the rule that the 30-day patching expectation applies only to critical vulnerabilities.
+false_statement: PCI DSS v4.0.1 extended the 30-day patching expectation to cover high and medium vulnerabilities as well as critical ones.
+explanation: One of v4.0.1's clarifications brought back the earlier scope, limiting the 30-day patch window to critical vulnerabilities. It did not widen the window to lower severities.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/pci-dss.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 8ed7fde484437e3125f8ad47669ec0b1cfeaad59
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:pci-dss
+difficulty: 3
+created: '2026-11-28'
+status: active

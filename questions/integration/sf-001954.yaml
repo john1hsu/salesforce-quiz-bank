@@ -1,0 +1,18 @@
+id: sf-001954
+product_area: integration
+true_statement: In MCP, an HTTP-based server should follow the OAuth-based Authorization specification, while a local STDIO server should read credentials from its environment.
+false_statement: In MCP, a local STDIO server should follow the OAuth-based Authorization specification, while an HTTP-based server should read credentials from its environment.
+explanation: The authorization rules target HTTP transports, which use OAuth. A STDIO server is launched as a local subprocess and takes credentials from environment variables instead.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/model-context-protocol.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 6d5210b681a0614a3e9189e563bab070735383d1
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:model-context-protocol
+- kt:oauth-2-0
+difficulty: 2
+created: '2026-11-28'
+status: active

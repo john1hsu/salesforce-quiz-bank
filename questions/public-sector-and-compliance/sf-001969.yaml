@@ -1,0 +1,19 @@
+id: sf-001969
+product_area: public-sector-and-compliance
+true_statement: NIST SP 800-171 leaves out the contingency planning family because it addresses availability rather than the confidentiality of CUI.
+false_statement: NIST SP 800-171 leaves out the access control family because it addresses availability rather than the confidentiality of CUI.
+explanation: Requirements are tailored from the moderate baseline to focus on CUI confidentiality, so contingency planning, PII processing and program management drop out. Access control is central to the publication.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/nist-sp-800-171.md
+  commit: 39df0a92191430b6e1b215f43acc2af7d66c15fb
+  blob: 8df9e57cf36a9e084e02ef783035fa02b6fdc06d
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:nist-sp-800-171
+- kt:nist-sp-800-53b
+- kt:controlled-unclassified-information
+difficulty: 2
+created: '2026-11-28'
+status: active
