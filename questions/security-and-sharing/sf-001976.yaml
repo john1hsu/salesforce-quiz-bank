@@ -1,0 +1,18 @@
+id: sf-001976
+product_area: security-and-sharing
+true_statement: OWASP treats SameSite cookie attributes as a defense-in-depth layer against CSRF rather than a complete defense.
+false_statement: OWASP treats SameSite cookie attributes as a complete defense against CSRF that replaces synchronizer tokens.
+explanation: SameSite and Fetch Metadata headers help, but OWASP still expects a token-based or framework defense as the primary control. SameSite alone is considered an extra layer.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/csrf-protection.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 1c911a798a7d2fb53d750673a9aea9fb63dd9bd5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:csrf-protection
+- kt:secure-coding
+difficulty: 2
+created: '2026-11-29'
+status: active

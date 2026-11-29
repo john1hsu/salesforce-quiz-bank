@@ -1,0 +1,17 @@
+id: sf-002039
+product_area: public-sector-and-compliance
+true_statement: Under 32 CFR Part 2002, decontrolling CUI does not by itself authorize public release, and an unauthorized disclosure does not decontrol it.
+false_statement: Under 32 CFR Part 2002, decontrolling CUI automatically authorizes public release, and an unauthorized disclosure also decontrols it.
+explanation: Removing controls and approving public release are separate decisions under the rule. A leak also leaves the information controlled, so holders must keep protecting it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/controlled-unclassified-information.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: fd087622ae1d969ac1ec84940c7db584eb935658
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:controlled-unclassified-information
+difficulty: 3
+created: '2026-11-29'
+status: active

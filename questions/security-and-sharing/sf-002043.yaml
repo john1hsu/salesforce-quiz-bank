@@ -1,0 +1,19 @@
+id: sf-002043
+product_area: security-and-sharing
+true_statement: 'Salesforce''s Secure Coding Guide tells developers of shared Lightning components to avoid position: absolute and position: fixed, since such CSS can overlay other UI.'
+false_statement: 'Salesforce''s Secure Coding Guide tells developers of shared Lightning components to prefer position: absolute and position: fixed, since such CSS stays inside the component.'
+explanation: Absolute or fixed positioning lets a reusable component float over buttons and forms it doesn't own, an iframe-free form of clickjacking. Positioning and overlays should be left to app-level layout.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/clickjacking.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 22b7a1b003597d1b9436d7078da717e01ad5fdf7
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:clickjacking
+- kt:lightning-web-components
+- kt:secure-coding
+difficulty: 2
+created: '2026-11-29'
+status: active

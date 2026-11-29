@@ -1,0 +1,18 @@
+id: sf-001992
+product_area: clouds-and-products
+true_statement: A B2C Commerce on-demand sandbox has a default time to live of 24 hours, and a TTL of 0 turns automatic deletion off.
+false_statement: A B2C Commerce on-demand sandbox has a default time to live of 2,160 hours, and a TTL of 0 deletes it immediately.
+explanation: Sandboxes default to a 24-hour TTL; 2,160 hours is the highest realm maximum an admin can set. Setting the TTL to 0 disables automatic deletion rather than triggering it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/b2c-commerce.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: c03c0dd06227224f87ab695d66aa08f7ff17e59e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:b2c-commerce
+- kt:sandbox-types
+difficulty: 2
+created: '2026-11-29'
+status: active

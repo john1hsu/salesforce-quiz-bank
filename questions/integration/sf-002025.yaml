@@ -1,0 +1,19 @@
+id: sf-002025
+product_area: integration
+true_statement: Salesforce's integration patterns guide names outbound messaging as Salesforce's only explicit queuing capability, so durable buffering usually belongs in middleware.
+false_statement: Salesforce's integration patterns guide names platform events as Salesforce's only explicit queuing capability, so durable buffering rarely needs middleware.
+explanation: The guide credits outbound messaging alone with built-in queuing, which is why an ESB or durable queue typically sits behind Salesforce. It doesn't treat the org as a general-purpose buffer.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/enterprise-service-bus.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 88e6c38e2c9b669b7d2f1564ba93eb86aaeda288
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:enterprise-service-bus
+- kt:outbound-messaging
+- kt:integration-patterns
+difficulty: 3
+created: '2026-11-29'
+status: active

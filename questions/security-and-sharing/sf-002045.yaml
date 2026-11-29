@@ -1,0 +1,18 @@
+id: sf-002045
+product_area: security-and-sharing
+true_statement: OWASP no longer recommends simple frame-busting scripts against clickjacking, because tricks such as double framing and sandboxed frames defeat them.
+false_statement: OWASP recommends simple frame-busting scripts as the primary clickjacking defense, because they work even when headers are stripped.
+explanation: Top-window checks in JavaScript are easy to bypass, so OWASP has dropped them as a recommended control. Response headers and SameSite cookies are the layered defenses it favours.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/clickjacking.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 22b7a1b003597d1b9436d7078da717e01ad5fdf7
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:clickjacking
+- kt:clickjack-protection
+difficulty: 2
+created: '2026-11-29'
+status: active

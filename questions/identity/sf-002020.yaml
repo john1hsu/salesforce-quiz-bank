@@ -1,0 +1,18 @@
+id: sf-002020
+product_area: identity
+true_statement: In a custom authentication provider, getCustomMetadataType() returns the API name of the custom metadata type that holds the settings, not a record name.
+false_statement: In a custom authentication provider, getCustomMetadataType() returns the developer name of the specific custom metadata record that holds the settings.
+explanation: The method identifies the type; the specific configuration record is named separately in the Auth. Provider's customMetadataTypeRecord field. Salesforce then passes that record's values to the other methods as a map.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/custom-authentication-providers.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 12fcd61dadcb0602e20701c1ce73e3c74b1944c3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:custom-authentication-providers
+- kt:custom-metadata-types
+difficulty: 3
+created: '2026-11-29'
+status: active

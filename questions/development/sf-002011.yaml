@@ -1,0 +1,19 @@
+id: sf-002011
+product_area: development
+true_statement: SAQL sent through the CRM Analytics REST API must load a dataset by its dataset ID and version ID, while SQL requests can use the dataset name.
+false_statement: SAQL sent through the CRM Analytics REST API can load a dataset by name, while SQL requests must use the dataset ID and version ID.
+explanation: Loading by name in SAQL via the wave/query endpoint returns an error, so the ID and version ID are required. SQL requests to the same endpoint accept the dataset name.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/saql.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: d00cb8208491de0162d7c987c7c3e42507d193f5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:saql
+- kt:rest-api
+- kt:sql-for-crm-analytics
+difficulty: 3
+created: '2026-11-29'
+status: active

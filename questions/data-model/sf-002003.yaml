@@ -1,0 +1,18 @@
+id: sf-002003
+product_area: data-model
+true_statement: With an English (United States) locale, a 10-digit Phone value displays as (999) 999-9999, while a leading + keeps it in international form.
+false_statement: With any locale, a 10-digit Phone value displays as (999) 999-9999, and a leading + is stripped before formatting.
+explanation: The (999) 999-9999 pattern applies only to US and Canadian English locales. Prefixing the number with + preserves international formatting rather than being discarded.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/email-phone-and-url-fields.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: f1dc70b2d56bb41101c2a788030125e90ca27524
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:email-phone-and-url-fields
+- kt:lightning-web-components
+difficulty: 2
+created: '2026-11-29'
+status: active

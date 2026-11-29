@@ -1,0 +1,18 @@
+id: sf-002038
+product_area: public-sector-and-compliance
+true_statement: CUI Specified covers categories whose own law or regulation sets handling controls that differ from the uniform CUI Basic controls.
+false_statement: CUI Specified covers categories whose own law sets no handling rules, so the uniform program controls apply by default.
+explanation: When an authority sets no specific handling rules, the category is CUI Basic and gets the default controls. CUI Specified is the subset whose authority imposes its own, different requirements, listed in the Registry.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/controlled-unclassified-information.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: fd087622ae1d969ac1ec84940c7db584eb935658
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:controlled-unclassified-information
+- kt:data-classification
+difficulty: 2
+created: '2026-11-29'
+status: active

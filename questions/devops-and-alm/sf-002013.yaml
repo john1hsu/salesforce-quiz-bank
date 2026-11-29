@@ -1,0 +1,19 @@
+id: sf-002013
+product_area: devops-and-alm
+true_statement: In the Apex Hammer Test, customers' Apex tests run on both the current production version and the release candidate, and the results are compared.
+false_statement: In the Apex Hammer Test, customers' Apex tests run only on the release candidate, and any failing test is reported to the customer.
+explanation: 'The Hammer looks for differences between two versions: a test should pass or fail the same way on both. Running only on the new version couldn''t separate platform regressions from tests that already failed.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/apex-hammer-test.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 7543535203ba9c4c3a026068f20404142fa64fda
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:apex-hammer-test
+- kt:apex-testing
+- kt:salesforce-seasonal-releases
+difficulty: 1
+created: '2026-11-29'
+status: active

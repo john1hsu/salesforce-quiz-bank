@@ -1,0 +1,19 @@
+id: sf-002037
+product_area: public-sector-and-compliance
+true_statement: 32 CFR Part 2002 requires agencies to treat CUI Basic as at least moderate confidentiality impact under FIPS 199.
+false_statement: 32 CFR Part 2002 requires agencies to treat CUI Basic as at least high confidentiality impact under FIPS 199.
+explanation: The CUI rule sets a floor of moderate confidentiality for CUI Basic. That moderate floor is why SP 800-171 keeps moderate-baseline control language rather than the high baseline.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/controlled-unclassified-information.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: fd087622ae1d969ac1ec84940c7db584eb935658
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:controlled-unclassified-information
+- kt:fips-199
+- kt:nist-sp-800-171
+difficulty: 2
+created: '2026-11-29'
+status: active

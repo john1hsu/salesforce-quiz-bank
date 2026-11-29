@@ -1,0 +1,18 @@
+id: sf-002000
+product_area: data-cloud-and-ai
+true_statement: A CRM Analytics template can package only one Einstein Discovery story per dataset, and the count analysis type isn't supported.
+false_statement: A CRM Analytics template can package several Einstein Discovery stories per dataset, and the count analysis type is supported.
+explanation: Templated stories are limited to one per dataset and support numeric, binary and multiclass predictions but not count analysis. They also need 2 to 50 fields and exclude multivalue fields.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-discovery.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 57a384660851ab39298b3ab2efcf0fd1b81dbdbf
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-discovery
+- kt:crm-analytics
+difficulty: 3
+created: '2026-11-29'
+status: active

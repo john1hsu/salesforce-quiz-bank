@@ -1,0 +1,18 @@
+id: sf-001994
+product_area: clouds-and-products
+true_statement: On a B2C Commerce SFRA cartridge path, the first controller found with a given name wins, which lets cartridges to the left override the base.
+false_statement: On a B2C Commerce SFRA cartridge path, the last controller found with a given name wins, which lets app_storefront_base override custom cartridges.
+explanation: Resolution runs left to right and stops at the first match, so custom cartridges placed left of app_storefront_base override it. The base is meant to be overlaid, never edited or given priority.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/b2c-commerce.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: c03c0dd06227224f87ab695d66aa08f7ff17e59e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:b2c-commerce
+- kt:storefront-reference-architecture
+difficulty: 3
+created: '2026-11-29'
+status: active

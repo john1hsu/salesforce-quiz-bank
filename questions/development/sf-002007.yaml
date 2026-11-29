@@ -1,0 +1,19 @@
+id: sf-002007
+product_area: development
+true_statement: Lightning Out 2.0 can embed only custom Lightning web components, so a standard LWC must be wrapped inside a custom one.
+false_statement: Lightning Out 2.0 can embed custom Aura components as well as Lightning web components, so no wrapping is needed.
+explanation: Version 2.0 exposes only custom LWCs; Aura isn't supported and standard components need a custom wrapper. Aura support belongs to the older beta, where it was one of its few advantages.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lightning-out.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 09607715716fdda0543200c406c934569dc83d90
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-out
+- kt:lightning-web-components
+- kt:aura-components
+difficulty: 2
+created: '2026-11-29'
+status: active

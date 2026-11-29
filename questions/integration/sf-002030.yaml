@@ -1,0 +1,19 @@
+id: sf-002030
+product_area: integration
+true_statement: In Health Cloud's FHIR mapping, a HumanName becomes a PersonName record linked to the Account or Contact of a Person Account.
+false_statement: In Health Cloud's FHIR mapping, a HumanName is stored directly in the FirstName and LastName fields of a Lead record.
+explanation: Health Cloud has a dedicated PersonName object for FHIR names, tied to the patient's Person Account. Leads aren't the anchor for clinical patient data.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/fhir.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 27fcc5e0d3a80b0537082b703554e411d0d13f52
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:fhir
+- kt:person-accounts
+- kt:health-cloud
+difficulty: 2
+created: '2026-11-29'
+status: active

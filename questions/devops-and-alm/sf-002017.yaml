@@ -1,0 +1,18 @@
+id: sf-002017
+product_area: devops-and-alm
+true_statement: Entries in a .forceignore file must use forward slashes in paths, even on Windows.
+false_statement: Entries in a .forceignore file must use backslashes in paths when the project is on Windows.
+explanation: The syntax mimics .gitignore, where paths always use forward slashes regardless of operating system. Backslashes are not the Windows-specific form for this file.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/forceignore-file.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 0fdc023c83ef40cf6fffb66c4e07e2c2f37f0d33
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:forceignore-file
+- kt:salesforce-dx
+difficulty: 1
+created: '2026-11-29'
+status: active

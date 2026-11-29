@@ -1,0 +1,17 @@
+id: sf-001996
+product_area: data-cloud-and-ai
+true_statement: An Einstein Bot can run without natural-language understanding, and Salesforce suggests launching menu-first and adding NLP later.
+false_statement: An Einstein Bot requires trained natural-language understanding before it can be activated, so menu-only bots aren't supported.
+explanation: 'NLP is optional: a menu-driven bot can still answer questions like order status or store hours. Salesforce''s planning guidance recommends starting with menus and layering in intent models later.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-bots.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 9472e8bd9a245825989563cbfae71305ba57fce5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-bots
+difficulty: 1
+created: '2026-11-29'
+status: active

@@ -1,0 +1,18 @@
+id: sf-001971
+product_area: security-and-sharing
+true_statement: Session Settings accepts up to 512 trusted external domains that may frame Salesforce pages.
+false_statement: Session Settings accepts up to 50 trusted external domains that may frame Salesforce pages.
+explanation: The Trusted Domains for Inline Frames list holds up to 512 entries. Fifty understates that cap by a wide margin, though each entry still adds to the CSP header size.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/clickjack-protection.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 1984020251ce1968e15f2b572ebe6a6eaedbfbad
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:clickjack-protection
+- kt:session-settings
+difficulty: 2
+created: '2026-11-29'
+status: active

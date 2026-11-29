@@ -1,0 +1,18 @@
+id: sf-002044
+product_area: security-and-sharing
+true_statement: OWASP warns that the X-Frame-Options ALLOW-FROM value fails open in browsers that don't support it, so allowlists belong in frame-ancestors.
+false_statement: OWASP warns that the CSP frame-ancestors directive fails open in browsers that don't support it, so allowlists belong in X-Frame-Options ALLOW-FROM.
+explanation: ALLOW-FROM is obsolete, and unsupporting browsers simply ignore it, leaving the page frameable. frame-ancestors is the supported successor for listing permitted framers.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/clickjacking.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 22b7a1b003597d1b9436d7078da717e01ad5fdf7
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:clickjacking
+- kt:content-security-policy
+difficulty: 3
+created: '2026-11-29'
+status: active

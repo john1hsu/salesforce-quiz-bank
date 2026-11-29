@@ -1,0 +1,19 @@
+id: sf-002024
+product_area: identity
+true_statement: Under MFA enforcement, Salesforce turns on passkeys for all employee users and the setting can't be switched off.
+false_statement: Under MFA enforcement, Salesforce turns on passkeys only for privileged users, and admins can switch the setting off for others.
+explanation: Once MFA enforcement applies, built-in authenticators are enabled for every employee user and the toggle is locked on. Outside enforcement, admins turn them on in Identity Verification settings.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/webauthn.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 353682f5c3f487cda51c00b8b35edf75f25f2651
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:webauthn
+- kt:passkeys
+- kt:identity-verification
+difficulty: 2
+created: '2026-11-29'
+status: active

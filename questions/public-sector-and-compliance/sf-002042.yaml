@@ -1,0 +1,19 @@
+id: sf-002042
+product_area: public-sector-and-compliance
+true_statement: Under FedRAMP's 2026 rules, a cloud provider's vulnerability list is not automatically an agency POA&M, and agencies shouldn't ask providers to convert it.
+false_statement: Under FedRAMP's 2026 rules, a cloud provider's vulnerability list automatically becomes the agency's POA&M, and agencies must track each item.
+explanation: Providers remediate their own vulnerabilities, and an agency opens its own POA&M entry only when it has an action to take, fund or accept. For a Salesforce org, that means the agency-managed configuration and controls.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/plan-of-action-and-milestones.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 63687d226085145dd4e0112964ed31e9554dcdd6
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:plan-of-action-and-milestones
+- kt:fedramp
+- kt:authority-to-operate
+difficulty: 3
+created: '2026-11-29'
+status: active

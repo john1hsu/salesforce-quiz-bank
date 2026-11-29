@@ -1,0 +1,18 @@
+id: sf-002015
+product_area: devops-and-alm
+true_statement: Salesforce says Apex tests that use SeeAllData=true make Hammer runs slower and more complex, while data-silo tests are faster and more reliable.
+false_statement: Salesforce says Apex tests that use SeeAllData=true make Hammer runs faster and more reliable, because they use real production data.
+explanation: Tests that depend on live org data complicate the secure comparison runs, whereas tests that build their own data give deterministic results. That is part of why isolated tests are recommended.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/apex-hammer-test.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 7543535203ba9c4c3a026068f20404142fa64fda
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:apex-hammer-test
+- kt:seealldata
+difficulty: 2
+created: '2026-11-29'
+status: active

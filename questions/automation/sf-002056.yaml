@@ -1,0 +1,19 @@
+id: sf-002056
+product_area: automation
+true_statement: An org can deliver up to 20,000 iOS and 10,000 Android custom notification pushes per hour; beyond that, notifications still appear in-app.
+false_statement: An org can deliver up to 10,000 iOS and 20,000 Android custom notification pushes per hour; beyond that, notifications are discarded.
+explanation: The hourly push caps are 20,000 for iOS and 10,000 for Android, counting only deliverable pushes. Once a cap is hit, notifications are still created for the tray and REST retrieval.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/custom-notifications.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: ee71cb6f2ef7c3f3e01d421384787773511320ee
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:custom-notifications
+- kt:push-notification-limits
+- kt:salesforce-mobile-app
+difficulty: 3
+created: '2026-11-29'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002040
+product_area: public-sector-and-compliance
+true_statement: The legacy FedRAMP playbook gives POA&M items 30 days to remediate critical and high risks, 90 days for moderate and 180 days for low.
+false_statement: The legacy FedRAMP playbook gives POA&M items 15 days to remediate critical and high risks, 90 days for moderate and 365 days for low.
+explanation: FedRAMP's legacy windows run 30, 90 and 180 days from discovery. Fifteen days for critical and 365 for low are CMS's own handbook timeframes, a reminder that programs differ.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/plan-of-action-and-milestones.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 63687d226085145dd4e0112964ed31e9554dcdd6
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:plan-of-action-and-milestones
+- kt:fedramp
+difficulty: 2
+created: '2026-11-29'
+status: active

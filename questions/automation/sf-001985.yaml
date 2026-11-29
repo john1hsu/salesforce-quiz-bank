@@ -1,0 +1,18 @@
+id: sf-001985
+product_area: automation
+true_statement: An Action Button's called flow does not inherit system context from the hosting screen flow; it must be switched on explicitly for the action.
+false_statement: An Action Button's called flow always inherits system context from the hosting screen flow and cannot be set separately.
+explanation: The button's autolaunched flow can have its own run context, and system context has to be enabled for it on purpose. Salesforce recommends keeping these flows in user context where possible, since they behave like exposed endpoints.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/action-button-screen-component.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 3e91467ace16e4ab9056c984ecc68d1243e8c8d8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:action-button-screen-component
+- kt:flow-run-context
+difficulty: 3
+created: '2026-11-29'
+status: active

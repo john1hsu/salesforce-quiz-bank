@@ -1,0 +1,19 @@
+id: sf-001983
+product_area: automation
+true_statement: A flow Action Button always runs the active version of its autolaunched flow, whereas a Subflow element can be set to run the latest version.
+false_statement: A flow Action Button can be set to run the latest version of its autolaunched flow, whereas a Subflow element always runs the active version.
+explanation: Only active autolaunched flows appear in the button's picker, and the button runs that active version. The option to run the latest version belongs to the Subflow element, which matters when debugging.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/action-button-screen-component.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 3e91467ace16e4ab9056c984ecc68d1243e8c8d8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:action-button-screen-component
+- kt:autolaunched-flow
+- kt:subflows
+difficulty: 3
+created: '2026-11-29'
+status: active

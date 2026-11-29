@@ -1,0 +1,18 @@
+id: sf-001987
+product_area: automation
+true_statement: The Flow Builder Debug dialog can skip a record-triggered flow's start conditions, so that option must be turned off to test the real filter.
+false_statement: The Flow Builder Debug dialog always enforces a record-triggered flow's start conditions and offers no option to skip them.
+explanation: Debug includes a setting that bypasses the start condition requirements and runs the flow as if the record qualified. Leaving it on hides whether the entry filter itself works.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-entry-conditions.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 8e43ddf593899d916bc6e38aad03ff93cc539434
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-entry-conditions
+- kt:flow-debugging
+difficulty: 2
+created: '2026-11-29'
+status: active

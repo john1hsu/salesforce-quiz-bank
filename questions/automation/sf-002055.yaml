@@ -1,0 +1,18 @@
+id: sf-002055
+product_area: automation
+true_statement: A custom notification's title can be up to 250 characters and its body up to 750, and it can go to up to 500 recipient IDs.
+false_statement: A custom notification's title can be up to 750 characters and its body up to 250, and it can go to up to 50 recipient IDs.
+explanation: The Send Custom Notification inputs cap the title at 250 characters, the body at 750 and recipientIds at 500 values. The false version swaps the text limits and shrinks the recipient cap.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/custom-notifications.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: ee71cb6f2ef7c3f3e01d421384787773511320ee
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:custom-notifications
+- kt:invocable-actions-api
+difficulty: 2
+created: '2026-11-29'
+status: active

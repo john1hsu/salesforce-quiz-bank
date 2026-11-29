@@ -1,0 +1,18 @@
+id: sf-002028
+product_area: integration
+true_statement: Because Salesforce lacks zero-to-many references, Health Cloud maps a FHIR CodeableConcept to up to 15 code-set lookups.
+false_statement: Because Salesforce supports zero-to-many references, Health Cloud maps a FHIR CodeableConcept to one related list holding unlimited codings.
+explanation: A CodeableConcept can carry many codings, which Health Cloud flattens into a fixed set of up to 15 lookup fields. There is no native zero-to-many reference to hold them in one place.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/fhir.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 27fcc5e0d3a80b0537082b703554e411d0d13f52
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:fhir
+- kt:health-cloud
+difficulty: 3
+created: '2026-11-29'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002029
+product_area: integration
+true_statement: A FHIR server exposes each resource's version id as a weak ETag, and an If-Match version mismatch returns HTTP 412.
+false_statement: A FHIR server exposes each resource's version id as a weak ETag, and an If-Match version mismatch returns HTTP 409.
+explanation: FHIR uses ETags and If-Match for optimistic locking, and a stale version yields 412 Precondition Failed. 409 Conflict is not the status the specification gives for this case.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/fhir.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 27fcc5e0d3a80b0537082b703554e411d0d13f52
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:fhir
+- kt:rest-api
+difficulty: 3
+created: '2026-11-29'
+status: active

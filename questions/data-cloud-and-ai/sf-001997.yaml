@@ -1,0 +1,19 @@
+id: sf-001997
+product_area: data-cloud-and-ai
+true_statement: Trailhead lists Service Cloud, Salesforce Sites and Messaging for In-App and Web as the prerequisites for setting up an Einstein Bot.
+false_statement: Trailhead lists Service Cloud, Data Cloud and an Agentforce license as the prerequisites for setting up an Einstein Bot.
+explanation: A bot needs the Service Cloud license, Sites, and the messaging channel that hosts the chat window. Einstein Bots are rule-based and don't need Data Cloud or Agentforce, which is their LLM-based alternative.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-bots.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 9472e8bd9a245825989563cbfae71305ba57fce5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-bots
+- kt:service-cloud
+- kt:messaging-for-in-app-and-web
+difficulty: 2
+created: '2026-11-29'
+status: active

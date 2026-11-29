@@ -1,0 +1,18 @@
+id: sf-002004
+product_area: data-model
+true_statement: Even with the Set Audit Fields upon Record Creation permission, SystemModstamp can never be set through the API.
+false_statement: With the Set Audit Fields upon Record Creation permission, SystemModstamp can be set through the API along with CreatedDate.
+explanation: The permission lets migrations preserve fields like CreatedDate and LastModifiedDate on insert, but SystemModstamp is always platform-controlled. It is the one audit field that stays off-limits.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/standard-fields.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 598aeaeb1e54f6c1bf0804746e9326262379a093
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:standard-fields
+- kt:data-migration-strategy
+difficulty: 2
+created: '2026-11-29'
+status: active

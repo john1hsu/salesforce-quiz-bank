@@ -1,0 +1,18 @@
+id: sf-002005
+product_area: data-model
+true_statement: When object A derives a value from object B, a change on B updates B's SystemModstamp but not A's.
+false_statement: When object A derives a value from object B, a change on B updates the SystemModstamp of both A and B.
+explanation: The Object Reference warns that SystemModstamp doesn't move on records whose values are derived from another object. Incremental extracts that rely on it can therefore miss changes to derived values.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/standard-fields.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 598aeaeb1e54f6c1bf0804746e9326262379a093
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:standard-fields
+- kt:change-data-capture
+difficulty: 3
+created: '2026-11-29'
+status: active

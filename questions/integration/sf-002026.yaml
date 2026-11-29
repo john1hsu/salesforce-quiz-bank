@@ -1,0 +1,18 @@
+id: sf-002026
+product_area: integration
+true_statement: In a typical ESB, adapters translate each application's data to and from a canonical format, traditionally XML, carried over a messaging server.
+false_statement: In a typical ESB, each application translates its data directly into every other application's format, with no canonical model on the bus.
+explanation: A shared canonical model plus per-application adapters is what lets systems talk only to the bus. Direct format-to-format translation between every pair is the point-to-point approach an ESB replaces.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/enterprise-service-bus.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 88e6c38e2c9b669b7d2f1564ba93eb86aaeda288
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:enterprise-service-bus
+- kt:point-to-point-integration
+difficulty: 1
+created: '2026-11-29'
+status: active

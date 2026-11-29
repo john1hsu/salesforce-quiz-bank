@@ -1,0 +1,18 @@
+id: sf-001990
+product_area: clouds-and-products
+true_statement: A D2C store built on the Commerce template uses a single buyer group, so every shopper sees the same products and prices.
+false_statement: A D2C store built on the Commerce template uses one buyer group per shopper, so each shopper can see different products and prices.
+explanation: 'D2C and B2B stores share the template and APIs but differ in access: D2C uses one buyer group for everyone. Segmenting buyers into many groups with different entitlements is the B2B pattern.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/b2b-commerce.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 8fa88d2e013228ff598f6f9c5e4a12e267a6049d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:b2b-commerce
+- kt:commerce-cloud
+difficulty: 2
+created: '2026-11-29'
+status: active

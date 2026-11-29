@@ -1,0 +1,18 @@
+id: sf-002057
+product_area: automation
+true_statement: Sending a custom notification from Apex throws an exception if neither targetId nor targetPageRef is set.
+false_statement: Sending a custom notification from Apex with neither targetId nor targetPageRef set simply delivers a notification that opens the Home page.
+explanation: A target is mandatory, so omitting both makes send() fail. A dummy ID avoids the error, but then tapping the notification goes nowhere.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/custom-notifications.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: ee71cb6f2ef7c3f3e01d421384787773511320ee
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:custom-notifications
+- kt:apex
+difficulty: 2
+created: '2026-11-29'
+status: active

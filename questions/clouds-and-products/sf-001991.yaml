@@ -1,0 +1,17 @@
+id: sf-001991
+product_area: clouds-and-products
+true_statement: In B2B Commerce, an account must be enabled as a buyer account and its contacts enabled as buyers before they can purchase.
+false_statement: In B2B Commerce, any contact on an account that belongs to a buyer group can purchase without being enabled as a buyer.
+explanation: Purchasing is limited to buyers and buyer managers, so both the account and its contacts need enabling. Buyer group membership alone connects the account to a store but does not make every contact a buyer.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/b2b-commerce.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 8fa88d2e013228ff598f6f9c5e4a12e267a6049d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:b2b-commerce
+difficulty: 1
+created: '2026-11-29'
+status: active

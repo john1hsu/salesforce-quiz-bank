@@ -1,0 +1,18 @@
+id: sf-001984
+product_area: automation
+true_statement: Every flow Action Button exposes an IsSuccess value that builders can use to control visibility or block Next until the action has run.
+false_statement: Every flow Action Button exposes a FaultMessage value that builders must check before any other component can reference its results.
+explanation: IsSuccess is the built-in output used with visibility rules, validation and disabled or read-only states. Results are referenced through the button's API name and Results, with no separate fault check required.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/action-button-screen-component.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 3e91467ace16e4ab9056c984ecc68d1243e8c8d8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:action-button-screen-component
+- kt:screen-flow
+difficulty: 2
+created: '2026-11-29'
+status: active

@@ -1,0 +1,18 @@
+id: sf-001974
+product_area: security-and-sharing
+true_statement: The Lightning Platform's anti-CSRF token is a random value placed in a hidden form field on each page and checked on the next request.
+false_statement: The Lightning Platform's anti-CSRF token is a random value placed in a URL query parameter on each page and checked on the next request.
+explanation: Salesforce embeds the token in a hidden form field and validates it when the following request arrives. Putting tokens in URLs is exactly what guidance warns against, since URLs leak into logs.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/csrf-protection.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 1c911a798a7d2fb53d750673a9aea9fb63dd9bd5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:csrf-protection
+- kt:visualforce
+difficulty: 2
+created: '2026-11-29'
+status: active

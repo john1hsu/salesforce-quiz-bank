@@ -1,0 +1,18 @@
+id: sf-001986
+product_area: automation
+true_statement: Since Summer '22, a record-triggered flow can use a formula that returns true or false as its entry condition.
+false_statement: Since Summer '22, a record-triggered flow can use a formula that returns a number as its entry condition, launching when the result exceeds zero.
+explanation: Formula entry conditions arrived in Summer '22 and must evaluate to a Boolean. They use the same formula builder as formula fields, so errors surface while building.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-entry-conditions.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 8e43ddf593899d916bc6e38aad03ff93cc539434
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-entry-conditions
+- kt:flow-formula-resources
+difficulty: 2
+created: '2026-11-29'
+status: active

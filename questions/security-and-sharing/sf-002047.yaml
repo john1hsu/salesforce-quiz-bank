@@ -1,0 +1,18 @@
+id: sf-002047
+product_area: security-and-sharing
+true_statement: When a Privacy Center policy masks data, it blanks optional fields and writes a static value such as REDACTED into required fields.
+false_statement: When a Privacy Center policy masks data, it replaces every field, optional or required, with realistic random values.
+explanation: Required fields can't be left empty, so masking fills them with a fixed placeholder while clearing optional ones. Generating realistic fake data is the job of separate masking products used on sandbox copies.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/privacy-center.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: dfebf43b736b040c05a5b1f5916f15d478a38c82
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:privacy-center
+- kt:salesforce-data-mask
+difficulty: 2
+created: '2026-11-29'
+status: active

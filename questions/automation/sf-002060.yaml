@@ -1,0 +1,19 @@
+id: sf-002060
+product_area: automation
+true_statement: Flow Custom Error messages can include merge fields such as $User and $Record values, unlike validation rule messages, which are plain text.
+false_statement: Validation rule messages can include merge fields such as $User and $Record values, unlike Flow Custom Error messages, which are plain text.
+explanation: Custom Error text supports merge fields and $Flow.FaultMessage, so it can name the record or the running user. Validation rule messages can't use global variables like $User.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-custom-error-element.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: c22036f52b6c37716f9c574db9aa2979a59bdd02
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-custom-error-element
+- kt:validation-rules
+- kt:flow-builder
+difficulty: 2
+created: '2026-11-29'
+status: active

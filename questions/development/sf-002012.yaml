@@ -1,0 +1,17 @@
+id: sf-002012
+product_area: development
+true_statement: In SAQL, the timeseries and arimax forecasting statements must follow a projection statement.
+false_statement: In SAQL, the timeseries and arimax forecasting statements must come directly after the load statement, before any projection.
+explanation: Forecasting statements operate on projected output, so a foreach generate step has to come first. They can't be applied straight to the raw loaded stream.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/saql.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: d00cb8208491de0162d7c987c7c3e42507d193f5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:saql
+difficulty: 3
+created: '2026-11-29'
+status: active

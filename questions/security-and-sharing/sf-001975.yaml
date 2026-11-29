@@ -1,0 +1,19 @@
+id: sf-001975
+product_area: security-and-sharing
+true_statement: When DML on Visualforce page load can't be avoided, Salesforce's guidance points to enabling the 'Require CSRF protection on GET requests' setting.
+false_statement: When DML on Visualforce page load can't be avoided, Salesforce's guidance points to enabling clickjack protection for Visualforce pages instead.
+explanation: Writes that run while a page loads skip the token check, and the GET-request CSRF setting is the documented fallback. Clickjack protection controls framing and does nothing for forged load-time requests.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/csrf-protection.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 1c911a798a7d2fb53d750673a9aea9fb63dd9bd5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:csrf-protection
+- kt:visualforce
+- kt:clickjack-protection
+difficulty: 3
+created: '2026-11-29'
+status: active

@@ -1,0 +1,19 @@
+id: sf-002048
+product_area: security-and-sharing
+true_statement: Data kept in Privacy Center's Hyperforce Data Retention Store is surfaced back in the org as an external object through Salesforce Connect.
+false_statement: Data kept in Privacy Center's Hyperforce Data Retention Store is surfaced back in the org as a custom big object queried with Async SOQL.
+explanation: The retention store lives off-platform on Hyperforce, and Salesforce Connect exposes it as an external object so authorised users can still look records up. It isn't stored as a big object inside the org.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/privacy-center.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: dfebf43b736b040c05a5b1f5916f15d478a38c82
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:privacy-center
+- kt:hyperforce
+- kt:salesforce-connect
+difficulty: 2
+created: '2026-11-29'
+status: active

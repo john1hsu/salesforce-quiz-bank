@@ -1,0 +1,18 @@
+id: sf-002032
+product_area: platform-architecture
+true_statement: From API version 60.0, an In-App Guidance prompt body allows 4,000 characters for all prompt types, up from a 240-character cap on floating and targeted prompts.
+false_statement: From API version 60.0, an In-App Guidance prompt body allows 4,000 characters only for docked prompts, while floating and targeted prompts stay capped at 240.
+explanation: API 60.0 raised the body limit to 4,000 characters across every prompt type. The 240-character cap applied to floating and targeted prompts only in earlier versions.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/in-app-guidance.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: bc7832f4ad30ca12591554cab30b654e4fd61045
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:in-app-guidance
+- kt:metadata-api
+difficulty: 3
+created: '2026-11-29'
+status: active

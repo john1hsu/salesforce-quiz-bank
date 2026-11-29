@@ -1,0 +1,18 @@
+id: sf-002034
+product_area: platform-architecture
+true_statement: Marketing Cloud Engagement patch releases roll out over two weeks, starting on a Thursday and finishing the following Thursday.
+false_statement: Marketing Cloud Engagement patch releases roll out over a single day, every Tuesday, alongside core Salesforce patches.
+explanation: Marketing Cloud Engagement runs its own release process, with two-week patch rollouts from Thursday to Thursday plus as-needed emergency releases. It doesn't share core's weekly patch rhythm.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/patch-releases.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 266d004dd8a5fd1ea594b415eabf2cf93b765279
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:patch-releases
+- kt:marketing-cloud-engagement
+difficulty: 2
+created: '2026-11-29'
+status: active

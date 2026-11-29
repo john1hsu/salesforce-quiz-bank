@@ -1,0 +1,18 @@
+id: sf-002009
+product_area: development
+true_statement: Lightning Out 2.0 renders each component in an iframe at the root of a closed shadow DOM, so host page scripts can't read or change it.
+false_statement: Lightning Out 2.0 injects each component directly into the host page's DOM, so host page scripts can read and restyle it freely.
+explanation: Iframe isolation is the core architectural change in 2.0 and avoids the CSS and script clashes of the beta. Direct injection into the host DOM is how the beta worked.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lightning-out.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 09607715716fdda0543200c406c934569dc83d90
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-out
+- kt:lightning-web-runtime
+difficulty: 2
+created: '2026-11-29'
+status: active

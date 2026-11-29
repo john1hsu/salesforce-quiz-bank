@@ -1,0 +1,18 @@
+id: sf-002006
+product_area: data-model
+true_statement: Adding a custom index to a standard field requires opening a Salesforce Support case.
+false_statement: Adding a custom index to a standard field can be done by an admin directly from Object Manager.
+explanation: Salesforce indexes several standard fields by default, but any further custom index on a standard field must be requested from Support. Admins can't create it themselves in Setup.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/standard-fields.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 598aeaeb1e54f6c1bf0804746e9326262379a093
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:standard-fields
+- kt:query-optimizer-selectivity
+difficulty: 2
+created: '2026-11-29'
+status: active

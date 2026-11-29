@@ -1,0 +1,18 @@
+id: sf-001998
+product_area: data-cloud-and-ai
+true_statement: Einstein Discovery needs at least 400 rows with outcome values to build a model and can analyze up to 20 million rows.
+false_statement: Einstein Discovery needs at least 4,000 rows with outcome values to build a model and can analyze up to 2 million rows.
+explanation: The minimum is 400 rows that have an outcome, and the ceiling is 20 million rows; rows without an outcome are skipped in training. The false version inflates the minimum and shrinks the maximum.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-discovery.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 57a384660851ab39298b3ab2efcf0fd1b81dbdbf
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-discovery
+- kt:crm-analytics
+difficulty: 2
+created: '2026-11-29'
+status: active

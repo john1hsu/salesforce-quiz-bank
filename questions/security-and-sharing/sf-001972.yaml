@@ -1,0 +1,18 @@
+id: sf-001972
+product_area: security-and-sharing
+true_statement: Visualforce pages can be framed by default, so Salesforce strongly recommends enabling clickjack protection for them.
+false_statement: Visualforce pages can be framed only by same-domain pages by default, so clickjack protection for them is optional.
+explanation: Most Salesforce pages allow only same-domain framing, but Visualforce is the exception and is frameable out of the box. That is why the two Visualforce checkboxes in Session Settings should both be selected.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/clickjack-protection.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 1984020251ce1968e15f2b572ebe6a6eaedbfbad
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:clickjack-protection
+- kt:visualforce
+difficulty: 2
+created: '2026-11-29'
+status: active

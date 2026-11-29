@@ -1,0 +1,18 @@
+id: sf-002018
+product_area: devops-and-alm
+true_statement: A component name containing a colon is URL-encoded on disk as %3A, so its .forceignore entry must use the encoded file name.
+false_statement: A component name containing a colon is URL-encoded on disk as %3A, but its .forceignore entry must use the original unencoded name.
+explanation: The CLI matches .forceignore patterns against the file names it writes, which contain the encoded characters. An entry with the raw colon wouldn't match the file.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/forceignore-file.md
+  commit: 702cc85c9e62f5e28bd3aa63e073a7f7d00c504e
+  blob: 0fdc023c83ef40cf6fffb66c4e07e2c2f37f0d33
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:forceignore-file
+- kt:source-tracking
+difficulty: 3
+created: '2026-11-29'
+status: active

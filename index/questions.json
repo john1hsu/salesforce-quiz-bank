@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 1959,
- "active": 1959,
+ "count": 2049,
+ "active": 2049,
  "questions": [
   {
    "id": "sf-000001",
@@ -33655,6 +33655,1545 @@
    "difficulty": 3,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/nist-sp-800-171.md"
+  },
+  {
+   "id": "sf-001971",
+   "area": "security-and-sharing",
+   "t": "Session Settings accepts up to 512 trusted external domains that may frame Salesforce pages.",
+   "f": "Session Settings accepts up to 50 trusted external domains that may frame Salesforce pages.",
+   "x": "The Trusted Domains for Inline Frames list holds up to 512 entries. Fifty understates that cap by a wide margin, though each entry still adds to the CSP header size.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:clickjack-protection",
+    "kt:session-settings"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/clickjack-protection.md"
+  },
+  {
+   "id": "sf-001972",
+   "area": "security-and-sharing",
+   "t": "Visualforce pages can be framed by default, so Salesforce strongly recommends enabling clickjack protection for them.",
+   "f": "Visualforce pages can be framed only by same-domain pages by default, so clickjack protection for them is optional.",
+   "x": "Most Salesforce pages allow only same-domain framing, but Visualforce is the exception and is frameable out of the box. That is why the two Visualforce checkboxes in Session Settings should both be selected.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:clickjack-protection",
+    "kt:visualforce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/clickjack-protection.md"
+  },
+  {
+   "id": "sf-001973",
+   "area": "security-and-sharing",
+   "t": "Browsers ignore X-Frame-Options and frame-ancestors when they are set in HTML meta tags; they must be real HTTP response headers.",
+   "f": "Browsers honour X-Frame-Options and frame-ancestors equally whether they are set in HTML meta tags or as HTTP response headers.",
+   "x": "Framing controls only work when delivered as HTTP response headers. Meta-tag versions of these directives are disregarded, so they give no protection.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:clickjack-protection",
+    "kt:clickjacking",
+    "kt:content-security-policy"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/clickjack-protection.md"
+  },
+  {
+   "id": "sf-001974",
+   "area": "security-and-sharing",
+   "t": "The Lightning Platform's anti-CSRF token is a random value placed in a hidden form field on each page and checked on the next request.",
+   "f": "The Lightning Platform's anti-CSRF token is a random value placed in a URL query parameter on each page and checked on the next request.",
+   "x": "Salesforce embeds the token in a hidden form field and validates it when the following request arrives. Putting tokens in URLs is exactly what guidance warns against, since URLs leak into logs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:csrf-protection",
+    "kt:visualforce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/csrf-protection.md"
+  },
+  {
+   "id": "sf-001975",
+   "area": "security-and-sharing",
+   "t": "When DML on Visualforce page load can't be avoided, Salesforce's guidance points to enabling the 'Require CSRF protection on GET requests' setting.",
+   "f": "When DML on Visualforce page load can't be avoided, Salesforce's guidance points to enabling clickjack protection for Visualforce pages instead.",
+   "x": "Writes that run while a page loads skip the token check, and the GET-request CSRF setting is the documented fallback. Clickjack protection controls framing and does nothing for forged load-time requests.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:csrf-protection",
+    "kt:visualforce",
+    "kt:clickjack-protection"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/csrf-protection.md"
+  },
+  {
+   "id": "sf-001976",
+   "area": "security-and-sharing",
+   "t": "OWASP treats SameSite cookie attributes as a defense-in-depth layer against CSRF rather than a complete defense.",
+   "f": "OWASP treats SameSite cookie attributes as a complete defense against CSRF that replaces synchronizer tokens.",
+   "x": "SameSite and Fetch Metadata headers help, but OWASP still expects a token-based or framework defense as the primary control. SameSite alone is considered an extra layer.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:csrf-protection",
+    "kt:secure-coding"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/csrf-protection.md"
+  },
+  {
+   "id": "sf-001977",
+   "area": "architecture-practice",
+   "t": "In HM Treasury's five case model, the commercial case covers how goods and services will be sourced, procured and contracted.",
+   "f": "In HM Treasury's five case model, the financial case covers how goods and services will be sourced, procured and contracted.",
+   "x": "Sourcing, procurement, contracts and risk allocation belong to the commercial case. The financial case asks a different question: whether the preferred option is affordable and how it is funded.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:business-case"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-case.md"
+  },
+  {
+   "id": "sf-001978",
+   "area": "architecture-practice",
+   "t": "HM Treasury guidance builds a business case in stages: a Strategic Outline Case, then an Outline Business Case, then a Full Business Case after procurement.",
+   "f": "HM Treasury guidance builds a business case in stages: an Outline Business Case, then a Strategic Outline Case, then a Full Business Case before procurement.",
+   "x": "The Strategic Outline Case comes first and produces a shortlist, the Outline Business Case picks the preferred option, and the Full Business Case follows procurement. The false version swaps the first two and moves the full case ahead of procurement.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:business-case"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-case.md"
+  },
+  {
+   "id": "sf-001979",
+   "area": "architecture-practice",
+   "t": "Trailhead's innovation module groups business case benefits into four value levers: more revenue, lower cost, better productivity and new strategic capabilities.",
+   "f": "Trailhead's innovation module groups business case benefits into two value levers: more revenue and lower cost, treating productivity as out of scope.",
+   "x": "Trailhead names four levers, adding productivity gains and strategic capabilities to revenue and cost. Limiting the case to two levers would leave out benefits the module expects teams to quantify.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:business-case"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-case.md"
+  },
+  {
+   "id": "sf-001980",
+   "area": "architecture-practice",
+   "t": "On a power/interest grid, high-power, low-interest stakeholders should be kept satisfied rather than managed closely.",
+   "f": "On a power/interest grid, high-power, low-interest stakeholders should be kept adequately informed rather than kept satisfied.",
+   "x": "Powerful but less engaged stakeholders are handled with care and kept satisfied, because an unhappy sponsor can derail scope. Keeping people adequately informed is the approach for the low-power, high-interest group.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:stakeholder-mapping"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/stakeholder-mapping.md"
+  },
+  {
+   "id": "sf-001981",
+   "area": "architecture-practice",
+   "t": "The Open University warns that the high-interest, low-power quadrant of a stakeholder grid often holds the most marginalised people.",
+   "f": "The Open University warns that the low-interest, low-power quadrant of a stakeholder grid often holds the most marginalised people.",
+   "x": "People with a strong stake but little power are the ones most easily overlooked, so the map should prompt a deliberate effort to hear them. The low-interest, low-power group is simply monitored.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:stakeholder-mapping"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/stakeholder-mapping.md"
+  },
+  {
+   "id": "sf-001982",
+   "area": "architecture-practice",
+   "t": "A stakeholder radar map arranges groups in rings that run from vital to engage, down to courtesy to inform.",
+   "f": "A stakeholder radar map arranges groups in rings that run from responsible to accountable, down to consulted and informed.",
+   "x": "The radar variant ranks how closely each group must be engaged, from vital at the centre to courtesy-only at the edge. Responsible, accountable, consulted and informed are RACI roles, a separate tool for decision rights.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:stakeholder-mapping",
+    "kt:raci-matrix"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/stakeholder-mapping.md"
+  },
+  {
+   "id": "sf-001983",
+   "area": "automation",
+   "t": "A flow Action Button always runs the active version of its autolaunched flow, whereas a Subflow element can be set to run the latest version.",
+   "f": "A flow Action Button can be set to run the latest version of its autolaunched flow, whereas a Subflow element always runs the active version.",
+   "x": "Only active autolaunched flows appear in the button's picker, and the button runs that active version. The option to run the latest version belongs to the Subflow element, which matters when debugging.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:action-button-screen-component",
+    "kt:autolaunched-flow",
+    "kt:subflows"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/action-button-screen-component.md"
+  },
+  {
+   "id": "sf-001984",
+   "area": "automation",
+   "t": "Every flow Action Button exposes an IsSuccess value that builders can use to control visibility or block Next until the action has run.",
+   "f": "Every flow Action Button exposes a FaultMessage value that builders must check before any other component can reference its results.",
+   "x": "IsSuccess is the built-in output used with visibility rules, validation and disabled or read-only states. Results are referenced through the button's API name and Results, with no separate fault check required.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:action-button-screen-component",
+    "kt:screen-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/action-button-screen-component.md"
+  },
+  {
+   "id": "sf-001985",
+   "area": "automation",
+   "t": "An Action Button's called flow does not inherit system context from the hosting screen flow; it must be switched on explicitly for the action.",
+   "f": "An Action Button's called flow always inherits system context from the hosting screen flow and cannot be set separately.",
+   "x": "The button's autolaunched flow can have its own run context, and system context has to be enabled for it on purpose. Salesforce recommends keeping these flows in user context where possible, since they behave like exposed endpoints.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:action-button-screen-component",
+    "kt:flow-run-context"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/action-button-screen-component.md"
+  },
+  {
+   "id": "sf-001986",
+   "area": "automation",
+   "t": "Since Summer '22, a record-triggered flow can use a formula that returns true or false as its entry condition.",
+   "f": "Since Summer '22, a record-triggered flow can use a formula that returns a number as its entry condition, launching when the result exceeds zero.",
+   "x": "Formula entry conditions arrived in Summer '22 and must evaluate to a Boolean. They use the same formula builder as formula fields, so errors surface while building.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-entry-conditions",
+    "kt:flow-formula-resources"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-entry-conditions.md"
+  },
+  {
+   "id": "sf-001987",
+   "area": "automation",
+   "t": "The Flow Builder Debug dialog can skip a record-triggered flow's start conditions, so that option must be turned off to test the real filter.",
+   "f": "The Flow Builder Debug dialog always enforces a record-triggered flow's start conditions and offers no option to skip them.",
+   "x": "Debug includes a setting that bypasses the start condition requirements and runs the flow as if the record qualified. Leaving it on hides whether the entry filter itself works.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-entry-conditions",
+    "kt:flow-debugging"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-entry-conditions.md"
+  },
+  {
+   "id": "sf-001988",
+   "area": "automation",
+   "t": "Process Builder offered no entry conditions, and its initialization cost per save was higher than a record-triggered flow's.",
+   "f": "Process Builder offered the same entry conditions as record-triggered flows, with a lower initialization cost per save.",
+   "x": "Record-triggered flows can be filtered out before they start, and even when they start their initialization is cheaper. Process Builder lacked that filter and paid a higher startup cost.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-entry-conditions",
+    "kt:process-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-entry-conditions.md"
+  },
+  {
+   "id": "sf-001989",
+   "area": "clouds-and-products",
+   "t": "In B2B Commerce, entitlement policies link buyer groups to products, and their CanViewProduct and CanViewPrice fields control what buyers see.",
+   "f": "In B2B Commerce, price books link buyer groups to products, and their CanViewProduct and CanViewPrice fields control what buyers see.",
+   "x": "CommerceEntitlementPolicy is the object that grants buyer groups visibility of products and prices. Price books supply the prices themselves but don't hold those visibility flags.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:b2b-commerce",
+    "kt:price-books"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/b2b-commerce.md"
+  },
+  {
+   "id": "sf-001990",
+   "area": "clouds-and-products",
+   "t": "A D2C store built on the Commerce template uses a single buyer group, so every shopper sees the same products and prices.",
+   "f": "A D2C store built on the Commerce template uses one buyer group per shopper, so each shopper can see different products and prices.",
+   "x": "D2C and B2B stores share the template and APIs but differ in access: D2C uses one buyer group for everyone. Segmenting buyers into many groups with different entitlements is the B2B pattern.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:b2b-commerce",
+    "kt:commerce-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/b2b-commerce.md"
+  },
+  {
+   "id": "sf-001991",
+   "area": "clouds-and-products",
+   "t": "In B2B Commerce, an account must be enabled as a buyer account and its contacts enabled as buyers before they can purchase.",
+   "f": "In B2B Commerce, any contact on an account that belongs to a buyer group can purchase without being enabled as a buyer.",
+   "x": "Purchasing is limited to buyers and buyer managers, so both the account and its contacts need enabling. Buyer group membership alone connects the account to a store but does not make every contact a buyer.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:b2b-commerce"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/b2b-commerce.md"
+  },
+  {
+   "id": "sf-001992",
+   "area": "clouds-and-products",
+   "t": "A B2C Commerce on-demand sandbox has a default time to live of 24 hours, and a TTL of 0 turns automatic deletion off.",
+   "f": "A B2C Commerce on-demand sandbox has a default time to live of 2,160 hours, and a TTL of 0 deletes it immediately.",
+   "x": "Sandboxes default to a 24-hour TTL; 2,160 hours is the highest realm maximum an admin can set. Setting the TTL to 0 disables automatic deletion rather than triggering it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:b2c-commerce",
+    "kt:sandbox-types"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/b2c-commerce.md"
+  },
+  {
+   "id": "sf-001993",
+   "area": "clouds-and-products",
+   "t": "A stopped B2C Commerce on-demand sandbox still consumes 0.3 credits per minute until it is deleted.",
+   "f": "A stopped B2C Commerce on-demand sandbox consumes no credits until it is started again.",
+   "x": "Stopping a sandbox only lowers its burn rate to 0.3 credits per minute, against 1 credit per minute for a running medium sandbox. Deleting it is the only way to stop the charge entirely.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:b2c-commerce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/b2c-commerce.md"
+  },
+  {
+   "id": "sf-001994",
+   "area": "clouds-and-products",
+   "t": "On a B2C Commerce SFRA cartridge path, the first controller found with a given name wins, which lets cartridges to the left override the base.",
+   "f": "On a B2C Commerce SFRA cartridge path, the last controller found with a given name wins, which lets app_storefront_base override custom cartridges.",
+   "x": "Resolution runs left to right and stops at the first match, so custom cartridges placed left of app_storefront_base override it. The base is meant to be overlaid, never edited or given priority.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:b2c-commerce",
+    "kt:storefront-reference-architecture"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/b2c-commerce.md"
+  },
+  {
+   "id": "sf-001995",
+   "area": "data-cloud-and-ai",
+   "t": "To start training intents, Einstein Bot Builder needs three to five intents with at least 20 utterances each.",
+   "f": "To start training intents, Einstein Bot Builder needs three to five intents with at least 200 utterances each.",
+   "x": "The starting bar is three to five intents with 20 or more utterances apiece, with more balanced, unique utterances improving accuracy over time. Two hundred per intent overstates the minimum tenfold.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-bots"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-bots.md"
+  },
+  {
+   "id": "sf-001996",
+   "area": "data-cloud-and-ai",
+   "t": "An Einstein Bot can run without natural-language understanding, and Salesforce suggests launching menu-first and adding NLP later.",
+   "f": "An Einstein Bot requires trained natural-language understanding before it can be activated, so menu-only bots aren't supported.",
+   "x": "NLP is optional: a menu-driven bot can still answer questions like order status or store hours. Salesforce's planning guidance recommends starting with menus and layering in intent models later.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-bots"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-bots.md"
+  },
+  {
+   "id": "sf-001997",
+   "area": "data-cloud-and-ai",
+   "t": "Trailhead lists Service Cloud, Salesforce Sites and Messaging for In-App and Web as the prerequisites for setting up an Einstein Bot.",
+   "f": "Trailhead lists Service Cloud, Data Cloud and an Agentforce license as the prerequisites for setting up an Einstein Bot.",
+   "x": "A bot needs the Service Cloud license, Sites, and the messaging channel that hosts the chat window. Einstein Bots are rule-based and don't need Data Cloud or Agentforce, which is their LLM-based alternative.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-bots",
+    "kt:service-cloud",
+    "kt:messaging-for-in-app-and-web"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-bots.md"
+  },
+  {
+   "id": "sf-001998",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Discovery needs at least 400 rows with outcome values to build a model and can analyze up to 20 million rows.",
+   "f": "Einstein Discovery needs at least 4,000 rows with outcome values to build a model and can analyze up to 2 million rows.",
+   "x": "The minimum is 400 rows that have an outcome, and the ceiling is 20 million rows; rows without an outcome are skipped in training. The false version inflates the minimum and shrinks the maximum.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-discovery",
+    "kt:crm-analytics"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-discovery.md"
+  },
+  {
+   "id": "sf-001999",
+   "area": "data-cloud-and-ai",
+   "t": "An Einstein Discovery multiclass classification model predicts one of 3 to 10 text outcomes, such as the next opportunity stage.",
+   "f": "An Einstein Discovery multiclass classification model predicts one of 3 to 100 text outcomes, such as the next opportunity stage.",
+   "x": "Multiclass models cover outcomes with between 3 and 10 possible text values. Two-value outcomes are binary classification, and numbers are regression.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-discovery"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-discovery.md"
+  },
+  {
+   "id": "sf-002000",
+   "area": "data-cloud-and-ai",
+   "t": "A CRM Analytics template can package only one Einstein Discovery story per dataset, and the count analysis type isn't supported.",
+   "f": "A CRM Analytics template can package several Einstein Discovery stories per dataset, and the count analysis type is supported.",
+   "x": "Templated stories are limited to one per dataset and support numeric, binary and multiclass predictions but not count analysis. They also need 2 to 50 fields and exclude multivalue fields.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-discovery",
+    "kt:crm-analytics"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-discovery.md"
+  },
+  {
+   "id": "sf-002001",
+   "area": "data-model",
+   "t": "A Salesforce Email field holds up to 80 characters, a Phone field up to 40, and a URL field up to 255.",
+   "f": "A Salesforce Email field holds up to 255 characters, a Phone field up to 40, and a URL field up to 80.",
+   "x": "Email is capped at 80 characters and URL at 255, with Phone at 40. The false version swaps the Email and URL limits.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-phone-and-url-fields",
+    "kt:custom-fields"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/email-phone-and-url-fields.md"
+  },
+  {
+   "id": "sf-002002",
+   "area": "data-model",
+   "t": "Of the Email, Phone and URL field types, only Email can be marked as an External ID for upserts.",
+   "f": "Of the Email, Phone and URL field types, only Phone can be marked as an External ID for upserts.",
+   "x": "External IDs are limited to text, number and email fields, so Email qualifies while Phone and URL don't. That makes Email the usual choice for matching contacts during integration.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-phone-and-url-fields",
+    "kt:external-id-fields"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/email-phone-and-url-fields.md"
+  },
+  {
+   "id": "sf-002003",
+   "area": "data-model",
+   "t": "With an English (United States) locale, a 10-digit Phone value displays as (999) 999-9999, while a leading + keeps it in international form.",
+   "f": "With any locale, a 10-digit Phone value displays as (999) 999-9999, and a leading + is stripped before formatting.",
+   "x": "The (999) 999-9999 pattern applies only to US and Canadian English locales. Prefixing the number with + preserves international formatting rather than being discarded.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-phone-and-url-fields",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/email-phone-and-url-fields.md"
+  },
+  {
+   "id": "sf-002004",
+   "area": "data-model",
+   "t": "Even with the Set Audit Fields upon Record Creation permission, SystemModstamp can never be set through the API.",
+   "f": "With the Set Audit Fields upon Record Creation permission, SystemModstamp can be set through the API along with CreatedDate.",
+   "x": "The permission lets migrations preserve fields like CreatedDate and LastModifiedDate on insert, but SystemModstamp is always platform-controlled. It is the one audit field that stays off-limits.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:standard-fields",
+    "kt:data-migration-strategy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/standard-fields.md"
+  },
+  {
+   "id": "sf-002005",
+   "area": "data-model",
+   "t": "When object A derives a value from object B, a change on B updates B's SystemModstamp but not A's.",
+   "f": "When object A derives a value from object B, a change on B updates the SystemModstamp of both A and B.",
+   "x": "The Object Reference warns that SystemModstamp doesn't move on records whose values are derived from another object. Incremental extracts that rely on it can therefore miss changes to derived values.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:standard-fields",
+    "kt:change-data-capture"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/standard-fields.md"
+  },
+  {
+   "id": "sf-002006",
+   "area": "data-model",
+   "t": "Adding a custom index to a standard field requires opening a Salesforce Support case.",
+   "f": "Adding a custom index to a standard field can be done by an admin directly from Object Manager.",
+   "x": "Salesforce indexes several standard fields by default, but any further custom index on a standard field must be requested from Support. Admins can't create it themselves in Setup.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:standard-fields",
+    "kt:query-optimizer-selectivity"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/standard-fields.md"
+  },
+  {
+   "id": "sf-002007",
+   "area": "development",
+   "t": "Lightning Out 2.0 can embed only custom Lightning web components, so a standard LWC must be wrapped inside a custom one.",
+   "f": "Lightning Out 2.0 can embed custom Aura components as well as Lightning web components, so no wrapping is needed.",
+   "x": "Version 2.0 exposes only custom LWCs; Aura isn't supported and standard components need a custom wrapper. Aura support belongs to the older beta, where it was one of its few advantages.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-out",
+    "kt:lightning-web-components",
+    "kt:aura-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-out.md"
+  },
+  {
+   "id": "sf-002008",
+   "area": "development",
+   "t": "Lightning Out 2.0 serves authenticated users only and doesn't support the OAuth client credentials flow, since that flow has no user context.",
+   "f": "Lightning Out 2.0 supports guest users and the OAuth client credentials flow, which supplies a run-as user context.",
+   "x": "Every viewer needs a Salesforce login, and the client credentials flow is excluded because it carries no user. Guest access was available only in the beta, and unauthenticated access for 2.0 was a roadmap item.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-out",
+    "kt:frontdoor-jsp-session-bridging"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-out.md"
+  },
+  {
+   "id": "sf-002009",
+   "area": "development",
+   "t": "Lightning Out 2.0 renders each component in an iframe at the root of a closed shadow DOM, so host page scripts can't read or change it.",
+   "f": "Lightning Out 2.0 injects each component directly into the host page's DOM, so host page scripts can read and restyle it freely.",
+   "x": "Iframe isolation is the core architectural change in 2.0 and avoids the CSS and script clashes of the beta. Direct injection into the host DOM is how the beta worked.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-out",
+    "kt:lightning-web-runtime"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-out.md"
+  },
+  {
+   "id": "sf-002010",
+   "area": "development",
+   "t": "A SAQL query that sets no limit returns at most 10,000 rows.",
+   "f": "A SAQL query that sets no limit returns at most 2,000 rows.",
+   "x": "Without an explicit limit statement, SAQL caps results at 10,000 rows. The 2,000 figure is just the limit used in a sample count query, not the default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:saql",
+    "kt:crm-analytics"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/saql.md"
+  },
+  {
+   "id": "sf-002011",
+   "area": "development",
+   "t": "SAQL sent through the CRM Analytics REST API must load a dataset by its dataset ID and version ID, while SQL requests can use the dataset name.",
+   "f": "SAQL sent through the CRM Analytics REST API can load a dataset by name, while SQL requests must use the dataset ID and version ID.",
+   "x": "Loading by name in SAQL via the wave/query endpoint returns an error, so the ID and version ID are required. SQL requests to the same endpoint accept the dataset name.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:saql",
+    "kt:rest-api",
+    "kt:sql-for-crm-analytics"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/saql.md"
+  },
+  {
+   "id": "sf-002012",
+   "area": "development",
+   "t": "In SAQL, the timeseries and arimax forecasting statements must follow a projection statement.",
+   "f": "In SAQL, the timeseries and arimax forecasting statements must come directly after the load statement, before any projection.",
+   "x": "Forecasting statements operate on projected output, so a foreach generate step has to come first. They can't be applied straight to the raw loaded stream.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:saql"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/saql.md"
+  },
+  {
+   "id": "sf-002013",
+   "area": "devops-and-alm",
+   "t": "In the Apex Hammer Test, customers' Apex tests run on both the current production version and the release candidate, and the results are compared.",
+   "f": "In the Apex Hammer Test, customers' Apex tests run only on the release candidate, and any failing test is reported to the customer.",
+   "x": "The Hammer looks for differences between two versions: a test should pass or fail the same way on both. Running only on the new version couldn't separate platform regressions from tests that already failed.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:apex-hammer-test",
+    "kt:apex-testing",
+    "kt:salesforce-seasonal-releases"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-hammer-test.md"
+  },
+  {
+   "id": "sf-002014",
+   "area": "devops-and-alm",
+   "t": "The Apex Hammer Test runs in the window between Salesforce's internal release freeze and the sandbox release.",
+   "f": "The Apex Hammer Test runs in the window between the sandbox release and the production release.",
+   "x": "Salesforce runs the comparison before sandboxes get the new version, so regressions can be fixed before any customer org is upgraded. By sandbox preview the Hammer has already finished.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:apex-hammer-test",
+    "kt:sandbox-preview"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-hammer-test.md"
+  },
+  {
+   "id": "sf-002015",
+   "area": "devops-and-alm",
+   "t": "Salesforce says Apex tests that use SeeAllData=true make Hammer runs slower and more complex, while data-silo tests are faster and more reliable.",
+   "f": "Salesforce says Apex tests that use SeeAllData=true make Hammer runs faster and more reliable, because they use real production data.",
+   "x": "Tests that depend on live org data complicate the secure comparison runs, whereas tests that build their own data give deterministic results. That is part of why isolated tests are recommended.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:apex-hammer-test",
+    "kt:seealldata"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-hammer-test.md"
+  },
+  {
+   "id": "sf-002016",
+   "area": "devops-and-alm",
+   "t": "When a project has several .forceignore files, Salesforce CLI walks up from each source file and uses the first .forceignore it finds.",
+   "f": "When a project has several .forceignore files, Salesforce CLI merges all of them and applies the combined rules to every source file.",
+   "x": "The nearest .forceignore up the directory tree is the one that applies, so a package directory can carry rules for its own files only. Files elsewhere in the project aren't affected by it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:forceignore-file",
+    "kt:salesforce-cli",
+    "kt:sfdx-project-structure"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/forceignore-file.md"
+  },
+  {
+   "id": "sf-002017",
+   "area": "devops-and-alm",
+   "t": "Entries in a .forceignore file must use forward slashes in paths, even on Windows.",
+   "f": "Entries in a .forceignore file must use backslashes in paths when the project is on Windows.",
+   "x": "The syntax mimics .gitignore, where paths always use forward slashes regardless of operating system. Backslashes are not the Windows-specific form for this file.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:forceignore-file",
+    "kt:salesforce-dx"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/forceignore-file.md"
+  },
+  {
+   "id": "sf-002018",
+   "area": "devops-and-alm",
+   "t": "A component name containing a colon is URL-encoded on disk as %3A, so its .forceignore entry must use the encoded file name.",
+   "f": "A component name containing a colon is URL-encoded on disk as %3A, but its .forceignore entry must use the original unencoded name.",
+   "x": "The CLI matches .forceignore patterns against the file names it writes, which contain the encoded characters. An entry with the raw colon wouldn't match the file.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:forceignore-file",
+    "kt:source-tracking"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/forceignore-file.md"
+  },
+  {
+   "id": "sf-002019",
+   "area": "identity",
+   "t": "New custom authentication providers should extend the abstract class Auth.AuthProviderPluginClass, since the Auth.AuthProviderPlugin interface is deprecated.",
+   "f": "New custom authentication providers should implement the Auth.AuthProviderPlugin interface, since the Auth.AuthProviderPluginClass abstract class is deprecated.",
+   "x": "Salesforce steers new work to the abstract class and has deprecated the older interface, though existing interface implementations still run. The false version reverses which one is deprecated.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:custom-authentication-providers",
+    "kt:salesforce-identity"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/custom-authentication-providers.md"
+  },
+  {
+   "id": "sf-002020",
+   "area": "identity",
+   "t": "In a custom authentication provider, getCustomMetadataType() returns the API name of the custom metadata type that holds the settings, not a record name.",
+   "f": "In a custom authentication provider, getCustomMetadataType() returns the developer name of the specific custom metadata record that holds the settings.",
+   "x": "The method identifies the type; the specific configuration record is named separately in the Auth. Provider's customMetadataTypeRecord field. Salesforce then passes that record's values to the other methods as a map.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:custom-authentication-providers",
+    "kt:custom-metadata-types"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/custom-authentication-providers.md"
+  },
+  {
+   "id": "sf-002021",
+   "area": "identity",
+   "t": "Auth.AuthProviderPluginClass has no single-logout method, so logout must be set up through OpenID Connect single logout in Setup or custom code.",
+   "f": "Auth.AuthProviderPluginClass includes a single-logout method that custom authentication providers override to end the external session.",
+   "x": "The abstract class covers only initiate, handleCallback, getUserInfo and getCustomMetadataType. Ending the external session has to be handled separately.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:custom-authentication-providers",
+    "kt:single-logout"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/custom-authentication-providers.md"
+  },
+  {
+   "id": "sf-002022",
+   "area": "identity",
+   "t": "The FIDO Alliance calls WebAuthn plus CTAP together FIDO2, and it renamed the older U2F protocol CTAP1.",
+   "f": "The FIDO Alliance calls WebAuthn plus U2F together FIDO2, and it renamed the older CTAP protocol WebAuthn1.",
+   "x": "FIDO2 is the pairing of the W3C WebAuthn browser API with the Client to Authenticator Protocol. U2F was folded in as CTAP1 so existing keys still work as second factors.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:webauthn",
+    "kt:client-to-authenticator-protocol",
+    "kt:security-keys"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/webauthn.md"
+  },
+  {
+   "id": "sf-002023",
+   "area": "identity",
+   "t": "WebAuthn distinguishes platform authenticators built into a device from roaming authenticators reached over USB, Bluetooth Low Energy or NFC.",
+   "f": "WebAuthn distinguishes platform authenticators reached over USB, Bluetooth Low Energy or NFC from roaming authenticators built into a device.",
+   "x": "Platform authenticators, such as a laptop's fingerprint reader, are part of the device. Roaming authenticators, like hardware security keys, connect externally; the false version swaps the two definitions.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:webauthn",
+    "kt:passkeys",
+    "kt:security-keys"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/webauthn.md"
+  },
+  {
+   "id": "sf-002024",
+   "area": "identity",
+   "t": "Under MFA enforcement, Salesforce turns on passkeys for all employee users and the setting can't be switched off.",
+   "f": "Under MFA enforcement, Salesforce turns on passkeys only for privileged users, and admins can switch the setting off for others.",
+   "x": "Once MFA enforcement applies, built-in authenticators are enabled for every employee user and the toggle is locked on. Outside enforcement, admins turn them on in Identity Verification settings.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:webauthn",
+    "kt:passkeys",
+    "kt:identity-verification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/webauthn.md"
+  },
+  {
+   "id": "sf-002025",
+   "area": "integration",
+   "t": "Salesforce's integration patterns guide names outbound messaging as Salesforce's only explicit queuing capability, so durable buffering usually belongs in middleware.",
+   "f": "Salesforce's integration patterns guide names platform events as Salesforce's only explicit queuing capability, so durable buffering rarely needs middleware.",
+   "x": "The guide credits outbound messaging alone with built-in queuing, which is why an ESB or durable queue typically sits behind Salesforce. It doesn't treat the org as a general-purpose buffer.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:enterprise-service-bus",
+    "kt:outbound-messaging",
+    "kt:integration-patterns"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/enterprise-service-bus.md"
+  },
+  {
+   "id": "sf-002026",
+   "area": "integration",
+   "t": "In a typical ESB, adapters translate each application's data to and from a canonical format, traditionally XML, carried over a messaging server.",
+   "f": "In a typical ESB, each application translates its data directly into every other application's format, with no canonical model on the bus.",
+   "x": "A shared canonical model plus per-application adapters is what lets systems talk only to the bus. Direct format-to-format translation between every pair is the point-to-point approach an ESB replaces.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:enterprise-service-bus",
+    "kt:point-to-point-integration"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/enterprise-service-bus.md"
+  },
+  {
+   "id": "sf-002027",
+   "area": "integration",
+   "t": "Salesforce's integration guidance says the platform doesn't convert protocols natively, so protocol mediation is left to middleware such as an ESB.",
+   "f": "Salesforce's integration guidance says the platform converts protocols natively, so protocol mediation rarely needs middleware such as an ESB.",
+   "x": "Protocol conversion is one of the middleware jobs the Integration Patterns guide places outside the org. Converting between protocols is a core ESB function.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:enterprise-service-bus",
+    "kt:integration-patterns"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/enterprise-service-bus.md"
+  },
+  {
+   "id": "sf-002028",
+   "area": "integration",
+   "t": "Because Salesforce lacks zero-to-many references, Health Cloud maps a FHIR CodeableConcept to up to 15 code-set lookups.",
+   "f": "Because Salesforce supports zero-to-many references, Health Cloud maps a FHIR CodeableConcept to one related list holding unlimited codings.",
+   "x": "A CodeableConcept can carry many codings, which Health Cloud flattens into a fixed set of up to 15 lookup fields. There is no native zero-to-many reference to hold them in one place.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:fhir",
+    "kt:health-cloud"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/fhir.md"
+  },
+  {
+   "id": "sf-002029",
+   "area": "integration",
+   "t": "A FHIR server exposes each resource's version id as a weak ETag, and an If-Match version mismatch returns HTTP 412.",
+   "f": "A FHIR server exposes each resource's version id as a weak ETag, and an If-Match version mismatch returns HTTP 409.",
+   "x": "FHIR uses ETags and If-Match for optimistic locking, and a stale version yields 412 Precondition Failed. 409 Conflict is not the status the specification gives for this case.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:fhir",
+    "kt:rest-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/fhir.md"
+  },
+  {
+   "id": "sf-002030",
+   "area": "integration",
+   "t": "In Health Cloud's FHIR mapping, a HumanName becomes a PersonName record linked to the Account or Contact of a Person Account.",
+   "f": "In Health Cloud's FHIR mapping, a HumanName is stored directly in the FirstName and LastName fields of a Lead record.",
+   "x": "Health Cloud has a dedicated PersonName object for FHIR names, tied to the patient's Person Account. Leads aren't the anchor for clinical patient data.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:fhir",
+    "kt:person-accounts",
+    "kt:health-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/fhir.md"
+  },
+  {
+   "id": "sf-002031",
+   "area": "platform-architecture",
+   "t": "An In-App Guidance walkthrough can include up to 10 steps, numbered consecutively.",
+   "f": "An In-App Guidance walkthrough can include up to 25 steps, numbered consecutively.",
+   "x": "The Prompt metadata reference caps walkthroughs at 10 consecutive steps. Twenty-five is well past that limit, so longer journeys need splitting or a different training format.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:in-app-guidance",
+    "kt:metadata-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/in-app-guidance.md"
+  },
+  {
+   "id": "sf-002032",
+   "area": "platform-architecture",
+   "t": "From API version 60.0, an In-App Guidance prompt body allows 4,000 characters for all prompt types, up from a 240-character cap on floating and targeted prompts.",
+   "f": "From API version 60.0, an In-App Guidance prompt body allows 4,000 characters only for docked prompts, while floating and targeted prompts stay capped at 240.",
+   "x": "API 60.0 raised the body limit to 4,000 characters across every prompt type. The 240-character cap applied to floating and targeted prompts only in earlier versions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:in-app-guidance",
+    "kt:metadata-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/in-app-guidance.md"
+  },
+  {
+   "id": "sf-002033",
+   "area": "platform-architecture",
+   "t": "In In-App Guidance, the docked prompt type supports embedded video and stays in place as the user moves around.",
+   "f": "In In-App Guidance, the targeted prompt type supports embedded video and stays in place as the user moves around.",
+   "x": "Docked prompts are the format for richer text and video that users consult while working. Targeted prompts are short messages anchored to a specific page element.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:in-app-guidance",
+    "kt:lightning-experience"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/in-app-guidance.md"
+  },
+  {
+   "id": "sf-002034",
+   "area": "platform-architecture",
+   "t": "Marketing Cloud Engagement patch releases roll out over two weeks, starting on a Thursday and finishing the following Thursday.",
+   "f": "Marketing Cloud Engagement patch releases roll out over a single day, every Tuesday, alongside core Salesforce patches.",
+   "x": "Marketing Cloud Engagement runs its own release process, with two-week patch rollouts from Thursday to Thursday plus as-needed emergency releases. It doesn't share core's weekly patch rhythm.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:patch-releases",
+    "kt:marketing-cloud-engagement"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/patch-releases.md"
+  },
+  {
+   "id": "sf-002035",
+   "area": "platform-architecture",
+   "t": "My Trust Center shows deployment details and release notes for a patch release four to five days before it goes live.",
+   "f": "My Trust Center shows deployment details and release notes for a patch release only after it has gone live.",
+   "x": "The per-tenant portal gives admins a few days' notice of upcoming patches and feature enablement, with the patch notes attached. Advance visibility is one of its main purposes.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:patch-releases",
+    "kt:trust-and-status-site"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/patch-releases.md"
+  },
+  {
+   "id": "sf-002036",
+   "area": "platform-architecture",
+   "t": "Legacy Trust notification subscriptions don't carry over to My Trust Center, so patch-release alerts must be set up again there.",
+   "f": "Legacy Trust notification subscriptions carry over to My Trust Center automatically, including patch-release alerts.",
+   "x": "My Trust Center is a separate authenticated portal and does not import older subscriptions. Admins who want patch alerts have to subscribe again.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:patch-releases",
+    "kt:trust-and-status-site"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/patch-releases.md"
+  },
+  {
+   "id": "sf-002037",
+   "area": "public-sector-and-compliance",
+   "t": "32 CFR Part 2002 requires agencies to treat CUI Basic as at least moderate confidentiality impact under FIPS 199.",
+   "f": "32 CFR Part 2002 requires agencies to treat CUI Basic as at least high confidentiality impact under FIPS 199.",
+   "x": "The CUI rule sets a floor of moderate confidentiality for CUI Basic. That moderate floor is why SP 800-171 keeps moderate-baseline control language rather than the high baseline.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:controlled-unclassified-information",
+    "kt:fips-199",
+    "kt:nist-sp-800-171"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/controlled-unclassified-information.md"
+  },
+  {
+   "id": "sf-002038",
+   "area": "public-sector-and-compliance",
+   "t": "CUI Specified covers categories whose own law or regulation sets handling controls that differ from the uniform CUI Basic controls.",
+   "f": "CUI Specified covers categories whose own law sets no handling rules, so the uniform program controls apply by default.",
+   "x": "When an authority sets no specific handling rules, the category is CUI Basic and gets the default controls. CUI Specified is the subset whose authority imposes its own, different requirements, listed in the Registry.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:controlled-unclassified-information",
+    "kt:data-classification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/controlled-unclassified-information.md"
+  },
+  {
+   "id": "sf-002039",
+   "area": "public-sector-and-compliance",
+   "t": "Under 32 CFR Part 2002, decontrolling CUI does not by itself authorize public release, and an unauthorized disclosure does not decontrol it.",
+   "f": "Under 32 CFR Part 2002, decontrolling CUI automatically authorizes public release, and an unauthorized disclosure also decontrols it.",
+   "x": "Removing controls and approving public release are separate decisions under the rule. A leak also leaves the information controlled, so holders must keep protecting it.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:controlled-unclassified-information"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/controlled-unclassified-information.md"
+  },
+  {
+   "id": "sf-002040",
+   "area": "public-sector-and-compliance",
+   "t": "The legacy FedRAMP playbook gives POA&M items 30 days to remediate critical and high risks, 90 days for moderate and 180 days for low.",
+   "f": "The legacy FedRAMP playbook gives POA&M items 15 days to remediate critical and high risks, 90 days for moderate and 365 days for low.",
+   "x": "FedRAMP's legacy windows run 30, 90 and 180 days from discovery. Fifteen days for critical and 365 for low are CMS's own handbook timeframes, a reminder that programs differ.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:plan-of-action-and-milestones",
+    "kt:fedramp"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/plan-of-action-and-milestones.md"
+  },
+  {
+   "id": "sf-002041",
+   "area": "public-sector-and-compliance",
+   "t": "In a FedRAMP POA&M, a high-risk vendor dependency must be mitigated to moderate within 30 days, with a vendor check-in at least monthly.",
+   "f": "In a FedRAMP POA&M, a vendor dependency is closed as soon as it is logged, since the upstream vendor owns the fix.",
+   "x": "Vendor dependencies need no approval but stay open until the upstream fix lands, with monthly check-ins. High-risk ones still have to be brought down to moderate within 30 days.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:plan-of-action-and-milestones",
+    "kt:fedramp",
+    "kt:continuous-monitoring"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/plan-of-action-and-milestones.md"
+  },
+  {
+   "id": "sf-002042",
+   "area": "public-sector-and-compliance",
+   "t": "Under FedRAMP's 2026 rules, a cloud provider's vulnerability list is not automatically an agency POA&M, and agencies shouldn't ask providers to convert it.",
+   "f": "Under FedRAMP's 2026 rules, a cloud provider's vulnerability list automatically becomes the agency's POA&M, and agencies must track each item.",
+   "x": "Providers remediate their own vulnerabilities, and an agency opens its own POA&M entry only when it has an action to take, fund or accept. For a Salesforce org, that means the agency-managed configuration and controls.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:plan-of-action-and-milestones",
+    "kt:fedramp",
+    "kt:authority-to-operate"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/plan-of-action-and-milestones.md"
+  },
+  {
+   "id": "sf-002043",
+   "area": "security-and-sharing",
+   "t": "Salesforce's Secure Coding Guide tells developers of shared Lightning components to avoid position: absolute and position: fixed, since such CSS can overlay other UI.",
+   "f": "Salesforce's Secure Coding Guide tells developers of shared Lightning components to prefer position: absolute and position: fixed, since such CSS stays inside the component.",
+   "x": "Absolute or fixed positioning lets a reusable component float over buttons and forms it doesn't own, an iframe-free form of clickjacking. Positioning and overlays should be left to app-level layout.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:clickjacking",
+    "kt:lightning-web-components",
+    "kt:secure-coding"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/clickjacking.md"
+  },
+  {
+   "id": "sf-002044",
+   "area": "security-and-sharing",
+   "t": "OWASP warns that the X-Frame-Options ALLOW-FROM value fails open in browsers that don't support it, so allowlists belong in frame-ancestors.",
+   "f": "OWASP warns that the CSP frame-ancestors directive fails open in browsers that don't support it, so allowlists belong in X-Frame-Options ALLOW-FROM.",
+   "x": "ALLOW-FROM is obsolete, and unsupporting browsers simply ignore it, leaving the page frameable. frame-ancestors is the supported successor for listing permitted framers.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:clickjacking",
+    "kt:content-security-policy"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/clickjacking.md"
+  },
+  {
+   "id": "sf-002045",
+   "area": "security-and-sharing",
+   "t": "OWASP no longer recommends simple frame-busting scripts against clickjacking, because tricks such as double framing and sandboxed frames defeat them.",
+   "f": "OWASP recommends simple frame-busting scripts as the primary clickjacking defense, because they work even when headers are stripped.",
+   "x": "Top-window checks in JavaScript are easy to bypass, so OWASP has dropped them as a recommended control. Response headers and SameSite cookies are the layered defenses it favours.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:clickjacking",
+    "kt:clickjack-protection"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/clickjacking.md"
+  },
+  {
+   "id": "sf-002046",
+   "area": "security-and-sharing",
+   "t": "A Privacy Center Right to Be Forgotten policy accepts only one top-level object, because it starts from a record ID, though it can reach several levels of child objects.",
+   "f": "A Privacy Center Right to Be Forgotten policy accepts several top-level objects, because it starts from a filter, but it can't reach child objects.",
+   "x": "RTBF policies are driven by a single parent record ID rather than a filter, which limits them to one top-level object. From there they can follow child objects down multiple levels.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:privacy-center",
+    "kt:data-governance"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/privacy-center.md"
+  },
+  {
+   "id": "sf-002047",
+   "area": "security-and-sharing",
+   "t": "When a Privacy Center policy masks data, it blanks optional fields and writes a static value such as REDACTED into required fields.",
+   "f": "When a Privacy Center policy masks data, it replaces every field, optional or required, with realistic random values.",
+   "x": "Required fields can't be left empty, so masking fills them with a fixed placeholder while clearing optional ones. Generating realistic fake data is the job of separate masking products used on sandbox copies.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:privacy-center",
+    "kt:salesforce-data-mask"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/privacy-center.md"
+  },
+  {
+   "id": "sf-002048",
+   "area": "security-and-sharing",
+   "t": "Data kept in Privacy Center's Hyperforce Data Retention Store is surfaced back in the org as an external object through Salesforce Connect.",
+   "f": "Data kept in Privacy Center's Hyperforce Data Retention Store is surfaced back in the org as a custom big object queried with Async SOQL.",
+   "x": "The retention store lives off-platform on Hyperforce, and Salesforce Connect exposes it as an external object so authorised users can still look records up. It isn't stored as a big object inside the org.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:privacy-center",
+    "kt:hyperforce",
+    "kt:salesforce-connect"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/privacy-center.md"
+  },
+  {
+   "id": "sf-002049",
+   "area": "architecture-practice",
+   "t": "For current-state process maps, Trailhead recommends Universal Process Notation with drill-down levels so each diagram stays small enough for remote workshops.",
+   "f": "For current-state process maps, Trailhead recommends a single end-to-end BPMN diagram with every step on one page so nothing is hidden in drill-downs.",
+   "x": "Trailhead favours UPN with layered drill-downs to keep individual diagrams manageable in remote sessions. One giant diagram is what that layering is meant to avoid.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:current-state-assessment",
+    "kt:business-process-mapping"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/current-state-assessment.md"
+  },
+  {
+   "id": "sf-002050",
+   "area": "architecture-practice",
+   "t": "The Salesforce Architect Blog splits org discovery into four domains: custom objects, automation dependencies, integration touchpoints and antipatterns.",
+   "f": "The Salesforce Architect Blog splits org discovery into four domains: profiles, page layouts, reports and dashboards.",
+   "x": "The blog's discovery practice looks at object footprint, automation overlaps, integration entry points and antipatterns. Profiles, layouts and reports are not its organizing domains.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:current-state-assessment",
+    "kt:salesforce-architect",
+    "kt:technical-debt-in-salesforce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/current-state-assessment.md"
+  },
+  {
+   "id": "sf-002051",
+   "area": "architecture-practice",
+   "t": "Trailhead suggests starting a technical current-state assessment of an org with the Salesforce Optimizer report.",
+   "f": "Trailhead suggests starting a technical current-state assessment of an org by rewriting its triggers to the one-trigger-per-object pattern.",
+   "x": "The Optimizer report gives a quick baseline before reviewing flows, objects, fields and code. Refactoring triggers is a remediation step that comes after the assessment, not the starting point.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:current-state-assessment",
+    "kt:salesforce-optimizer",
+    "kt:org-health-assessment"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/current-state-assessment.md"
+  },
+  {
+   "id": "sf-002052",
+   "area": "architecture-practice",
+   "t": "UK government guidance says a post-project review usually follows six to eighteen months after closure and compares achieved costs and benefits with the business case.",
+   "f": "UK government guidance says a post-project review usually follows within two weeks of closure and compares the delivery schedule with the sprint plan.",
+   "x": "The review is deliberately delayed so the new capability can bed in, and its yardstick is the business case. A review within weeks would come too early to see whether benefits arrived.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:lessons-learned-retrospective",
+    "kt:benefits-realization"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/lessons-learned-retrospective.md"
+  },
+  {
+   "id": "sf-002053",
+   "area": "architecture-practice",
+   "t": "Intel's retrospective programme used a neutral trained facilitator rather than the project's own manager to run each session.",
+   "f": "Intel's retrospective programme had the project's own manager run each session, since they knew the work best.",
+   "x": "A neutral facilitator keeps the session focused on learning rather than defending decisions. Intel paired that with pre-work surveys and a separate action-planning session.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:lessons-learned-retrospective"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/lessons-learned-retrospective.md"
+  },
+  {
+   "id": "sf-002054",
+   "area": "architecture-practice",
+   "t": "Intel credits quarterly follow-up on retrospective action plans, rather than the meeting format, with actually changing behaviour.",
+   "f": "Intel credits the retrospective meeting format, rather than any follow-up on action plans, with actually changing behaviour.",
+   "x": "Intel's early retrospectives failed because action plans sat untracked. Regular quarterly follow-up with owners and dates is what made the lessons stick.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:lessons-learned-retrospective",
+    "kt:salesforce-governance"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/lessons-learned-retrospective.md"
+  },
+  {
+   "id": "sf-002055",
+   "area": "automation",
+   "t": "A custom notification's title can be up to 250 characters and its body up to 750, and it can go to up to 500 recipient IDs.",
+   "f": "A custom notification's title can be up to 750 characters and its body up to 250, and it can go to up to 50 recipient IDs.",
+   "x": "The Send Custom Notification inputs cap the title at 250 characters, the body at 750 and recipientIds at 500 values. The false version swaps the text limits and shrinks the recipient cap.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:custom-notifications",
+    "kt:invocable-actions-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/custom-notifications.md"
+  },
+  {
+   "id": "sf-002056",
+   "area": "automation",
+   "t": "An org can deliver up to 20,000 iOS and 10,000 Android custom notification pushes per hour; beyond that, notifications still appear in-app.",
+   "f": "An org can deliver up to 10,000 iOS and 20,000 Android custom notification pushes per hour; beyond that, notifications are discarded.",
+   "x": "The hourly push caps are 20,000 for iOS and 10,000 for Android, counting only deliverable pushes. Once a cap is hit, notifications are still created for the tray and REST retrieval.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:custom-notifications",
+    "kt:push-notification-limits",
+    "kt:salesforce-mobile-app"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/custom-notifications.md"
+  },
+  {
+   "id": "sf-002057",
+   "area": "automation",
+   "t": "Sending a custom notification from Apex throws an exception if neither targetId nor targetPageRef is set.",
+   "f": "Sending a custom notification from Apex with neither targetId nor targetPageRef set simply delivers a notification that opens the Home page.",
+   "x": "A target is mandatory, so omitting both makes send() fail. A dummy ID avoids the error, but then tapping the notification goes nowhere.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:custom-notifications",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/custom-notifications.md"
+  },
+  {
+   "id": "sf-002058",
+   "area": "automation",
+   "t": "The Flow Custom Error element arrived in the Winter '24 release and works only in record-triggered flows.",
+   "f": "The Flow Custom Error element arrived in the Winter '24 release and works in both screen flows and record-triggered flows.",
+   "x": "Custom Error is limited to record-triggered flows. Screen flows use the separate Roll Back Records element instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-custom-error-element",
+    "kt:record-triggered-flow"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-custom-error-element.md"
+  },
+  {
+   "id": "sf-002059",
+   "area": "automation",
+   "t": "Because validation rules don't fire on delete, a record-triggered flow ending in a Custom Error element is the declarative way to block a deletion.",
+   "f": "Because Custom Error elements don't fire on delete, a validation rule is the declarative way to block a deletion.",
+   "x": "Validation rules evaluate only on create and update, so they can't stop a delete. A delete-triggered flow that reaches a Custom Error blocks the deletion with its own message.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-custom-error-element",
+    "kt:validation-rules"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-custom-error-element.md"
+  },
+  {
+   "id": "sf-002060",
+   "area": "automation",
+   "t": "Flow Custom Error messages can include merge fields such as $User and $Record values, unlike validation rule messages, which are plain text.",
+   "f": "Validation rule messages can include merge fields such as $User and $Record values, unlike Flow Custom Error messages, which are plain text.",
+   "x": "Custom Error text supports merge fields and $Flow.FaultMessage, so it can name the record or the running user. Validation rule messages can't use global variables like $User.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-custom-error-element",
+    "kt:validation-rules",
+    "kt:flow-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-custom-error-element.md"
   }
  ]
 }
