@@ -1,0 +1,17 @@
+id: sf-002098
+product_area: integration
+true_statement: When an Anypoint Monitoring subscription is downgraded from Advanced to Starter, MuleSoft clears the stored log data within an hour.
+false_statement: When an Anypoint Monitoring subscription is downgraded from Advanced to Starter, MuleSoft keeps the stored log data for 90 days.
+explanation: MuleSoft documents that log data is removed within an hour of the move to Starter, so logs needed later should be exported before downgrading. There is no 90-day grace period.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/anypoint-monitoring.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 85e6fa8e59a02f82fdd765930d5be64c594070ff
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:anypoint-monitoring
+difficulty: 2
+created: '2026-11-30'
+status: active

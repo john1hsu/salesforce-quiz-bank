@@ -1,0 +1,17 @@
+id: sf-002076
+product_area: data-model
+true_statement: Soft-deleted Salesforce records stay restorable from the Recycle Bin for 15 days before they are scheduled for hard deletion.
+false_statement: Soft-deleted Salesforce records stay restorable from the Recycle Bin for 30 days before they are scheduled for hard deletion.
+explanation: The Recycle Bin keeps soft-deleted records for 15 days, after which they are scheduled for permanent deletion. Thirty days is not the retention window.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/recycle-bin.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 8637cc49ddc47b43d11c98fde81d3abe459b6fde
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:recycle-bin
+difficulty: 1
+created: '2026-11-30'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002100
+product_area: integration
+true_statement: Redeploying a Mule application wipes the metadata API Visualizer collected for it and resets its inbound connection count to zero.
+false_statement: Redeploying a Mule application keeps the metadata API Visualizer collected for it and carries its inbound connection count over.
+explanation: API Visualizer's collected data for an app does not survive a redeployment; the inbound connection count starts again from zero. The graph rebuilds only as new traffic arrives.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/api-visualizer.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 8db569848157bbba790496c409ecb3abdaa6822e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:api-visualizer
+- kt:anypoint-runtime-manager
+difficulty: 2
+created: '2026-11-30'
+status: active

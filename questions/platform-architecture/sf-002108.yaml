@@ -1,0 +1,18 @@
+id: sf-002108
+product_area: platform-architecture
+true_statement: JavaScript custom buttons and links don't work in Lightning Experience, while URL and Visualforce buttons do.
+false_statement: URL custom buttons and links don't work in Lightning Experience, while JavaScript and Visualforce buttons do.
+explanation: Salesforce's transition guide lists JavaScript-based buttons and links as unsupported in Lightning Experience. URL and Visualforce buttons carry over.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/lightning-experience.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 55d8eaefb2fc6d26bd5c670e99bac89396985b2b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-experience
+- kt:salesforce-classic
+difficulty: 2
+created: '2026-11-30'
+status: active

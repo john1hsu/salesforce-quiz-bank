@@ -1,0 +1,18 @@
+id: sf-002083
+product_area: development
+true_statement: A custom label value can be up to 1,000 characters long, so longer rich content belongs in static resources instead.
+false_statement: A custom label value can be up to 255 characters long, so longer rich content belongs in static resources instead.
+explanation: Custom label values allow up to 1,000 characters; 255 is the limit on the optional categories string, not the value. Content beyond that size fits better in static resources.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/custom-labels.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 3010688a75348fb1240a4ed6e990793ba2e9c13a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:custom-labels
+- kt:static-resources
+difficulty: 2
+created: '2026-11-30'
+status: active

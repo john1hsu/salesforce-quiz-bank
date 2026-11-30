@@ -1,0 +1,19 @@
+id: sf-002111
+product_area: public-sector-and-compliance
+true_statement: Under DFARS 252.204-7012, a contractor storing covered defense information with a cloud provider must ensure the provider meets the FedRAMP Moderate baseline or equivalent.
+false_statement: Under DFARS 252.204-7012, a contractor storing covered defense information with a cloud provider must ensure the provider meets the FedRAMP High baseline or equivalent.
+explanation: Paragraph (b)(2)(ii)(D) sets FedRAMP Moderate equivalency as the bar for cloud providers handling CDI. High is not what the clause requires, though offerings like Government Cloud Plus go beyond it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/dfars-252-204-7012.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 423fdf3dc03e9c65fd2de1feac6ef0223bff9ea5
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:dfars-252-204-7012
+- kt:fedramp
+- kt:controlled-unclassified-information
+difficulty: 2
+created: '2026-11-30'
+status: active

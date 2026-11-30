@@ -1,0 +1,19 @@
+id: sf-002105
+product_area: platform-architecture
+true_statement: HTTP callout time is left out when Salesforce measures whether a synchronous Apex transaction has become long-running.
+false_statement: HTTP callout time is the only time Salesforce measures when deciding whether a synchronous Apex transaction has become long-running.
+explanation: Only time spent in an Apex context counts toward the threshold; waiting on callouts is excluded. That is why continuations now mainly help user experience rather than this limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/concurrent-long-running-apex-limit.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: e23958d15dd19bde78e04c3b771eeadf8aefd121
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:concurrent-long-running-apex-limit
+- kt:apex-callouts
+- kt:apex-continuations
+difficulty: 3
+created: '2026-11-30'
+status: active

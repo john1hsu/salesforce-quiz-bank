@@ -1,0 +1,18 @@
+id: sf-002072
+product_area: data-cloud-and-ai
+true_statement: Data 360 masking policies target tags and classifications, so a field that later receives the same tag is masked automatically.
+false_statement: Data 360 masking policies target named fields, so a field that later receives the same tag must be added to each policy by hand.
+explanation: 'Data 360 governance is attribute-based: policies match tags and classifications rather than specific fields, so newly tagged fields inherit the policy. Naming fields one by one is not how the policies are scoped.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/dynamic-data-masking-in-data-360.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: a6847670eea3d7f2ee2d76622b0c409584cfa5b9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dynamic-data-masking-in-data-360
+- kt:data-360-tagging-and-classification
+difficulty: 2
+created: '2026-11-30'
+status: active

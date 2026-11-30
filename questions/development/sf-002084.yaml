@@ -1,0 +1,18 @@
+id: sf-002084
+product_area: development
+true_statement: In package.xml, the CustomLabels type can be retrieved only with the * wildcard; specific labels are listed under the singular CustomLabel type.
+false_statement: In package.xml, the CustomLabel type can be retrieved only with the * wildcard; specific labels are listed under the plural CustomLabels type.
+explanation: The plural CustomLabels type works only with a wildcard member. To pull individual labels, you list them by name under the singular CustomLabel type, not the other way round.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/custom-labels.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 3010688a75348fb1240a4ed6e990793ba2e9c13a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:custom-labels
+- kt:metadata-api
+difficulty: 3
+created: '2026-11-30'
+status: active

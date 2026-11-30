@@ -1,0 +1,18 @@
+id: sf-002114
+product_area: public-sector-and-compliance
+true_statement: In OSCAL, the Profile model selects and tailors controls from a catalog into a baseline, while the Catalog model holds the controls themselves.
+false_statement: In OSCAL, the Catalog model selects and tailors controls from a profile into a baseline, while the Profile model holds the controls themselves.
+explanation: The Catalog model stores controls with their statements, parameters and assessment objectives. A Profile picks and tailors those controls to form a baseline, so the roles are reversed in the false statement.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/oscal.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: bff3b9501a3db93b3d5b08fc94329a2a54bd071b
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:oscal
+- kt:nist-sp-800-53
+difficulty: 1
+created: '2026-11-30'
+status: active

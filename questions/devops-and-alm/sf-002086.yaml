@@ -1,0 +1,18 @@
+id: sf-002086
+product_area: devops-and-alm
+true_statement: A metadata deployment can end as Partially Succeeded only in a non-production org with rollbackOnError set to false.
+false_statement: A metadata deployment can end as Partially Succeeded in a production org when rollbackOnError is set to false.
+explanation: Production deployments are all-or-nothing, so partial success is possible only in non-production orgs with rollbackOnError turned off.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/deployment-status-monitoring.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 4a9fa15549327f029e1057dffdc8b22dc945228f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:deployment-status-monitoring
+- kt:metadata-api
+difficulty: 3
+created: '2026-11-30'
+status: active

@@ -1,0 +1,19 @@
+id: sf-002147
+product_area: data-model
+true_statement: Salesforce stores each External ID it retrieves from an external data source, except for high-data-volume sources, so External IDs shouldn't hold sensitive values.
+false_statement: Salesforce stores each External ID it retrieves only for high-data-volume external data sources, so External IDs can safely hold sensitive values elsewhere.
+explanation: Retrieved External IDs are persisted in the org for every data source except high-data-volume ones, so sensitive keys would end up stored in Salesforce. The false statement inverts the exception and the resulting advice.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/external-lookup-and-indirect-lookup-relationships.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 0e58b96d7ce781d512e6cdbd174f0e4079d6c657
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:external-lookup-and-indirect-lookup-relationships
+- kt:external-objects
+- kt:salesforce-connect
+difficulty: 3
+created: '2026-11-30'
+status: active

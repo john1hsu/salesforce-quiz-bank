@@ -1,0 +1,18 @@
+id: sf-002140
+product_area: data-cloud-and-ai
+true_statement: While the preactivated Allow All policy is active in Data 360, only deny policies change what users can access.
+false_statement: While the preactivated Allow All policy is active in Data 360, only granular allow policies change what users can access.
+explanation: Allow All already grants users every object in their assigned data spaces, so extra allow policies add nothing visible; only deny policies narrow access. That is why granular allow policies are tested before Allow All is removed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-access-policies.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 53f8fbfb00ff5e5deb07a22b45b318ffeac73a43
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-access-policies
+- kt:data-spaces
+difficulty: 2
+created: '2026-11-30'
+status: active

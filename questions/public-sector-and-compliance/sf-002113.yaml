@@ -1,0 +1,18 @@
+id: sf-002113
+product_area: public-sector-and-compliance
+true_statement: FedRAMP's March 2026 notice on Rev5 machine-readable packages requires comprehensive machine-readable data only for Class D (High) services.
+false_statement: FedRAMP's March 2026 notice on Rev5 machine-readable packages requires comprehensive machine-readable data only for Class C (Moderate) services.
+explanation: The notice limited the comprehensive machine-readable requirement on the Rev5 path to Class D, the High-impact class. Class C, the Moderate equivalent, was not singled out for that requirement.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/oscal.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: bff3b9501a3db93b3d5b08fc94329a2a54bd071b
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:oscal
+- kt:fedramp
+difficulty: 3
+created: '2026-11-30'
+status: active

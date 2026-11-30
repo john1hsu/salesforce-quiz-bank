@@ -1,0 +1,19 @@
+id: sf-002115
+product_area: security-and-sharing
+true_statement: Granting Deploy Change Sets or Author Apex automatically turns on Modify Metadata Through Metadata API Functions for that user.
+false_statement: Granting Deploy Change Sets or Author Apex automatically turns on Modify All Data for that user.
+explanation: Salesforce enables Modify Metadata whenever Deploy Change Sets or Author Apex is granted, so access reviews should look for those permissions too. Neither one silently grants the much broader Modify All Data.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/modify-metadata-permission.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 922ede8591fe624304f012bc3e5da8d16da68a6d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:modify-metadata-permission
+- kt:change-sets
+- kt:apex
+difficulty: 2
+created: '2026-11-30'
+status: active

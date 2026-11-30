@@ -1,0 +1,19 @@
+id: sf-002128
+product_area: automation
+true_statement: Field Service scheduling and optimization consider only the first date of a recurring holiday until that date has passed.
+false_statement: Field Service scheduling and optimization consider every date of a recurring holiday for the year ahead.
+explanation: Field Service looks only at the first occurrence of a recurring holiday; later ones show on the Gantt only after the first has passed. That's why one dated record per occurrence is preferred.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/holidays.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: c72a8c22763dbdb4e803e7f918f8f38967e106fb
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:holidays
+- kt:field-service
+- kt:operating-hours
+difficulty: 3
+created: '2026-11-30'
+status: active

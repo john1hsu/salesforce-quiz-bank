@@ -1,0 +1,19 @@
+id: sf-002074
+product_area: data-model
+true_statement: Salesforce models one Path per combination of object, record type and picklist, so two opportunity record types need two paths.
+false_statement: Salesforce models one Path per object and picklist, shared across all record types, so two opportunity record types use one path.
+explanation: A path is created for a specific object, record type and picklist, so each extra record type needs its own path. Paths are not shared across record types.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/path.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: ddafd11b9671fcb6e303da3d6fdc87428ca989eb
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:path
+- kt:record-types
+- kt:picklist-fields
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,17 @@
+id: sf-002110
+product_area: public-sector-and-compliance
+true_statement: DFARS 252.204-7012 requires images of systems affected by a reported cyber incident to be preserved for at least 90 days after the report.
+false_statement: DFARS 252.204-7012 requires images of systems affected by a reported cyber incident to be preserved for at least 30 days after the report.
+explanation: The clause sets a 90-day minimum for keeping media images so DoD can request them for forensic analysis. Thirty days is too short.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/dfars-252-204-7012.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 423fdf3dc03e9c65fd2de1feac6ef0223bff9ea5
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:dfars-252-204-7012
+difficulty: 2
+created: '2026-11-30'
+status: active

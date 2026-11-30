@@ -1,0 +1,18 @@
+id: sf-002104
+product_area: platform-architecture
+true_statement: An org's concurrent long-running Apex limit is one transaction per 100 applicable licenses, with a minimum of 10 and a maximum of 50.
+false_statement: An org's concurrent long-running Apex limit is one transaction per 100 applicable licenses, with a minimum of 5 and a maximum of 25.
+explanation: The current Apex Developer Guide scales the cap with licenses between a floor of 10 and a ceiling of 50, so an org with 4,000 licenses gets 40. The old flat figure of 10 is now the minimum.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/concurrent-long-running-apex-limit.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: e23958d15dd19bde78e04c3b771eeadf8aefd121
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:concurrent-long-running-apex-limit
+- kt:governor-limits
+difficulty: 2
+created: '2026-11-30'
+status: active

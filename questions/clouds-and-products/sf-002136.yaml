@@ -1,0 +1,17 @@
+id: sf-002136
+product_area: clouds-and-products
+true_statement: SFRA routes are named in the Controller-RouteName form, such as Home-Show, and defined with server.get or server.post.
+false_statement: SFRA routes are named in the RouteName.Controller form, such as Show.Home, and defined with server.route.
+explanation: In SFRA each controller requires the server module and registers routes with server.get or server.post, named Controller-RouteName like Home-Show. The dotted form and server.route are invented.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/storefront-reference-architecture.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 78514cad850c26934e5849451f9f44de1d85b7bd
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:storefront-reference-architecture
+difficulty: 2
+created: '2026-11-30'
+status: active

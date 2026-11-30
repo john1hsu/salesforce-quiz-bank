@@ -1,0 +1,19 @@
+id: sf-002079
+product_area: development
+true_statement: A BatchApexErrorEvent is published even when a batch chunk fails with an uncatchable LimitException from an exceeded governor limit.
+false_statement: A BatchApexErrorEvent is published only for exceptions that a try/catch block in the batch could also have caught, not for LimitException.
+explanation: The Apex guide says internal platform errors and uncatchable exceptions such as LimitException also raise the event. That is its main value, since in-code exception handling can't record a governor limit breach.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/batch-apex-error-event.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 519cd3bf4fdcc4b1cc35ce9689ac34f30393c0c4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:batch-apex-error-event
+- kt:limit-exception
+- kt:batch-apex
+difficulty: 2
+created: '2026-11-30'
+status: active

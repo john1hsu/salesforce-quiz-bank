@@ -1,0 +1,18 @@
+id: sf-002157
+product_area: devops-and-alm
+true_statement: In Agentforce Vibes Plan mode, the agent reviews metadata and maps dependencies first, and no files change until the developer approves the plan.
+false_statement: In Agentforce Vibes Plan mode, the agent edits files while it maps dependencies, and the developer approves the plan after the changes are made.
+explanation: 'Plan mode separates analysis from action: the agent proposes a plan and touches no files until it is approved. The false statement has the agent change code before approval, which defeats the human checkpoint.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/agentforce-vibes.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: c919ad5ae9ddfcc152aa16f6badf7713d85ebeb6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-vibes
+- kt:agentforce
+difficulty: 1
+created: '2026-11-30'
+status: active

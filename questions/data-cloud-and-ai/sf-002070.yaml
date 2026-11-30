@@ -1,0 +1,18 @@
+id: sf-002070
+product_area: data-cloud-and-ai
+true_statement: In Data 360 governance, access policies are evaluated first and masking policies second, to decide whether each visible value is shown masked.
+false_statement: In Data 360 governance, masking policies are evaluated first and access policies second, to decide whether each masked value is visible.
+explanation: Data 360 first checks access policies to decide whether the user can reach the data at all, then applies masking policies to the values that remain visible. The reversed order misstates how the two policy families interact.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/dynamic-data-masking-in-data-360.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: a6847670eea3d7f2ee2d76622b0c409584cfa5b9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dynamic-data-masking-in-data-360
+- kt:data-360-access-policies
+difficulty: 2
+created: '2026-11-30'
+status: active

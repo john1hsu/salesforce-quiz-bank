@@ -1,0 +1,18 @@
+id: sf-002159
+product_area: devops-and-alm
+true_statement: Agentforce Vibes is on by default in scratch orgs created from an enabled Dev Hub, and a scratch org definition can opt out through AgentforceForDevelopersSettings.
+false_statement: Agentforce Vibes is off by default in scratch orgs created from an enabled Dev Hub, and a scratch org definition must opt in through AgentforceForDevelopersSettings.
+explanation: Scratch orgs from a Vibes-enabled Dev Hub inherit it switched on, and the definition file's AgentforceForDevelopersSettings is the opt-out. The false statement reverses the default.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/agentforce-vibes.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: c919ad5ae9ddfcc152aa16f6badf7713d85ebeb6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-vibes
+- kt:scratch-orgs
+difficulty: 2
+created: '2026-11-30'
+status: active

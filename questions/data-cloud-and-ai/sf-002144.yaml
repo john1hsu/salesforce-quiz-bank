@@ -1,0 +1,18 @@
+id: sf-002144
+product_area: data-cloud-and-ai
+true_statement: For Amazon Redshift, Private Connect for Data 360 supports only self-managed PrivateLink, where the customer builds an endpoint service behind a network load balancer.
+false_statement: For Amazon Redshift, Private Connect for Data 360 supports only the Redshift-managed endpoint, so the customer builds no endpoint service or load balancer.
+explanation: Data 360 can't yet use Redshift-managed endpoints, so the customer creates a PrivateLink endpoint service fronted by a network load balancer and allows the Data 360 principal. The false statement swaps in the unsupported option.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/private-connect-for-data-360.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 3a6239dc8b5222f135e114295224104c5c946072
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:private-connect-for-data-360
+- kt:aws-privatelink
+difficulty: 3
+created: '2026-11-30'
+status: active

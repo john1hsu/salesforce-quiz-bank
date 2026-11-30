@@ -1,0 +1,17 @@
+id: sf-002067
+product_area: data-cloud-and-ai
+true_statement: Salesforce's AI Acceptable Use Policy bars AI from making legal or other important decisions unless a human makes the final call.
+false_statement: Salesforce's AI Acceptable Use Policy allows AI to make legal decisions on its own as long as every decision is audit-logged.
+explanation: The AI AUP is a platform guardrail that requires a human to make the final call on legal and other important decisions. Audit logging is a separate Trust Layer capability and doesn't lift that requirement.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce-guardrails.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: ec8b85a98ccb839fb8497a7f1d839bf0206a6f62
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-guardrails
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002134
+product_area: clouds-and-products
+true_statement: The Managed Runtime app server times out after 20 seconds in production environments and 16 seconds in others, then returns HTTP 502.
+false_statement: The Managed Runtime app server times out after 16 seconds in production environments and 20 seconds in others, then returns HTTP 504.
+explanation: Production environments get the longer 20-second timeout and non-production ones 16 seconds, after which MRT responds with HTTP 502. The false statement swaps the limits and the status code.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/composable-storefront.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 119d91f5a5ec4f89ebc88941bfc81713f73803e8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:composable-storefront
+- kt:managed-runtime
+difficulty: 2
+created: '2026-11-30'
+status: active

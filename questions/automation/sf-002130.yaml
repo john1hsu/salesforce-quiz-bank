@@ -1,0 +1,19 @@
+id: sf-002130
+product_area: automation
+true_statement: A screen action's output is usable only on the screen where it is configured; to reuse it later, call the same autolaunched flow again as a subflow.
+false_statement: A screen action's output stays available on every later screen of the flow, so its autolaunched flow never needs to be called again.
+explanation: Screen action results are scoped to their own screen. Using the result further on means invoking the same autolaunched flow again through a Subflow element.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/screen-actions.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 63e717994219213eedc6d38a7a1d2a7ed5e6ccd6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:screen-actions
+- kt:subflows
+- kt:autolaunched-flow
+difficulty: 2
+created: '2026-11-30'
+status: active

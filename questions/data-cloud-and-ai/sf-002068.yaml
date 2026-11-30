@@ -1,0 +1,19 @@
+id: sf-002068
+product_area: data-cloud-and-ai
+true_statement: Salesforce's security guidance puts private Agentforce actions behind a customer verification topic so they stay locked until the user is verified.
+false_statement: Salesforce's security guidance puts private Agentforce actions behind the agent's welcome message so they stay locked until the user is verified.
+explanation: The recommended pattern separates public from private actions and places private ones behind a customer verification topic. A welcome message only sets expectations; it doesn't gate access to actions.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce-guardrails.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: ec8b85a98ccb839fb8497a7f1d839bf0206a6f62
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-guardrails
+- kt:agentforce-subagents
+- kt:agent-actions
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,19 @@
+id: sf-002142
+product_area: data-cloud-and-ai
+true_statement: A Private Connect route for Data 360 adds 500 credits per GB transferred on top of zero copy federation's 70 credits per million rows accessed.
+false_statement: A Private Connect route for Data 360 adds 50 credits per GB transferred on top of zero copy federation's 70 credits per million rows accessed.
+explanation: Data 360 charges the private connection separately at 500 credits per GB, which is why high-volume federated queries need a cost check. The false statement understates that surcharge tenfold.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/private-connect-for-data-360.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 3a6239dc8b5222f135e114295224104c5c946072
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:private-connect-for-data-360
+- kt:data-cloud-limits
+- kt:zero-copy-data-federation
+difficulty: 2
+created: '2026-11-30'
+status: active

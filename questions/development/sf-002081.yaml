@@ -1,0 +1,18 @@
+id: sf-002081
+product_area: development
+true_statement: In a test, a BatchApexErrorEvent from a failed batch reaches subscribers only after Test.getEventBus().deliver() is called following Test.stopTest().
+false_statement: In a test, a BatchApexErrorEvent from a failed batch reaches subscribers automatically when Test.stopTest() runs, with no extra call needed.
+explanation: Test.stopTest() runs the batch job, but the resulting error event must then be delivered explicitly with Test.getEventBus().deliver(). Events published from Queueable or future methods are the ones stopTest() delivers on its own.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/batch-apex-error-event.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 519cd3bf4fdcc4b1cc35ce9689ac34f30393c0c4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:batch-apex-error-event
+- kt:apex-testing
+difficulty: 3
+created: '2026-11-30'
+status: active

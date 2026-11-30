@@ -1,0 +1,17 @@
+id: sf-002071
+product_area: data-cloud-and-ai
+true_statement: When a Data 360 masking policy nullifies a Boolean field, the masked value defaults to false.
+false_statement: When a Data 360 masking policy nullifies a Boolean field, the masked value defaults to true.
+explanation: Nullification returns null in place of a value, and for Boolean fields the masked result defaults to false. Returning true would expose a misleading positive value.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/dynamic-data-masking-in-data-360.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: a6847670eea3d7f2ee2d76622b0c409584cfa5b9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dynamic-data-masking-in-data-360
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,19 @@
+id: sf-002145
+product_area: data-model
+true_statement: External and indirect lookups are created by converting an existing field on the external object with Change Field Type, not by adding a new relationship object.
+false_statement: External and indirect lookups are created on the parent object's page layout by adding a related list, not by converting a field on the external object.
+explanation: Both lookup types come from editing the key column on the child external object and choosing Change Field Type. The related list on the parent's layout is the result of saving that change, not the way the relationship is defined.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/external-lookup-and-indirect-lookup-relationships.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 0e58b96d7ce781d512e6cdbd174f0e4079d6c657
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:external-lookup-and-indirect-lookup-relationships
+- kt:external-objects
+- kt:page-layouts
+difficulty: 2
+created: '2026-11-30'
+status: active

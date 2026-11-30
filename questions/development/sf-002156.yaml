@@ -1,0 +1,18 @@
+id: sf-002156
+product_area: development
+true_statement: Mobile Sync's LEAVE_IF_CHANGED merge mode compares a modification-date field and behaves like an overwrite when that field is missing.
+false_statement: Mobile Sync's LEAVE_IF_CHANGED merge mode compares record field values and blocks the sync with an error when no modification-date field exists.
+explanation: LEAVE_IF_CHANGED detects conflicts through a date field, lastModifiedDate by default; without it the mode silently overwrites. It doesn't compare values or raise an error, and it remains a best-effort guard.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/mobile-sync.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 210e2dbd07e5d04ae7b83d45f769851777da37ad
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mobile-sync
+- kt:mobile-sdk
+difficulty: 3
+created: '2026-11-30'
+status: active

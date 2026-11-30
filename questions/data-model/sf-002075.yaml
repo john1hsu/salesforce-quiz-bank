@@ -1,0 +1,18 @@
+id: sf-002075
+product_area: data-model
+true_statement: In the Tooling API, a Salesforce Path is represented by the PathAssistant object, introduced in API version 36.0.
+false_statement: In the Tooling API, a Salesforce Path is represented by the BusinessProcess object, introduced in API version 36.0.
+explanation: Paths are exposed as the PathAssistant Tooling API object, available since API version 36.0, with fields such as SobjectProcessField and IsActive. BusinessProcess is a different object for sales, lead and support processes.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/path.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: ddafd11b9671fcb6e303da3d6fdc87428ca989eb
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:path
+- kt:tooling-api
+difficulty: 3
+created: '2026-11-30'
+status: active

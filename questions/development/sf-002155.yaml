@@ -1,0 +1,18 @@
+id: sf-002155
+product_area: development
+true_statement: Mobile Sync's incremental reSync never notices server-side deletions, so removed records linger locally as ghosts until cleanResyncGhosts runs.
+false_statement: Mobile Sync's incremental reSync removes records deleted on the server automatically, so cleanResyncGhosts is only needed after a full sync.
+explanation: reSync only fetches records modified since the last run, so deletions leave ghost records on the device. cleanResyncGhosts compares local IDs with the server's list to remove them, and it is costly enough to run only occasionally.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/mobile-sync.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 210e2dbd07e5d04ae7b83d45f769851777da37ad
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mobile-sync
+- kt:smartstore
+difficulty: 3
+created: '2026-11-30'
+status: active

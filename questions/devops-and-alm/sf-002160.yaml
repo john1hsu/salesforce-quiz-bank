@@ -1,0 +1,19 @@
+id: sf-002160
+product_area: devops-and-alm
+true_statement: sf data export tree returns at most 2,000 records per SOQL query, and Salesforce points datasets of 3,000 records or more to the bulk commands.
+false_statement: sf data export tree returns at most 50,000 records per SOQL query, and Salesforce points datasets of 3,000 records or more to the bulk commands.
+explanation: Tree export is capped at 2,000 records per query and is meant for small related seed datasets under 3,000 records; larger extracts go through the Bulk API 2.0-based commands. The false statement inflates the per-query cap.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/salesforce-cli-data-commands.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: dd5ff347c13bcf963cc9e471bb7e803c9ab4ce60
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-cli-data-commands
+- kt:salesforce-cli
+- kt:composite-api
+difficulty: 2
+created: '2026-11-30'
+status: active

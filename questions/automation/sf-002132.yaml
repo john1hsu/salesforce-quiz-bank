@@ -1,0 +1,17 @@
+id: sf-002132
+product_area: automation
+true_statement: A screen action's single record or text outputs can be used in component visibility rules, but its record collection outputs cannot.
+false_statement: A screen action's record collection outputs can be used in component visibility rules, but its single record or text outputs cannot.
+explanation: Visibility rules accept single record and text outputs from a screen action. Record collections aren't supported there, so the false statement reverses which outputs work.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/screen-actions.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 63e717994219213eedc6d38a7a1d2a7ed5e6ccd6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:screen-actions
+difficulty: 3
+created: '2026-11-30'
+status: active

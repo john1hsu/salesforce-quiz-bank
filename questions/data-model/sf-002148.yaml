@@ -1,0 +1,18 @@
+id: sf-002148
+product_area: data-model
+true_statement: No Salesforce org can hold more than 3,000 custom objects in total, created or installed, and that ceiling can't be raised.
+false_statement: No Salesforce org can hold more than 3,000 custom objects in total, created or installed, but Support can raise that ceiling on request.
+explanation: The 3,000 custom object ceiling is a hard cap that applies on top of the edition allocation and has no exception process. The false statement treats it like a soft limit that a Support case could lift.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/object-limits-and-allocations.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 3361a1a568bf6ba6dc937aa89f96a1cf4769d4c6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:object-limits-and-allocations
+- kt:custom-objects
+difficulty: 2
+created: '2026-11-30'
+status: active

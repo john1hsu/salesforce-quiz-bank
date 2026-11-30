@@ -1,0 +1,19 @@
+id: sf-002119
+product_area: security-and-sharing
+true_statement: Calling the Metadata API requires API Enabled plus either Modify All Data or Modify Metadata Through Metadata API Functions.
+false_statement: Calling the Metadata API requires API Enabled plus either View All Data or Modify Metadata Through Metadata API Functions.
+explanation: Metadata API access is gated by API Enabled together with Modify All Data or the narrower Modify Metadata permission. View All Data only grants read access to records and doesn't open the Metadata API.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/view-all-data-and-modify-all-data.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: a2873eee4694b796f68dd6d75694049fd8991f05
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:view-all-data-and-modify-all-data
+- kt:metadata-api
+- kt:modify-metadata-permission
+difficulty: 2
+created: '2026-11-30'
+status: active

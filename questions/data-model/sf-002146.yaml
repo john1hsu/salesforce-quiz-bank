@@ -1,0 +1,18 @@
+id: sf-002146
+product_area: data-model
+true_statement: A custom Apex Connector Framework adapter must declare and populate a column named ExternalId, which Salesforce maps to the external object's External ID field.
+false_statement: A custom Apex Connector Framework adapter must declare and populate a column named RecordKey, which Salesforce maps to the external object's External ID field.
+explanation: Salesforce expects the adapter's ExternalId column and maps it to the External ID standard field that lookups match on. The false statement invents a different required column name.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/external-lookup-and-indirect-lookup-relationships.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 0e58b96d7ce781d512e6cdbd174f0e4079d6c657
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:external-lookup-and-indirect-lookup-relationships
+- kt:apex-connector-framework
+difficulty: 3
+created: '2026-11-30'
+status: active

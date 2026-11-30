@@ -1,0 +1,19 @@
+id: sf-002107
+product_area: platform-architecture
+true_statement: Lightning Experience pages load progressively on the user's device, while Salesforce Classic pages are generated on the server.
+false_statement: Lightning Experience pages are generated entirely on the server, while Salesforce Classic pages load progressively on the user's device.
+explanation: Lightning Experience renders component by component in the browser, which is why device, browser and latency affect its speed. Classic builds each page on the server and the browser just displays it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/lightning-experience.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 55d8eaefb2fc6d26bd5c670e99bac89396985b2b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-experience
+- kt:salesforce-classic
+- kt:lightning-experience-performance
+difficulty: 1
+created: '2026-11-30'
+status: active

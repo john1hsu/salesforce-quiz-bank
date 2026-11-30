@@ -1,0 +1,18 @@
+id: sf-002099
+product_area: integration
+true_statement: Alerts set up in Runtime Manager are separate from Anypoint Monitoring alerts and don't appear on the Monitoring Alerts page.
+false_statement: Alerts set up in Runtime Manager are merged into Anypoint Monitoring and appear on the Monitoring Alerts page with its own alerts.
+explanation: The two products run separate alert systems; Runtime Manager alerts stay in Runtime Manager, which keeps their history for 30 days. Teams using both must check both places.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/anypoint-monitoring.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 85e6fa8e59a02f82fdd765930d5be64c594070ff
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:anypoint-monitoring
+- kt:anypoint-runtime-manager
+difficulty: 2
+created: '2026-11-30'
+status: active

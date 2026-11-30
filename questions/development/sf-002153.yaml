@@ -1,0 +1,18 @@
+id: sf-002153
+product_area: development
+true_statement: DescribeFieldResult.getPicklistValues() returns only a field's active picklist values and throws a runtime error on a non-picklist field.
+false_statement: DescribeFieldResult.getPicklistValues() returns a field's active and inactive picklist values and returns an empty list on a non-picklist field.
+explanation: getPicklistValues() exposes only active values, and calling it on a field that isn't a picklist raises a runtime error rather than returning nothing. Code that needs safe behaviour must check the field's type first.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-schema-describe-methods.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 7141de7e66341d709001316ca929087b397d3e40
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-schema-describe-methods
+- kt:picklist-fields
+difficulty: 2
+created: '2026-11-30'
+status: active

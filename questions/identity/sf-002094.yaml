@@ -1,0 +1,18 @@
+id: sf-002094
+product_area: identity
+true_statement: In the Salesforce user-agent flow, the access token is returned in the redirect URL's fragment, with no call to the token endpoint.
+false_statement: In the Salesforce user-agent flow, the access token is returned in the redirect URL's query string, after a call to the token endpoint.
+explanation: 'The user-agent flow is the implicit grant: Salesforce appends the token after the # in the callback URL and no POST to the token endpoint happens. The fragment also keeps the token out of referrer headers.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/user-agent-flow.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: d024ae077d68b7b9efe23d265bc2b573bc3609b8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:user-agent-flow
+- kt:oauth-2-0
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002151
+product_area: development
+true_statement: In Apex, Schema.SObjectType and Schema.SObjectField tokens are serializable references, while describe results are not serializable.
+false_statement: In Apex, describe results are serializable references, while Schema.SObjectType and Schema.SObjectField tokens are not serializable.
+explanation: Tokens are lightweight, compile-time-checked references that can be serialized; describe results are heavier runtime objects that can't. The false statement swaps the two, which matters when storing schema references in state.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-schema-describe-methods.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 7141de7e66341d709001316ca929087b397d3e40
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-schema-describe-methods
+- kt:dynamic-apex
+difficulty: 2
+created: '2026-11-30'
+status: active

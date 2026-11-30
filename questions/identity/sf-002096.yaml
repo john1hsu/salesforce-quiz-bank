@@ -1,0 +1,18 @@
+id: sf-002096
+product_area: identity
+true_statement: The OauthOidcSettings field blockOAuthUsrAgtFlow defaults to false, so the user-agent flow stays allowed until an admin blocks it.
+false_statement: The OauthOidcSettings field blockOAuthUsrAgtFlow defaults to true, so the user-agent flow stays blocked until an admin allows it.
+explanation: The block setting, available from API 56.0, is off by default, so orgs must opt in to blocking the flow. Admins should move integrations to the web server flow before turning it on.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/user-agent-flow.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: d024ae077d68b7b9efe23d265bc2b573bc3609b8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:user-agent-flow
+- kt:connected-apps
+difficulty: 2
+created: '2026-11-30'
+status: active

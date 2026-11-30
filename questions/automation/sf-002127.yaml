@@ -1,0 +1,18 @@
+id: sf-002127
+product_area: automation
+true_statement: Action Plans ignore recurring holidays when skipping nonworking days, so Trailhead advises creating a dated holiday for each year instead.
+false_statement: Action Plans ignore one-time holidays when skipping nonworking days, so Trailhead advises marking each holiday as recurring instead.
+explanation: Action Plans don't honour recurring holidays when they push task deadlines past closures. Trailhead's workaround is to clear Recurring Holiday and create a dated record for each year.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/holidays.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: c72a8c22763dbdb4e803e7f918f8f38967e106fb
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:holidays
+- kt:action-plans
+difficulty: 2
+created: '2026-11-30'
+status: active

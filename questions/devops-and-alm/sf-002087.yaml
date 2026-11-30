@@ -1,0 +1,17 @@
+id: sf-002087
+product_area: devops-and-alm
+true_statement: 'Cancelling a running deployment isn''t instant: the job finishes its current step and rolls back, so it may still show In Progress for a while.'
+false_statement: 'Cancelling a running deployment is instant: the job stops mid-step without rolling back, so it shows Canceled right away.'
+explanation: A cancel request first moves the job to Cancel Requested; it completes its current step and then rolls back what it applied, so checkDeployStatus() is the way to confirm the final outcome.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/deployment-status-monitoring.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 4a9fa15549327f029e1057dffdc8b22dc945228f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:deployment-status-monitoring
+difficulty: 2
+created: '2026-11-30'
+status: active

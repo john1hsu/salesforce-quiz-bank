@@ -1,0 +1,17 @@
+id: sf-002065
+product_area: clouds-and-products
+true_statement: Routine fulfillment status updates in Salesforce Order Management do not create a Change Order record.
+false_statement: Every fulfillment status update in Salesforce Order Management creates a new Change Order record.
+explanation: Change Orders are reserved for substantive changes such as cancellations or returns. Ordinary fulfillment status progress updates the existing records without generating a Change Order.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/salesforce-order-management.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 8f92f535d8f3cb4bbfe707ae9abd945d3ff74910
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-order-management
+difficulty: 2
+created: '2026-11-30'
+status: active

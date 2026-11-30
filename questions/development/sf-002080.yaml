@@ -1,0 +1,18 @@
+id: sf-002080
+product_area: development
+true_statement: BatchApexErrorEvent can be published only by the Salesforce Platform; neither Apex nor the API can publish one.
+false_statement: BatchApexErrorEvent can be published from Apex with EventBus.publish, so code can raise one for handled errors too.
+explanation: Only the platform publishes BatchApexErrorEvent when an opted-in batch job fails. Unlike custom platform events, Apex code and API clients can't publish it themselves.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/batch-apex-error-event.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 519cd3bf4fdcc4b1cc35ce9689ac34f30393c0c4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:batch-apex-error-event
+- kt:platform-events
+difficulty: 2
+created: '2026-11-30'
+status: active

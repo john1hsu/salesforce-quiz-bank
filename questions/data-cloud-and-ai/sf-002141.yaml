@@ -1,0 +1,20 @@
+id: sf-002141
+product_area: data-cloud-and-ai
+true_statement: Data 360 access policies use attribute-based access control, matching user attributes against tags and classifications on objects and fields.
+false_statement: Data 360 access policies use role hierarchy and ownership, granting record access the way CRM sharing rules do.
+explanation: 'Data 360 policies are ABAC: conditions compare user attributes such as department or permissions with the tags on data, so newly tagged fields are covered automatically. Ownership- and role-based access is the CRM sharing model, which the article contrasts with these policies.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-access-policies.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 53f8fbfb00ff5e5deb07a22b45b318ffeac73a43
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-access-policies
+- kt:attribute-based-access-control
+- kt:data-360-tagging-and-classification
+- kt:salesforce-sharing-model
+difficulty: 2
+created: '2026-11-30'
+status: active

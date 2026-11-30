@@ -1,0 +1,19 @@
+id: sf-002097
+product_area: integration
+true_statement: Anypoint Monitoring is on by default for apps on CloudHub 2.0 and Runtime Fabric, but must be enabled for each app on the original CloudHub.
+false_statement: Anypoint Monitoring is on by default for apps on the original CloudHub, but must be enabled for each app on CloudHub 2.0 and Runtime Fabric.
+explanation: Key metrics and monitoring come switched on for CloudHub 2.0 and Runtime Fabric deployments. CloudHub 1.0 apps need monitoring enabled one by one, and hybrid servers need an agent.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/anypoint-monitoring.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 85e6fa8e59a02f82fdd765930d5be64c594070ff
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:anypoint-monitoring
+- kt:cloudhub-2
+- kt:runtime-fabric
+difficulty: 2
+created: '2026-11-30'
+status: active

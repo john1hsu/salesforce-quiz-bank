@@ -1,0 +1,18 @@
+id: sf-002131
+product_area: automation
+true_statement: By default, a screen action runs when the screen first loads and whenever a mapped input changes, but not when the user returns with Previous.
+false_statement: By default, a screen action runs only when the screen first loads, and again each time the user returns to it with Previous.
+explanation: The default run setting reruns the action on first load and on every change to a mapped input, while skipping revisits via Previous. Running only on first load is the non-default alternative.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/screen-actions.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 63e717994219213eedc6d38a7a1d2a7ed5e6ccd6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:screen-actions
+- kt:screen-flow
+difficulty: 2
+created: '2026-11-30'
+status: active

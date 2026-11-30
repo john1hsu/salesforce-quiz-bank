@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 2049,
- "active": 2049,
+ "count": 2149,
+ "active": 2149,
  "questions": [
   {
    "id": "sf-000001",
@@ -35194,6 +35194,1706 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-custom-error-element.md"
+  },
+  {
+   "id": "sf-002061",
+   "area": "clouds-and-products",
+   "t": "The B2C Commerce Developer certification is the formal prerequisite for the B2C Commerce Architect credential.",
+   "f": "The Platform Integration Architect certification is the formal prerequisite for the B2C Commerce Architect credential.",
+   "x": "The exam guide makes the B2C Commerce Developer credential the prerequisite for B2C Commerce Architect. Platform Integration Architect is a prerequisite of the separate multi-cloud B2C Solution Architect credential, not this one.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:b2c-commerce-architect-certification",
+    "kt:b2c-commerce-developer-certification"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/b2c-commerce-architect-certification.md"
+  },
+  {
+   "id": "sf-002062",
+   "area": "clouds-and-products",
+   "t": "The B2C Commerce Architect credential retires on February 1, 2027, and Salesforce names no successor certification for it.",
+   "f": "The B2C Commerce Architect credential retires on February 1, 2027, and Salesforce names B2C Solution Architect as its successor certification.",
+   "x": "Salesforce's retirements FAQ lists no successor for B2C Commerce Architect and instead points to Trailhead content, documentation and Trailhead Academy courses. B2C Solution Architect is a separate, related credential, not a named replacement.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:b2c-commerce-architect-certification",
+    "kt:salesforce-certification-program"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/b2c-commerce-architect-certification.md"
+  },
+  {
+   "id": "sf-002063",
+   "area": "clouds-and-products",
+   "t": "In the final B2C Commerce Architect exam guide, Design/Discovery was the heaviest section at 29% of the exam.",
+   "f": "In the final B2C Commerce Architect exam guide, Integrations and Customizations was the heaviest section at 29% of the exam.",
+   "x": "The last published guide weighted Design/Discovery at 29%, the largest of its five sections. Integrations and Customizations was second at 22%.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:b2c-commerce-architect-certification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/b2c-commerce-architect-certification.md"
+  },
+  {
+   "id": "sf-002064",
+   "area": "clouds-and-products",
+   "t": "In Salesforce Order Management, an Order Summary always equals the original Order plus all of its Change Orders.",
+   "f": "In Salesforce Order Management, an Order Summary always equals the original Order plus all of its Fulfillment Orders.",
+   "x": "Change Orders record substantive changes such as cancellations and returns, and the Order Summary is the original order plus those changes. Fulfillment Orders track shipping groups, not changes to the order's contents.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-order-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-order-management.md"
+  },
+  {
+   "id": "sf-002065",
+   "area": "clouds-and-products",
+   "t": "Routine fulfillment status updates in Salesforce Order Management do not create a Change Order record.",
+   "f": "Every fulfillment status update in Salesforce Order Management creates a new Change Order record.",
+   "x": "Change Orders are reserved for substantive changes such as cancellations or returns. Ordinary fulfillment status progress updates the existing records without generating a Change Order.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-order-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-order-management.md"
+  },
+  {
+   "id": "sf-002066",
+   "area": "clouds-and-products",
+   "t": "Assigning a user two permission sets that both carry the Order Management license consumes more than one Order Management license.",
+   "f": "Assigning a user two permission sets that both carry the Order Management license still consumes only one Order Management license.",
+   "x": "Each permission set carrying the Order Management license draws on a license, so stacking them uses more than one. That is why Salesforce recommends one persona set per user plus a custom set for console access and customizations.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-order-management",
+    "kt:permission-set-licenses"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-order-management.md"
+  },
+  {
+   "id": "sf-002067",
+   "area": "data-cloud-and-ai",
+   "t": "Salesforce's AI Acceptable Use Policy bars AI from making legal or other important decisions unless a human makes the final call.",
+   "f": "Salesforce's AI Acceptable Use Policy allows AI to make legal decisions on its own as long as every decision is audit-logged.",
+   "x": "The AI AUP is a platform guardrail that requires a human to make the final call on legal and other important decisions. Audit logging is a separate Trust Layer capability and doesn't lift that requirement.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-guardrails"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-guardrails.md"
+  },
+  {
+   "id": "sf-002068",
+   "area": "data-cloud-and-ai",
+   "t": "Salesforce's security guidance puts private Agentforce actions behind a customer verification topic so they stay locked until the user is verified.",
+   "f": "Salesforce's security guidance puts private Agentforce actions behind the agent's welcome message so they stay locked until the user is verified.",
+   "x": "The recommended pattern separates public from private actions and places private ones behind a customer verification topic. A welcome message only sets expectations; it doesn't gate access to actions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-guardrails",
+    "kt:agentforce-subagents",
+    "kt:agent-actions"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-guardrails.md"
+  },
+  {
+   "id": "sf-002069",
+   "area": "data-cloud-and-ai",
+   "t": "Salesforce's security blog lists supervisory LLMs that monitor prompts and responses as one of three Agentforce guardrail mechanisms, alongside the Trust Layer and instructions.",
+   "f": "Salesforce's security blog lists Agentforce Testing Center as one of three Agentforce guardrail mechanisms, alongside the Trust Layer and instructions.",
+   "x": "The three mechanisms named together are supervisory LLMs watching prompts and responses, the Einstein Trust Layer and the agent's instructions. Testing is part of the development lifecycle, not one of those runtime mechanisms.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-guardrails",
+    "kt:einstein-trust-layer"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-guardrails.md"
+  },
+  {
+   "id": "sf-002070",
+   "area": "data-cloud-and-ai",
+   "t": "In Data 360 governance, access policies are evaluated first and masking policies second, to decide whether each visible value is shown masked.",
+   "f": "In Data 360 governance, masking policies are evaluated first and access policies second, to decide whether each masked value is visible.",
+   "x": "Data 360 first checks access policies to decide whether the user can reach the data at all, then applies masking policies to the values that remain visible. The reversed order misstates how the two policy families interact.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dynamic-data-masking-in-data-360",
+    "kt:data-360-access-policies"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/dynamic-data-masking-in-data-360.md"
+  },
+  {
+   "id": "sf-002071",
+   "area": "data-cloud-and-ai",
+   "t": "When a Data 360 masking policy nullifies a Boolean field, the masked value defaults to false.",
+   "f": "When a Data 360 masking policy nullifies a Boolean field, the masked value defaults to true.",
+   "x": "Nullification returns null in place of a value, and for Boolean fields the masked result defaults to false. Returning true would expose a misleading positive value.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dynamic-data-masking-in-data-360"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/dynamic-data-masking-in-data-360.md"
+  },
+  {
+   "id": "sf-002072",
+   "area": "data-cloud-and-ai",
+   "t": "Data 360 masking policies target tags and classifications, so a field that later receives the same tag is masked automatically.",
+   "f": "Data 360 masking policies target named fields, so a field that later receives the same tag must be added to each policy by hand.",
+   "x": "Data 360 governance is attribute-based: policies match tags and classifications rather than specific fields, so newly tagged fields inherit the policy. Naming fields one by one is not how the policies are scoped.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dynamic-data-masking-in-data-360",
+    "kt:data-360-tagging-and-classification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/dynamic-data-masking-in-data-360.md"
+  },
+  {
+   "id": "sf-002073",
+   "area": "data-model",
+   "t": "Each step of a Salesforce Path can show up to five key fields and up to 1,000 characters of guidance.",
+   "f": "Each step of a Salesforce Path can show up to ten key fields and up to 255 characters of guidance.",
+   "x": "Path limits each step to five key fields and 1,000 characters of Guidance for Success text. The ten-field and 255-character figures understate the guidance space and overstate the field count.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:path"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/path.md"
+  },
+  {
+   "id": "sf-002074",
+   "area": "data-model",
+   "t": "Salesforce models one Path per combination of object, record type and picklist, so two opportunity record types need two paths.",
+   "f": "Salesforce models one Path per object and picklist, shared across all record types, so two opportunity record types use one path.",
+   "x": "A path is created for a specific object, record type and picklist, so each extra record type needs its own path. Paths are not shared across record types.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:path",
+    "kt:record-types",
+    "kt:picklist-fields"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/path.md"
+  },
+  {
+   "id": "sf-002075",
+   "area": "data-model",
+   "t": "In the Tooling API, a Salesforce Path is represented by the PathAssistant object, introduced in API version 36.0.",
+   "f": "In the Tooling API, a Salesforce Path is represented by the BusinessProcess object, introduced in API version 36.0.",
+   "x": "Paths are exposed as the PathAssistant Tooling API object, available since API version 36.0, with fields such as SobjectProcessField and IsActive. BusinessProcess is a different object for sales, lead and support processes.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:path",
+    "kt:tooling-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/path.md"
+  },
+  {
+   "id": "sf-002076",
+   "area": "data-model",
+   "t": "Soft-deleted Salesforce records stay restorable from the Recycle Bin for 15 days before they are scheduled for hard deletion.",
+   "f": "Soft-deleted Salesforce records stay restorable from the Recycle Bin for 30 days before they are scheduled for hard deletion.",
+   "x": "The Recycle Bin keeps soft-deleted records for 15 days, after which they are scheduled for permanent deletion. Thirty days is not the retention window.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:recycle-bin"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/recycle-bin.md"
+  },
+  {
+   "id": "sf-002077",
+   "area": "data-model",
+   "t": "Restoring records that other users deleted, or emptying the org's Recycle Bin, requires the Modify All Data permission.",
+   "f": "Restoring records that other users deleted, or emptying the org's Recycle Bin, requires only Read access to those records.",
+   "x": "Read access is enough to see and restore records you deleted yourself, but acting on other users' deleted records or emptying the org-wide bin needs Modify All Data.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:recycle-bin"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/recycle-bin.md"
+  },
+  {
+   "id": "sf-002078",
+   "area": "data-model",
+   "t": "Records in the Salesforce Recycle Bin don't count against data storage, and there is no limit on how many deleted items it holds.",
+   "f": "Records in the Salesforce Recycle Bin count against data storage, and the bin holds at most 25 times the org's storage in megabytes.",
+   "x": "Recycle Bin items are excluded from data storage and the bin has no item cap. They still sit in the database and can slow queries in large orgs, which is a performance cost rather than a storage one.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:recycle-bin",
+    "kt:large-data-volumes"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/recycle-bin.md"
+  },
+  {
+   "id": "sf-002079",
+   "area": "development",
+   "t": "A BatchApexErrorEvent is published even when a batch chunk fails with an uncatchable LimitException from an exceeded governor limit.",
+   "f": "A BatchApexErrorEvent is published only for exceptions that a try/catch block in the batch could also have caught, not for LimitException.",
+   "x": "The Apex guide says internal platform errors and uncatchable exceptions such as LimitException also raise the event. That is its main value, since in-code exception handling can't record a governor limit breach.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:batch-apex-error-event",
+    "kt:limit-exception",
+    "kt:batch-apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/batch-apex-error-event.md"
+  },
+  {
+   "id": "sf-002080",
+   "area": "development",
+   "t": "BatchApexErrorEvent can be published only by the Salesforce Platform; neither Apex nor the API can publish one.",
+   "f": "BatchApexErrorEvent can be published from Apex with EventBus.publish, so code can raise one for handled errors too.",
+   "x": "Only the platform publishes BatchApexErrorEvent when an opted-in batch job fails. Unlike custom platform events, Apex code and API clients can't publish it themselves.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:batch-apex-error-event",
+    "kt:platform-events"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/batch-apex-error-event.md"
+  },
+  {
+   "id": "sf-002081",
+   "area": "development",
+   "t": "In a test, a BatchApexErrorEvent from a failed batch reaches subscribers only after Test.getEventBus().deliver() is called following Test.stopTest().",
+   "f": "In a test, a BatchApexErrorEvent from a failed batch reaches subscribers automatically when Test.stopTest() runs, with no extra call needed.",
+   "x": "Test.stopTest() runs the batch job, but the resulting error event must then be delivered explicitly with Test.getEventBus().deliver(). Events published from Queueable or future methods are the ones stopTest() delivers on its own.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:batch-apex-error-event",
+    "kt:apex-testing"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/batch-apex-error-event.md"
+  },
+  {
+   "id": "sf-002082",
+   "area": "development",
+   "t": "Creating, editing or deleting a custom label requires the Customize Application permission, while adding a translation requires Manage Translation.",
+   "f": "Creating, editing or deleting a custom label requires the Manage Translation permission, while adding a translation requires Customize Application.",
+   "x": "Label maintenance is governed by Customize Application, and translations by Manage Translation (or View Setup and Configuration plus being a designated translator). The false statement swaps the two permissions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:custom-labels",
+    "kt:translation-workbench"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/custom-labels.md"
+  },
+  {
+   "id": "sf-002083",
+   "area": "development",
+   "t": "A custom label value can be up to 1,000 characters long, so longer rich content belongs in static resources instead.",
+   "f": "A custom label value can be up to 255 characters long, so longer rich content belongs in static resources instead.",
+   "x": "Custom label values allow up to 1,000 characters; 255 is the limit on the optional categories string, not the value. Content beyond that size fits better in static resources.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:custom-labels",
+    "kt:static-resources"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/custom-labels.md"
+  },
+  {
+   "id": "sf-002084",
+   "area": "development",
+   "t": "In package.xml, the CustomLabels type can be retrieved only with the * wildcard; specific labels are listed under the singular CustomLabel type.",
+   "f": "In package.xml, the CustomLabel type can be retrieved only with the * wildcard; specific labels are listed under the plural CustomLabels type.",
+   "x": "The plural CustomLabels type works only with a wildcard member. To pull individual labels, you list them by name under the singular CustomLabel type, not the other way round.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:custom-labels",
+    "kt:metadata-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/custom-labels.md"
+  },
+  {
+   "id": "sf-002085",
+   "area": "devops-and-alm",
+   "t": "The Deployment Status page in Setup lists deployments that are in progress or that finished within the last 30 days.",
+   "f": "The Deployment Status page in Setup lists deployments that are in progress or that finished within the last 7 days.",
+   "x": "Deployment Status shows running jobs plus those completed in the past 30 days, covering change sets, Metadata API deployments and package installs. Seven days understates that history window.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:deployment-status-monitoring"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/deployment-status-monitoring.md"
+  },
+  {
+   "id": "sf-002086",
+   "area": "devops-and-alm",
+   "t": "A metadata deployment can end as Partially Succeeded only in a non-production org with rollbackOnError set to false.",
+   "f": "A metadata deployment can end as Partially Succeeded in a production org when rollbackOnError is set to false.",
+   "x": "Production deployments are all-or-nothing, so partial success is possible only in non-production orgs with rollbackOnError turned off.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:deployment-status-monitoring",
+    "kt:metadata-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/deployment-status-monitoring.md"
+  },
+  {
+   "id": "sf-002087",
+   "area": "devops-and-alm",
+   "t": "Cancelling a running deployment isn't instant: the job finishes its current step and rolls back, so it may still show In Progress for a while.",
+   "f": "Cancelling a running deployment is instant: the job stops mid-step without rolling back, so it shows Canceled right away.",
+   "x": "A cancel request first moves the job to Cancel Requested; it completes its current step and then rolls back what it applied, so checkDeployStatus() is the way to confirm the final outcome.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:deployment-status-monitoring"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/deployment-status-monitoring.md"
+  },
+  {
+   "id": "sf-002088",
+   "area": "devops-and-alm",
+   "t": "The Salesforce DX MCP Server needs no secrets in its configuration; it reads the encrypted auth files of orgs already authorized locally.",
+   "f": "The Salesforce DX MCP Server needs each org's access token and client secret stored in its MCP client configuration.",
+   "x": "The server reuses the encrypted auth files created when orgs are authorized locally, and its tools pass usernames rather than tokens. No tokens or secrets go in the client configuration.",
+   "release": "Winter '27",
+   "featureStatus": "beta",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-dx-mcp-server",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/salesforce-dx-mcp-server.md"
+  },
+  {
+   "id": "sf-002089",
+   "area": "devops-and-alm",
+   "t": "When the DX MCP Server's --orgs flag uses DEFAULT_TARGET_ORG, the default org is resolved again on every tool call rather than once at startup.",
+   "f": "When the DX MCP Server's --orgs flag uses DEFAULT_TARGET_ORG, the default org is resolved once at startup and kept for the whole session.",
+   "x": "The DEFAULT_TARGET_ORG and DEFAULT_TARGET_DEV_HUB values are looked up on each tool call, so changing the CLI default changes which org the server acts on. Explicit aliases are the way to pin it to fixed orgs.",
+   "release": "Winter '27",
+   "featureStatus": "beta",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-dx-mcp-server",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/salesforce-dx-mcp-server.md"
+  },
+  {
+   "id": "sf-002090",
+   "area": "devops-and-alm",
+   "t": "Among the Salesforce DX MCP Server's toolsets, core is always on, whatever the --toolsets flag lists.",
+   "f": "Among the Salesforce DX MCP Server's toolsets, metadata is always on, whatever the --toolsets flag lists.",
+   "x": "The documentation marks only the core toolset as always enabled. Metadata, like data, orgs or testing, is loaded only when the flags ask for it.",
+   "release": "Winter '27",
+   "featureStatus": "beta",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-dx-mcp-server"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/salesforce-dx-mcp-server.md"
+  },
+  {
+   "id": "sf-002091",
+   "area": "identity",
+   "t": "Under RFC 7636, when a PKCE authorization request omits code_challenge_method, the method defaults to plain.",
+   "f": "Under RFC 7636, when a PKCE authorization request omits code_challenge_method, the method defaults to S256.",
+   "x": "The RFC makes plain the default when no method is sent, which is why clients should send code_challenge_method=S256 explicitly. S256 is mandatory for servers to implement but is not the default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:proof-key-for-code-exchange",
+    "kt:oauth-2-0"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/proof-key-for-code-exchange.md"
+  },
+  {
+   "id": "sf-002092",
+   "area": "identity",
+   "t": "In an external client app's global OAuth settings, isPkceRequired defaults to true, so PKCE is required unless an admin turns it off.",
+   "f": "In an external client app's global OAuth settings, isPkceRequired defaults to false, so PKCE is optional unless an admin turns it on.",
+   "x": "The ExtlClntAppGlobalOauthSettings metadata type sets isPkceRequired to true by default. Setting it to false makes PKCE optional for that app.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:proof-key-for-code-exchange",
+    "kt:external-client-apps"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/proof-key-for-code-exchange.md"
+  },
+  {
+   "id": "sf-002093",
+   "area": "identity",
+   "t": "Under Salesforce's partner PKCE rules, a public client leaves client_secret out of the token request, while a confidential client sends both the verifier and the secret.",
+   "f": "Under Salesforce's partner PKCE rules, a public client sends both the verifier and client_secret, while a confidential client drops the secret and sends only the verifier.",
+   "x": "PKCE lets public clients, which can't keep a secret, rely on the verifier alone. Confidential clients still send the secret, because PKCE doesn't replace it for them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:proof-key-for-code-exchange",
+    "kt:connected-apps",
+    "kt:external-client-apps"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/proof-key-for-code-exchange.md"
+  },
+  {
+   "id": "sf-002094",
+   "area": "identity",
+   "t": "In the Salesforce user-agent flow, the access token is returned in the redirect URL's fragment, with no call to the token endpoint.",
+   "f": "In the Salesforce user-agent flow, the access token is returned in the redirect URL's query string, after a call to the token endpoint.",
+   "x": "The user-agent flow is the implicit grant: Salesforce appends the token after the # in the callback URL and no POST to the token endpoint happens. The fragment also keeps the token out of referrer headers.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:user-agent-flow",
+    "kt:oauth-2-0"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/user-agent-flow.md"
+  },
+  {
+   "id": "sf-002095",
+   "area": "identity",
+   "t": "The user-agent flow returns a refresh token only when the redirect URI is the /services/oauth2/success page or a custom non-HTTPS protocol.",
+   "f": "The user-agent flow returns a refresh token only when the redirect URI is an HTTPS callback hosted on the app's own registered domain.",
+   "x": "Salesforce issues a refresh token in this flow only for the oauth2/success page or a custom protocol scheme. An ordinary HTTPS callback gets just the access token.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:user-agent-flow",
+    "kt:refresh-token-policies"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/user-agent-flow.md"
+  },
+  {
+   "id": "sf-002096",
+   "area": "identity",
+   "t": "The OauthOidcSettings field blockOAuthUsrAgtFlow defaults to false, so the user-agent flow stays allowed until an admin blocks it.",
+   "f": "The OauthOidcSettings field blockOAuthUsrAgtFlow defaults to true, so the user-agent flow stays blocked until an admin allows it.",
+   "x": "The block setting, available from API 56.0, is off by default, so orgs must opt in to blocking the flow. Admins should move integrations to the web server flow before turning it on.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:user-agent-flow",
+    "kt:connected-apps"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/user-agent-flow.md"
+  },
+  {
+   "id": "sf-002097",
+   "area": "integration",
+   "t": "Anypoint Monitoring is on by default for apps on CloudHub 2.0 and Runtime Fabric, but must be enabled for each app on the original CloudHub.",
+   "f": "Anypoint Monitoring is on by default for apps on the original CloudHub, but must be enabled for each app on CloudHub 2.0 and Runtime Fabric.",
+   "x": "Key metrics and monitoring come switched on for CloudHub 2.0 and Runtime Fabric deployments. CloudHub 1.0 apps need monitoring enabled one by one, and hybrid servers need an agent.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-monitoring",
+    "kt:cloudhub-2",
+    "kt:runtime-fabric"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-monitoring.md"
+  },
+  {
+   "id": "sf-002098",
+   "area": "integration",
+   "t": "When an Anypoint Monitoring subscription is downgraded from Advanced to Starter, MuleSoft clears the stored log data within an hour.",
+   "f": "When an Anypoint Monitoring subscription is downgraded from Advanced to Starter, MuleSoft keeps the stored log data for 90 days.",
+   "x": "MuleSoft documents that log data is removed within an hour of the move to Starter, so logs needed later should be exported before downgrading. There is no 90-day grace period.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-monitoring"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-monitoring.md"
+  },
+  {
+   "id": "sf-002099",
+   "area": "integration",
+   "t": "Alerts set up in Runtime Manager are separate from Anypoint Monitoring alerts and don't appear on the Monitoring Alerts page.",
+   "f": "Alerts set up in Runtime Manager are merged into Anypoint Monitoring and appear on the Monitoring Alerts page with its own alerts.",
+   "x": "The two products run separate alert systems; Runtime Manager alerts stay in Runtime Manager, which keeps their history for 30 days. Teams using both must check both places.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-monitoring",
+    "kt:anypoint-runtime-manager"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-monitoring.md"
+  },
+  {
+   "id": "sf-002100",
+   "area": "integration",
+   "t": "Redeploying a Mule application wipes the metadata API Visualizer collected for it and resets its inbound connection count to zero.",
+   "f": "Redeploying a Mule application keeps the metadata API Visualizer collected for it and carries its inbound connection count over.",
+   "x": "API Visualizer's collected data for an app does not survive a redeployment; the inbound connection count starts again from zero. The graph rebuilds only as new traffic arrives.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:api-visualizer",
+    "kt:anypoint-runtime-manager"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/api-visualizer.md"
+  },
+  {
+   "id": "sf-002101",
+   "area": "integration",
+   "t": "In API Visualizer, a Mule application running on several workers appears as a separate node for each worker.",
+   "f": "In API Visualizer, a Mule application running on several workers appears as a single node that combines all of its workers.",
+   "x": "The base unit of the graph is a running app on a Mule instance, so each worker shows up as its own node. Multi-worker apps are not collapsed into one node.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:api-visualizer",
+    "kt:mule-runtime-engine"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/api-visualizer.md"
+  },
+  {
+   "id": "sf-002102",
+   "area": "integration",
+   "t": "The Visualizer Editor permission, needed to customize API Visualizer views, can be granted only in the root organization.",
+   "f": "The Visualizer Editor permission, needed to customize API Visualizer views, can be granted in any business group of the organization.",
+   "x": "MuleSoft restricts Visualizer Editor to the root organization, though a custom role there can carry it. Viewing the graph only needs Runtime Manager's Read Applications permission.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:api-visualizer",
+    "kt:mulesoft-anypoint-platform"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/api-visualizer.md"
+  },
+  {
+   "id": "sf-002103",
+   "area": "platform-architecture",
+   "t": "The concurrent long-running Apex limit counts synchronous Apex transactions once each has run for longer than 5 seconds.",
+   "f": "The concurrent long-running Apex limit counts synchronous Apex transactions once each has run for longer than 20 seconds.",
+   "x": "The Apex threshold is 5 seconds; 20 seconds is the threshold of the separate concurrent API request limit for inbound calls. Asynchronous Apex doesn't count at all.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:concurrent-long-running-apex-limit",
+    "kt:api-request-limits"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/concurrent-long-running-apex-limit.md"
+  },
+  {
+   "id": "sf-002104",
+   "area": "platform-architecture",
+   "t": "An org's concurrent long-running Apex limit is one transaction per 100 applicable licenses, with a minimum of 10 and a maximum of 50.",
+   "f": "An org's concurrent long-running Apex limit is one transaction per 100 applicable licenses, with a minimum of 5 and a maximum of 25.",
+   "x": "The current Apex Developer Guide scales the cap with licenses between a floor of 10 and a ceiling of 50, so an org with 4,000 licenses gets 40. The old flat figure of 10 is now the minimum.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:concurrent-long-running-apex-limit",
+    "kt:governor-limits"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/concurrent-long-running-apex-limit.md"
+  },
+  {
+   "id": "sf-002105",
+   "area": "platform-architecture",
+   "t": "HTTP callout time is left out when Salesforce measures whether a synchronous Apex transaction has become long-running.",
+   "f": "HTTP callout time is the only time Salesforce measures when deciding whether a synchronous Apex transaction has become long-running.",
+   "x": "Only time spent in an Apex context counts toward the threshold; waiting on callouts is excluded. That is why continuations now mainly help user experience rather than this limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:concurrent-long-running-apex-limit",
+    "kt:apex-callouts",
+    "kt:apex-continuations"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/concurrent-long-running-apex-limit.md"
+  },
+  {
+   "id": "sf-002106",
+   "area": "platform-architecture",
+   "t": "In a Lightning Experience app, users can add up to 50 items to the navigation bar.",
+   "f": "In a Lightning Experience app, users can add up to 15 items to the navigation bar.",
+   "x": "Lightning Experience lets users personalize an app's navigation bar with up to 50 items. 15 understates the documented limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-experience"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/lightning-experience.md"
+  },
+  {
+   "id": "sf-002107",
+   "area": "platform-architecture",
+   "t": "Lightning Experience pages load progressively on the user's device, while Salesforce Classic pages are generated on the server.",
+   "f": "Lightning Experience pages are generated entirely on the server, while Salesforce Classic pages load progressively on the user's device.",
+   "x": "Lightning Experience renders component by component in the browser, which is why device, browser and latency affect its speed. Classic builds each page on the server and the browser just displays it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-experience",
+    "kt:salesforce-classic",
+    "kt:lightning-experience-performance"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/lightning-experience.md"
+  },
+  {
+   "id": "sf-002108",
+   "area": "platform-architecture",
+   "t": "JavaScript custom buttons and links don't work in Lightning Experience, while URL and Visualforce buttons do.",
+   "f": "URL custom buttons and links don't work in Lightning Experience, while JavaScript and Visualforce buttons do.",
+   "x": "Salesforce's transition guide lists JavaScript-based buttons and links as unsupported in Lightning Experience. URL and Visualforce buttons carry over.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-experience",
+    "kt:salesforce-classic"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/lightning-experience.md"
+  },
+  {
+   "id": "sf-002109",
+   "area": "public-sector-and-compliance",
+   "t": "Under DFARS 252.204-7012, a contractor must report a cyber incident to DoD through DIBNet within 72 hours of discovering it.",
+   "f": "Under DFARS 252.204-7012, a contractor must report a cyber incident to DoD through DIBNet within 30 days of discovering it.",
+   "x": "The clause demands rapid reporting within 72 hours of discovery, using a DoD-approved medium assurance certificate. Thirty days is far longer than the clause allows.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:dfars-252-204-7012"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/dfars-252-204-7012.md"
+  },
+  {
+   "id": "sf-002110",
+   "area": "public-sector-and-compliance",
+   "t": "DFARS 252.204-7012 requires images of systems affected by a reported cyber incident to be preserved for at least 90 days after the report.",
+   "f": "DFARS 252.204-7012 requires images of systems affected by a reported cyber incident to be preserved for at least 30 days after the report.",
+   "x": "The clause sets a 90-day minimum for keeping media images so DoD can request them for forensic analysis. Thirty days is too short.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:dfars-252-204-7012"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/dfars-252-204-7012.md"
+  },
+  {
+   "id": "sf-002111",
+   "area": "public-sector-and-compliance",
+   "t": "Under DFARS 252.204-7012, a contractor storing covered defense information with a cloud provider must ensure the provider meets the FedRAMP Moderate baseline or equivalent.",
+   "f": "Under DFARS 252.204-7012, a contractor storing covered defense information with a cloud provider must ensure the provider meets the FedRAMP High baseline or equivalent.",
+   "x": "Paragraph (b)(2)(ii)(D) sets FedRAMP Moderate equivalency as the bar for cloud providers handling CDI. High is not what the clause requires, though offerings like Government Cloud Plus go beyond it.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:dfars-252-204-7012",
+    "kt:fedramp",
+    "kt:controlled-unclassified-information"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/dfars-252-204-7012.md"
+  },
+  {
+   "id": "sf-002112",
+   "area": "public-sector-and-compliance",
+   "t": "In OSCAL, the System Security Plan model belongs to the implementation layer, alongside the Component Definition model.",
+   "f": "In OSCAL, the System Security Plan model belongs to the assessment layer, alongside the Assessment Results model.",
+   "x": "OSCAL's implementation layer holds Component Definition and the System Security Plan, which describe how a system meets controls. The assessment layer covers the Assessment Plan, Assessment Results and POA&M, not the SSP.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:oscal",
+    "kt:system-security-plan"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/oscal.md"
+  },
+  {
+   "id": "sf-002113",
+   "area": "public-sector-and-compliance",
+   "t": "FedRAMP's March 2026 notice on Rev5 machine-readable packages requires comprehensive machine-readable data only for Class D (High) services.",
+   "f": "FedRAMP's March 2026 notice on Rev5 machine-readable packages requires comprehensive machine-readable data only for Class C (Moderate) services.",
+   "x": "The notice limited the comprehensive machine-readable requirement on the Rev5 path to Class D, the High-impact class. Class C, the Moderate equivalent, was not singled out for that requirement.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:oscal",
+    "kt:fedramp"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/oscal.md"
+  },
+  {
+   "id": "sf-002114",
+   "area": "public-sector-and-compliance",
+   "t": "In OSCAL, the Profile model selects and tailors controls from a catalog into a baseline, while the Catalog model holds the controls themselves.",
+   "f": "In OSCAL, the Catalog model selects and tailors controls from a profile into a baseline, while the Profile model holds the controls themselves.",
+   "x": "The Catalog model stores controls with their statements, parameters and assessment objectives. A Profile picks and tailors those controls to form a baseline, so the roles are reversed in the false statement.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:oscal",
+    "kt:nist-sp-800-53"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/oscal.md"
+  },
+  {
+   "id": "sf-002115",
+   "area": "security-and-sharing",
+   "t": "Granting Deploy Change Sets or Author Apex automatically turns on Modify Metadata Through Metadata API Functions for that user.",
+   "f": "Granting Deploy Change Sets or Author Apex automatically turns on Modify All Data for that user.",
+   "x": "Salesforce enables Modify Metadata whenever Deploy Change Sets or Author Apex is granted, so access reviews should look for those permissions too. Neither one silently grants the much broader Modify All Data.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:modify-metadata-permission",
+    "kt:change-sets",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/modify-metadata-permission.md"
+  },
+  {
+   "id": "sf-002116",
+   "area": "security-and-sharing",
+   "t": "Modify Metadata Through Metadata API Functions doesn't change what a user can customize directly in Setup, because Setup pages don't save through Metadata API.",
+   "f": "Modify Metadata Through Metadata API Functions also lets a user customize anything directly in Setup, because Setup pages save through Metadata API.",
+   "x": "The permission only governs the Metadata API path. Setup pages save changes without Metadata API, so Setup edits still depend on the user's ordinary Setup permissions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:modify-metadata-permission",
+    "kt:metadata-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/modify-metadata-permission.md"
+  },
+  {
+   "id": "sf-002117",
+   "area": "security-and-sharing",
+   "t": "Metadata API edit access is available in Enterprise, Unlimited and Developer editions.",
+   "f": "Metadata API edit access is available only in Unlimited and Developer editions.",
+   "x": "The Metadata API guide lists Enterprise, Unlimited and Developer editions for Metadata API edit access. Leaving out Enterprise Edition makes the false statement wrong.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:modify-metadata-permission",
+    "kt:metadata-api"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/modify-metadata-permission.md"
+  },
+  {
+   "id": "sf-002118",
+   "area": "security-and-sharing",
+   "t": "A user holding Modify All Data can undelete records that other users deleted.",
+   "f": "A user holding View All Data can undelete records that other users deleted.",
+   "x": "View All Data only lets a user see every record. Modify All Data adds editing, mass updating and deleting, and undeleting records other users deleted.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:view-all-data-and-modify-all-data"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/view-all-data-and-modify-all-data.md"
+  },
+  {
+   "id": "sf-002119",
+   "area": "security-and-sharing",
+   "t": "Calling the Metadata API requires API Enabled plus either Modify All Data or Modify Metadata Through Metadata API Functions.",
+   "f": "Calling the Metadata API requires API Enabled plus either View All Data or Modify Metadata Through Metadata API Functions.",
+   "x": "Metadata API access is gated by API Enabled together with Modify All Data or the narrower Modify Metadata permission. View All Data only grants read access to records and doesn't open the Metadata API.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:view-all-data-and-modify-all-data",
+    "kt:metadata-api",
+    "kt:modify-metadata-permission"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/view-all-data-and-modify-all-data.md"
+  },
+  {
+   "id": "sf-002120",
+   "area": "security-and-sharing",
+   "t": "AppOmni advises treating full-copy sandboxes like production when granting View All Data and Modify All Data, because they hold recent copies of real data.",
+   "f": "AppOmni advises treating developer sandboxes like production when granting View All Data and Modify All Data, because they hold recent copies of real data.",
+   "x": "Full-copy sandboxes contain recent copies of production records, so broad data permissions there carry production-level risk. Developer sandboxes don't hold a copy of production data.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:view-all-data-and-modify-all-data",
+    "kt:principle-of-least-privilege"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/view-all-data-and-modify-all-data.md"
+  },
+  {
+   "id": "sf-002121",
+   "area": "architecture-practice",
+   "t": "Northern Ireland's Department of Finance splits benefits management into four stages: identify and structure, plan, realise and track, and evaluate.",
+   "f": "Northern Ireland's Department of Finance splits benefits management into three stages: plan, realise and track, and evaluate.",
+   "x": "The guidance has four stages, starting with identifying and structuring benefits before planning their realisation. The false statement drops that first stage.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:benefits-realization"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/benefits-realization.md"
+  },
+  {
+   "id": "sf-002122",
+   "area": "architecture-practice",
+   "t": "In public-sector benefits guidance, the Senior Responsible Owner is accountable for success through the expected benefits, while the PMO maintains benefit documentation.",
+   "f": "In public-sector benefits guidance, the PMO is accountable for success through the expected benefits, while the Senior Responsible Owner maintains benefit documentation.",
+   "x": "Accountability for benefits sits with the Senior Responsible Owner. The PMO's role is administrative, keeping the benefit documentation up to date, so the roles are swapped in the false statement.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:benefits-realization",
+    "kt:salesforce-governance"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/benefits-realization.md"
+  },
+  {
+   "id": "sf-002123",
+   "area": "architecture-practice",
+   "t": "Trailhead's SMARTE variant of SMART goals adds an ethical test, so teams don't chase metrics through manipulative design.",
+   "f": "Trailhead's SMARTE variant of SMART goals adds an efficiency test, so teams don't chase metrics that cost more than they return.",
+   "x": "The extra E in SMARTE stands for an ethical check against hitting metrics through manipulative design. It is not about cost efficiency, which belongs to ROI and TCO analysis.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:benefits-realization",
+    "kt:change-management-and-adoption"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/benefits-realization.md"
+  },
+  {
+   "id": "sf-002124",
+   "area": "architecture-practice",
+   "t": "In Trailhead's value stream example, six stages each about 75% complete and accurate leave only around 18% of work flowing through without rework.",
+   "f": "In Trailhead's value stream example, six stages each about 75% complete and accurate leave around 75% of work flowing through without rework.",
+   "x": "The chance of passing the whole stream cleanly is the product of each step's %C/A, so 0.75 multiplied six times gives roughly 18%. It does not stay at the per-step 75%.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:value-stream-mapping",
+    "kt:release-management"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/value-stream-mapping.md"
+  },
+  {
+   "id": "sf-002125",
+   "area": "architecture-practice",
+   "t": "On a value stream map, the step with the widest gap between lead time and process time is the speed constraint.",
+   "f": "On a value stream map, the step with the longest process time is the speed constraint.",
+   "x": "Delay shows up as waiting, so the speed constraint is where lead time most exceeds hands-on process time. A long process time alone doesn't mean work is stuck in a queue.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:value-stream-mapping",
+    "kt:lean-thinking"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/value-stream-mapping.md"
+  },
+  {
+   "id": "sf-002126",
+   "area": "architecture-practice",
+   "t": "AWS suggests a value stream mapping working group of five to eight people, with figures supplied by each step's owners rather than pulled from systems.",
+   "f": "AWS suggests a value stream mapping working group of fifteen to twenty people, with figures pulled from systems rather than supplied by step owners.",
+   "x": "AWS's guidance keeps the group small, five to eight participants, and relies on the owners of each step for the numbers. Both the size and the data source are wrong in the false statement.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:value-stream-mapping"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/value-stream-mapping.md"
+  },
+  {
+   "id": "sf-002127",
+   "area": "automation",
+   "t": "Action Plans ignore recurring holidays when skipping nonworking days, so Trailhead advises creating a dated holiday for each year instead.",
+   "f": "Action Plans ignore one-time holidays when skipping nonworking days, so Trailhead advises marking each holiday as recurring instead.",
+   "x": "Action Plans don't honour recurring holidays when they push task deadlines past closures. Trailhead's workaround is to clear Recurring Holiday and create a dated record for each year.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:holidays",
+    "kt:action-plans"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/holidays.md"
+  },
+  {
+   "id": "sf-002128",
+   "area": "automation",
+   "t": "Field Service scheduling and optimization consider only the first date of a recurring holiday until that date has passed.",
+   "f": "Field Service scheduling and optimization consider every date of a recurring holiday for the year ahead.",
+   "x": "Field Service looks only at the first occurrence of a recurring holiday; later ones show on the Gantt only after the first has passed. That's why one dated record per occurrence is preferred.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:holidays",
+    "kt:field-service",
+    "kt:operating-hours"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/holidays.md"
+  },
+  {
+   "id": "sf-002129",
+   "area": "automation",
+   "t": "In a Holiday's RecurrenceDayOfWeekMask, Sunday is 1 and Saturday is 64, so a holiday on Tuesday and Thursday uses the value 20.",
+   "f": "In a Holiday's RecurrenceDayOfWeekMask, Monday is 1 and Sunday is 64, so a holiday on Tuesday and Thursday uses the value 10.",
+   "x": "The bitmask starts at Sunday = 1, making Tuesday 4 and Thursday 16, which add to 20. Starting the mask at Monday is wrong.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:holidays"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/holidays.md"
+  },
+  {
+   "id": "sf-002130",
+   "area": "automation",
+   "t": "A screen action's output is usable only on the screen where it is configured; to reuse it later, call the same autolaunched flow again as a subflow.",
+   "f": "A screen action's output stays available on every later screen of the flow, so its autolaunched flow never needs to be called again.",
+   "x": "Screen action results are scoped to their own screen. Using the result further on means invoking the same autolaunched flow again through a Subflow element.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:screen-actions",
+    "kt:subflows",
+    "kt:autolaunched-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/screen-actions.md"
+  },
+  {
+   "id": "sf-002131",
+   "area": "automation",
+   "t": "By default, a screen action runs when the screen first loads and whenever a mapped input changes, but not when the user returns with Previous.",
+   "f": "By default, a screen action runs only when the screen first loads, and again each time the user returns to it with Previous.",
+   "x": "The default run setting reruns the action on first load and on every change to a mapped input, while skipping revisits via Previous. Running only on first load is the non-default alternative.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:screen-actions",
+    "kt:screen-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/screen-actions.md"
+  },
+  {
+   "id": "sf-002132",
+   "area": "automation",
+   "t": "A screen action's single record or text outputs can be used in component visibility rules, but its record collection outputs cannot.",
+   "f": "A screen action's record collection outputs can be used in component visibility rules, but its single record or text outputs cannot.",
+   "x": "Visibility rules accept single record and text outputs from a screen action. Record collections aren't supported there, so the false statement reverses which outputs work.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:screen-actions"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/screen-actions.md"
+  },
+  {
+   "id": "sf-002133",
+   "area": "clouds-and-products",
+   "t": "A Managed Runtime organization's production-environment allowance is 0 until Salesforce Support raises it.",
+   "f": "A Managed Runtime organization's production-environment allowance is 100 by default, matching its overall environment cap.",
+   "x": "An MRT organization may have up to 100 environments in total, but none of them can be production until Support increases the allowance from 0.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:composable-storefront",
+    "kt:managed-runtime"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/composable-storefront.md"
+  },
+  {
+   "id": "sf-002134",
+   "area": "clouds-and-products",
+   "t": "The Managed Runtime app server times out after 20 seconds in production environments and 16 seconds in others, then returns HTTP 502.",
+   "f": "The Managed Runtime app server times out after 16 seconds in production environments and 20 seconds in others, then returns HTTP 504.",
+   "x": "Production environments get the longer 20-second timeout and non-production ones 16 seconds, after which MRT responds with HTTP 502. The false statement swaps the limits and the status code.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:composable-storefront",
+    "kt:managed-runtime"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/composable-storefront.md"
+  },
+  {
+   "id": "sf-002135",
+   "area": "clouds-and-products",
+   "t": "On Managed Runtime, PWA Kit environments have cookies disabled by default, and the allow_cookies setting turns them on.",
+   "f": "On Managed Runtime, PWA Kit environments have cookies enabled by default, and the allow_cookies setting is needed only for Storefront Next.",
+   "x": "PWA Kit environments on MRT block cookies unless allow_cookies is set, supported from PWA Kit 3.1.0. Storefront Next environments are the ones that have cookies on by default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:composable-storefront",
+    "kt:managed-runtime",
+    "kt:pwa-kit",
+    "kt:storefront-next"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/composable-storefront.md"
+  },
+  {
+   "id": "sf-002136",
+   "area": "clouds-and-products",
+   "t": "SFRA routes are named in the Controller-RouteName form, such as Home-Show, and defined with server.get or server.post.",
+   "f": "SFRA routes are named in the RouteName.Controller form, such as Show.Home, and defined with server.route.",
+   "x": "In SFRA each controller requires the server module and registers routes with server.get or server.post, named Controller-RouteName like Home-Show. The dotted form and server.route are invented.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:storefront-reference-architecture"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/storefront-reference-architecture.md"
+  },
+  {
+   "id": "sf-002137",
+   "area": "clouds-and-products",
+   "t": "SFRA replaces the old OnRequest and OnSession entry points with hooks, and those hooks cannot access the request or response objects.",
+   "f": "SFRA keeps the old OnRequest and OnSession entry points, which receive the request and response objects so they can modify them.",
+   "x": "SFRA doesn't use OnRequest or OnSession; it handles those moments with hooks instead. The hooks have no access to the request or response objects.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:storefront-reference-architecture",
+    "kt:b2c-commerce"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/storefront-reference-architecture.md"
+  },
+  {
+   "id": "sf-002138",
+   "area": "clouds-and-products",
+   "t": "The SFRA build guide says the storefront-reference-architecture, sgmf-scripts and storefrontdata repos must be cloned side by side, or the build tools fail.",
+   "f": "The SFRA build guide says sgmf-scripts and storefrontdata must be cloned inside the storefront-reference-architecture repo, or the build tools fail.",
+   "x": "The three repositories have to sit next to each other in the same parent folder. Nesting them inside the main repo is exactly what breaks the build tools.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:storefront-reference-architecture"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/storefront-reference-architecture.md"
+  },
+  {
+   "id": "sf-002139",
+   "area": "data-cloud-and-ai",
+   "t": "When two Data 360 access policies conflict, a deny policy always overrides an allow policy.",
+   "f": "When two Data 360 access policies conflict, an allow policy always overrides a deny policy.",
+   "x": "Data 360 policy evaluation is deny-first: any matching deny wins over an allow. The false statement reverses that precedence, which would let a single broad allow undo a targeted restriction.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-access-policies",
+    "kt:attribute-based-access-control"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-access-policies.md"
+  },
+  {
+   "id": "sf-002140",
+   "area": "data-cloud-and-ai",
+   "t": "While the preactivated Allow All policy is active in Data 360, only deny policies change what users can access.",
+   "f": "While the preactivated Allow All policy is active in Data 360, only granular allow policies change what users can access.",
+   "x": "Allow All already grants users every object in their assigned data spaces, so extra allow policies add nothing visible; only deny policies narrow access. That is why granular allow policies are tested before Allow All is removed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-access-policies",
+    "kt:data-spaces"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-access-policies.md"
+  },
+  {
+   "id": "sf-002141",
+   "area": "data-cloud-and-ai",
+   "t": "Data 360 access policies use attribute-based access control, matching user attributes against tags and classifications on objects and fields.",
+   "f": "Data 360 access policies use role hierarchy and ownership, granting record access the way CRM sharing rules do.",
+   "x": "Data 360 policies are ABAC: conditions compare user attributes such as department or permissions with the tags on data, so newly tagged fields are covered automatically. Ownership- and role-based access is the CRM sharing model, which the article contrasts with these policies.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-access-policies",
+    "kt:attribute-based-access-control",
+    "kt:data-360-tagging-and-classification",
+    "kt:salesforce-sharing-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-access-policies.md"
+  },
+  {
+   "id": "sf-002142",
+   "area": "data-cloud-and-ai",
+   "t": "A Private Connect route for Data 360 adds 500 credits per GB transferred on top of zero copy federation's 70 credits per million rows accessed.",
+   "f": "A Private Connect route for Data 360 adds 50 credits per GB transferred on top of zero copy federation's 70 credits per million rows accessed.",
+   "x": "Data 360 charges the private connection separately at 500 credits per GB, which is why high-volume federated queries need a cost check. The false statement understates that surcharge tenfold.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:private-connect-for-data-360",
+    "kt:data-cloud-limits",
+    "kt:zero-copy-data-federation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/private-connect-for-data-360.md"
+  },
+  {
+   "id": "sf-002143",
+   "area": "data-cloud-and-ai",
+   "t": "Salesforce Private Connect for the core platform does not work with Data 360, which needs its own separately priced Private Connect for Data 360.",
+   "f": "Salesforce Private Connect for the core platform also covers Data 360, so no separate Private Connect for Data 360 purchase is needed.",
+   "x": "The two are distinct products priced separately, and the older core-platform Private Connect cannot route Data 360 traffic. Assuming one license covers both would leave Data 360 federation on public endpoints.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:private-connect-for-data-360",
+    "kt:salesforce-private-connect"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/private-connect-for-data-360.md"
+  },
+  {
+   "id": "sf-002144",
+   "area": "data-cloud-and-ai",
+   "t": "For Amazon Redshift, Private Connect for Data 360 supports only self-managed PrivateLink, where the customer builds an endpoint service behind a network load balancer.",
+   "f": "For Amazon Redshift, Private Connect for Data 360 supports only the Redshift-managed endpoint, so the customer builds no endpoint service or load balancer.",
+   "x": "Data 360 can't yet use Redshift-managed endpoints, so the customer creates a PrivateLink endpoint service fronted by a network load balancer and allows the Data 360 principal. The false statement swaps in the unsupported option.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:private-connect-for-data-360",
+    "kt:aws-privatelink"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/private-connect-for-data-360.md"
+  },
+  {
+   "id": "sf-002145",
+   "area": "data-model",
+   "t": "External and indirect lookups are created by converting an existing field on the external object with Change Field Type, not by adding a new relationship object.",
+   "f": "External and indirect lookups are created on the parent object's page layout by adding a related list, not by converting a field on the external object.",
+   "x": "Both lookup types come from editing the key column on the child external object and choosing Change Field Type. The related list on the parent's layout is the result of saving that change, not the way the relationship is defined.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:external-lookup-and-indirect-lookup-relationships",
+    "kt:external-objects",
+    "kt:page-layouts"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/external-lookup-and-indirect-lookup-relationships.md"
+  },
+  {
+   "id": "sf-002146",
+   "area": "data-model",
+   "t": "A custom Apex Connector Framework adapter must declare and populate a column named ExternalId, which Salesforce maps to the external object's External ID field.",
+   "f": "A custom Apex Connector Framework adapter must declare and populate a column named RecordKey, which Salesforce maps to the external object's External ID field.",
+   "x": "Salesforce expects the adapter's ExternalId column and maps it to the External ID standard field that lookups match on. The false statement invents a different required column name.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:external-lookup-and-indirect-lookup-relationships",
+    "kt:apex-connector-framework"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/external-lookup-and-indirect-lookup-relationships.md"
+  },
+  {
+   "id": "sf-002147",
+   "area": "data-model",
+   "t": "Salesforce stores each External ID it retrieves from an external data source, except for high-data-volume sources, so External IDs shouldn't hold sensitive values.",
+   "f": "Salesforce stores each External ID it retrieves only for high-data-volume external data sources, so External IDs can safely hold sensitive values elsewhere.",
+   "x": "Retrieved External IDs are persisted in the org for every data source except high-data-volume ones, so sensitive keys would end up stored in Salesforce. The false statement inverts the exception and the resulting advice.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:external-lookup-and-indirect-lookup-relationships",
+    "kt:external-objects",
+    "kt:salesforce-connect"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/external-lookup-and-indirect-lookup-relationships.md"
+  },
+  {
+   "id": "sf-002148",
+   "area": "data-model",
+   "t": "No Salesforce org can hold more than 3,000 custom objects in total, created or installed, and that ceiling can't be raised.",
+   "f": "No Salesforce org can hold more than 3,000 custom objects in total, created or installed, but Support can raise that ceiling on request.",
+   "x": "The 3,000 custom object ceiling is a hard cap that applies on top of the edition allocation and has no exception process. The false statement treats it like a soft limit that a Support case could lift.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:object-limits-and-allocations",
+    "kt:custom-objects"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/object-limits-and-allocations.md"
+  },
+  {
+   "id": "sf-002149",
+   "area": "data-model",
+   "t": "An object's lookup and master-detail fields together default to 40, with a hard maximum of 50 reachable through a limits case.",
+   "f": "An object's lookup and master-detail fields together default to 25, with a hard maximum of 40 reachable through a limits case.",
+   "x": "Custom relationship fields start at 40 per object and can be lifted to at most 50, though not in Developer Edition orgs. The 25-to-40 numbers belong to roll-up summary fields, not relationship fields.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:object-limits-and-allocations",
+    "kt:lookup-vs-master-detail"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/object-limits-and-allocations.md"
+  },
+  {
+   "id": "sf-002150",
+   "area": "data-model",
+   "t": "Custom objects from a publicly listed AppExchange managed package don't count against the edition's custom object allocation, but objects from unlocked packages do.",
+   "f": "Custom objects from unlocked packages don't count against the edition's custom object allocation, but objects from publicly listed AppExchange managed packages do.",
+   "x": "Only publicly listed managed packages get the exemption; unpublished managed, unmanaged and unlocked package objects all consume the allocation. The false statement swaps which package type is exempt.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:object-limits-and-allocations",
+    "kt:custom-objects",
+    "kt:second-generation-managed-packages"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/object-limits-and-allocations.md"
+  },
+  {
+   "id": "sf-002151",
+   "area": "development",
+   "t": "In Apex, Schema.SObjectType and Schema.SObjectField tokens are serializable references, while describe results are not serializable.",
+   "f": "In Apex, describe results are serializable references, while Schema.SObjectType and Schema.SObjectField tokens are not serializable.",
+   "x": "Tokens are lightweight, compile-time-checked references that can be serialized; describe results are heavier runtime objects that can't. The false statement swaps the two, which matters when storing schema references in state.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-schema-describe-methods",
+    "kt:dynamic-apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-schema-describe-methods.md"
+  },
+  {
+   "id": "sf-002152",
+   "area": "development",
+   "t": "Schema.describeSObjects loads child relationships lazily by default, using the DEFERRED option unless SObjectDescribeOptions.FULL is passed.",
+   "f": "Schema.describeSObjects loads child relationships up front by default, using the FULL option unless SObjectDescribeOptions.DEFERRED is passed.",
+   "x": "The default for describeSObjects is deferred loading, where child relationships are fetched on first use; FULL must be requested to load them eagerly. The false statement reverses the default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-schema-describe-methods",
+    "kt:apex"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-schema-describe-methods.md"
+  },
+  {
+   "id": "sf-002153",
+   "area": "development",
+   "t": "DescribeFieldResult.getPicklistValues() returns only a field's active picklist values and throws a runtime error on a non-picklist field.",
+   "f": "DescribeFieldResult.getPicklistValues() returns a field's active and inactive picklist values and returns an empty list on a non-picklist field.",
+   "x": "getPicklistValues() exposes only active values, and calling it on a field that isn't a picklist raises a runtime error rather than returning nothing. Code that needs safe behaviour must check the field's type first.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-schema-describe-methods",
+    "kt:picklist-fields"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-schema-describe-methods.md"
+  },
+  {
+   "id": "sf-002154",
+   "area": "development",
+   "t": "Among Mobile Sync's built-in sync-down targets, only the SOQL target supports incremental reSync; MRU and SOSL targets do not.",
+   "f": "Among Mobile Sync's built-in sync-down targets, only the SOSL target supports incremental reSync; MRU and SOQL targets do not.",
+   "x": "reSync relies on modification timestamps from a saved query, which the built-in SOQL target provides; MRU and SOSL targets can't resume incrementally. The false statement credits the wrong target.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mobile-sync",
+    "kt:soql",
+    "kt:sosl"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/mobile-sync.md"
+  },
+  {
+   "id": "sf-002155",
+   "area": "development",
+   "t": "Mobile Sync's incremental reSync never notices server-side deletions, so removed records linger locally as ghosts until cleanResyncGhosts runs.",
+   "f": "Mobile Sync's incremental reSync removes records deleted on the server automatically, so cleanResyncGhosts is only needed after a full sync.",
+   "x": "reSync only fetches records modified since the last run, so deletions leave ghost records on the device. cleanResyncGhosts compares local IDs with the server's list to remove them, and it is costly enough to run only occasionally.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mobile-sync",
+    "kt:smartstore"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/mobile-sync.md"
+  },
+  {
+   "id": "sf-002156",
+   "area": "development",
+   "t": "Mobile Sync's LEAVE_IF_CHANGED merge mode compares a modification-date field and behaves like an overwrite when that field is missing.",
+   "f": "Mobile Sync's LEAVE_IF_CHANGED merge mode compares record field values and blocks the sync with an error when no modification-date field exists.",
+   "x": "LEAVE_IF_CHANGED detects conflicts through a date field, lastModifiedDate by default; without it the mode silently overwrites. It doesn't compare values or raise an error, and it remains a best-effort guard.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mobile-sync",
+    "kt:mobile-sdk"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/mobile-sync.md"
+  },
+  {
+   "id": "sf-002157",
+   "area": "devops-and-alm",
+   "t": "In Agentforce Vibes Plan mode, the agent reviews metadata and maps dependencies first, and no files change until the developer approves the plan.",
+   "f": "In Agentforce Vibes Plan mode, the agent edits files while it maps dependencies, and the developer approves the plan after the changes are made.",
+   "x": "Plan mode separates analysis from action: the agent proposes a plan and touches no files until it is approved. The false statement has the agent change code before approval, which defeats the human checkpoint.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-vibes",
+    "kt:agentforce"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/agentforce-vibes.md"
+  },
+  {
+   "id": "sf-002158",
+   "area": "devops-and-alm",
+   "t": "Agentforce Vibes is supported in Developer, Enterprise, Partner Developer, Performance and Unlimited editions, but not in Professional, Group or Essentials.",
+   "f": "Agentforce Vibes is supported in Professional, Enterprise, Partner Developer, Performance and Unlimited editions, but not in Developer, Group or Essentials.",
+   "x": "Salesforce lists Developer, Enterprise, Partner Developer, Performance and Unlimited as supported and excludes Group, Professional and Essentials. The false statement swaps Developer and Professional.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-vibes",
+    "kt:salesforce-dx"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/agentforce-vibes.md"
+  },
+  {
+   "id": "sf-002159",
+   "area": "devops-and-alm",
+   "t": "Agentforce Vibes is on by default in scratch orgs created from an enabled Dev Hub, and a scratch org definition can opt out through AgentforceForDevelopersSettings.",
+   "f": "Agentforce Vibes is off by default in scratch orgs created from an enabled Dev Hub, and a scratch org definition must opt in through AgentforceForDevelopersSettings.",
+   "x": "Scratch orgs from a Vibes-enabled Dev Hub inherit it switched on, and the definition file's AgentforceForDevelopersSettings is the opt-out. The false statement reverses the default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-vibes",
+    "kt:scratch-orgs"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/agentforce-vibes.md"
+  },
+  {
+   "id": "sf-002160",
+   "area": "devops-and-alm",
+   "t": "sf data export tree returns at most 2,000 records per SOQL query, and Salesforce points datasets of 3,000 records or more to the bulk commands.",
+   "f": "sf data export tree returns at most 50,000 records per SOQL query, and Salesforce points datasets of 3,000 records or more to the bulk commands.",
+   "x": "Tree export is capped at 2,000 records per query and is meant for small related seed datasets under 3,000 records; larger extracts go through the Bulk API 2.0-based commands. The false statement inflates the per-query cap.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-cli-data-commands",
+    "kt:salesforce-cli",
+    "kt:composite-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/salesforce-cli-data-commands.md"
   }
  ]
 }

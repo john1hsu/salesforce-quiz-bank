@@ -1,0 +1,18 @@
+id: sf-002078
+product_area: data-model
+true_statement: Records in the Salesforce Recycle Bin don't count against data storage, and there is no limit on how many deleted items it holds.
+false_statement: Records in the Salesforce Recycle Bin count against data storage, and the bin holds at most 25 times the org's storage in megabytes.
+explanation: Recycle Bin items are excluded from data storage and the bin has no item cap. They still sit in the database and can slow queries in large orgs, which is a performance cost rather than a storage one.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/recycle-bin.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 8637cc49ddc47b43d11c98fde81d3abe459b6fde
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:recycle-bin
+- kt:large-data-volumes
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002102
+product_area: integration
+true_statement: The Visualizer Editor permission, needed to customize API Visualizer views, can be granted only in the root organization.
+false_statement: The Visualizer Editor permission, needed to customize API Visualizer views, can be granted in any business group of the organization.
+explanation: MuleSoft restricts Visualizer Editor to the root organization, though a custom role there can carry it. Viewing the graph only needs Runtime Manager's Read Applications permission.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/api-visualizer.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 8db569848157bbba790496c409ecb3abdaa6822e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:api-visualizer
+- kt:mulesoft-anypoint-platform
+difficulty: 3
+created: '2026-11-30'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002124
+product_area: architecture-practice
+true_statement: In Trailhead's value stream example, six stages each about 75% complete and accurate leave only around 18% of work flowing through without rework.
+false_statement: In Trailhead's value stream example, six stages each about 75% complete and accurate leave around 75% of work flowing through without rework.
+explanation: The chance of passing the whole stream cleanly is the product of each step's %C/A, so 0.75 multiplied six times gives roughly 18%. It does not stay at the per-step 75%.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/value-stream-mapping.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 82d6e7a4bde321d2a59718642df6ec40a0b3a762
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:value-stream-mapping
+- kt:release-management
+difficulty: 3
+created: '2026-11-30'
+status: active

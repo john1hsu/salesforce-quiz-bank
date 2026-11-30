@@ -1,0 +1,18 @@
+id: sf-002095
+product_area: identity
+true_statement: The user-agent flow returns a refresh token only when the redirect URI is the /services/oauth2/success page or a custom non-HTTPS protocol.
+false_statement: The user-agent flow returns a refresh token only when the redirect URI is an HTTPS callback hosted on the app's own registered domain.
+explanation: Salesforce issues a refresh token in this flow only for the oauth2/success page or a custom protocol scheme. An ordinary HTTPS callback gets just the access token.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/user-agent-flow.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: d024ae077d68b7b9efe23d265bc2b573bc3609b8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:user-agent-flow
+- kt:refresh-token-policies
+difficulty: 3
+created: '2026-11-30'
+status: active

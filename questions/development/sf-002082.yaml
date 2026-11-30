@@ -1,0 +1,18 @@
+id: sf-002082
+product_area: development
+true_statement: Creating, editing or deleting a custom label requires the Customize Application permission, while adding a translation requires Manage Translation.
+false_statement: Creating, editing or deleting a custom label requires the Manage Translation permission, while adding a translation requires Customize Application.
+explanation: Label maintenance is governed by Customize Application, and translations by Manage Translation (or View Setup and Configuration plus being a designated translator). The false statement swaps the two permissions.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/custom-labels.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 3010688a75348fb1240a4ed6e990793ba2e9c13a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:custom-labels
+- kt:translation-workbench
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,20 @@
+id: sf-002135
+product_area: clouds-and-products
+true_statement: On Managed Runtime, PWA Kit environments have cookies disabled by default, and the allow_cookies setting turns them on.
+false_statement: On Managed Runtime, PWA Kit environments have cookies enabled by default, and the allow_cookies setting is needed only for Storefront Next.
+explanation: PWA Kit environments on MRT block cookies unless allow_cookies is set, supported from PWA Kit 3.1.0. Storefront Next environments are the ones that have cookies on by default.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/composable-storefront.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 119d91f5a5ec4f89ebc88941bfc81713f73803e8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:composable-storefront
+- kt:managed-runtime
+- kt:pwa-kit
+- kt:storefront-next
+difficulty: 2
+created: '2026-11-30'
+status: active

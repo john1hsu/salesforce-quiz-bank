@@ -1,0 +1,18 @@
+id: sf-002103
+product_area: platform-architecture
+true_statement: The concurrent long-running Apex limit counts synchronous Apex transactions once each has run for longer than 5 seconds.
+false_statement: The concurrent long-running Apex limit counts synchronous Apex transactions once each has run for longer than 20 seconds.
+explanation: The Apex threshold is 5 seconds; 20 seconds is the threshold of the separate concurrent API request limit for inbound calls. Asynchronous Apex doesn't count at all.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/concurrent-long-running-apex-limit.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: e23958d15dd19bde78e04c3b771eeadf8aefd121
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:concurrent-long-running-apex-limit
+- kt:api-request-limits
+difficulty: 2
+created: '2026-11-30'
+status: active

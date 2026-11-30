@@ -1,0 +1,18 @@
+id: sf-002137
+product_area: clouds-and-products
+true_statement: SFRA replaces the old OnRequest and OnSession entry points with hooks, and those hooks cannot access the request or response objects.
+false_statement: SFRA keeps the old OnRequest and OnSession entry points, which receive the request and response objects so they can modify them.
+explanation: SFRA doesn't use OnRequest or OnSession; it handles those moments with hooks instead. The hooks have no access to the request or response objects.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/storefront-reference-architecture.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 78514cad850c26934e5849451f9f44de1d85b7bd
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:storefront-reference-architecture
+- kt:b2c-commerce
+difficulty: 3
+created: '2026-11-30'
+status: active

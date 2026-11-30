@@ -1,0 +1,18 @@
+id: sf-002088
+product_area: devops-and-alm
+true_statement: The Salesforce DX MCP Server needs no secrets in its configuration; it reads the encrypted auth files of orgs already authorized locally.
+false_statement: The Salesforce DX MCP Server needs each org's access token and client secret stored in its MCP client configuration.
+explanation: The server reuses the encrypted auth files created when orgs are authorized locally, and its tools pass usernames rather than tokens. No tokens or secrets go in the client configuration.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/salesforce-dx-mcp-server.md
+  commit: 91e7ddd00f16a93e4a9621d3ba1944439865fd06
+  blob: 179e99a7c517f4c8cba81fae79ee3d82b8650e66
+verified_release: Winter '27
+feature_status: beta
+concepts:
+- kt:salesforce-dx-mcp-server
+- kt:salesforce-cli
+difficulty: 2
+created: '2026-11-30'
+status: active
