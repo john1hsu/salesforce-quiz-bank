@@ -1,0 +1,18 @@
+id: sf-002228
+product_area: devops-and-alm
+true_statement: To use the ISV Customer Debugger, LMO users need the View and Debug Managed Apex permission through a profile or permission set.
+false_statement: To use the ISV Customer Debugger, LMO users need the Author Apex permission through a profile or permission set.
+explanation: The partner grants View and Debug Managed Apex in its License Management Org to the support or engineering users who will debug. Author Apex is a different permission for writing code.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/isv-customer-debugger.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: f30ac0cc14a162f9ab6b6141deef3555f5cbed6a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:isv-customer-debugger
+- kt:license-management-app
+difficulty: 2
+created: '2026-12-01'
+status: active

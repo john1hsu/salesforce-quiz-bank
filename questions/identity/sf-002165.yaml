@@ -1,0 +1,17 @@
+id: sf-002165
+product_area: identity
+true_statement: RFC 4226 requires an HOTP shared secret of at least 128 bits and recommends 160 bits.
+false_statement: RFC 4226 requires an HOTP shared secret of at least 64 bits and recommends 128 bits.
+explanation: The HOTP spec puts the minimum secret length at 128 bits, with 160 bits as the recommended size. The false statement halves both numbers.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/hmac-based-one-time-password.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: baa5a5f17d76cf3e02a667dea785fbe8c8b3402c
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:hmac-based-one-time-password
+difficulty: 3
+created: '2026-12-01'
+status: active

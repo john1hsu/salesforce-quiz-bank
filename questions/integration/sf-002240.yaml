@@ -1,0 +1,18 @@
+id: sf-002240
+product_area: integration
+true_statement: The Runtime Manager agent works only with Enterprise Edition Mule runtimes, not the community edition, and needs a current enterprise license.
+false_statement: The Runtime Manager agent works with both Enterprise Edition and community edition Mule runtimes, with no enterprise license required.
+explanation: Managing a self-hosted runtime from Runtime Manager requires the Enterprise Edition and a valid license. The community edition can't be registered through the agent.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/runtime-manager-agent.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 36624953797710c6ce560d39985628b39a2be6f0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:runtime-manager-agent
+- kt:mule-runtime-engine
+difficulty: 2
+created: '2026-12-01'
+status: active

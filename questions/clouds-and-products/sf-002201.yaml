@@ -1,0 +1,17 @@
+id: sf-002201
+product_area: clouds-and-products
+true_statement: A B2C Commerce production instance refuses uploads into its active code version, so new code goes to an inactive version that is then activated.
+false_statement: A B2C Commerce sandbox instance refuses uploads into its active code version, so new code goes to an inactive version that is then activated.
+explanation: Only production blocks uploads into the active version. Staging, development and sandbox instances accept uploads straight into the active one.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/business-manager.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: ec156f714538ea471c58f813a69926df6037d427
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:business-manager
+difficulty: 2
+created: '2026-12-01'
+status: active

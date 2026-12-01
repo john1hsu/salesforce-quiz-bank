@@ -1,0 +1,17 @@
+id: sf-002226
+product_area: devops-and-alm
+true_statement: App Analytics package usage summaries are collected only from production orgs, so trial and sandbox activity needs usage logs or snapshots instead.
+false_statement: App Analytics package usage summaries are collected from production, sandbox and trial orgs, so they cover presales trial activity on their own.
+explanation: Summaries roll up production usage only. Usage logs also cover sandbox and trial orgs, and snapshots cover trials, which is why presales questions need those types.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/agentexchange-app-analytics.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 4ff2a1bc9d1e3014ef5557cd81136fc9c5f9ca32
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentexchange-app-analytics
+difficulty: 2
+created: '2026-12-01'
+status: active

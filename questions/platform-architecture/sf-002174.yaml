@@ -1,0 +1,17 @@
+id: sf-002174
+product_area: platform-architecture
+true_statement: Apex CPU time excludes both database time for SOQL, SOSL and DML and the time spent waiting for callouts to return.
+false_statement: Apex CPU time excludes the time spent waiting for callouts to return but includes database time for SOQL, SOSL and DML.
+explanation: Neither database work nor callout waits are charged to the CPU governor, so elapsed time can exceed 10 seconds while CPU time stays under. Only app-server processing, including DML handling on the app server, counts.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/apex-cpu-time-limit.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 6e573b3217eb061b00a4fcee7782d02676a35496
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-cpu-time-limit
+difficulty: 2
+created: '2026-12-01'
+status: active

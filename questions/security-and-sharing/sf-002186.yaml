@@ -1,0 +1,19 @@
+id: sf-002186
+product_area: security-and-sharing
+true_statement: Salesforce manual sharing, where a record owner shares an individual record, is an example of discretionary access control.
+false_statement: Salesforce manual sharing, where a record owner shares an individual record, is an example of role-based access control.
+explanation: Manual sharing leaves the decision to the record's owner, which is the defining trait of discretionary control. Role-based ideas show up in profiles, permission sets and permission set groups instead.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/access-control-models.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 411a6fea8305687d7293b27398e0b23d4283ef95
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:access-control-models
+- kt:salesforce-sharing-model
+- kt:role-based-access-control
+difficulty: 2
+created: '2026-12-01'
+status: active

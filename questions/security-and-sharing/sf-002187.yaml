@@ -1,0 +1,18 @@
+id: sf-002187
+product_area: security-and-sharing
+true_statement: In NIST SP 800-192, the safety property requires that an access control model never leak permissions to unauthorised principals.
+false_statement: In NIST SP 800-192, the separation-of-duty property requires that an access control model never leak permissions to unauthorised principals.
+explanation: 'Safety is the core correctness property about permission leakage. Separation of duty is a different constraint: no single user should hold enough privilege to misuse the system alone.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/access-control-models.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 411a6fea8305687d7293b27398e0b23d4283ef95
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:access-control-models
+- kt:separation-of-duties
+difficulty: 2
+created: '2026-12-01'
+status: active

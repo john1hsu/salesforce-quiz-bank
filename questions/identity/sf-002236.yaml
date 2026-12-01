@@ -1,0 +1,18 @@
+id: sf-002236
+product_area: identity
+true_statement: Salesforce's separate SAML assertion flow lets orgs already using SAML SSO federate with the API without a connected app.
+false_statement: Salesforce's SAML bearer assertion flow lets orgs already using SAML SSO federate with the API without a connected app.
+explanation: The two flows are easy to confuse. The SAML bearer assertion flow needs a connected app with a registered certificate; the distinct SAML assertion flow is the one that works without a connected app.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/saml-bearer-assertion-flow.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 95a357960bae9816b8045f7c99df381948a5996d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:saml-bearer-assertion-flow
+- kt:single-sign-on-saml
+difficulty: 3
+created: '2026-12-01'
+status: active

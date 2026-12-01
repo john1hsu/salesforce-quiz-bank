@@ -1,0 +1,17 @@
+id: sf-002197
+product_area: automation
+true_statement: The flow Send Email action caps recipients at 150 per send, counted across the To, CC, BCC and recipient ID inputs combined.
+false_statement: The flow Send Email action caps recipients at 150 per input, so the To, CC and BCC inputs can each hold 150 addresses.
+explanation: The 150 limit is a single combined budget for every recipient input in one send, not a separate allowance for each list.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/send-email-action.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 1aafc7e9acfeed93c3c8e493ec0bd485c38a1955
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:send-email-action
+difficulty: 2
+created: '2026-12-01'
+status: active

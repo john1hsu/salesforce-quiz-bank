@@ -1,0 +1,17 @@
+id: sf-002203
+product_area: clouds-and-products
+true_statement: SCAPI Shopper API calls time out after 10 seconds, while Admin API calls time out after 60 seconds, both returning HTTP 504.
+false_statement: SCAPI Shopper API calls time out after 60 seconds, while Admin API calls time out after 10 seconds, both returning HTTP 504.
+explanation: Customer-facing Shopper APIs get the shorter 10-second limit, and merchant-facing Admin APIs get 60 seconds. The false statement swaps the two.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/salesforce-commerce-api.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 3a0c0bc35b97924893123c48e9b9dcb15b847519
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-commerce-api
+difficulty: 2
+created: '2026-12-01'
+status: active

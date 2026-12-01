@@ -1,0 +1,18 @@
+id: sf-002217
+product_area: data-model
+true_statement: A self-lookup lets a record point at itself unless a lookup filter blocks it, for example by requiring the target's record ID to differ from the current record's.
+false_statement: A self-lookup can never point a record at itself, because Salesforce automatically excludes the current record from the lookup search.
+explanation: A raw self-lookup allows any record of the object, including the same one. Trailhead's example adds a required lookup filter comparing record IDs to stop that self-loop.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/self-relationships.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 6317b8621ef3713a52a415bd5c299c99ba2666ed
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:self-relationships
+- kt:lookup-filters
+difficulty: 2
+created: '2026-12-01'
+status: active

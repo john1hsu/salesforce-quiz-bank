@@ -1,0 +1,18 @@
+id: sf-002232
+product_area: identity
+true_statement: Under RFC 7662, introspecting an unknown, expired or revoked token returns HTTP 200 with active set to false rather than an error.
+false_statement: Under RFC 7662, introspecting an unknown, expired or revoked token returns HTTP 401 with an invalid_token error rather than a response body.
+explanation: Introspection always answers with a JSON body whose required active flag tells the caller the token's state. An inactive token is a normal result, not an error.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/oauth-token-revocation-and-introspection.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: acf3f70c6ae7baf41387e2e6e9236d0ec057607e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:oauth-token-revocation-and-introspection
+- kt:oauth-2-0
+difficulty: 2
+created: '2026-12-01'
+status: active

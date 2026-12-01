@@ -1,0 +1,18 @@
+id: sf-002182
+product_area: public-sector-and-compliance
+true_statement: Under FedRAMP's 2026 rules, an agency writes one SSP for its own information system rather than a separate SSP for each cloud service it uses.
+false_statement: Under FedRAMP's 2026 rules, an agency writes a separate SSP for each cloud service it uses rather than one SSP for its own information system.
+explanation: The agency's plan covers its whole system and explains how it uses each certified cloud offering, pointing to the provider's package for evidence instead of duplicating it per service.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/system-security-plan.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 843567eeb43596360fc6715374aabbe719fa86de
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:system-security-plan
+- kt:fedramp
+difficulty: 2
+created: '2026-12-01'
+status: active

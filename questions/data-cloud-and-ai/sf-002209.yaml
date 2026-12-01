@@ -1,0 +1,18 @@
+id: sf-002209
+product_area: data-cloud-and-ai
+true_statement: Data 360 tag propagation carries tags from a source object to related downstream objects, such as the Unified Individual profile.
+false_statement: Data 360 tag propagation carries tags from the Unified Individual profile back upstream to the source objects that feed it.
+explanation: Propagation flows downstream so sensitive data keeps its label as it is unified and transformed. It doesn't push tags from profiles back to their sources.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-tagging-and-classification.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 312e9c6ef9809255dfe7b513db48b46a2c18bf6d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-tagging-and-classification
+- kt:identity-resolution
+difficulty: 2
+created: '2026-12-01'
+status: active

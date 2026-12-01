@@ -1,0 +1,17 @@
+id: sf-002194
+product_area: automation
+true_statement: A Flow Boolean variable should be set with the True or False global constants, because Flow Builder treats the typed words true and false as text.
+false_statement: A Flow Boolean variable can be set by typing the words true or false, because Flow Builder converts those words to Boolean values automatically.
+explanation: Typed words are read as text, so Boolean assignments should use the global constants. Relying on typed true or false leads to type mismatches.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-variables.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 0690ed41762a9f8ce04cd69c743388e30943cb1c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-variables
+difficulty: 2
+created: '2026-12-01'
+status: active

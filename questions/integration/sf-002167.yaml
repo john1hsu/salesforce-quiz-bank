@@ -1,0 +1,17 @@
+id: sf-002167
+product_area: integration
+true_statement: A CloudHub 2.0 app can run up to 8 replicas, or up to 16 with the Anypoint Integration Advanced package or a Platinum or Titanium subscription.
+false_statement: A CloudHub 2.0 app can run up to 4 replicas, or up to 8 with the Anypoint Integration Advanced package or a Platinum or Titanium subscription.
+explanation: The standard ceiling is eight replicas per app, doubling to sixteen with Integration Advanced or a Platinum or Titanium subscription. The false statement halves both limits.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/cloudhub-2.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: a997e7d87e61410e42b9a2e6e49e40e171d905d9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:cloudhub-2
+difficulty: 2
+created: '2026-12-01'
+status: active

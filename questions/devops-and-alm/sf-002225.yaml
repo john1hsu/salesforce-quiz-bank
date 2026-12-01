@@ -1,0 +1,17 @@
+id: sf-002225
+product_area: devops-and-alm
+true_statement: App Analytics package usage summaries stay downloadable for 10 years, while package usage logs and subscriber snapshots are kept for 45 days.
+false_statement: App Analytics package usage logs stay downloadable for 10 years, while package usage summaries and subscriber snapshots are kept for 45 days.
+explanation: Monthly summaries are small and kept for a decade. The detailed daily logs and the snapshots are only available for 45 days, so partners need to pull them regularly.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/agentexchange-app-analytics.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 4ff2a1bc9d1e3014ef5557cd81136fc9c5f9ca32
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentexchange-app-analytics
+difficulty: 2
+created: '2026-12-01'
+status: active

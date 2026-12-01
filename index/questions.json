@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 2149,
- "active": 2149,
+ "count": 2237,
+ "active": 2237,
  "questions": [
   {
    "id": "sf-000001",
@@ -36894,6 +36894,1474 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/salesforce-cli-data-commands.md"
+  },
+  {
+   "id": "sf-002161",
+   "area": "identity",
+   "t": "CTAP2 messages between a client and a roaming authenticator are encoded in a canonical form of CBOR.",
+   "f": "CTAP2 messages between a client and a roaming authenticator are encoded in a canonical form of JSON.",
+   "x": "CTAP2 uses canonical CBOR, a compact binary encoding, for its messages. JSON is what the browser-side WebAuthn API deals in, not the authenticator protocol.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:client-to-authenticator-protocol",
+    "kt:security-keys"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/client-to-authenticator-protocol.md"
+  },
+  {
+   "id": "sf-002162",
+   "area": "identity",
+   "t": "In CTAP2, authenticatorMakeCredential creates a new key pair during registration, while authenticatorGetAssertion signs a challenge to authenticate.",
+   "f": "In CTAP2, authenticatorGetAssertion creates a new key pair during registration, while authenticatorMakeCredential signs a challenge to authenticate.",
+   "x": "MakeCredential backs the WebAuthn registration ceremony by generating a key pair for the relying party. GetAssertion is the authentication step that signs a challenge with an existing credential, so the false statement swaps their roles.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:client-to-authenticator-protocol",
+    "kt:webauthn"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/client-to-authenticator-protocol.md"
+  },
+  {
+   "id": "sf-002163",
+   "area": "identity",
+   "t": "CTAP2 requests a discoverable (resident) credential through the \"rk\" option, which defaults to false.",
+   "f": "CTAP2 requests a discoverable (resident) credential through the \"rk\" option, which defaults to true.",
+   "x": "Discoverable credentials live on the authenticator and enable username-less sign-in, but they are only created when the client sets \"rk\"; by default the option is false.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:client-to-authenticator-protocol",
+    "kt:passkeys"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/client-to-authenticator-protocol.md"
+  },
+  {
+   "id": "sf-002164",
+   "area": "identity",
+   "t": "RFC 4226 requires HOTP codes to be at least 6 digits long and allows 7 or 8 digits.",
+   "f": "RFC 4226 requires HOTP codes to be at least 8 digits long and allows 9 or 10 digits.",
+   "x": "The HOTP RFC sets a six-digit floor and permits seven or eight digits, suggesting the longer codes when more security is needed. Eight is the upper option, not the minimum.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:hmac-based-one-time-password"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/hmac-based-one-time-password.md"
+  },
+  {
+   "id": "sf-002165",
+   "area": "identity",
+   "t": "RFC 4226 requires an HOTP shared secret of at least 128 bits and recommends 160 bits.",
+   "f": "RFC 4226 requires an HOTP shared secret of at least 64 bits and recommends 128 bits.",
+   "x": "The HOTP spec puts the minimum secret length at 128 bits, with 160 bits as the recommended size. The false statement halves both numbers.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:hmac-based-one-time-password"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/hmac-based-one-time-password.md"
+  },
+  {
+   "id": "sf-002166",
+   "area": "identity",
+   "t": "An HOTP code has no built-in expiry because its moving factor is a counter, so the validator resynchronizes with a look-ahead window.",
+   "f": "An HOTP code expires after a 30-second step because its moving factor is a clock, so the validator needs no resynchronization window.",
+   "x": "HOTP advances a shared counter rather than a clock, so codes don't time out and drifting counters are handled by checking the next few values. The 30-second clock step belongs to TOTP.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:hmac-based-one-time-password",
+    "kt:time-based-one-time-password"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/hmac-based-one-time-password.md"
+  },
+  {
+   "id": "sf-002167",
+   "area": "integration",
+   "t": "A CloudHub 2.0 app can run up to 8 replicas, or up to 16 with the Anypoint Integration Advanced package or a Platinum or Titanium subscription.",
+   "f": "A CloudHub 2.0 app can run up to 4 replicas, or up to 8 with the Anypoint Integration Advanced package or a Platinum or Titanium subscription.",
+   "x": "The standard ceiling is eight replicas per app, doubling to sixteen with Integration Advanced or a Platinum or Titanium subscription. The false statement halves both limits.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:cloudhub-2"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/cloudhub-2.md"
+  },
+  {
+   "id": "sf-002168",
+   "area": "integration",
+   "t": "CloudHub 2.0 doesn't support persistent VM queues, so apps moving from CloudHub 1.0 should use Anypoint MQ instead.",
+   "f": "CloudHub 2.0 doesn't support Anypoint MQ, so apps moving from CloudHub 1.0 should use persistent VM queues instead.",
+   "x": "Persistent VM queues are one of the CloudHub 1.0 features that don't carry over, and Anypoint MQ is the suggested replacement. The false statement reverses which one is unsupported.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:cloudhub-2",
+    "kt:cloudhub"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/cloudhub-2.md"
+  },
+  {
+   "id": "sf-002169",
+   "area": "integration",
+   "t": "Local disk on a CloudHub 2.0 replica is cleared when the app restarts or redeploys, so persistent object stores need Object Store v2.",
+   "f": "Local disk on a CloudHub 2.0 replica survives app restarts and redeploys, so persistent object stores can rely on it instead of Object Store v2.",
+   "x": "Replica storage is wiped on restart or redeploy, which is why durable object store data has to live in Object Store v2. Relying on local disk would lose that data.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:cloudhub-2"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/cloudhub-2.md"
+  },
+  {
+   "id": "sf-002170",
+   "area": "integration",
+   "t": "If the Runtime Fabric agent stops or loses connectivity, deployed Mule apps and API gateways keep running and only management actions wait.",
+   "f": "If the Runtime Fabric agent stops or loses connectivity, deployed Mule apps and API gateways stop serving traffic until it reconnects.",
+   "x": "The agent only relays control-plane management into the cluster, so running workloads carry on without it. Deployments and other management changes simply queue until the agent is back.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:runtime-fabric"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/runtime-fabric.md"
+  },
+  {
+   "id": "sf-002171",
+   "area": "integration",
+   "t": "The Runtime Fabric agent itself opens the mTLS connection from the customer's cluster to the Anypoint control plane.",
+   "f": "The Anypoint control plane opens the mTLS connection into the customer's cluster to reach the Runtime Fabric agent.",
+   "x": "The link is initiated by the in-cluster agent, so the cluster doesn't need to accept inbound connections from MuleSoft's cloud. The false statement reverses the direction.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:runtime-fabric",
+    "kt:mutual-tls-authentication"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/runtime-fabric.md"
+  },
+  {
+   "id": "sf-002172",
+   "area": "integration",
+   "t": "Runtime Fabric gives each application its own Mule runtime server, so apps on several Mule versions can share one cluster.",
+   "f": "Runtime Fabric runs one shared Mule runtime server per cluster, so every app on that cluster must use the same Mule version.",
+   "x": "Because every application gets a separate Mule runtime, different runtime versions can coexist on the same Kubernetes resources. There is no single shared runtime per cluster.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:runtime-fabric",
+    "kt:mule-runtime-engine"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/runtime-fabric.md"
+  },
+  {
+   "id": "sf-002173",
+   "area": "platform-architecture",
+   "t": "The Apex CPU time limit is 10,000 milliseconds for a synchronous transaction and 60,000 milliseconds for an asynchronous one.",
+   "f": "The Apex CPU time limit is 10,000 milliseconds for a synchronous transaction and 120,000 milliseconds for an asynchronous one.",
+   "x": "Asynchronous Apex gets six times the synchronous 10-second budget, which is 60 seconds. Salesforce made the gap deliberate to push heavy work into queued jobs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-cpu-time-limit",
+    "kt:asynchronous-apex"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/apex-cpu-time-limit.md"
+  },
+  {
+   "id": "sf-002174",
+   "area": "platform-architecture",
+   "t": "Apex CPU time excludes both database time for SOQL, SOSL and DML and the time spent waiting for callouts to return.",
+   "f": "Apex CPU time excludes the time spent waiting for callouts to return but includes database time for SOQL, SOSL and DML.",
+   "x": "Neither database work nor callout waits are charged to the CPU governor, so elapsed time can exceed 10 seconds while CPU time stays under. Only app-server processing, including DML handling on the app server, counts.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-cpu-time-limit"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/apex-cpu-time-limit.md"
+  },
+  {
+   "id": "sf-002175",
+   "area": "platform-architecture",
+   "t": "Time spent evaluating a validation rule fired by an Apex DML statement counts toward that transaction's Apex CPU time.",
+   "f": "Time spent evaluating a validation rule fired by an Apex DML statement is excluded from that transaction's Apex CPU time.",
+   "x": "Declarative work in the same transaction draws from the same CPU budget, so validation formulas, flows and triggers all add up. That is why stacked automation can fail a simple save.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-cpu-time-limit",
+    "kt:order-of-execution"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/apex-cpu-time-limit.md"
+  },
+  {
+   "id": "sf-002176",
+   "area": "platform-architecture",
+   "t": "Runtime Fabric 3.0 needs at least two Kubernetes worker nodes, each with at least 2 CPU cores, 15 GiB of RAM and 250 GiB of free disk.",
+   "f": "Runtime Fabric 3.0 needs at least three Kubernetes worker nodes, each with at least 2 CPU cores, 15 GiB of RAM and 250 GiB of free disk.",
+   "x": "The documented minimum is two worker nodes at that per-node size. Three nodes is a common Kubernetes habit but not Runtime Fabric's stated requirement.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:kubernetes",
+    "kt:runtime-fabric"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/kubernetes.md"
+  },
+  {
+   "id": "sf-002177",
+   "area": "platform-architecture",
+   "t": "Runtime Fabric worker nodes must be x86-64 virtual machines; ARM nodes and AWS Fargate are not supported.",
+   "f": "Runtime Fabric worker nodes can be x86-64 or ARM virtual machines, and AWS Fargate is supported as a serverless node option.",
+   "x": "Runtime Fabric only supports x86-64 VM worker nodes, so ARM-based nodes and Fargate's serverless compute are both excluded.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:kubernetes",
+    "kt:runtime-fabric"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/kubernetes.md"
+  },
+  {
+   "id": "sf-002178",
+   "area": "platform-architecture",
+   "t": "In a Kubernetes control plane, kube-scheduler is the component that assigns each newly created, unscheduled Pod to a suitable node.",
+   "f": "In a Kubernetes control plane, kube-apiserver is the component that assigns each newly created, unscheduled Pod to a suitable node.",
+   "x": "Pod placement is kube-scheduler's job. kube-apiserver exposes the Kubernetes HTTP API that every cluster operation goes through, but it doesn't choose nodes.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:kubernetes"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/kubernetes.md"
+  },
+  {
+   "id": "sf-002179",
+   "area": "public-sector-and-compliance",
+   "t": "Under NIS2, an entity must send an early warning within 24 hours of becoming aware of a significant incident and a full notification within 72 hours.",
+   "f": "Under NIS2, an entity must send an early warning within 72 hours of becoming aware of a significant incident and a full notification within one month.",
+   "x": "NIS2 staggers reporting: early warning in 24 hours, incident notification in 72 hours, then a final report within a month. The false statement pushes each step one stage later.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:nis2-directive"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/nis2-directive.md"
+  },
+  {
+   "id": "sf-002180",
+   "area": "public-sector-and-compliance",
+   "t": "NIS2 requires Member States to allow maximum fines of at least €10 million or 2% of worldwide turnover for essential entities, whichever is higher.",
+   "f": "NIS2 requires Member States to allow maximum fines of at least €20 million or 4% of worldwide turnover for essential entities, whichever is higher.",
+   "x": "For essential entities the floor for the maximum fine is €10 million or 2% of global annual turnover; important entities face €7 million or 1.4%. The €20 million or 4% figures are GDPR-sized, not NIS2's.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:nis2-directive"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/nis2-directive.md"
+  },
+  {
+   "id": "sf-002181",
+   "area": "public-sector-and-compliance",
+   "t": "Under Implementing Regulation (EU) 2024/2690, a cloud service incident is significant if the service is completely unavailable for more than 30 minutes.",
+   "f": "Under Implementing Regulation (EU) 2024/2690, a cloud service incident is significant only if the service is completely unavailable for more than 24 hours.",
+   "x": "The implementing rules set a low bar for cloud providers: a full outage longer than 30 minutes is already a significant incident. Limited availability for many EU users over an hour also qualifies.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:nis2-directive"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/nis2-directive.md"
+  },
+  {
+   "id": "sf-002182",
+   "area": "public-sector-and-compliance",
+   "t": "Under FedRAMP's 2026 rules, an agency writes one SSP for its own information system rather than a separate SSP for each cloud service it uses.",
+   "f": "Under FedRAMP's 2026 rules, an agency writes a separate SSP for each cloud service it uses rather than one SSP for its own information system.",
+   "x": "The agency's plan covers its whole system and explains how it uses each certified cloud offering, pointing to the provider's package for evidence instead of duplicating it per service.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:system-security-plan",
+    "kt:fedramp"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/system-security-plan.md"
+  },
+  {
+   "id": "sf-002183",
+   "area": "public-sector-and-compliance",
+   "t": "A cloud provider writes its own FedRAMP SSP and may hire an advisor, but a 3PAO acting as that advisor can't also be its independent assessor.",
+   "f": "A cloud provider's FedRAMP SSP must be written by its independent assessor (3PAO), which then assesses the controls it documented.",
+   "x": "The SSP is the provider's own document. Independence matters at assessment time, so a third-party assessment organization that advised on the SSP is barred from assessing it.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:system-security-plan",
+    "kt:security-assessment-report"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/system-security-plan.md"
+  },
+  {
+   "id": "sf-002184",
+   "area": "public-sector-and-compliance",
+   "t": "In a FedRAMP SSP's Appendix A, any control with an implementation status short of \"Implemented\" is treated as other than satisfied at the independent assessment.",
+   "f": "In a FedRAMP SSP's Appendix A, a control marked \"Partially Implemented\" is treated as satisfied at the independent assessment if it has a planned completion date.",
+   "x": "Only fully implemented controls count as satisfied; planned or partial ones become findings and then POA&M items. A planned date doesn't change that, which is why an optimistic SSP just moves work downstream.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:system-security-plan",
+    "kt:plan-of-action-and-milestones"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/system-security-plan.md"
+  },
+  {
+   "id": "sf-002185",
+   "area": "security-and-sharing",
+   "t": "NIST SP 800-192 classes Chinese Wall as a historical access control model, because its decisions depend on what the subject has already accessed.",
+   "f": "NIST SP 800-192 classes Chinese Wall as a static access control model, because its decisions depend only on rules and attributes at request time.",
+   "x": "Historical models such as Chinese Wall and workflow policies look at a subject's past accesses. Static models like RBAC, ABAC and MLS decide from what holds at the moment of the request.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:access-control-models"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/access-control-models.md"
+  },
+  {
+   "id": "sf-002186",
+   "area": "security-and-sharing",
+   "t": "Salesforce manual sharing, where a record owner shares an individual record, is an example of discretionary access control.",
+   "f": "Salesforce manual sharing, where a record owner shares an individual record, is an example of role-based access control.",
+   "x": "Manual sharing leaves the decision to the record's owner, which is the defining trait of discretionary control. Role-based ideas show up in profiles, permission sets and permission set groups instead.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:access-control-models",
+    "kt:salesforce-sharing-model",
+    "kt:role-based-access-control"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/access-control-models.md"
+  },
+  {
+   "id": "sf-002187",
+   "area": "security-and-sharing",
+   "t": "In NIST SP 800-192, the safety property requires that an access control model never leak permissions to unauthorised principals.",
+   "f": "In NIST SP 800-192, the separation-of-duty property requires that an access control model never leak permissions to unauthorised principals.",
+   "x": "Safety is the core correctness property about permission leakage. Separation of duty is a different constraint: no single user should hold enough privilege to misuse the system alone.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:access-control-models",
+    "kt:separation-of-duties"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/access-control-models.md"
+  },
+  {
+   "id": "sf-002188",
+   "area": "security-and-sharing",
+   "t": "In an ABAC mechanism, the Policy Decision Point computes the grant or deny decision and the Policy Enforcement Point applies it at the resource.",
+   "f": "In an ABAC mechanism, the Policy Enforcement Point computes the grant or deny decision and the Policy Decision Point applies it at the resource.",
+   "x": "The PDP evaluates policy against attributes to reach a decision; the PEP sits at the resource and carries that decision out. The false statement swaps their roles.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:attribute-based-access-control",
+    "kt:xacml"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/attribute-based-access-control.md"
+  },
+  {
+   "id": "sf-002189",
+   "area": "security-and-sharing",
+   "t": "NIST SP 800-162 treats time of day, location and current threat level as environment conditions, independent of both subject and object.",
+   "f": "NIST SP 800-162 treats time of day, location and current threat level as subject attributes, because they describe the requester's context.",
+   "x": "Environment conditions are dynamic factors outside the requester and the resource. Subject attributes describe the requester itself, such as job title, department or clearance.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:attribute-based-access-control"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/attribute-based-access-control.md"
+  },
+  {
+   "id": "sf-002190",
+   "area": "security-and-sharing",
+   "t": "NIST SP 800-162 notes that a role can be treated as one subject attribute, making ACL and RBAC models special cases of ABAC.",
+   "f": "NIST SP 800-162 notes that an attribute can be treated as one role, making ABAC a special case of the RBAC model.",
+   "x": "Because a role is just one more attribute of the subject, ABAC can express RBAC and ACL policies, not the other way round. ABAC adds Boolean rules over many attributes.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:attribute-based-access-control",
+    "kt:role-based-access-control"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/attribute-based-access-control.md"
+  },
+  {
+   "id": "sf-002191",
+   "area": "architecture-practice",
+   "t": "In the INVEST checklist for user stories, the letters stand for Independent, Negotiable, Valuable, Estimable, Small and Testable.",
+   "f": "In the INVEST checklist for user stories, the letters stand for Independent, Necessary, Valuable, Estimable, Specific and Testable.",
+   "x": "Bill Wake's INVEST asks for Negotiable and Small stories. Small matters because smaller stories are estimated more accurately; Necessary and Specific aren't part of the acronym.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:user-stories"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/user-stories.md"
+  },
+  {
+   "id": "sf-002192",
+   "area": "architecture-practice",
+   "t": "Acceptance criteria are specific to one user story, while the definition of done is a quality bar shared by the whole team.",
+   "f": "The definition of done is specific to one user story, while acceptance criteria are a quality bar shared by the whole team.",
+   "x": "Each story carries its own testable acceptance criteria. The definition of done applies to all work, with items like test coverage targets and clean security scans.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:user-stories",
+    "kt:user-acceptance-testing"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/user-stories.md"
+  },
+  {
+   "id": "sf-002193",
+   "area": "architecture-practice",
+   "t": "In Ron Jeffries' Card, Conversation, Confirmation formula, a story's details are filled in through conversations among customers, users, developers and testers.",
+   "f": "In Ron Jeffries' Card, Conversation, Confirmation formula, a story's details must all be written on the card before any conversation with developers or testers.",
+   "x": "The card is only a durable placeholder; the detail comes from conversation, and confirmation shows the goals were met. Jeffries meant this to set social stories apart from documentary practices like use cases.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:user-stories",
+    "kt:requirements-gathering"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/user-stories.md"
+  },
+  {
+   "id": "sf-002194",
+   "area": "automation",
+   "t": "A Flow Boolean variable should be set with the True or False global constants, because Flow Builder treats the typed words true and false as text.",
+   "f": "A Flow Boolean variable can be set by typing the words true or false, because Flow Builder converts those words to Boolean values automatically.",
+   "x": "Typed words are read as text, so Boolean assignments should use the global constants. Relying on typed true or false leads to type mismatches.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-variables"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-variables.md"
+  },
+  {
+   "id": "sf-002195",
+   "area": "automation",
+   "t": "A screen flow launched from a record action expects an input variable named recordId to receive the current record's ID.",
+   "f": "A screen flow launched from a record action expects an input variable named currentRecord to receive the current record's ID.",
+   "x": "The record action passes the record ID into an input-enabled variable called recordId. A variable under any other name won't be filled automatically.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-variables",
+    "kt:screen-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-variables.md"
+  },
+  {
+   "id": "sf-002196",
+   "area": "automation",
+   "t": "Custom metadata is not a Flow global variable, so a flow has to fetch it with a Get Records element.",
+   "f": "Custom metadata is a Flow global variable, so a flow can read it directly without a Get Records element.",
+   "x": "Global variables cover things like the running user, the org, custom labels and the triggering record. Custom metadata records aren't among them and must be queried.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-variables",
+    "kt:get-records-element"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-variables.md"
+  },
+  {
+   "id": "sf-002197",
+   "area": "automation",
+   "t": "The flow Send Email action caps recipients at 150 per send, counted across the To, CC, BCC and recipient ID inputs combined.",
+   "f": "The flow Send Email action caps recipients at 150 per input, so the To, CC and BCC inputs can each hold 150 addresses.",
+   "x": "The 150 limit is a single combined budget for every recipient input in one send, not a separate allowance for each list.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:send-email-action"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/send-email-action.md"
+  },
+  {
+   "id": "sf-002198",
+   "area": "automation",
+   "t": "When the flow Send Email action uses a template or logs the email on send, the message counts toward the single email limit instead of the workflow email limit.",
+   "f": "When the flow Send Email action uses a template or logs the email on send, the message counts toward the workflow email limit instead of the single email limit.",
+   "x": "Choosing a template or activity logging switches the API behind the action to the single-email path. Plain subject-and-body sends without logging draw on the workflow email allowance instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:send-email-action",
+    "kt:email-templates"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/send-email-action.md"
+  },
+  {
+   "id": "sf-002199",
+   "area": "automation",
+   "t": "In a schedule-triggered flow, the Send Email action accepts only an organization-wide email address as its sender type.",
+   "f": "In a schedule-triggered flow, the Send Email action accepts only the default workflow user as its sender type.",
+   "x": "Scheduled flows have no interactive sender, so the action requires an org-wide address to be supplied. The default workflow user isn't a valid choice there.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:send-email-action",
+    "kt:organization-wide-email-addresses"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/send-email-action.md"
+  },
+  {
+   "id": "sf-002200",
+   "area": "clouds-and-products",
+   "t": "B2C Commerce code version retention can be set from 3 to 20 versions, with a default of 10, and the active version is never pruned.",
+   "f": "B2C Commerce code version retention can be set from 3 to 20 versions, with a default of 5, and the active version is never pruned.",
+   "x": "Business Manager keeps 10 code versions unless you change it within the 3 to 20 range. Automatic pruning skips both the active and the previously active version.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:business-manager",
+    "kt:b2c-commerce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/business-manager.md"
+  },
+  {
+   "id": "sf-002201",
+   "area": "clouds-and-products",
+   "t": "A B2C Commerce production instance refuses uploads into its active code version, so new code goes to an inactive version that is then activated.",
+   "f": "A B2C Commerce sandbox instance refuses uploads into its active code version, so new code goes to an inactive version that is then activated.",
+   "x": "Only production blocks uploads into the active version. Staging, development and sandbox instances accept uploads straight into the active one.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:business-manager"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/business-manager.md"
+  },
+  {
+   "id": "sf-002202",
+   "area": "clouds-and-products",
+   "t": "Business Manager extensions are declared in a bm_extensions.xml file in a custom cartridge added to the Sites-Site cartridge path.",
+   "f": "Business Manager extensions are declared in a bm_extensions.xml file in a custom cartridge added to the storefront site's cartridge path.",
+   "x": "Custom menus and actions extend the Business Manager site itself, so the cartridge goes on the Sites-Site path, which is read at server startup. A storefront cartridge path doesn't load them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:business-manager",
+    "kt:storefront-reference-architecture"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/business-manager.md"
+  },
+  {
+   "id": "sf-002203",
+   "area": "clouds-and-products",
+   "t": "SCAPI Shopper API calls time out after 10 seconds, while Admin API calls time out after 60 seconds, both returning HTTP 504.",
+   "f": "SCAPI Shopper API calls time out after 60 seconds, while Admin API calls time out after 10 seconds, both returning HTTP 504.",
+   "x": "Customer-facing Shopper APIs get the shorter 10-second limit, and merchant-facing Admin APIs get 60 seconds. The false statement swaps the two.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-commerce-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-commerce-api.md"
+  },
+  {
+   "id": "sf-002204",
+   "area": "clouds-and-products",
+   "t": "SCAPI Shopper APIs authenticate through SLAS, while Admin APIs authenticate through Account Manager.",
+   "f": "SCAPI Shopper APIs authenticate through Account Manager, while Admin APIs authenticate through SLAS.",
+   "x": "SLAS is the OAuth service built for shoppers, including anonymous ones at scale. Merchant-side Admin APIs use Account Manager credentials instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-commerce-api",
+    "kt:shopper-login-and-api-access-service"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-commerce-api.md"
+  },
+  {
+   "id": "sf-002205",
+   "area": "clouds-and-products",
+   "t": "SLAS rate limiting allows 24,000 requests per minute per production tenant and 500 per non-production tenant, answering excess calls with HTTP 429.",
+   "f": "SLAS load shedding allows 24,000 requests per minute per production tenant and 500 per non-production tenant, answering excess calls with HTTP 503.",
+   "x": "SLAS and OCI use rate limiting with 429 responses and a Retry-After value. Load shedding with 503 responses is how most other commerce endpoints protect themselves.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-commerce-api",
+    "kt:shopper-login-and-api-access-service"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-commerce-api.md"
+  },
+  {
+   "id": "sf-002206",
+   "area": "data-cloud-and-ai",
+   "t": "The Agentforce Mobile SDK lists iOS 17 and Android API level 29 as its minimum platform versions.",
+   "f": "The Agentforce Mobile SDK lists iOS 15 and Android API level 26 as its minimum platform versions.",
+   "x": "The SDK's overview sets the floor at iOS 17 and Android API 29, matching the React Native requirements of an iOS 17.0 target and minSdk 29. Older OS versions aren't supported.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-mobile-sdk"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-mobile-sdk.md"
+  },
+  {
+   "id": "sf-002207",
+   "area": "data-cloud-and-ai",
+   "t": "In the Agentforce Mobile SDK, service agent mode needs a Service Cloud Enhanced Chat deployment of type Mobile routed to the agent.",
+   "f": "In the Agentforce Mobile SDK, employee agent mode needs a Service Cloud Enhanced Chat deployment of type Mobile routed to the agent.",
+   "x": "Customer-facing service agents arrive through an Enhanced Chat embedded service deployment. Employee agents instead take the agent ID, user ID and My Domain URL with the user's OAuth token.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-mobile-sdk",
+    "kt:messaging-for-in-app-and-web",
+    "kt:agentforce-employee-agents"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-mobile-sdk.md"
+  },
+  {
+   "id": "sf-002208",
+   "area": "data-cloud-and-ai",
+   "t": "An Android app that talks to both an employee agent and a service agent through the Agentforce Mobile SDK needs a separate AgentforceClient for each.",
+   "f": "An Android app that talks to both an employee agent and a service agent through the Agentforce Mobile SDK can share one AgentforceClient for both.",
+   "x": "Each client is built from one AgentforceConfiguration for one agent mode, so mixing modes means keeping two long-lived clients.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-mobile-sdk"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-mobile-sdk.md"
+  },
+  {
+   "id": "sf-002209",
+   "area": "data-cloud-and-ai",
+   "t": "Data 360 tag propagation carries tags from a source object to related downstream objects, such as the Unified Individual profile.",
+   "f": "Data 360 tag propagation carries tags from the Unified Individual profile back upstream to the source objects that feed it.",
+   "x": "Propagation flows downstream so sensitive data keeps its label as it is unified and transformed. It doesn't push tags from profiles back to their sources.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-tagging-and-classification",
+    "kt:identity-resolution"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-tagging-and-classification.md"
+  },
+  {
+   "id": "sf-002210",
+   "area": "data-cloud-and-ai",
+   "t": "In Data 360, data purpose policies are the tag-driven policy type that governs activation, segmentation and sharing.",
+   "f": "In Data 360, data masking policies are the tag-driven policy type that governs activation, segmentation and sharing.",
+   "x": "Salesforce names three tag-driven policy types: access, masking and data purpose. Purpose policies cover how data is used downstream, while masking hides values from users without clearance.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-tagging-and-classification",
+    "kt:dynamic-data-masking-in-data-360"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-tagging-and-classification.md"
+  },
+  {
+   "id": "sf-002211",
+   "area": "data-cloud-and-ai",
+   "t": "Trailhead advises tagging Data 360 data selectively, starting with PII, because tagging everything adds overhead.",
+   "f": "Trailhead advises tagging all Data 360 data up front, starting with low-risk fields, because selective tagging adds overhead.",
+   "x": "The guidance is to begin with PII and then sensitive transactional data rather than labelling everything. Blanket tagging creates work without proportional benefit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-tagging-and-classification",
+    "kt:data-governance"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-tagging-and-classification.md"
+  },
+  {
+   "id": "sf-002212",
+   "area": "data-model",
+   "t": "In Trailhead's cleanup terms, an unused field was never populated, while an abandoned field once held data but has had no activity in the look-back window.",
+   "f": "In Trailhead's cleanup terms, an abandoned field was never populated, while an unused field once held data but has had no activity in the look-back window.",
+   "x": "Unused means no data ever; abandoned means past data but nothing recent, such as in the last 12 to 36 months. Abandoned fields may need their data archived before removal.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:field-usage-analysis",
+    "kt:custom-fields"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/field-usage-analysis.md"
+  },
+  {
+   "id": "sf-002213",
+   "area": "data-model",
+   "t": "The Where is this used? button in Setup lists references only for custom fields and doesn't cover every metadata type.",
+   "f": "The Where is this used? button in Setup lists references for both standard and custom fields and covers every metadata type.",
+   "x": "The button is limited to custom fields, and even there some metadata types aren't inspected. That is why its answer should be cross-checked with dependency queries and integration owners.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:field-usage-analysis",
+    "kt:custom-fields"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/field-usage-analysis.md"
+  },
+  {
+   "id": "sf-002214",
+   "area": "data-model",
+   "t": "Salesforce documents MetadataComponentDependency as a beta feature meant for evaluation rather than production use.",
+   "f": "Salesforce documents MetadataComponentDependency as a generally available feature supported for production use.",
+   "x": "The dependency object is still beta, so its documentation limits it to evaluation. Teams building cleanup tooling on it should treat results as partial.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:field-usage-analysis",
+    "kt:dependency-api",
+    "kt:tooling-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/field-usage-analysis.md"
+  },
+  {
+   "id": "sf-002215",
+   "area": "data-model",
+   "t": "Trailhead describes campaign hierarchies, built with the Parent Campaign field, as supporting up to five levels.",
+   "f": "Trailhead describes campaign hierarchies, built with the Parent Campaign field, as supporting up to ten levels.",
+   "x": "Campaigns can be nested five levels deep, and Trailhead notes three levels suit many companies. Results such as responses and converted leads roll up through the hierarchy.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:self-relationships"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/self-relationships.md"
+  },
+  {
+   "id": "sf-002216",
+   "area": "data-model",
+   "t": "A single SOQL child-to-parent path can climb at most five levels, so walking up a deep self-relationship tree needs several queries.",
+   "f": "A single SOQL child-to-parent path can climb at most ten levels, so walking up a deep self-relationship tree usually fits in one query.",
+   "x": "Dot-notation traversal stops at five parent levels. A hierarchy deeper than that, or of unknown depth, has to be walked in repeated queries.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:self-relationships",
+    "kt:soql"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/self-relationships.md"
+  },
+  {
+   "id": "sf-002217",
+   "area": "data-model",
+   "t": "A self-lookup lets a record point at itself unless a lookup filter blocks it, for example by requiring the target's record ID to differ from the current record's.",
+   "f": "A self-lookup can never point a record at itself, because Salesforce automatically excludes the current record from the lookup search.",
+   "x": "A raw self-lookup allows any record of the object, including the same one. Trailhead's example adds a required lookup filter comparing record IDs to stop that self-loop.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:self-relationships",
+    "kt:lookup-filters"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/self-relationships.md"
+  },
+  {
+   "id": "sf-002219",
+   "area": "development",
+   "t": "Application Development is the heaviest section of the B2C Commerce Developer exam, at 53% of the questions.",
+   "f": "Data Management Using Business Manager is the heaviest section of the B2C Commerce Developer exam, at 53% of the questions.",
+   "x": "Over half the exam covers coding topics like ISML, controllers, forms, hooks and jobs. Data Management Using Business Manager is 24%.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:b2c-commerce-developer-certification",
+    "kt:business-manager"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/b2c-commerce-developer-certification.md"
+  },
+  {
+   "id": "sf-002220",
+   "area": "development",
+   "t": "Questions on the current B2C Commerce Developer exam are aligned to the Spring '23 release, so newer tools such as the B2C CLI may not appear.",
+   "f": "Questions on the current B2C Commerce Developer exam are aligned to the Winter '26 release, so newer tools such as the B2C CLI are covered.",
+   "x": "The exam guide pins the questions to Spring '23. Features released since then, including the B2C CLI, may be missing from the exam.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:b2c-commerce-developer-certification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/b2c-commerce-developer-certification.md"
+  },
+  {
+   "id": "sf-002221",
+   "area": "development",
+   "t": "The B2C Commerce Developer exam guide targets developers with a year of general development experience plus three to six months in a B2C Commerce developer role.",
+   "f": "The B2C Commerce Developer exam guide targets developers with three years of general development experience plus two years in a B2C Commerce developer role.",
+   "x": "The intended candidate is fairly junior on the product: about a year of development overall and a few months of B2C Commerce work. Multi-year B2C experience is not the stated profile.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:b2c-commerce-developer-certification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/b2c-commerce-developer-certification.md"
+  },
+  {
+   "id": "sf-002222",
+   "area": "development",
+   "t": "SmartStore global stores survive logout, so the app itself must delete their data, unlike user stores, which are wiped at logout.",
+   "f": "SmartStore global stores are wiped at logout just like user stores, so the app never has to delete their data itself.",
+   "x": "Global stores aren't tied to Salesforce authentication and outlive the session, which is why Salesforce says to keep user-specific data out of them and clean them up in code.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:smartstore",
+    "kt:mobile-sdk"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/smartstore.md"
+  },
+  {
+   "id": "sf-002223",
+   "area": "development",
+   "t": "The Mobile SDK guide calls SmartStore like queries the slowest query type and points to match queries for fast full-text search.",
+   "f": "The Mobile SDK guide calls SmartStore match queries the slowest query type and points to like queries for fast full-text search.",
+   "x": "Match queries use full-text indexes and suit large data sets; like queries are the slow option. The false statement reverses them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:smartstore"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/smartstore.md"
+  },
+  {
+   "id": "sf-002224",
+   "area": "development",
+   "t": "SmartStore's Smart SQL is read-only: it runs SELECT statements, and writes go through the upsert and delete APIs.",
+   "f": "SmartStore's Smart SQL can run INSERT and UPDATE statements as well as SELECT, so writes don't need the upsert APIs.",
+   "x": "Smart SQL only reads, though it supports joins and aggregates. Adding or changing soup entries is done with calls such as upsertSoupEntries.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:smartstore"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/smartstore.md"
+  },
+  {
+   "id": "sf-002225",
+   "area": "devops-and-alm",
+   "t": "App Analytics package usage summaries stay downloadable for 10 years, while package usage logs and subscriber snapshots are kept for 45 days.",
+   "f": "App Analytics package usage logs stay downloadable for 10 years, while package usage summaries and subscriber snapshots are kept for 45 days.",
+   "x": "Monthly summaries are small and kept for a decade. The detailed daily logs and the snapshots are only available for 45 days, so partners need to pull them regularly.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentexchange-app-analytics"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/agentexchange-app-analytics.md"
+  },
+  {
+   "id": "sf-002226",
+   "area": "devops-and-alm",
+   "t": "App Analytics package usage summaries are collected only from production orgs, so trial and sandbox activity needs usage logs or snapshots instead.",
+   "f": "App Analytics package usage summaries are collected from production, sandbox and trial orgs, so they cover presales trial activity on their own.",
+   "x": "Summaries roll up production usage only. Usage logs also cover sandbox and trial orgs, and snapshots cover trials, which is why presales questions need those types.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentexchange-app-analytics"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/agentexchange-app-analytics.md"
+  },
+  {
+   "id": "sf-002227",
+   "area": "devops-and-alm",
+   "t": "An App Analytics download URL expires after 60 minutes, and a partner can download at most 20 GB of App Analytics data in 24 hours.",
+   "f": "An App Analytics download URL expires after 24 hours, and a partner can download at most 100 GB of App Analytics data in 24 hours.",
+   "x": "The link on a finished AppAnalyticsQueryRequest is short-lived at one hour, and daily downloads are capped at 20 GB.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentexchange-app-analytics",
+    "kt:license-management-app"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/agentexchange-app-analytics.md"
+  },
+  {
+   "id": "sf-002228",
+   "area": "devops-and-alm",
+   "t": "To use the ISV Customer Debugger, LMO users need the View and Debug Managed Apex permission through a profile or permission set.",
+   "f": "To use the ISV Customer Debugger, LMO users need the Author Apex permission through a profile or permission set.",
+   "x": "The partner grants View and Debug Managed Apex in its License Management Org to the support or engineering users who will debug. Author Apex is a different permission for writing code.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:isv-customer-debugger",
+    "kt:license-management-app"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/isv-customer-debugger.md"
+  },
+  {
+   "id": "sf-002229",
+   "area": "devops-and-alm",
+   "t": "In an ISV Customer Debugger session, breakpoints fire only for Apex run by the Login As user, not for events triggered by other users.",
+   "f": "In an ISV Customer Debugger session, breakpoints fire for Apex run by any user in the subscriber sandbox, not only the Login As user.",
+   "x": "The session is tied to the partner's Login As user, so only that user's transactions pause. Other users' activity in the sandbox runs straight through.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:isv-customer-debugger",
+    "kt:grant-login-access"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/isv-customer-debugger.md"
+  },
+  {
+   "id": "sf-002230",
+   "area": "devops-and-alm",
+   "t": "Salesforce tells partners to delete the local ISV debugging project afterwards and never commit the subscriber's metadata to version control.",
+   "f": "Salesforce tells partners to commit the local ISV debugging project to version control so the subscriber's metadata is ready for the next session.",
+   "x": "The retrieved project includes the customer's own code, which is their intellectual property. It should be removed after debugging, not stored in the partner's repository.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:isv-customer-debugger",
+    "kt:salesforce-extensions-for-vs-code"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/isv-customer-debugger.md"
+  },
+  {
+   "id": "sf-002231",
+   "area": "identity",
+   "t": "Revoking a Salesforce refresh token also invalidates every access token associated with it, while revoking an access token ends only that token.",
+   "f": "Revoking a Salesforce access token also invalidates its refresh token and sibling access tokens, while revoking a refresh token ends only that token.",
+   "x": "Revocation cascades from the refresh token down to its access tokens, which is why logout code should revoke the refresh token. Revoking a short-lived access token leaves the refresh token able to mint new ones.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:oauth-token-revocation-and-introspection",
+    "kt:oauth-2-flows-in-salesforce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/oauth-token-revocation-and-introspection.md"
+  },
+  {
+   "id": "sf-002232",
+   "area": "identity",
+   "t": "Under RFC 7662, introspecting an unknown, expired or revoked token returns HTTP 200 with active set to false rather than an error.",
+   "f": "Under RFC 7662, introspecting an unknown, expired or revoked token returns HTTP 401 with an invalid_token error rather than a response body.",
+   "x": "Introspection always answers with a JSON body whose required active flag tells the caller the token's state. An inactive token is a normal result, not an error.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:oauth-token-revocation-and-introspection",
+    "kt:oauth-2-0"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/oauth-token-revocation-and-introspection.md"
+  },
+  {
+   "id": "sf-002233",
+   "area": "identity",
+   "t": "A deactivated Salesforce user's opaque access token stops working at once, but a JWT-based access token stays valid until it expires.",
+   "f": "A deactivated Salesforce user's JWT-based access token stops working at once, but an opaque access token stays valid until it expires.",
+   "x": "Opaque tokens are checked by Salesforce on every use, so deactivation takes effect immediately. JWT-based tokens can be validated locally with a fixed timeout, so they keep working until they expire.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:oauth-token-revocation-and-introspection",
+    "kt:json-web-token"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/oauth-token-revocation-and-introspection.md"
+  },
+  {
+   "id": "sf-002234",
+   "area": "identity",
+   "t": "In a Salesforce SAML bearer assertion, the Issuer is the connected app's consumer key and the subject NameID is the user's Salesforce username.",
+   "f": "In a Salesforce SAML bearer assertion, the Issuer is the connected app's consumer key and the subject NameID is the user's Federation ID.",
+   "x": "Salesforce maps the assertion's subject to the username, not to a Federation ID as SAML SSO can. The Issuer identifies the connected app through its consumer key.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:saml-bearer-assertion-flow",
+    "kt:connected-apps"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/saml-bearer-assertion-flow.md"
+  },
+  {
+   "id": "sf-002235",
+   "area": "identity",
+   "t": "The SAML bearer assertion flow can't perform a first-time authorization; a user or admin must already have authorized the connected app.",
+   "f": "The SAML bearer assertion flow can perform a first-time authorization, so the connected app needs no earlier approval from a user or admin.",
+   "x": "The flow reuses an existing authorization, which is why Salesforce lists it under previously authorized apps. Without prior approval the request fails.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:saml-bearer-assertion-flow",
+    "kt:oauth-2-flows-in-salesforce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/saml-bearer-assertion-flow.md"
+  },
+  {
+   "id": "sf-002236",
+   "area": "identity",
+   "t": "Salesforce's separate SAML assertion flow lets orgs already using SAML SSO federate with the API without a connected app.",
+   "f": "Salesforce's SAML bearer assertion flow lets orgs already using SAML SSO federate with the API without a connected app.",
+   "x": "The two flows are easy to confuse. The SAML bearer assertion flow needs a connected app with a registered certificate; the distinct SAML assertion flow is the one that works without a connected app.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:saml-bearer-assertion-flow",
+    "kt:single-sign-on-saml"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/saml-bearer-assertion-flow.md"
+  },
+  {
+   "id": "sf-002237",
+   "area": "integration",
+   "t": "CloudHub persistent queues retain messages for up to 4 days and don't guarantee exactly-once delivery, so consumers should be idempotent.",
+   "f": "CloudHub persistent queues retain messages for up to 14 days and guarantee exactly-once delivery, so consumers needn't be idempotent.",
+   "x": "Durable VM queue messages are kept for at most four days, and duplicates can occur. Consumers have to tolerate receiving the same message twice.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:cloudhub"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/cloudhub.md"
+  },
+  {
+   "id": "sf-002238",
+   "area": "integration",
+   "t": "On CloudHub, a batch job runs on one worker at a time instead of being distributed, and MuleSoft advises turning persistent queues off for batch.",
+   "f": "On CloudHub, a batch job is distributed across all of an app's workers when persistent queues are turned on, as MuleSoft advises for batch.",
+   "x": "Batch processing stays on a single worker even with several workers deployed. MuleSoft recommends disabling persistent queues for batch and using Cloud Object Store for durable batch state.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:cloudhub",
+    "kt:mule-runtime-engine"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/cloudhub.md"
+  },
+  {
+   "id": "sf-002239",
+   "area": "integration",
+   "t": "By default, CloudHub gives an organization static IPs equal to twice its production vCores.",
+   "f": "By default, CloudHub gives an organization static IPs equal to its number of production vCores.",
+   "x": "The default allocation is two static IPs per production vCore. Those IPs are lost if the app is deleted and change on a region change, a VPC migration or a move between Sandbox and Production.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:cloudhub"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/cloudhub.md"
+  },
+  {
+   "id": "sf-002240",
+   "area": "integration",
+   "t": "The Runtime Manager agent works only with Enterprise Edition Mule runtimes, not the community edition, and needs a current enterprise license.",
+   "f": "The Runtime Manager agent works with both Enterprise Edition and community edition Mule runtimes, with no enterprise license required.",
+   "x": "Managing a self-hosted runtime from Runtime Manager requires the Enterprise Edition and a valid license. The community edition can't be registered through the agent.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:runtime-manager-agent",
+    "kt:mule-runtime-engine"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/runtime-manager-agent.md"
+  },
+  {
+   "id": "sf-002241",
+   "area": "integration",
+   "t": "Over the WebSockets transport, the Runtime Manager agent opens an outbound HTTPS connection and upgrades it to a full-duplex WebSocket.",
+   "f": "Over the WebSockets transport, the Runtime Manager console opens an inbound HTTPS connection to the agent and upgrades it to a full-duplex WebSocket.",
+   "x": "The agent dials out and upgrades the link, buffering statistics if it drops and reconnecting on its own. It's the REST transport where a client connects directly to the agent.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:runtime-manager-agent",
+    "kt:anypoint-runtime-manager"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/runtime-manager-agent.md"
+  },
+  {
+   "id": "sf-002242",
+   "area": "integration",
+   "t": "The Runtime Manager agent runs inside the Mule runtime and can't run in its own separate JVM.",
+   "f": "The Runtime Manager agent runs in its own separate JVM beside the Mule runtime, so it can be restarted independently.",
+   "x": "The agent is a plugin of the Mule runtime itself, so it lives in the runtime's JVM. Separating it into another JVM isn't supported.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:runtime-manager-agent",
+    "kt:mule-runtime-engine"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/runtime-manager-agent.md"
+  },
+  {
+   "id": "sf-002243",
+   "area": "platform-architecture",
+   "t": "The Apex heap size limit is 10 MB for synchronous transactions and 25 MB for asynchronous ones, rising to 50 MB for Apex email services.",
+   "f": "The Apex heap size limit is 6 MB for synchronous transactions and 12 MB for asynchronous ones, rising to 50 MB for Apex email services.",
+   "x": "The governor table gives 10 MB sync and 25 MB async. 6 MB and 12 MB are the synchronous and asynchronous callout size limits, and the 6 MB heap figure on an older tips page is outdated.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-heap-size-limit",
+    "kt:apex-email-services"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/apex-heap-size-limit.md"
+  },
+  {
+   "id": "sf-002244",
+   "area": "platform-architecture",
+   "t": "Apex callout request and response bodies count toward the transaction's total heap size, separately from the callout size limits.",
+   "f": "Apex callout request and response bodies are excluded from the transaction's total heap size and count only toward the callout size limits.",
+   "x": "Payloads sent and received in HTTP callouts sit in memory, so they consume heap as well as being checked against the 6 MB or 12 MB callout limits.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-heap-size-limit",
+    "kt:apex-callouts"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/apex-heap-size-limit.md"
+  },
+  {
+   "id": "sf-002245",
+   "area": "platform-architecture",
+   "t": "Total heap size is shared across the whole transaction, even though certified managed packages get their own allowance for many other limits.",
+   "f": "Certified managed packages get their own heap size allowance, separate from the rest of the transaction, like their other per-transaction limits.",
+   "x": "Heap is one of the exceptions to per-namespace allowances: all code in the transaction, packaged or not, draws from one heap budget.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-heap-size-limit",
+    "kt:governor-limits"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/apex-heap-size-limit.md"
+  },
+  {
+   "id": "sf-002246",
+   "area": "platform-architecture",
+   "t": "Software engineering took its name as a discipline at the first NATO software engineering conference, held in Garmisch-Partenkirchen in October 1968.",
+   "f": "Software engineering took its name as a discipline at the first NATO software engineering conference, held in Rome in October 1969.",
+   "x": "The 1968 Garmisch conference chose the provocative title. Rome hosted the second NATO conference a year later, focused on techniques.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:software-engineering"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/software-engineering.md"
+  },
+  {
+   "id": "sf-002247",
+   "area": "platform-architecture",
+   "t": "SWEBOK V4.0 organizes software engineering into 18 knowledge areas, up from 15 in the 2014 V3.0 edition.",
+   "f": "SWEBOK V4.0 organizes software engineering into 15 knowledge areas, up from 10 in the 2014 V3.0 edition.",
+   "x": "The current IEEE guide has 18 knowledge areas plus a standards appendix, adding areas such as architecture, operations and security to V3.0's 15.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:software-engineering"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/software-engineering.md"
+  },
+  {
+   "id": "sf-002248",
+   "area": "platform-architecture",
+   "t": "Trailhead describes application lifecycle management in five phases: plan, build, test, deploy and monitor.",
+   "f": "Trailhead describes application lifecycle management in four phases: plan, build, test and deploy.",
+   "x": "Salesforce's ALM loop doesn't stop at deployment; monitoring production is the fifth phase. Those phases line up with SWEBOK's requirements, construction, testing, configuration and operations areas.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:software-engineering",
+    "kt:application-lifecycle-management"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/software-engineering.md"
+  },
+  {
+   "id": "sf-002249",
+   "area": "public-sector-and-compliance",
+   "t": "CSA's Cloud Controls Matrix contains 197 control objectives organized into 17 domains.",
+   "f": "CSA's Cloud Controls Matrix contains 93 control objectives organized into 4 themes.",
+   "x": "The CCM spans 17 domains from Audit & Assurance to Universal Endpoint Management, with 197 objectives. 93 controls in four themes is the shape of ISO/IEC 27002:2022.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:csa-star-and-cloud-controls-matrix"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/csa-star-and-cloud-controls-matrix.md"
   }
  ]
 }

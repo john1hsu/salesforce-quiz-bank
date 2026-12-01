@@ -1,0 +1,18 @@
+id: sf-002190
+product_area: security-and-sharing
+true_statement: NIST SP 800-162 notes that a role can be treated as one subject attribute, making ACL and RBAC models special cases of ABAC.
+false_statement: NIST SP 800-162 notes that an attribute can be treated as one role, making ABAC a special case of the RBAC model.
+explanation: Because a role is just one more attribute of the subject, ABAC can express RBAC and ACL policies, not the other way round. ABAC adds Boolean rules over many attributes.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/attribute-based-access-control.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 3a6624fabcdf097127e8a42d84cd82e036928191
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:attribute-based-access-control
+- kt:role-based-access-control
+difficulty: 3
+created: '2026-12-01'
+status: active

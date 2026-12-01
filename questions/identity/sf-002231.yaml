@@ -1,0 +1,18 @@
+id: sf-002231
+product_area: identity
+true_statement: Revoking a Salesforce refresh token also invalidates every access token associated with it, while revoking an access token ends only that token.
+false_statement: Revoking a Salesforce access token also invalidates its refresh token and sibling access tokens, while revoking a refresh token ends only that token.
+explanation: Revocation cascades from the refresh token down to its access tokens, which is why logout code should revoke the refresh token. Revoking a short-lived access token leaves the refresh token able to mint new ones.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/oauth-token-revocation-and-introspection.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: acf3f70c6ae7baf41387e2e6e9236d0ec057607e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:oauth-token-revocation-and-introspection
+- kt:oauth-2-flows-in-salesforce
+difficulty: 2
+created: '2026-12-01'
+status: active

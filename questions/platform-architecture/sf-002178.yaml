@@ -1,0 +1,17 @@
+id: sf-002178
+product_area: platform-architecture
+true_statement: In a Kubernetes control plane, kube-scheduler is the component that assigns each newly created, unscheduled Pod to a suitable node.
+false_statement: In a Kubernetes control plane, kube-apiserver is the component that assigns each newly created, unscheduled Pod to a suitable node.
+explanation: Pod placement is kube-scheduler's job. kube-apiserver exposes the Kubernetes HTTP API that every cluster operation goes through, but it doesn't choose nodes.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/kubernetes.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 9d2d7cbfbb6cbce922b7530e34892c11331fdf0f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:kubernetes
+difficulty: 1
+created: '2026-12-01'
+status: active

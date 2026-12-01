@@ -1,0 +1,18 @@
+id: sf-002188
+product_area: security-and-sharing
+true_statement: In an ABAC mechanism, the Policy Decision Point computes the grant or deny decision and the Policy Enforcement Point applies it at the resource.
+false_statement: In an ABAC mechanism, the Policy Enforcement Point computes the grant or deny decision and the Policy Decision Point applies it at the resource.
+explanation: The PDP evaluates policy against attributes to reach a decision; the PEP sits at the resource and carries that decision out. The false statement swaps their roles.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/attribute-based-access-control.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 3a6624fabcdf097127e8a42d84cd82e036928191
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:attribute-based-access-control
+- kt:xacml
+difficulty: 2
+created: '2026-12-01'
+status: active

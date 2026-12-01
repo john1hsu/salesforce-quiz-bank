@@ -1,0 +1,18 @@
+id: sf-002184
+product_area: public-sector-and-compliance
+true_statement: In a FedRAMP SSP's Appendix A, any control with an implementation status short of "Implemented" is treated as other than satisfied at the independent assessment.
+false_statement: In a FedRAMP SSP's Appendix A, a control marked "Partially Implemented" is treated as satisfied at the independent assessment if it has a planned completion date.
+explanation: Only fully implemented controls count as satisfied; planned or partial ones become findings and then POA&M items. A planned date doesn't change that, which is why an optimistic SSP just moves work downstream.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/system-security-plan.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 843567eeb43596360fc6715374aabbe719fa86de
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:system-security-plan
+- kt:plan-of-action-and-milestones
+difficulty: 3
+created: '2026-12-01'
+status: active

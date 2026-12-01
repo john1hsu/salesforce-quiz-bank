@@ -1,0 +1,18 @@
+id: sf-002196
+product_area: automation
+true_statement: Custom metadata is not a Flow global variable, so a flow has to fetch it with a Get Records element.
+false_statement: Custom metadata is a Flow global variable, so a flow can read it directly without a Get Records element.
+explanation: Global variables cover things like the running user, the org, custom labels and the triggering record. Custom metadata records aren't among them and must be queried.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-variables.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 0690ed41762a9f8ce04cd69c743388e30943cb1c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-variables
+- kt:get-records-element
+difficulty: 2
+created: '2026-12-01'
+status: active

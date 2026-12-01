@@ -1,0 +1,18 @@
+id: sf-002210
+product_area: data-cloud-and-ai
+true_statement: In Data 360, data purpose policies are the tag-driven policy type that governs activation, segmentation and sharing.
+false_statement: In Data 360, data masking policies are the tag-driven policy type that governs activation, segmentation and sharing.
+explanation: 'Salesforce names three tag-driven policy types: access, masking and data purpose. Purpose policies cover how data is used downstream, while masking hides values from users without clearance.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-tagging-and-classification.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 312e9c6ef9809255dfe7b513db48b46a2c18bf6d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-tagging-and-classification
+- kt:dynamic-data-masking-in-data-360
+difficulty: 2
+created: '2026-12-01'
+status: active

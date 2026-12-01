@@ -1,0 +1,17 @@
+id: sf-002181
+product_area: public-sector-and-compliance
+true_statement: Under Implementing Regulation (EU) 2024/2690, a cloud service incident is significant if the service is completely unavailable for more than 30 minutes.
+false_statement: Under Implementing Regulation (EU) 2024/2690, a cloud service incident is significant only if the service is completely unavailable for more than 24 hours.
+explanation: 'The implementing rules set a low bar for cloud providers: a full outage longer than 30 minutes is already a significant incident. Limited availability for many EU users over an hour also qualifies.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/nis2-directive.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 99cef7490074e44139ad402cc6872f085639f586
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:nis2-directive
+difficulty: 3
+created: '2026-12-01'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002234
+product_area: identity
+true_statement: In a Salesforce SAML bearer assertion, the Issuer is the connected app's consumer key and the subject NameID is the user's Salesforce username.
+false_statement: In a Salesforce SAML bearer assertion, the Issuer is the connected app's consumer key and the subject NameID is the user's Federation ID.
+explanation: Salesforce maps the assertion's subject to the username, not to a Federation ID as SAML SSO can. The Issuer identifies the connected app through its consumer key.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/saml-bearer-assertion-flow.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 95a357960bae9816b8045f7c99df381948a5996d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:saml-bearer-assertion-flow
+- kt:connected-apps
+difficulty: 3
+created: '2026-12-01'
+status: active

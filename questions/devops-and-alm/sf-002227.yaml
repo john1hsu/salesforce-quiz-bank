@@ -1,0 +1,18 @@
+id: sf-002227
+product_area: devops-and-alm
+true_statement: An App Analytics download URL expires after 60 minutes, and a partner can download at most 20 GB of App Analytics data in 24 hours.
+false_statement: An App Analytics download URL expires after 24 hours, and a partner can download at most 100 GB of App Analytics data in 24 hours.
+explanation: The link on a finished AppAnalyticsQueryRequest is short-lived at one hour, and daily downloads are capped at 20 GB.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/agentexchange-app-analytics.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 4ff2a1bc9d1e3014ef5557cd81136fc9c5f9ca32
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentexchange-app-analytics
+- kt:license-management-app
+difficulty: 2
+created: '2026-12-01'
+status: active

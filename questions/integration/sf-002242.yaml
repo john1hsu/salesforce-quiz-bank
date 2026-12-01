@@ -1,0 +1,18 @@
+id: sf-002242
+product_area: integration
+true_statement: The Runtime Manager agent runs inside the Mule runtime and can't run in its own separate JVM.
+false_statement: The Runtime Manager agent runs in its own separate JVM beside the Mule runtime, so it can be restarted independently.
+explanation: The agent is a plugin of the Mule runtime itself, so it lives in the runtime's JVM. Separating it into another JVM isn't supported.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/runtime-manager-agent.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 36624953797710c6ce560d39985628b39a2be6f0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:runtime-manager-agent
+- kt:mule-runtime-engine
+difficulty: 2
+created: '2026-12-01'
+status: active

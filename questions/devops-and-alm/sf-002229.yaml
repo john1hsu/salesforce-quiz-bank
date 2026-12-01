@@ -1,0 +1,18 @@
+id: sf-002229
+product_area: devops-and-alm
+true_statement: In an ISV Customer Debugger session, breakpoints fire only for Apex run by the Login As user, not for events triggered by other users.
+false_statement: In an ISV Customer Debugger session, breakpoints fire for Apex run by any user in the subscriber sandbox, not only the Login As user.
+explanation: The session is tied to the partner's Login As user, so only that user's transactions pause. Other users' activity in the sandbox runs straight through.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/isv-customer-debugger.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: f30ac0cc14a162f9ab6b6141deef3555f5cbed6a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:isv-customer-debugger
+- kt:grant-login-access
+difficulty: 3
+created: '2026-12-01'
+status: active

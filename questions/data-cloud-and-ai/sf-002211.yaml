@@ -1,0 +1,18 @@
+id: sf-002211
+product_area: data-cloud-and-ai
+true_statement: Trailhead advises tagging Data 360 data selectively, starting with PII, because tagging everything adds overhead.
+false_statement: Trailhead advises tagging all Data 360 data up front, starting with low-risk fields, because selective tagging adds overhead.
+explanation: The guidance is to begin with PII and then sensitive transactional data rather than labelling everything. Blanket tagging creates work without proportional benefit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-tagging-and-classification.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 312e9c6ef9809255dfe7b513db48b46a2c18bf6d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-tagging-and-classification
+- kt:data-governance
+difficulty: 1
+created: '2026-12-01'
+status: active

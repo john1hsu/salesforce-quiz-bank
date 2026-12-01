@@ -1,0 +1,18 @@
+id: sf-002177
+product_area: platform-architecture
+true_statement: Runtime Fabric worker nodes must be x86-64 virtual machines; ARM nodes and AWS Fargate are not supported.
+false_statement: Runtime Fabric worker nodes can be x86-64 or ARM virtual machines, and AWS Fargate is supported as a serverless node option.
+explanation: Runtime Fabric only supports x86-64 VM worker nodes, so ARM-based nodes and Fargate's serverless compute are both excluded.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/kubernetes.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 9d2d7cbfbb6cbce922b7530e34892c11331fdf0f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:kubernetes
+- kt:runtime-fabric
+difficulty: 2
+created: '2026-12-01'
+status: active

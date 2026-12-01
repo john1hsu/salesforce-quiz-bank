@@ -1,0 +1,18 @@
+id: sf-002216
+product_area: data-model
+true_statement: A single SOQL child-to-parent path can climb at most five levels, so walking up a deep self-relationship tree needs several queries.
+false_statement: A single SOQL child-to-parent path can climb at most ten levels, so walking up a deep self-relationship tree usually fits in one query.
+explanation: Dot-notation traversal stops at five parent levels. A hierarchy deeper than that, or of unknown depth, has to be walked in repeated queries.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/self-relationships.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 6317b8621ef3713a52a415bd5c299c99ba2666ed
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:self-relationships
+- kt:soql
+difficulty: 2
+created: '2026-12-01'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002222
+product_area: development
+true_statement: SmartStore global stores survive logout, so the app itself must delete their data, unlike user stores, which are wiped at logout.
+false_statement: SmartStore global stores are wiped at logout just like user stores, so the app never has to delete their data itself.
+explanation: Global stores aren't tied to Salesforce authentication and outlive the session, which is why Salesforce says to keep user-specific data out of them and clean them up in code.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/smartstore.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: bb493949206914d833f5bfd2a08329433ff67a5d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:smartstore
+- kt:mobile-sdk
+difficulty: 2
+created: '2026-12-01'
+status: active

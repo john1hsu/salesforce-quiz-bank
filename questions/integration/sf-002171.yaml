@@ -1,0 +1,18 @@
+id: sf-002171
+product_area: integration
+true_statement: The Runtime Fabric agent itself opens the mTLS connection from the customer's cluster to the Anypoint control plane.
+false_statement: The Anypoint control plane opens the mTLS connection into the customer's cluster to reach the Runtime Fabric agent.
+explanation: The link is initiated by the in-cluster agent, so the cluster doesn't need to accept inbound connections from MuleSoft's cloud. The false statement reverses the direction.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/runtime-fabric.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: b3dbd99ed810faab373328b8d72ce976b3f71cc0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:runtime-fabric
+- kt:mutual-tls-authentication
+difficulty: 3
+created: '2026-12-01'
+status: active

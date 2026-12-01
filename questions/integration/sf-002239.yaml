@@ -1,0 +1,17 @@
+id: sf-002239
+product_area: integration
+true_statement: By default, CloudHub gives an organization static IPs equal to twice its production vCores.
+false_statement: By default, CloudHub gives an organization static IPs equal to its number of production vCores.
+explanation: The default allocation is two static IPs per production vCore. Those IPs are lost if the app is deleted and change on a region change, a VPC migration or a move between Sandbox and Production.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/cloudhub.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: c98f62c793949db25a901c21c9114e22128aab31
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:cloudhub
+difficulty: 2
+created: '2026-12-01'
+status: active

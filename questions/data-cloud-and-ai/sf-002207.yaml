@@ -1,0 +1,19 @@
+id: sf-002207
+product_area: data-cloud-and-ai
+true_statement: In the Agentforce Mobile SDK, service agent mode needs a Service Cloud Enhanced Chat deployment of type Mobile routed to the agent.
+false_statement: In the Agentforce Mobile SDK, employee agent mode needs a Service Cloud Enhanced Chat deployment of type Mobile routed to the agent.
+explanation: Customer-facing service agents arrive through an Enhanced Chat embedded service deployment. Employee agents instead take the agent ID, user ID and My Domain URL with the user's OAuth token.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce-mobile-sdk.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 70c6a4ebc68c67b70912f52a756830260f37ba90
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-mobile-sdk
+- kt:messaging-for-in-app-and-web
+- kt:agentforce-employee-agents
+difficulty: 2
+created: '2026-12-01'
+status: active

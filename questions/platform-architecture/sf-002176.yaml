@@ -1,0 +1,18 @@
+id: sf-002176
+product_area: platform-architecture
+true_statement: Runtime Fabric 3.0 needs at least two Kubernetes worker nodes, each with at least 2 CPU cores, 15 GiB of RAM and 250 GiB of free disk.
+false_statement: Runtime Fabric 3.0 needs at least three Kubernetes worker nodes, each with at least 2 CPU cores, 15 GiB of RAM and 250 GiB of free disk.
+explanation: The documented minimum is two worker nodes at that per-node size. Three nodes is a common Kubernetes habit but not Runtime Fabric's stated requirement.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/kubernetes.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 9d2d7cbfbb6cbce922b7530e34892c11331fdf0f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:kubernetes
+- kt:runtime-fabric
+difficulty: 2
+created: '2026-12-01'
+status: active

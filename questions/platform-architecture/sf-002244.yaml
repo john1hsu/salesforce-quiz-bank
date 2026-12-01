@@ -1,0 +1,18 @@
+id: sf-002244
+product_area: platform-architecture
+true_statement: Apex callout request and response bodies count toward the transaction's total heap size, separately from the callout size limits.
+false_statement: Apex callout request and response bodies are excluded from the transaction's total heap size and count only toward the callout size limits.
+explanation: Payloads sent and received in HTTP callouts sit in memory, so they consume heap as well as being checked against the 6 MB or 12 MB callout limits.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/apex-heap-size-limit.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 7441ee0e3721658c75f236d38045c471a04d67d9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-heap-size-limit
+- kt:apex-callouts
+difficulty: 3
+created: '2026-12-01'
+status: active

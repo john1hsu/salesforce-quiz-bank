@@ -1,0 +1,18 @@
+id: sf-002162
+product_area: identity
+true_statement: In CTAP2, authenticatorMakeCredential creates a new key pair during registration, while authenticatorGetAssertion signs a challenge to authenticate.
+false_statement: In CTAP2, authenticatorGetAssertion creates a new key pair during registration, while authenticatorMakeCredential signs a challenge to authenticate.
+explanation: MakeCredential backs the WebAuthn registration ceremony by generating a key pair for the relying party. GetAssertion is the authentication step that signs a challenge with an existing credential, so the false statement swaps their roles.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/client-to-authenticator-protocol.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: ac99b6a2fe638a355cdedf8d9baa9d9941cc03bd
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:client-to-authenticator-protocol
+- kt:webauthn
+difficulty: 2
+created: '2026-12-01'
+status: active

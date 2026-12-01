@@ -1,0 +1,18 @@
+id: sf-002213
+product_area: data-model
+true_statement: The Where is this used? button in Setup lists references only for custom fields and doesn't cover every metadata type.
+false_statement: The Where is this used? button in Setup lists references for both standard and custom fields and covers every metadata type.
+explanation: The button is limited to custom fields, and even there some metadata types aren't inspected. That is why its answer should be cross-checked with dependency queries and integration owners.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/field-usage-analysis.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: c0274da56e31d0381c05efdd42c08e1788774175
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:field-usage-analysis
+- kt:custom-fields
+difficulty: 2
+created: '2026-12-01'
+status: active

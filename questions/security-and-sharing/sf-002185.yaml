@@ -1,0 +1,17 @@
+id: sf-002185
+product_area: security-and-sharing
+true_statement: NIST SP 800-192 classes Chinese Wall as a historical access control model, because its decisions depend on what the subject has already accessed.
+false_statement: NIST SP 800-192 classes Chinese Wall as a static access control model, because its decisions depend only on rules and attributes at request time.
+explanation: Historical models such as Chinese Wall and workflow policies look at a subject's past accesses. Static models like RBAC, ABAC and MLS decide from what holds at the moment of the request.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/access-control-models.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 411a6fea8305687d7293b27398e0b23d4283ef95
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:access-control-models
+difficulty: 3
+created: '2026-12-01'
+status: active

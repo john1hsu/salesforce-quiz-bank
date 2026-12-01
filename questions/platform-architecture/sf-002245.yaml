@@ -1,0 +1,18 @@
+id: sf-002245
+product_area: platform-architecture
+true_statement: Total heap size is shared across the whole transaction, even though certified managed packages get their own allowance for many other limits.
+false_statement: Certified managed packages get their own heap size allowance, separate from the rest of the transaction, like their other per-transaction limits.
+explanation: 'Heap is one of the exceptions to per-namespace allowances: all code in the transaction, packaged or not, draws from one heap budget.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/apex-heap-size-limit.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 7441ee0e3721658c75f236d38045c471a04d67d9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-heap-size-limit
+- kt:governor-limits
+difficulty: 3
+created: '2026-12-01'
+status: active

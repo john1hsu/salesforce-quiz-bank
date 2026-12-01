@@ -1,0 +1,17 @@
+id: sf-002169
+product_area: integration
+true_statement: Local disk on a CloudHub 2.0 replica is cleared when the app restarts or redeploys, so persistent object stores need Object Store v2.
+false_statement: Local disk on a CloudHub 2.0 replica survives app restarts and redeploys, so persistent object stores can rely on it instead of Object Store v2.
+explanation: Replica storage is wiped on restart or redeploy, which is why durable object store data has to live in Object Store v2. Relying on local disk would lose that data.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/cloudhub-2.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: a997e7d87e61410e42b9a2e6e49e40e171d905d9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:cloudhub-2
+difficulty: 2
+created: '2026-12-01'
+status: active

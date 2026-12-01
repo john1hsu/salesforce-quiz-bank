@@ -1,0 +1,18 @@
+id: sf-002238
+product_area: integration
+true_statement: On CloudHub, a batch job runs on one worker at a time instead of being distributed, and MuleSoft advises turning persistent queues off for batch.
+false_statement: On CloudHub, a batch job is distributed across all of an app's workers when persistent queues are turned on, as MuleSoft advises for batch.
+explanation: Batch processing stays on a single worker even with several workers deployed. MuleSoft recommends disabling persistent queues for batch and using Cloud Object Store for durable batch state.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/cloudhub.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: c98f62c793949db25a901c21c9114e22128aab31
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:cloudhub
+- kt:mule-runtime-engine
+difficulty: 3
+created: '2026-12-01'
+status: active

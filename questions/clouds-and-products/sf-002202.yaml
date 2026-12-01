@@ -1,0 +1,18 @@
+id: sf-002202
+product_area: clouds-and-products
+true_statement: Business Manager extensions are declared in a bm_extensions.xml file in a custom cartridge added to the Sites-Site cartridge path.
+false_statement: Business Manager extensions are declared in a bm_extensions.xml file in a custom cartridge added to the storefront site's cartridge path.
+explanation: Custom menus and actions extend the Business Manager site itself, so the cartridge goes on the Sites-Site path, which is read at server startup. A storefront cartridge path doesn't load them.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/business-manager.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: ec156f714538ea471c58f813a69926df6037d427
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:business-manager
+- kt:storefront-reference-architecture
+difficulty: 3
+created: '2026-12-01'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002173
+product_area: platform-architecture
+true_statement: The Apex CPU time limit is 10,000 milliseconds for a synchronous transaction and 60,000 milliseconds for an asynchronous one.
+false_statement: The Apex CPU time limit is 10,000 milliseconds for a synchronous transaction and 120,000 milliseconds for an asynchronous one.
+explanation: Asynchronous Apex gets six times the synchronous 10-second budget, which is 60 seconds. Salesforce made the gap deliberate to push heavy work into queued jobs.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/apex-cpu-time-limit.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 6e573b3217eb061b00a4fcee7782d02676a35496
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-cpu-time-limit
+- kt:asynchronous-apex
+difficulty: 1
+created: '2026-12-01'
+status: active

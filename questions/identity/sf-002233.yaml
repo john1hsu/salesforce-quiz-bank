@@ -1,0 +1,18 @@
+id: sf-002233
+product_area: identity
+true_statement: A deactivated Salesforce user's opaque access token stops working at once, but a JWT-based access token stays valid until it expires.
+false_statement: A deactivated Salesforce user's JWT-based access token stops working at once, but an opaque access token stays valid until it expires.
+explanation: Opaque tokens are checked by Salesforce on every use, so deactivation takes effect immediately. JWT-based tokens can be validated locally with a fixed timeout, so they keep working until they expire.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/oauth-token-revocation-and-introspection.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: acf3f70c6ae7baf41387e2e6e9236d0ec057607e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:oauth-token-revocation-and-introspection
+- kt:json-web-token
+difficulty: 3
+created: '2026-12-01'
+status: active

@@ -1,0 +1,17 @@
+id: sf-002223
+product_area: development
+true_statement: The Mobile SDK guide calls SmartStore like queries the slowest query type and points to match queries for fast full-text search.
+false_statement: The Mobile SDK guide calls SmartStore match queries the slowest query type and points to like queries for fast full-text search.
+explanation: Match queries use full-text indexes and suit large data sets; like queries are the slow option. The false statement reverses them.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/smartstore.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: bb493949206914d833f5bfd2a08329433ff67a5d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:smartstore
+difficulty: 2
+created: '2026-12-01'
+status: active

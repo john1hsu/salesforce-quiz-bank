@@ -1,0 +1,17 @@
+id: sf-002224
+product_area: development
+true_statement: 'SmartStore''s Smart SQL is read-only: it runs SELECT statements, and writes go through the upsert and delete APIs.'
+false_statement: SmartStore's Smart SQL can run INSERT and UPDATE statements as well as SELECT, so writes don't need the upsert APIs.
+explanation: Smart SQL only reads, though it supports joins and aggregates. Adding or changing soup entries is done with calls such as upsertSoupEntries.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/smartstore.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: bb493949206914d833f5bfd2a08329433ff67a5d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:smartstore
+difficulty: 2
+created: '2026-12-01'
+status: active

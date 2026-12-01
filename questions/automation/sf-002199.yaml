@@ -1,0 +1,18 @@
+id: sf-002199
+product_area: automation
+true_statement: In a schedule-triggered flow, the Send Email action accepts only an organization-wide email address as its sender type.
+false_statement: In a schedule-triggered flow, the Send Email action accepts only the default workflow user as its sender type.
+explanation: Scheduled flows have no interactive sender, so the action requires an org-wide address to be supplied. The default workflow user isn't a valid choice there.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/send-email-action.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 1aafc7e9acfeed93c3c8e493ec0bd485c38a1955
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:send-email-action
+- kt:organization-wide-email-addresses
+difficulty: 2
+created: '2026-12-01'
+status: active

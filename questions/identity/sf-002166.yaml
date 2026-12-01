@@ -1,0 +1,18 @@
+id: sf-002166
+product_area: identity
+true_statement: An HOTP code has no built-in expiry because its moving factor is a counter, so the validator resynchronizes with a look-ahead window.
+false_statement: An HOTP code expires after a 30-second step because its moving factor is a clock, so the validator needs no resynchronization window.
+explanation: HOTP advances a shared counter rather than a clock, so codes don't time out and drifting counters are handled by checking the next few values. The 30-second clock step belongs to TOTP.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/hmac-based-one-time-password.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: baa5a5f17d76cf3e02a667dea785fbe8c8b3402c
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:hmac-based-one-time-password
+- kt:time-based-one-time-password
+difficulty: 2
+created: '2026-12-01'
+status: active

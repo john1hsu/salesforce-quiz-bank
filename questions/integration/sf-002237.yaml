@@ -1,0 +1,17 @@
+id: sf-002237
+product_area: integration
+true_statement: CloudHub persistent queues retain messages for up to 4 days and don't guarantee exactly-once delivery, so consumers should be idempotent.
+false_statement: CloudHub persistent queues retain messages for up to 14 days and guarantee exactly-once delivery, so consumers needn't be idempotent.
+explanation: Durable VM queue messages are kept for at most four days, and duplicates can occur. Consumers have to tolerate receiving the same message twice.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/cloudhub.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: c98f62c793949db25a901c21c9114e22128aab31
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:cloudhub
+difficulty: 2
+created: '2026-12-01'
+status: active

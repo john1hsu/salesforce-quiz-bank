@@ -1,0 +1,17 @@
+id: sf-002206
+product_area: data-cloud-and-ai
+true_statement: The Agentforce Mobile SDK lists iOS 17 and Android API level 29 as its minimum platform versions.
+false_statement: The Agentforce Mobile SDK lists iOS 15 and Android API level 26 as its minimum platform versions.
+explanation: The SDK's overview sets the floor at iOS 17 and Android API 29, matching the React Native requirements of an iOS 17.0 target and minSdk 29. Older OS versions aren't supported.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce-mobile-sdk.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 70c6a4ebc68c67b70912f52a756830260f37ba90
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-mobile-sdk
+difficulty: 2
+created: '2026-12-01'
+status: active

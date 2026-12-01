@@ -1,0 +1,17 @@
+id: sf-002208
+product_area: data-cloud-and-ai
+true_statement: An Android app that talks to both an employee agent and a service agent through the Agentforce Mobile SDK needs a separate AgentforceClient for each.
+false_statement: An Android app that talks to both an employee agent and a service agent through the Agentforce Mobile SDK can share one AgentforceClient for both.
+explanation: Each client is built from one AgentforceConfiguration for one agent mode, so mixing modes means keeping two long-lived clients.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce-mobile-sdk.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 70c6a4ebc68c67b70912f52a756830260f37ba90
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-mobile-sdk
+difficulty: 3
+created: '2026-12-01'
+status: active

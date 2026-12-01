@@ -1,0 +1,18 @@
+id: sf-002212
+product_area: data-model
+true_statement: In Trailhead's cleanup terms, an unused field was never populated, while an abandoned field once held data but has had no activity in the look-back window.
+false_statement: In Trailhead's cleanup terms, an abandoned field was never populated, while an unused field once held data but has had no activity in the look-back window.
+explanation: Unused means no data ever; abandoned means past data but nothing recent, such as in the last 12 to 36 months. Abandoned fields may need their data archived before removal.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/field-usage-analysis.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: c0274da56e31d0381c05efdd42c08e1788774175
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:field-usage-analysis
+- kt:custom-fields
+difficulty: 1
+created: '2026-12-01'
+status: active

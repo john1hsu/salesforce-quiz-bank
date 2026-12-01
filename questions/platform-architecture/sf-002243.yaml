@@ -1,0 +1,18 @@
+id: sf-002243
+product_area: platform-architecture
+true_statement: The Apex heap size limit is 10 MB for synchronous transactions and 25 MB for asynchronous ones, rising to 50 MB for Apex email services.
+false_statement: The Apex heap size limit is 6 MB for synchronous transactions and 12 MB for asynchronous ones, rising to 50 MB for Apex email services.
+explanation: The governor table gives 10 MB sync and 25 MB async. 6 MB and 12 MB are the synchronous and asynchronous callout size limits, and the 6 MB heap figure on an older tips page is outdated.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/apex-heap-size-limit.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 7441ee0e3721658c75f236d38045c471a04d67d9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-heap-size-limit
+- kt:apex-email-services
+difficulty: 2
+created: '2026-12-01'
+status: active

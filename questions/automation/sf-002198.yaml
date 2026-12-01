@@ -1,0 +1,18 @@
+id: sf-002198
+product_area: automation
+true_statement: When the flow Send Email action uses a template or logs the email on send, the message counts toward the single email limit instead of the workflow email limit.
+false_statement: When the flow Send Email action uses a template or logs the email on send, the message counts toward the workflow email limit instead of the single email limit.
+explanation: Choosing a template or activity logging switches the API behind the action to the single-email path. Plain subject-and-body sends without logging draw on the workflow email allowance instead.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/send-email-action.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 1aafc7e9acfeed93c3c8e493ec0bd485c38a1955
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:send-email-action
+- kt:email-templates
+difficulty: 3
+created: '2026-12-01'
+status: active

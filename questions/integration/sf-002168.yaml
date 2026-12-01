@@ -1,0 +1,18 @@
+id: sf-002168
+product_area: integration
+true_statement: CloudHub 2.0 doesn't support persistent VM queues, so apps moving from CloudHub 1.0 should use Anypoint MQ instead.
+false_statement: CloudHub 2.0 doesn't support Anypoint MQ, so apps moving from CloudHub 1.0 should use persistent VM queues instead.
+explanation: Persistent VM queues are one of the CloudHub 1.0 features that don't carry over, and Anypoint MQ is the suggested replacement. The false statement reverses which one is unsupported.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/cloudhub-2.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: a997e7d87e61410e42b9a2e6e49e40e171d905d9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:cloudhub-2
+- kt:cloudhub
+difficulty: 2
+created: '2026-12-01'
+status: active

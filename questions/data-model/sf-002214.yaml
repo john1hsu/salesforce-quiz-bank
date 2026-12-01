@@ -1,0 +1,19 @@
+id: sf-002214
+product_area: data-model
+true_statement: Salesforce documents MetadataComponentDependency as a beta feature meant for evaluation rather than production use.
+false_statement: Salesforce documents MetadataComponentDependency as a generally available feature supported for production use.
+explanation: The dependency object is still beta, so its documentation limits it to evaluation. Teams building cleanup tooling on it should treat results as partial.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/field-usage-analysis.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: c0274da56e31d0381c05efdd42c08e1788774175
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:field-usage-analysis
+- kt:dependency-api
+- kt:tooling-api
+difficulty: 2
+created: '2026-12-01'
+status: active

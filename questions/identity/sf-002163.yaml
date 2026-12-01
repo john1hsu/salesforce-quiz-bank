@@ -1,0 +1,18 @@
+id: sf-002163
+product_area: identity
+true_statement: CTAP2 requests a discoverable (resident) credential through the "rk" option, which defaults to false.
+false_statement: CTAP2 requests a discoverable (resident) credential through the "rk" option, which defaults to true.
+explanation: Discoverable credentials live on the authenticator and enable username-less sign-in, but they are only created when the client sets "rk"; by default the option is false.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/client-to-authenticator-protocol.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: ac99b6a2fe638a355cdedf8d9baa9d9941cc03bd
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:client-to-authenticator-protocol
+- kt:passkeys
+difficulty: 3
+created: '2026-12-01'
+status: active

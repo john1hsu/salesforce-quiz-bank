@@ -1,0 +1,18 @@
+id: sf-002241
+product_area: integration
+true_statement: Over the WebSockets transport, the Runtime Manager agent opens an outbound HTTPS connection and upgrades it to a full-duplex WebSocket.
+false_statement: Over the WebSockets transport, the Runtime Manager console opens an inbound HTTPS connection to the agent and upgrades it to a full-duplex WebSocket.
+explanation: The agent dials out and upgrades the link, buffering statistics if it drops and reconnecting on its own. It's the REST transport where a client connects directly to the agent.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/runtime-manager-agent.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 36624953797710c6ce560d39985628b39a2be6f0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:runtime-manager-agent
+- kt:anypoint-runtime-manager
+difficulty: 2
+created: '2026-12-01'
+status: active

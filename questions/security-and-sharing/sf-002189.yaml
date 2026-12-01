@@ -1,0 +1,17 @@
+id: sf-002189
+product_area: security-and-sharing
+true_statement: NIST SP 800-162 treats time of day, location and current threat level as environment conditions, independent of both subject and object.
+false_statement: NIST SP 800-162 treats time of day, location and current threat level as subject attributes, because they describe the requester's context.
+explanation: Environment conditions are dynamic factors outside the requester and the resource. Subject attributes describe the requester itself, such as job title, department or clearance.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/attribute-based-access-control.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 3a6624fabcdf097127e8a42d84cd82e036928191
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:attribute-based-access-control
+difficulty: 2
+created: '2026-12-01'
+status: active

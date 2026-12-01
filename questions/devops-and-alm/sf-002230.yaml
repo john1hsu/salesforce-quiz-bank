@@ -1,0 +1,18 @@
+id: sf-002230
+product_area: devops-and-alm
+true_statement: Salesforce tells partners to delete the local ISV debugging project afterwards and never commit the subscriber's metadata to version control.
+false_statement: Salesforce tells partners to commit the local ISV debugging project to version control so the subscriber's metadata is ready for the next session.
+explanation: The retrieved project includes the customer's own code, which is their intellectual property. It should be removed after debugging, not stored in the partner's repository.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/isv-customer-debugger.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: f30ac0cc14a162f9ab6b6141deef3555f5cbed6a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:isv-customer-debugger
+- kt:salesforce-extensions-for-vs-code
+difficulty: 2
+created: '2026-12-01'
+status: active

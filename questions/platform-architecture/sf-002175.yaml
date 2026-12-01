@@ -1,0 +1,18 @@
+id: sf-002175
+product_area: platform-architecture
+true_statement: Time spent evaluating a validation rule fired by an Apex DML statement counts toward that transaction's Apex CPU time.
+false_statement: Time spent evaluating a validation rule fired by an Apex DML statement is excluded from that transaction's Apex CPU time.
+explanation: Declarative work in the same transaction draws from the same CPU budget, so validation formulas, flows and triggers all add up. That is why stacked automation can fail a simple save.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/apex-cpu-time-limit.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 6e573b3217eb061b00a4fcee7782d02676a35496
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-cpu-time-limit
+- kt:order-of-execution
+difficulty: 2
+created: '2026-12-01'
+status: active

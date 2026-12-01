@@ -1,0 +1,18 @@
+id: sf-002183
+product_area: public-sector-and-compliance
+true_statement: A cloud provider writes its own FedRAMP SSP and may hire an advisor, but a 3PAO acting as that advisor can't also be its independent assessor.
+false_statement: A cloud provider's FedRAMP SSP must be written by its independent assessor (3PAO), which then assesses the controls it documented.
+explanation: The SSP is the provider's own document. Independence matters at assessment time, so a third-party assessment organization that advised on the SSP is barred from assessing it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/system-security-plan.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 843567eeb43596360fc6715374aabbe719fa86de
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:system-security-plan
+- kt:security-assessment-report
+difficulty: 2
+created: '2026-12-01'
+status: active

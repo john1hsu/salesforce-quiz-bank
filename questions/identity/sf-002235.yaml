@@ -1,0 +1,18 @@
+id: sf-002235
+product_area: identity
+true_statement: The SAML bearer assertion flow can't perform a first-time authorization; a user or admin must already have authorized the connected app.
+false_statement: The SAML bearer assertion flow can perform a first-time authorization, so the connected app needs no earlier approval from a user or admin.
+explanation: The flow reuses an existing authorization, which is why Salesforce lists it under previously authorized apps. Without prior approval the request fails.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/saml-bearer-assertion-flow.md
+  commit: 4f400d41ce156347f6161e0f8efad6e9151236e8
+  blob: 95a357960bae9816b8045f7c99df381948a5996d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:saml-bearer-assertion-flow
+- kt:oauth-2-flows-in-salesforce
+difficulty: 2
+created: '2026-12-01'
+status: active
