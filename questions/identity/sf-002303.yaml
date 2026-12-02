@@ -1,0 +1,19 @@
+id: sf-002303
+product_area: identity
+true_statement: An Account Manager token for SCAPI Admin APIs is valid for one instance per request, even if the client holds roles on several.
+false_statement: An Account Manager token for SCAPI Admin APIs is valid for every instance the client holds roles on within a single request.
+explanation: The token scope names a single tenant as realm and instance. A client with roles on several instances still requests a token per instance.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/account-manager.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 20d1919ec18f37ef2ef7af9ddfa144166701c16c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:account-manager
+- kt:salesforce-commerce-api
+- kt:client-credentials-flow
+difficulty: 3
+created: '2026-12-02'
+status: active

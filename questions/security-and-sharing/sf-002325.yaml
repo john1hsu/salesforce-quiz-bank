@@ -1,0 +1,18 @@
+id: sf-002325
+product_area: security-and-sharing
+true_statement: An XACML decision is Permit, Deny, NotApplicable or Indeterminate, where Indeterminate means policy evaluation failed.
+false_statement: An XACML decision is Permit, Deny, NotApplicable or Indeterminate, where NotApplicable means policy evaluation failed.
+explanation: Indeterminate signals an evaluation error. NotApplicable means no policy applied to the request at all.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/xacml.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: d02d79e66635adbb03688a252027286e03d4c0cd
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:xacml
+- kt:attribute-based-access-control
+difficulty: 2
+created: '2026-12-02'
+status: active

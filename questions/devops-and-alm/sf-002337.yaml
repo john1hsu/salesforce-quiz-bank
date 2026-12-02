@@ -1,0 +1,18 @@
+id: sf-002337
+product_area: devops-and-alm
+true_statement: A new unlocked package version starts as beta and can be installed only in scratch orgs, sandboxes and Developer Edition orgs until promoted.
+false_statement: A new unlocked package version starts as beta and can be installed in production orgs too, with promotion needed only for AppExchange listings.
+explanation: Beta versions are limited to non-production orgs. Running sf package version promote marks the version released so it can be installed anywhere, including production.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/unlocked-packages.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: b907121e994e8f21467f184723b90b37c04b1548
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:unlocked-packages
+- kt:salesforce-cli
+difficulty: 2
+created: '2026-12-02'
+status: active

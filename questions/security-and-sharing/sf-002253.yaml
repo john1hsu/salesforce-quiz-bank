@@ -1,0 +1,18 @@
+id: sf-002253
+product_area: security-and-sharing
+true_statement: An OrgWideEmailAddress record's IsAllowAllProfiles field defaults to false, so only the profiles specified for the address can send from it.
+false_statement: An OrgWideEmailAddress record's IsAllowAllProfiles field defaults to true, so every profile can send from the address until it is restricted.
+explanation: The default is false, which limits the address to the profiles chosen for it. Opening it to every profile is an explicit choice, and it lets other users send as that team.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/organization-wide-email-addresses.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 73b5b7813b819f78d4f8b98480e7e46f15f23d29
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:organization-wide-email-addresses
+- kt:profiles
+difficulty: 2
+created: '2026-12-02'
+status: active

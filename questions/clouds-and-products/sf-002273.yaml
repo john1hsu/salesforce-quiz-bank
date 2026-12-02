@@ -1,0 +1,19 @@
+id: sf-002273
+product_area: clouds-and-products
+true_statement: Only the Connect REST APIs can upload an Omnichannel Inventory location graph; the Commerce API families can't.
+false_statement: Only the Commerce API Inventory Impex family can upload an Omnichannel Inventory location graph; the Connect REST APIs can't.
+explanation: The location graph that maps locations to groups is uploaded through Connect REST. The Commerce API families handle availability, imports and reservations instead.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/omnichannel-inventory.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 24442d520b355e8e3f1d4e5ea117210f7a7852cf
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omnichannel-inventory
+- kt:connect-api
+- kt:location-groups
+difficulty: 3
+created: '2026-12-02'
+status: active

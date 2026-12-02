@@ -1,0 +1,17 @@
+id: sf-002338
+product_area: devops-and-alm
+true_statement: Admins can edit an unlocked package's metadata directly in production, but the next package upgrade can overwrite those edits.
+false_statement: Admins can edit an unlocked package's metadata directly in production, and later package upgrades always preserve those edits.
+explanation: Unlocked packages allow emergency edits in the org, but an upgrade may replace them. Salesforce recommends governance so such edits are reported back to developers.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/unlocked-packages.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: b907121e994e8f21467f184723b90b37c04b1548
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:unlocked-packages
+difficulty: 2
+created: '2026-12-02'
+status: active

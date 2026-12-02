@@ -1,0 +1,19 @@
+id: sf-002315
+product_area: platform-architecture
+true_statement: With beta elastic limits for async Apex, batch, Queueable and future work can run past the standard daily limit, but scheduled Apex stays capped.
+false_statement: With beta elastic limits for async Apex, scheduled and future Apex can run past the standard daily limit, but Queueable jobs stay capped.
+explanation: Elastic limits let batch, Queueable and future jobs continue at a throttled rate above the standard allocation. Scheduled Apex is the job type that keeps the standard cap.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/daily-asynchronous-apex-execution-limit.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 38ad5a8212976c5c7486d3fa2101f98479b16b50
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:daily-asynchronous-apex-execution-limit
+- kt:elastic-limits-for-asynchronous-apex
+- kt:scheduled-apex
+difficulty: 3
+created: '2026-12-02'
+status: active

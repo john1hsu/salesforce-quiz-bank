@@ -1,0 +1,19 @@
+id: sf-002311
+product_area: integration
+true_statement: On an EventRelayConfig record only the state and relay option can be updated, so a different channel or named credential means a new relay.
+false_statement: On an EventRelayConfig record the channel and named credential can be updated in place, so an existing relay can be pointed at a new target.
+explanation: The relay configuration is mostly immutable. Pointing at a different channel or AWS target requires creating another relay.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/event-relay.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: bdb715908cbd2e25352f1607faaadbcdece71998
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:event-relay
+- kt:tooling-api
+- kt:named-credentials
+difficulty: 3
+created: '2026-12-02'
+status: active

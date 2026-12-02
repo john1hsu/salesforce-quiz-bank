@@ -1,0 +1,19 @@
+id: sf-002292
+product_area: development
+true_statement: Apex email services can process user licenses times 1,000 messages a day, capped at 1,000,000 and shared with On-Demand Email-to-Case.
+false_statement: Apex email services can process user licenses times 100 messages a day, capped at 100,000 and separate from On-Demand Email-to-Case.
+explanation: The daily allowance is 1,000 messages per user license up to a million, and Email-to-Case draws on the same pool.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-email-services.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 8fbf564b89964cc510b2108031bd0b2f954bb862
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-email-services
+- kt:governor-limits
+- kt:email-to-case
+difficulty: 2
+created: '2026-12-02'
+status: active

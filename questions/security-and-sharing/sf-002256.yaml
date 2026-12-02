@@ -1,0 +1,17 @@
+id: sf-002256
+product_area: security-and-sharing
+true_statement: In the ANSI RBAC standard, Core RBAC is mandatory for a conforming system, while hierarchies and separation-of-duty components are optional.
+false_statement: In the ANSI RBAC standard, Hierarchical RBAC is mandatory for a conforming system, while Core RBAC and separation-of-duty components are optional.
+explanation: Core RBAC is the required base of any conforming system. Hierarchies, static and dynamic separation of duty are independent add-ons that can be combined as needed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/role-based-access-control.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 2ecda56cccf1d2582af6451cc3f8d70043039af9
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:role-based-access-control
+difficulty: 2
+created: '2026-12-02'
+status: active

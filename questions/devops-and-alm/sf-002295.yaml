@@ -1,0 +1,17 @@
+id: sf-002295
+product_area: devops-and-alm
+true_statement: The Apex Interactive Debugger can debug up to two threads at a time, in sandboxes and scratch orgs.
+false_statement: The Apex Interactive Debugger can debug up to ten threads at a time, in sandboxes and scratch orgs.
+explanation: A live debugging session handles at most two threads at once. Ten overstates the limit, which is one reason sessions are reserved for hard bugs.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/apex-interactive-debugger.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 8678bf58174504ebae320cf0da0387f8969f343f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-interactive-debugger
+difficulty: 2
+created: '2026-12-02'
+status: active

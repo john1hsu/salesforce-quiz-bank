@@ -1,0 +1,18 @@
+id: sf-002300
+product_area: devops-and-alm
+true_statement: A debug log meant for Apex Replay Debugger needs the Apex Code category set to FINEST.
+false_statement: A debug log meant for Apex Replay Debugger needs the Apex Code category set to DEBUG.
+explanation: Replay needs the most detailed Apex Code level, FINEST, plus FINER or FINEST for Visualforce. A DEBUG level log lacks the detail to replay.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/apex-replay-debugger.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: d8c1c74530c531af9f08361f0866f17fd02670ad
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-replay-debugger
+- kt:apex-logging-and-debug-logs
+difficulty: 2
+created: '2026-12-02'
+status: active

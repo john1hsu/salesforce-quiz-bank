@@ -1,0 +1,18 @@
+id: sf-002257
+product_area: security-and-sharing
+true_statement: In INCITS 359, static separation of duty constrains which roles a user can be assigned, while dynamic separation constrains which they activate together in a session.
+false_statement: In INCITS 359, dynamic separation of duty constrains which roles a user can be assigned, while static separation constrains which they activate together in a session.
+explanation: Static separation acts at assignment time, so no user holds conflicting roles at all. Dynamic separation acts at run time, limiting which assigned roles can be active in one session.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/role-based-access-control.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 2ecda56cccf1d2582af6451cc3f8d70043039af9
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:role-based-access-control
+- kt:separation-of-duties
+difficulty: 3
+created: '2026-12-02'
+status: active

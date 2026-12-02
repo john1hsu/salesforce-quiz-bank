@@ -1,0 +1,17 @@
+id: sf-002255
+product_area: security-and-sharing
+true_statement: An org-wide address's DisplayName can't be applied to an Apex email when setSenderDisplayName is already set on the message.
+false_statement: An org-wide address's DisplayName always overrides setSenderDisplayName on an Apex email, so the custom sender name is ignored.
+explanation: 'The two clash: once setSenderDisplayName is set on the message, the org-wide address''s display name can''t be used. It does not silently win over the custom name.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/organization-wide-email-addresses.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 73b5b7813b819f78d4f8b98480e7e46f15f23d29
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:organization-wide-email-addresses
+difficulty: 3
+created: '2026-12-02'
+status: active

@@ -1,0 +1,17 @@
+id: sf-002301
+product_area: identity
+true_statement: A new API client created in Account Manager starts inactive and must be activated before it can get tokens.
+false_statement: A new API client created in Account Manager starts active and can get tokens as soon as it is saved.
+explanation: Account Manager creates API clients in an inactive state. An administrator has to activate the client before it can authenticate.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/account-manager.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 20d1919ec18f37ef2ef7af9ddfa144166701c16c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:account-manager
+difficulty: 2
+created: '2026-12-02'
+status: active

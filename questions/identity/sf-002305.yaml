@@ -1,0 +1,18 @@
+id: sf-002305
+product_area: identity
+true_statement: SLAS refresh tokens issued to public clients are single-use and rotated on each refresh, while private-client refresh tokens can be reused.
+false_statement: SLAS refresh tokens issued to private clients are single-use and rotated on each refresh, while public-client refresh tokens can be reused.
+explanation: Public clients can't keep a secret, so their refresh tokens rotate on every use. Private clients, which hold a secret, can reuse theirs.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/shopper-login-and-api-access-service.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 081a35327ed74c71f7402919216a2d0fd6e5c589
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:shopper-login-and-api-access-service
+- kt:oauth-2-0
+difficulty: 3
+created: '2026-12-02'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002254
+product_area: security-and-sharing
+true_statement: Org-wide email addresses aren't moved by deployments, but creating or refreshing a sandbox copies them from its source org.
+false_statement: Org-wide email addresses are moved by deployments, but creating or refreshing a sandbox leaves them out, so each sandbox is set up by hand.
+explanation: Deployments don't carry these addresses, so production must be configured manually. Sandbox creation and refresh do copy them from the source org.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/organization-wide-email-addresses.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 73b5b7813b819f78d4f8b98480e7e46f15f23d29
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:organization-wide-email-addresses
+- kt:sandbox-types
+difficulty: 2
+created: '2026-12-02'
+status: active

@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 2237,
- "active": 2237,
+ "count": 2331,
+ "active": 2331,
  "questions": [
   {
    "id": "sf-000001",
@@ -38362,6 +38362,1595 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/csa-star-and-cloud-controls-matrix.md"
+  },
+  {
+   "id": "sf-002250",
+   "area": "public-sector-and-compliance",
+   "t": "NIST gives the two-person rule as an example of dynamic separation of duties, which is enforced at the moment of access.",
+   "f": "NIST gives the two-person rule as an example of static separation of duties, which is enforced when conflicting roles are defined.",
+   "x": "Static separation defines conflicting roles so one user can never hold both, while dynamic separation is checked when access happens. The two-person rule is NIST's example of the dynamic form.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:separation-of-duties",
+    "kt:access-control-models"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/separation-of-duties.md"
+  },
+  {
+   "id": "sf-002251",
+   "area": "public-sector-and-compliance",
+   "t": "In the NIST SP 800-53 catalogue, separation of duties is control AC-5 in the access control family.",
+   "f": "In the NIST SP 800-53 catalogue, separation of duties is control AU-5 in the audit and accountability family.",
+   "x": "Separation of duties sits in the access control family as AC-5. The audit family covers logging and review, not splitting conflicting duties.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:separation-of-duties",
+    "kt:nist-sp-800-53"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/separation-of-duties.md"
+  },
+  {
+   "id": "sf-002252",
+   "area": "public-sector-and-compliance",
+   "t": "The U.S. Department of Education's access-control overlays ask that at least two people take part in each process or sub-process.",
+   "f": "The U.S. Department of Education's access-control overlays ask that at least three people take part in each process or sub-process.",
+   "x": "The overlays set the minimum at two people per process or sub-process, enough for one person to check another's work. Three is not the stated minimum.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:separation-of-duties",
+    "kt:nist-sp-800-53"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/separation-of-duties.md"
+  },
+  {
+   "id": "sf-002253",
+   "area": "security-and-sharing",
+   "t": "An OrgWideEmailAddress record's IsAllowAllProfiles field defaults to false, so only the profiles specified for the address can send from it.",
+   "f": "An OrgWideEmailAddress record's IsAllowAllProfiles field defaults to true, so every profile can send from the address until it is restricted.",
+   "x": "The default is false, which limits the address to the profiles chosen for it. Opening it to every profile is an explicit choice, and it lets other users send as that team.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:organization-wide-email-addresses",
+    "kt:profiles"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/organization-wide-email-addresses.md"
+  },
+  {
+   "id": "sf-002254",
+   "area": "security-and-sharing",
+   "t": "Org-wide email addresses aren't moved by deployments, but creating or refreshing a sandbox copies them from its source org.",
+   "f": "Org-wide email addresses are moved by deployments, but creating or refreshing a sandbox leaves them out, so each sandbox is set up by hand.",
+   "x": "Deployments don't carry these addresses, so production must be configured manually. Sandbox creation and refresh do copy them from the source org.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:organization-wide-email-addresses",
+    "kt:sandbox-types"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/organization-wide-email-addresses.md"
+  },
+  {
+   "id": "sf-002255",
+   "area": "security-and-sharing",
+   "t": "An org-wide address's DisplayName can't be applied to an Apex email when setSenderDisplayName is already set on the message.",
+   "f": "An org-wide address's DisplayName always overrides setSenderDisplayName on an Apex email, so the custom sender name is ignored.",
+   "x": "The two clash: once setSenderDisplayName is set on the message, the org-wide address's display name can't be used. It does not silently win over the custom name.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:organization-wide-email-addresses"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/organization-wide-email-addresses.md"
+  },
+  {
+   "id": "sf-002256",
+   "area": "security-and-sharing",
+   "t": "In the ANSI RBAC standard, Core RBAC is mandatory for a conforming system, while hierarchies and separation-of-duty components are optional.",
+   "f": "In the ANSI RBAC standard, Hierarchical RBAC is mandatory for a conforming system, while Core RBAC and separation-of-duty components are optional.",
+   "x": "Core RBAC is the required base of any conforming system. Hierarchies, static and dynamic separation of duty are independent add-ons that can be combined as needed.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:role-based-access-control"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/role-based-access-control.md"
+  },
+  {
+   "id": "sf-002257",
+   "area": "security-and-sharing",
+   "t": "In INCITS 359, static separation of duty constrains which roles a user can be assigned, while dynamic separation constrains which they activate together in a session.",
+   "f": "In INCITS 359, dynamic separation of duty constrains which roles a user can be assigned, while static separation constrains which they activate together in a session.",
+   "x": "Static separation acts at assignment time, so no user holds conflicting roles at all. Dynamic separation acts at run time, limiting which assigned roles can be active in one session.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:role-based-access-control",
+    "kt:separation-of-duties"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/role-based-access-control.md"
+  },
+  {
+   "id": "sf-002258",
+   "area": "security-and-sharing",
+   "t": "In Salesforce, permission set groups are the closest analogue to an RBAC role, because they bundle permission sets for a job function.",
+   "f": "In Salesforce, the role hierarchy is the closest analogue to an RBAC role, because it bundles object and field permissions for a job function.",
+   "x": "Permission set groups combine permission sets by job function, much like an RBAC role. The role hierarchy controls record access, separately from object and field permissions.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:role-based-access-control",
+    "kt:permission-set-groups",
+    "kt:role-hierarchy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/role-based-access-control.md"
+  },
+  {
+   "id": "sf-002259",
+   "area": "architecture-practice",
+   "t": "The Scrum Guide time-boxes Sprint Planning to eight hours for a one-month sprint.",
+   "f": "The Scrum Guide time-boxes Sprint Planning to four hours for a one-month sprint.",
+   "x": "For a one-month sprint the planning event can last up to eight hours. Four hours understates the time-box for a sprint of that length.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:product-backlog-management",
+    "kt:agile-delivery"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/product-backlog-management.md"
+  },
+  {
+   "id": "sf-002260",
+   "area": "architecture-practice",
+   "t": "In Scrum, the Product Owner may delegate backlog work but stays accountable for it, and the role is held by one person, not a committee.",
+   "f": "In Scrum, the Product Owner may delegate backlog accountability to a steering committee, which then owns the ordering of the backlog.",
+   "x": "Scrum lets the Product Owner hand off the work of managing the backlog but never the accountability. A committee can review the backlog, but it can't own it.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:product-backlog-management"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/product-backlog-management.md"
+  },
+  {
+   "id": "sf-002261",
+   "area": "architecture-practice",
+   "t": "In GSA's agile playbook, the Product Owner owns the team backlog and accepts stories, while the Product Manager owns the program backlog and accepts features.",
+   "f": "In GSA's agile playbook, the Product Manager owns the team backlog and accepts stories, while the Product Owner owns the program backlog and accepts features.",
+   "x": "GSA gives the team-level backlog and story acceptance to the Product Owner. The program-level backlog and feature acceptance belong to the Product Manager, so the false statement swaps them.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:product-backlog-management",
+    "kt:user-stories"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/product-backlog-management.md"
+  },
+  {
+   "id": "sf-002262",
+   "area": "architecture-practice",
+   "t": "V2MOM stands for Vision, Values, Methods, Obstacles and Measures.",
+   "f": "V2MOM stands for Vision, Values, Milestones, Obstacles and Measures.",
+   "x": "The M after the two Vs is Methods, the ranked actions taken to reach the vision. Milestones are not one of the five components.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:v2mom"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/v2mom.md"
+  },
+  {
+   "id": "sf-002263",
+   "area": "architecture-practice",
+   "t": "At Salesforce, a new hire gets 90 days before they must publish their own V2MOM.",
+   "f": "At Salesforce, a new hire gets 30 days before they must publish their own V2MOM.",
+   "x": "New employees have a 90-day window to draft, share, revise and publish their V2MOM. Thirty days is too short a window.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:v2mom",
+    "kt:salesforce-inc"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/v2mom.md"
+  },
+  {
+   "id": "sf-002264",
+   "area": "architecture-practice",
+   "t": "Trailhead suggests a V2MOM list typically five to eight Methods, ranked in priority order.",
+   "f": "Trailhead suggests a V2MOM list typically two or three Methods, ranked in priority order.",
+   "x": "The guidance is five to eight prioritised methods, aligned with the manager's and company's V2MOMs. Choosing about three applies to Values, not Methods.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:v2mom"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/v2mom.md"
+  },
+  {
+   "id": "sf-002265",
+   "area": "automation",
+   "t": "A flow launched from the Lightning utility bar can't receive the current record's ID, because the utility bar has no record context.",
+   "f": "A flow launched from the Lightning utility bar receives the current record's ID automatically, because the utility bar tracks record context.",
+   "x": "Utility items can set input variables, but the bar doesn't know which record is open, so a record ID can't be passed. Use a flow action or record page component when the record matters.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-distribution",
+    "kt:flow-variables"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-distribution.md"
+  },
+  {
+   "id": "sf-002266",
+   "area": "automation",
+   "t": "A Flow component on a Lightning record page runs the flow's first element every time the page loads.",
+   "f": "A Flow component on a Lightning record page runs the flow's first element only after the user clicks a start button.",
+   "x": "The page component starts the flow on every page load, which suits flows whose first element is a screen. Flows that write data before their first screen are better launched from a flow action.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-distribution",
+    "kt:lightning-app-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-distribution.md"
+  },
+  {
+   "id": "sf-002267",
+   "area": "automation",
+   "t": "Check Syntax on a custom button that launches a flow by URL validates merge fields only, so a mistyped flow name surfaces at run time.",
+   "f": "Check Syntax on a custom button that launches a flow by URL validates the flow name and variables, so a mistyped flow name is caught on save.",
+   "x": "The syntax check covers merge fields but not the flow API name or variable names in the URL. Typos only appear when the button runs, so test in a sandbox.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-distribution",
+    "kt:autolaunched-flow"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-distribution.md"
+  },
+  {
+   "id": "sf-002268",
+   "area": "automation",
+   "t": "Flow stages don't advance on their own; an Assignment element between screens sets $Flow.CurrentStage to the next stage.",
+   "f": "Flow stages advance on their own; $Flow.CurrentStage moves to the next stage in order whenever a new screen loads.",
+   "x": "Nothing moves the current stage automatically, so the flow must update $Flow.CurrentStage itself, usually with an Assignment. Without one the progress indicator stays stuck.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-stages",
+    "kt:flow-assignment-element"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-stages.md"
+  },
+  {
+   "id": "sf-002269",
+   "area": "automation",
+   "t": "A flow's stage progress indicator is a visualizer only, so users can't click a stage to jump back to it.",
+   "f": "A flow's stage progress indicator doubles as navigation, so users can click a completed stage to jump back to it.",
+   "x": "Stages are informational labels and the indicator just shows where the user is. It offers no navigation between screens.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-stages"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-stages.md"
+  },
+  {
+   "id": "sf-002270",
+   "area": "automation",
+   "t": "When a flow interview pauses, its current and active stages are saved as FlowStageRelation records linked to the interview.",
+   "f": "When a flow interview pauses, its stage state is discarded and $Flow.ActiveStages resets to the active-by-default stages on resume.",
+   "x": "Salesforce writes one FlowStageRelation per current or active stage, tied to the interview by ParentId, so a resumed interview keeps its stage state.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-stages",
+    "kt:paused-flow-interviews"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-stages.md"
+  },
+  {
+   "id": "sf-002271",
+   "area": "clouds-and-products",
+   "t": "In Omnichannel Inventory, available to fulfill is on hand minus reserved minus safety stock, and available to order also counts future inventory.",
+   "f": "In Omnichannel Inventory, available to order is on hand minus reserved minus safety stock, and available to fulfill also counts future inventory.",
+   "x": "Available to fulfill covers stock that can ship now. Available to order adds preorder or backorder quantities on top, so the false statement swaps the two figures.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omnichannel-inventory"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/omnichannel-inventory.md"
+  },
+  {
+   "id": "sf-002272",
+   "area": "clouds-and-products",
+   "t": "Omnichannel Inventory isn't sold on its own; the org needs B2C Commerce, Salesforce Order Management, or both.",
+   "f": "Omnichannel Inventory is sold on its own; the org needs only a Sales Cloud license to start feeding it stock data.",
+   "x": "OCI requires B2C Commerce or Order Management to be licensed, although third-party systems can still send it inventory. It is not a standalone product.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omnichannel-inventory",
+    "kt:b2c-commerce",
+    "kt:salesforce-order-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/omnichannel-inventory.md"
+  },
+  {
+   "id": "sf-002273",
+   "area": "clouds-and-products",
+   "t": "Only the Connect REST APIs can upload an Omnichannel Inventory location graph; the Commerce API families can't.",
+   "f": "Only the Commerce API Inventory Impex family can upload an Omnichannel Inventory location graph; the Connect REST APIs can't.",
+   "x": "The location graph that maps locations to groups is uploaded through Connect REST. The Commerce API families handle availability, imports and reservations instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omnichannel-inventory",
+    "kt:connect-api",
+    "kt:location-groups"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/omnichannel-inventory.md"
+  },
+  {
+   "id": "sf-002274",
+   "area": "clouds-and-products",
+   "t": "When an OCAPI request carries a bearer token, a client_id parameter and an x-dw-client-id header, the token identifies the client.",
+   "f": "When an OCAPI request carries a bearer token, a client_id parameter and an x-dw-client-id header, the header identifies the client.",
+   "x": "OCAPI checks the bearer token first, then the query parameter, then the header. The header is used only when the other two are absent.",
+   "release": "Winter '27",
+   "featureStatus": "deprecated",
+   "certs": [],
+   "concepts": [
+    "kt:open-commerce-api",
+    "kt:account-manager"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/open-commerce-api.md"
+  },
+  {
+   "id": "sf-002275",
+   "area": "clouds-and-products",
+   "t": "Saved OCAPI settings in Business Manager are cached for up to three minutes, so permission changes don't take effect at once.",
+   "f": "Saved OCAPI settings in Business Manager are cached for up to one hour, so permission changes don't take effect at once.",
+   "x": "The settings cache lasts up to three minutes, after which new resource permissions apply. An hour overstates the delay.",
+   "release": "Winter '27",
+   "featureStatus": "deprecated",
+   "certs": [],
+   "concepts": [
+    "kt:open-commerce-api",
+    "kt:business-manager"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/open-commerce-api.md"
+  },
+  {
+   "id": "sf-002276",
+   "area": "clouds-and-products",
+   "t": "OCAPI client credentials tokens expire after 30 minutes, while Business Manager user grant tokens expire after 15 minutes.",
+   "f": "OCAPI client credentials tokens expire after 15 minutes, while Business Manager user grant tokens expire after 30 minutes.",
+   "x": "Server-to-server client credentials tokens last 30 minutes. Tokens from the Business Manager user grant last only 15, so the false statement swaps them.",
+   "release": "Winter '27",
+   "featureStatus": "deprecated",
+   "certs": [],
+   "concepts": [
+    "kt:open-commerce-api",
+    "kt:oauth-2-0"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/open-commerce-api.md"
+  },
+  {
+   "id": "sf-002277",
+   "area": "data-cloud-and-ai",
+   "t": "Conversation Intelligence analyzes calls that a connected recording system already captured; it doesn't record calls itself.",
+   "f": "Conversation Intelligence records calls itself, so a connected recording system isn't needed for the calls it analyzes.",
+   "x": "The feature transcribes and analyzes recordings from providers such as dialers and video tools. Because it doesn't record, getting participant consent stays the customer's job.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-conversation-insights"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-conversation-insights.md"
+  },
+  {
+   "id": "sf-002278",
+   "area": "data-cloud-and-ai",
+   "t": "Conversation Intelligence includes 675 processed call hours per license per year in Enterprise, and 120 per license in Unlimited or Performance.",
+   "f": "Conversation Intelligence includes 120 processed call hours per license per year in Enterprise, and 675 per license in Unlimited or Performance.",
+   "x": "Enterprise add-on licenses carry 675 hours a year each, while Unlimited and Performance licenses carry 120. The hours pool at org level and roll over.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-conversation-insights",
+    "kt:sales-cloud"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-conversation-insights.md"
+  },
+  {
+   "id": "sf-002279",
+   "area": "data-cloud-and-ai",
+   "t": "Conversation Intelligence dashboards need a role hierarchy at least two levels deep to work.",
+   "f": "Conversation Intelligence dashboards need a role hierarchy at least five levels deep to work.",
+   "x": "The dashboards use the role hierarchy to decide what managers see, and two levels is the minimum. Five levels is not required.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-conversation-insights",
+    "kt:role-hierarchy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-conversation-insights.md"
+  },
+  {
+   "id": "sf-002280",
+   "area": "data-cloud-and-ai",
+   "t": "Salesforce treats an Einstein Prediction Builder quality score above 95 as possibly too good to be true, often a sign of hindsight bias.",
+   "f": "Salesforce treats an Einstein Prediction Builder quality score above 95 as the target to reach before a prediction is enabled.",
+   "x": "A very high score usually means a field filled in only after the outcome is leaking into training. Such a model looks great on the scorecard but fails on live records.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-prediction-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-prediction-builder.md"
+  },
+  {
+   "id": "sf-002281",
+   "area": "data-cloud-and-ai",
+   "t": "A change to an AI prediction field's value doesn't fire Apex triggers, Process Builder or workflow rules.",
+   "f": "A change to an AI prediction field's value fires Apex triggers, Process Builder and workflow rules like any other field update.",
+   "x": "Einstein's score updates bypass that automation, so reacting to new scores needs a schedule or other record changes.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-prediction-builder",
+    "kt:process-builder"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-prediction-builder.md"
+  },
+  {
+   "id": "sf-002282",
+   "area": "data-cloud-and-ai",
+   "t": "The free Try Einstein version of Prediction Builder allows up to 10 predictions, with one enabled at a time.",
+   "f": "The free Try Einstein version of Prediction Builder allows up to 10 predictions, with five enabled at a time.",
+   "x": "The free tier caps enabled predictions at one. Enabling more needs the Einstein Predictions, CRM Analytics Plus or Platform Plus license.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-prediction-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-prediction-builder.md"
+  },
+  {
+   "id": "sf-002283",
+   "area": "data-model",
+   "t": "The Lightning Experience account hierarchy view shows up to 2,000 accounts from each entry point, sorted by name.",
+   "f": "The Lightning Experience account hierarchy view shows up to 500 accounts from each entry point, sorted by name.",
+   "x": "Lightning displays up to 2,000 accounts per entry point. The 500 figure is the Classic cap on child accounts.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:account-hierarchy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/account-hierarchy.md"
+  },
+  {
+   "id": "sf-002284",
+   "area": "data-model",
+   "t": "Changing the columns shown in the Lightning account hierarchy view requires the Modify All Data permission.",
+   "f": "Changing the columns shown in the Lightning account hierarchy view requires only Edit access on accounts.",
+   "x": "Edit on accounts lets a user build hierarchies by setting Parent Account, but customizing the hierarchy columns needs Modify All Data.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:account-hierarchy",
+    "kt:object-manager"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/account-hierarchy.md"
+  },
+  {
+   "id": "sf-002285",
+   "area": "data-model",
+   "t": "Person accounts can't use the Parent Account field or the View Account Hierarchy action.",
+   "f": "Person accounts can use the Parent Account field, but only as children of a business account.",
+   "x": "Person accounts are excluded from account hierarchies altogether. The hierarchy relates business accounts to one another.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:account-hierarchy",
+    "kt:person-accounts"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/account-hierarchy.md"
+  },
+  {
+   "id": "sf-002286",
+   "area": "data-model",
+   "t": "In the Metadata API, a field's help text is stored in the inlineHelpText property of the CustomField type.",
+   "f": "In the Metadata API, a field's help text is stored in the description property of the CustomField type.",
+   "x": "inlineHelpText holds the field-level help that users see. The description is a separate property for admin-facing notes.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:field-level-help",
+    "kt:metadata-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/field-level-help.md"
+  },
+  {
+   "id": "sf-002287",
+   "area": "data-model",
+   "t": "A field's Help Text is shown to users through an info icon, while its Description is never shown to end users.",
+   "f": "A field's Description is shown to users through an info icon, while its Help Text is never shown to end users.",
+   "x": "Help text pops up next to the field label to guide data entry. The description is for admins, recording how the field works and who relies on it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:field-level-help",
+    "kt:custom-fields"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/field-level-help.md"
+  },
+  {
+   "id": "sf-002288",
+   "area": "data-model",
+   "t": "The lightning-helptext base component doesn't support HTML markup, so links and formatting in help text don't render as rich content.",
+   "f": "The lightning-helptext base component renders HTML markup, so links and formatting in help text appear as rich content.",
+   "x": "The component shows plain text in its popover. Rich formatting or links in help text won't render, so keep the text short and plain.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:field-level-help",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/field-level-help.md"
+  },
+  {
+   "id": "sf-002289",
+   "area": "development",
+   "t": "Apex Crypto encrypt and decrypt inputs are capped at 1,048,576 bytes, about 1 MB.",
+   "f": "Apex Crypto encrypt and decrypt inputs are capped at 6,291,456 bytes, about 6 MB.",
+   "x": "The Crypto reference limits encryption and decryption input to 1 MB, with a little extra allowed on decrypt for the IV and padding. Six megabytes is not the limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-crypto-class"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-crypto-class.md"
+  },
+  {
+   "id": "sf-002290",
+   "area": "development",
+   "t": "Crypto.encryptWithManagedIV generates a random IV and prepends it to the ciphertext, so the receiver must strip that prefix before decrypting.",
+   "f": "Crypto.encryptWithManagedIV reuses a fixed IV stored in the org, so the receiver must be given that IV separately before decrypting.",
+   "x": "The managed-IV methods create a fresh random IV per call and put it in front of the ciphertext. A receiving system removes those bytes to get the IV; nothing is stored or reused.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-crypto-class",
+    "kt:apex-callouts"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-crypto-class.md"
+  },
+  {
+   "id": "sf-002291",
+   "area": "development",
+   "t": "Crypto.sign takes a raw private key that must be in PKCS #8 format, while signWithCertificate uses a certificate stored in the org.",
+   "f": "Crypto.sign takes a raw private key that must be in PKCS #1 format, while signWithCertificate uses a certificate stored in the org.",
+   "x": "The private key passed to sign must be PKCS #8. Methods that take a certificate name read the key pair from Certificate and Key Management instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-crypto-class",
+    "kt:certificate-and-key-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-crypto-class.md"
+  },
+  {
+   "id": "sf-002292",
+   "area": "development",
+   "t": "Apex email services can process user licenses times 1,000 messages a day, capped at 1,000,000 and shared with On-Demand Email-to-Case.",
+   "f": "Apex email services can process user licenses times 100 messages a day, capped at 100,000 and separate from On-Demand Email-to-Case.",
+   "x": "The daily allowance is 1,000 messages per user license up to a million, and Email-to-Case draws on the same pool.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-email-services",
+    "kt:governor-limits",
+    "kt:email-to-case"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-email-services.md"
+  },
+  {
+   "id": "sf-002293",
+   "area": "development",
+   "t": "An Apex email service can be deleted only after all of its email service addresses have been removed.",
+   "f": "Deleting an Apex email service automatically removes all of its email service addresses along with it.",
+   "x": "Setup blocks deletion while addresses remain, so the addresses have to be removed first. They aren't cleaned up as part of the delete.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-email-services"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-email-services.md"
+  },
+  {
+   "id": "sf-002294",
+   "area": "development",
+   "t": "An inbound message to an Apex email service can be about 25 MB, counting the body text, HTML body and attachments.",
+   "f": "An inbound message to an Apex email service can be about 10 MB, counting the body text, HTML body and attachments.",
+   "x": "The governor limits page sets the inbound message size at about 25 MB. Larger messages are rejected and the sender is notified.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-email-services",
+    "kt:governor-limits"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-email-services.md"
+  },
+  {
+   "id": "sf-002295",
+   "area": "devops-and-alm",
+   "t": "The Apex Interactive Debugger can debug up to two threads at a time, in sandboxes and scratch orgs.",
+   "f": "The Apex Interactive Debugger can debug up to ten threads at a time, in sandboxes and scratch orgs.",
+   "x": "A live debugging session handles at most two threads at once. Ten overstates the limit, which is one reason sessions are reserved for hard bugs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-interactive-debugger"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-interactive-debugger.md"
+  },
+  {
+   "id": "sf-002296",
+   "area": "devops-and-alm",
+   "t": "The Apex Interactive Debugger can't pause asynchronous entry points such as Batch, Queueable, Scheduled or future Apex.",
+   "f": "The Apex Interactive Debugger can pause asynchronous entry points such as Batch and Queueable Apex, but not triggers fired by DML.",
+   "x": "Async entry points are unsupported, though code between Test.startTest() and Test.stopTest() runs synchronously and can be stepped through. Triggers fired by DML do appear in its call stack.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-interactive-debugger",
+    "kt:asynchronous-apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-interactive-debugger.md"
+  },
+  {
+   "id": "sf-002297",
+   "area": "devops-and-alm",
+   "t": "While an Apex Interactive Debugger session runs, saving Apex, Visualforce or schema changes to the org is blocked.",
+   "f": "While an Apex Interactive Debugger session runs, saved Apex changes are hot-swapped into the request being debugged.",
+   "x": "The debugger has no hot swapping, so metadata saves are blocked during a session. A save that recompiles org metadata ends the session.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-interactive-debugger"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-interactive-debugger.md"
+  },
+  {
+   "id": "sf-002298",
+   "area": "devops-and-alm",
+   "t": "Apex Replay Debugger allows up to five checkpoints at a time, and they expire after 30 minutes.",
+   "f": "Apex Replay Debugger allows up to twenty checkpoints at a time, and they expire after 30 minutes.",
+   "x": "Checkpoints capture heap dumps and are capped at five at once. Twenty is not the limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-replay-debugger"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-replay-debugger.md"
+  },
+  {
+   "id": "sf-002299",
+   "area": "devops-and-alm",
+   "t": "Apex Replay Debugger can't replay debug logs generated by scheduled Apex.",
+   "f": "Apex Replay Debugger can't replay debug logs generated by anonymous Apex.",
+   "x": "Scheduled Apex logs are the stated exception. Anonymous Apex files are supported and can even be launched directly with the current-file command.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-replay-debugger",
+    "kt:scheduled-apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-replay-debugger.md"
+  },
+  {
+   "id": "sf-002300",
+   "area": "devops-and-alm",
+   "t": "A debug log meant for Apex Replay Debugger needs the Apex Code category set to FINEST.",
+   "f": "A debug log meant for Apex Replay Debugger needs the Apex Code category set to DEBUG.",
+   "x": "Replay needs the most detailed Apex Code level, FINEST, plus FINER or FINEST for Visualforce. A DEBUG level log lacks the detail to replay.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-replay-debugger",
+    "kt:apex-logging-and-debug-logs"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-replay-debugger.md"
+  },
+  {
+   "id": "sf-002301",
+   "area": "identity",
+   "t": "A new API client created in Account Manager starts inactive and must be activated before it can get tokens.",
+   "f": "A new API client created in Account Manager starts active and can get tokens as soon as it is saved.",
+   "x": "Account Manager creates API clients in an inactive state. An administrator has to activate the client before it can authenticate.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:account-manager"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/account-manager.md"
+  },
+  {
+   "id": "sf-002302",
+   "area": "identity",
+   "t": "An Account Manager API client can be deleted only after it has been disabled for at least 7 days.",
+   "f": "An Account Manager API client can be deleted only after it has been disabled for at least 30 days.",
+   "x": "The waiting period is seven days; deleting sooner returns 412 Precondition Failed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:account-manager"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/account-manager.md"
+  },
+  {
+   "id": "sf-002303",
+   "area": "identity",
+   "t": "An Account Manager token for SCAPI Admin APIs is valid for one instance per request, even if the client holds roles on several.",
+   "f": "An Account Manager token for SCAPI Admin APIs is valid for every instance the client holds roles on within a single request.",
+   "x": "The token scope names a single tenant as realm and instance. A client with roles on several instances still requests a token per instance.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:account-manager",
+    "kt:salesforce-commerce-api",
+    "kt:client-credentials-flow"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/account-manager.md"
+  },
+  {
+   "id": "sf-002304",
+   "area": "identity",
+   "t": "In a production SLAS tenant, refresh tokens last 90 days for registered shoppers and 30 days for guest shoppers.",
+   "f": "In a production SLAS tenant, refresh tokens last 30 days for registered shoppers and 90 days for guest shoppers.",
+   "x": "Registered shoppers get the longer 90-day refresh token and guests get 30 days. Non-production tenants issue refresh tokens that last only 9 days.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:shopper-login-and-api-access-service",
+    "kt:refresh-token-policies"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/shopper-login-and-api-access-service.md"
+  },
+  {
+   "id": "sf-002305",
+   "area": "identity",
+   "t": "SLAS refresh tokens issued to public clients are single-use and rotated on each refresh, while private-client refresh tokens can be reused.",
+   "f": "SLAS refresh tokens issued to private clients are single-use and rotated on each refresh, while public-client refresh tokens can be reused.",
+   "x": "Public clients can't keep a secret, so their refresh tokens rotate on every use. Private clients, which hold a secret, can reuse theirs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:shopper-login-and-api-access-service",
+    "kt:oauth-2-0"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/shopper-login-and-api-access-service.md"
+  },
+  {
+   "id": "sf-002306",
+   "area": "identity",
+   "t": "Turning on SLAS Strict Client Auth for PWA Kit or Storefront Next private clients causes 401 errors, because they don't yet send the x-slas-client-auth header.",
+   "f": "Turning on SLAS Strict Client Auth for PWA Kit or Storefront Next private clients works without changes, because they already send the x-slas-client-auth header.",
+   "x": "Strict Client Auth requires that header on login and authorize calls, and these storefronts don't send it yet. Enabling it for them breaks login with 401 responses.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:shopper-login-and-api-access-service",
+    "kt:composable-storefront"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/shopper-login-and-api-access-service.md"
+  },
+  {
+   "id": "sf-002307",
+   "area": "integration",
+   "t": "AWS Lambda allows 1,000 concurrent executions per Region by default, a quota that can be raised.",
+   "f": "AWS Lambda allows 10,000 concurrent executions per Region by default, a quota that can be raised.",
+   "x": "The default regional concurrency quota is 1,000 executions. Ten thousand is not the default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:aws-lambda",
+    "kt:serverless-computing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/aws-lambda.md"
+  },
+  {
+   "id": "sf-002308",
+   "area": "integration",
+   "t": "AWS Lambda accepts up to 6 MB for a synchronous request payload but only 1 MB for an asynchronous invocation.",
+   "f": "AWS Lambda accepts up to 1 MB for a synchronous request payload but as much as 6 MB for an asynchronous invocation.",
+   "x": "Synchronous requests and responses can each be 6 MB, while asynchronous invocations are capped at 1 MB. The false statement reverses them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:aws-lambda"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/aws-lambda.md"
+  },
+  {
+   "id": "sf-002309",
+   "area": "integration",
+   "t": "In Salesforce Voice, contact attributes prefixed with sfdc- that are set before calling InvokeTelephonyIntegrationApiFunction fill custom VoiceCall fields.",
+   "f": "In Salesforce Voice, contact attributes prefixed with vc- that are set before calling InvokeTelephonyIntegrationApiFunction fill custom VoiceCall fields.",
+   "x": "The sfdc- prefix is what maps a contact attribute onto a custom VoiceCall field. Other prefixes aren't picked up.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:aws-lambda",
+    "kt:salesforce-voice",
+    "kt:amazon-connect"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/aws-lambda.md"
+  },
+  {
+   "id": "sf-002310",
+   "area": "integration",
+   "t": "Stopping an event relay discards its position on the event bus, while pausing it keeps the position so delivery resumes where it left off.",
+   "f": "Pausing an event relay discards its position on the event bus, while stopping it keeps the position so delivery resumes where it left off.",
+   "x": "PAUSE preserves the relay's place in the event stream; STOP throws it away. The false statement swaps the two states.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:event-relay"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/event-relay.md"
+  },
+  {
+   "id": "sf-002311",
+   "area": "integration",
+   "t": "On an EventRelayConfig record only the state and relay option can be updated, so a different channel or named credential means a new relay.",
+   "f": "On an EventRelayConfig record the channel and named credential can be updated in place, so an existing relay can be pointed at a new target.",
+   "x": "The relay configuration is mostly immutable. Pointing at a different channel or AWS target requires creating another relay.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:event-relay",
+    "kt:tooling-api",
+    "kt:named-credentials"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/event-relay.md"
+  },
+  {
+   "id": "sf-002312",
+   "area": "integration",
+   "t": "An event relay with RelayOption EARLIEST resends events still held on the bus, while LATEST starts with new events only.",
+   "f": "An event relay with RelayOption LATEST resends events still held on the bus, while EARLIEST starts with new events only.",
+   "x": "EARLIEST replays from the oldest retained events, up to three days back. LATEST skips the backlog and begins with new events.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:event-relay",
+    "kt:platform-events"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/event-relay.md"
+  },
+  {
+   "id": "sf-002313",
+   "area": "platform-architecture",
+   "t": "An org's daily asynchronous Apex allocation is 250,000 executions or applicable user licenses multiplied by 200, whichever is greater.",
+   "f": "An org's daily asynchronous Apex allocation is 250,000 executions or applicable user licenses multiplied by 50, whichever is greater.",
+   "x": "Each applicable license adds 200 executions, so orgs with more than 1,250 such licenses rise above the 250,000 floor. Fifty per license is not the formula.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:daily-asynchronous-apex-execution-limit",
+    "kt:governor-limits"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/daily-asynchronous-apex-execution-limit.md"
+  },
+  {
+   "id": "sf-002314",
+   "area": "platform-architecture",
+   "t": "For the daily async Apex limit, a batch job's start, execute and finish calls each count, so 1,000 chunks cost roughly 1,002 executions.",
+   "f": "For the daily async Apex limit, a batch job counts as one execution however many chunks it processes, so 1,000 chunks cost one execution.",
+   "x": "Every invocation of a batch method is an execution: one start, one per chunk of execute, and one finish. Large batches can consume the allocation quickly.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:daily-asynchronous-apex-execution-limit",
+    "kt:batch-apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/daily-asynchronous-apex-execution-limit.md"
+  },
+  {
+   "id": "sf-002315",
+   "area": "platform-architecture",
+   "t": "With beta elastic limits for async Apex, batch, Queueable and future work can run past the standard daily limit, but scheduled Apex stays capped.",
+   "f": "With beta elastic limits for async Apex, scheduled and future Apex can run past the standard daily limit, but Queueable jobs stay capped.",
+   "x": "Elastic limits let batch, Queueable and future jobs continue at a throttled rate above the standard allocation. Scheduled Apex is the job type that keeps the standard cap.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:daily-asynchronous-apex-execution-limit",
+    "kt:elastic-limits-for-asynchronous-apex",
+    "kt:scheduled-apex"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/daily-asynchronous-apex-execution-limit.md"
+  },
+  {
+   "id": "sf-002316",
+   "area": "platform-architecture",
+   "t": "ISO/IEC 25010:2023 replaced the usability characteristic with interaction capability and portability with flexibility.",
+   "f": "ISO/IEC 25010:2023 replaced the usability characteristic with flexibility and portability with interaction capability.",
+   "x": "Usability became interaction capability, covering things like learnability and inclusivity. Portability became flexibility, which gained a scalability subcharacteristic.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:iso-iec-25010",
+    "kt:non-functional-requirements"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/iso-iec-25010.md"
+  },
+  {
+   "id": "sf-002317",
+   "area": "platform-architecture",
+   "t": "The 2023 edition of ISO/IEC 25010 added safety as a new top-level product quality characteristic.",
+   "f": "The 2023 edition of ISO/IEC 25010 added sustainability as a new top-level product quality characteristic.",
+   "x": "Safety, with subcharacteristics such as fail safe and hazard warning, is the new top-level characteristic. It took the model from eight to nine characteristics.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:iso-iec-25010"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/iso-iec-25010.md"
+  },
+  {
+   "id": "sf-002318",
+   "area": "platform-architecture",
+   "t": "The 2023 revision of ISO/IEC 25010 moved the quality-in-use model into a separate standard, ISO/IEC 25019.",
+   "f": "The 2023 revision of ISO/IEC 25010 moved the quality-in-use model into a separate standard, ISO/IEC 25002.",
+   "x": "Quality in use now lives in ISO/IEC 25019. ISO/IEC 25002 received the overview of how to use quality models instead.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:iso-iec-25010",
+    "kt:iso-iec-25019"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/iso-iec-25010.md"
+  },
+  {
+   "id": "sf-002319",
+   "area": "public-sector-and-compliance",
+   "t": "FIPS 140-3 defines four increasing, qualitative security levels for cryptographic modules.",
+   "f": "FIPS 140-3 defines three increasing, qualitative security levels for cryptographic modules.",
+   "x": "The standard has four security levels, and a validation states which one the module achieved. Three is one too few.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:fips-140-3"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/fips-140-3.md"
+  },
+  {
+   "id": "sf-002320",
+   "area": "public-sector-and-compliance",
+   "t": "A FIPS 140-3 certificate stays on the CMVP Active list for five years, or two years for an interim validation.",
+   "f": "A FIPS 140-3 certificate stays on the CMVP Active list for three years, or one year for an interim validation.",
+   "x": "Full validations remain active for five years and interim validations for two. After that the certificate moves off the Active list.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:fips-140-3"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/fips-140-3.md"
+  },
+  {
+   "id": "sf-002321",
+   "area": "public-sector-and-compliance",
+   "t": "FedRAMP 20x makes CMVP-validated cryptographic modules mandatory at the High impact level but only recommended at Moderate.",
+   "f": "FedRAMP 20x makes CMVP-validated cryptographic modules mandatory at both the Moderate and High impact levels.",
+   "x": "At High, validated modules or their update streams are required. At Moderate they are recommended, and a decision not to use them must be documented.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:fips-140-3",
+    "kt:fedramp-20x",
+    "kt:fedramp-high"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/fips-140-3.md"
+  },
+  {
+   "id": "sf-002322",
+   "area": "public-sector-and-compliance",
+   "t": "In FedRAMP, the Third Party Assessment Organization develops the SAR, and the cloud provider reviews the final version before it reaches the authorizing official.",
+   "f": "In FedRAMP, the cloud provider develops the SAR, and the Third Party Assessment Organization reviews the final version before it reaches the authorizing official.",
+   "x": "The SAR is the independent assessor's record of its testing, so the 3PAO writes it. The provider fixes findings during testing and checks the final draft for quality and completeness.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:security-assessment-report",
+    "kt:fedramp"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/security-assessment-report.md"
+  },
+  {
+   "id": "sf-002323",
+   "area": "public-sector-and-compliance",
+   "t": "In a FedRAMP SAR, a control the SRTM marks Other than Satisfied should appear as an open risk in the Risk Exposure Table unless it was corrected during testing.",
+   "f": "In a FedRAMP SAR, a control the SRTM marks Other than Satisfied should stay out of the Risk Exposure Table, since the SRTM already records it.",
+   "x": "Reviewers check that every unsatisfied control shows up as an open risk in the RET. Only controls fixed during testing move to the separate risks-corrected tab.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:security-assessment-report",
+    "kt:plan-of-action-and-milestones"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/security-assessment-report.md"
+  },
+  {
+   "id": "sf-002324",
+   "area": "public-sector-and-compliance",
+   "t": "In a FedRAMP SAR debrief, the 3PAO reviews the encryption of each data flow and notes that TLS by itself does not meet the FIPS 140 requirement.",
+   "f": "In a FedRAMP SAR debrief, the 3PAO reviews the encryption of each data flow and notes that TLS by itself fully meets the FIPS 140 requirement.",
+   "x": "Using TLS alone isn't enough to satisfy FIPS 140; the cryptographic modules themselves must be validated. The debrief walks through each data flow and store with that in mind.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:security-assessment-report",
+    "kt:fedramp"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/security-assessment-report.md"
+  },
+  {
+   "id": "sf-002325",
+   "area": "security-and-sharing",
+   "t": "An XACML decision is Permit, Deny, NotApplicable or Indeterminate, where Indeterminate means policy evaluation failed.",
+   "f": "An XACML decision is Permit, Deny, NotApplicable or Indeterminate, where NotApplicable means policy evaluation failed.",
+   "x": "Indeterminate signals an evaluation error. NotApplicable means no policy applied to the request at all.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:xacml",
+    "kt:attribute-based-access-control"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/xacml.md"
+  },
+  {
+   "id": "sf-002326",
+   "area": "security-and-sharing",
+   "t": "In XACML, the enforcing component must carry out obligations returned with a decision, but it may ignore advice.",
+   "f": "In XACML, the enforcing component must carry out advice returned with a decision, but it may ignore obligations.",
+   "x": "Obligations are mandatory for the enforcement point, while advice is optional guidance. The false statement swaps the two.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:xacml"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/xacml.md"
+  },
+  {
+   "id": "sf-002327",
+   "area": "security-and-sharing",
+   "t": "In the XACML reference architecture, the Policy Information Point supplies attribute values, while the Policy Administration Point manages policies.",
+   "f": "In the XACML reference architecture, the Policy Administration Point supplies attribute values, while the Policy Information Point manages policies.",
+   "x": "A PIP is an attribute source such as a directory or HR system. The PAP is where policies and policy sets are created and maintained.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:xacml",
+    "kt:access-control-models"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/xacml.md"
+  },
+  {
+   "id": "sf-002328",
+   "area": "automation",
+   "t": "A synchronous path in a record-triggered flow fails if it reaches external data such as Data Cloud objects, so that work belongs on an asynchronous path.",
+   "f": "A synchronous path in a record-triggered flow can reach external data such as Data Cloud objects, provided it runs after save rather than before save.",
+   "x": "Callouts aren't allowed while a record is being saved, and that applies to both before-save and after-save paths. Reaching external data needs the asynchronous path, which runs after the transaction completes.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:record-triggered-flow",
+    "kt:order-of-execution"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/record-triggered-flow.md"
+  },
+  {
+   "id": "sf-002329",
+   "area": "automation",
+   "t": "Activating a triggered autolaunched flow, such as a record-triggered flow, requires the View All Data permission.",
+   "f": "Activating a triggered autolaunched flow, such as a record-triggered flow, requires only the Run Flows permission.",
+   "x": "Because a triggered flow runs on every qualifying save, activating one needs View All Data. Run Flows governs launching flows, not activating triggered ones.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:record-triggered-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/record-triggered-flow.md"
+  },
+  {
+   "id": "sf-002330",
+   "area": "automation",
+   "t": "A record-triggered flow's scheduled path fails if the user who triggered it is deactivated before the path resumes.",
+   "f": "A record-triggered flow's scheduled path switches to the Automated Process user if the user who triggered it is deactivated before it resumes.",
+   "x": "Long waits on scheduled paths are fragile: deactivating the triggering user makes the interview fail when it resumes. There is no automatic switch to another running user.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:record-triggered-flow",
+    "kt:scheduled-paths"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/record-triggered-flow.md"
+  },
+  {
+   "id": "sf-002331",
+   "area": "integration",
+   "t": "In Apex, Publish After Commit platform event publishes count against the DML statement limit, while Publish Immediately calls have their own cap of 150 per transaction.",
+   "f": "In Apex, Publish Immediately platform event publishes count against the DML statement limit, while Publish After Commit calls have their own cap of 150 per transaction.",
+   "x": "Publish After Commit events are tied to the transaction and use DML statements. Publish Immediately calls to EventBus.publish() are counted separately, up to 150 per transaction.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:platform-events",
+    "kt:platform-event-allocations"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/platform-events.md"
+  },
+  {
+   "id": "sf-002332",
+   "area": "integration",
+   "t": "A platform event Apex trigger runs as the Automated Process user by default, unless PlatformEventSubscriberConfig sets another user.",
+   "f": "A platform event Apex trigger runs as the user who published the event by default, unless PlatformEventSubscriberConfig sets another user.",
+   "x": "Event triggers default to the Automated Process user, which is why created records don't show the publisher. PlatformEventSubscriberConfig can change the running user and batch size.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:platform-events",
+    "kt:apex-triggers"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/platform-events.md"
+  },
+  {
+   "id": "sf-002333",
+   "area": "integration",
+   "t": "An Enterprise Edition org can define up to 50 platform events, and events from installed managed packages share that allocation.",
+   "f": "An Enterprise Edition org can define up to 100 platform events, and events from installed managed packages don't count toward it.",
+   "x": "Enterprise Edition gets 50 event definitions; 100 is the Performance and Unlimited figure. Managed package events draw on the same allocation.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:platform-events",
+    "kt:platform-event-allocations"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/platform-events.md"
+  },
+  {
+   "id": "sf-002334",
+   "area": "devops-and-alm",
+   "t": "Trial and Developer Edition orgs used as a Dev Hub are capped at six scratch orgs and package versions a day, with three scratch orgs active at once.",
+   "f": "Trial and Developer Edition orgs used as a Dev Hub are capped at twenty scratch orgs and package versions a day, with ten scratch orgs active at once.",
+   "x": "The low caps of six a day and three active make these editions fine for learning but poor homes for real package work. Higher allocations come with production editions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dev-hub",
+    "kt:scratch-org-allocations"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/dev-hub.md"
+  },
+  {
+   "id": "sf-002335",
+   "area": "devops-and-alm",
+   "t": "Salesforce advises giving non-admin developers a permission set with Dev Hub object access rather than making them System Administrators.",
+   "f": "Salesforce advises making developers System Administrators in the Dev Hub, because permission sets can't grant Dev Hub object access.",
+   "x": "Admin rights aren't needed just to use the Dev Hub. A permission set can grant access to objects such as Scratch Org Info and Active Scratch Org.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dev-hub",
+    "kt:scratch-orgs"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/dev-hub.md"
+  },
+  {
+   "id": "sf-002336",
+   "area": "devops-and-alm",
+   "t": "A Dev Hub's instance decides where its scratch orgs run, so a Government Cloud Dev Hub creates scratch orgs on Government Cloud instances.",
+   "f": "Scratch orgs always run on standard commercial instances, so a Government Cloud Dev Hub still creates scratch orgs outside Government Cloud.",
+   "x": "Scratch org location follows the hub: Government Cloud and Hyperforce Dev Hubs create scratch orgs on Government Cloud and Hyperforce instances respectively.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dev-hub",
+    "kt:scratch-orgs"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/dev-hub.md"
+  },
+  {
+   "id": "sf-002337",
+   "area": "devops-and-alm",
+   "t": "A new unlocked package version starts as beta and can be installed only in scratch orgs, sandboxes and Developer Edition orgs until promoted.",
+   "f": "A new unlocked package version starts as beta and can be installed in production orgs too, with promotion needed only for AppExchange listings.",
+   "x": "Beta versions are limited to non-production orgs. Running sf package version promote marks the version released so it can be installed anywhere, including production.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:unlocked-packages",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/unlocked-packages.md"
+  },
+  {
+   "id": "sf-002338",
+   "area": "devops-and-alm",
+   "t": "Admins can edit an unlocked package's metadata directly in production, but the next package upgrade can overwrite those edits.",
+   "f": "Admins can edit an unlocked package's metadata directly in production, and later package upgrades always preserve those edits.",
+   "x": "Unlocked packages allow emergency edits in the org, but an upgrade may replace them. Salesforce recommends governance so such edits are reported back to developers.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:unlocked-packages"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/unlocked-packages.md"
+  },
+  {
+   "id": "sf-002339",
+   "area": "devops-and-alm",
+   "t": "An org-dependent unlocked package is validated at installation rather than at version creation, so it installs only into orgs that contain the metadata it references.",
+   "f": "An org-dependent unlocked package is validated at version creation against the Dev Hub, so it installs into any org whether or not that metadata exists.",
+   "x": "Because it can reference unpackaged metadata in the target org, validation moves to install time. It only succeeds where that metadata is present.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:unlocked-packages",
+    "kt:dev-hub"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/unlocked-packages.md"
+  },
+  {
+   "id": "sf-002340",
+   "area": "identity",
+   "t": "Salesforce has removed the option to waive MFA for exempt users, so test-automation accounts that relied on the exemption must enroll or be redesigned.",
+   "f": "Salesforce still lets admins waive MFA for exempt users, so test-automation accounts can keep logging in to the UI with only a password.",
+   "x": "The Waive Multi-Factor Authentication for Exempt Users option is gone and the org-wide MFA setting is locked on. Accounts that used the exemption are prompted to enroll at their next login.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:identity-and-access-management-architect-certification"
+   ],
+   "concepts": [
+    "kt:multi-factor-authentication"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/multi-factor-authentication.md"
+  },
+  {
+   "id": "sf-002341",
+   "area": "identity",
+   "t": "Salesforce has contractually required MFA for direct logins to the Salesforce UI since February 1, 2022.",
+   "f": "Salesforce has contractually required MFA for direct logins to the Salesforce UI since February 1, 2024.",
+   "x": "The contractual requirement dates from February 2022. Later changes went further by locking the setting and removing exemptions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:identity-and-access-management-architect-certification"
+   ],
+   "concepts": [
+    "kt:multi-factor-authentication",
+    "kt:salesforce-identity"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/multi-factor-authentication.md"
+  },
+  {
+   "id": "sf-002342",
+   "area": "identity",
+   "t": "For phishing-resistant MFA, Salesforce points admins to FIDO security keys and built-in authenticators rather than Salesforce Authenticator or TOTP apps.",
+   "f": "For phishing-resistant MFA, Salesforce points admins to Salesforce Authenticator and TOTP apps rather than FIDO security keys or built-in authenticators.",
+   "x": "FIDO-based keys and platform authenticators such as Windows Hello or Touch ID resist phishing. Push approvals and one-time codes still count as MFA but aren't the phishing-resistant options.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:identity-and-access-management-architect-certification"
+   ],
+   "concepts": [
+    "kt:multi-factor-authentication",
+    "kt:salesforce-authenticator",
+    "kt:nist-digital-identity-guidelines"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/multi-factor-authentication.md"
+  },
+  {
+   "id": "sf-002343",
+   "area": "security-and-sharing",
+   "t": "Cases and leads can use the Public Read/Write/Transfer organization-wide default, which also lets all users transfer record ownership.",
+   "f": "Accounts and opportunities can use the Public Read/Write/Transfer organization-wide default, which also lets all users transfer record ownership.",
+   "x": "The Transfer level is offered on cases and leads. Accounts and opportunities use the standard Private, Public Read Only and Public Read/Write levels.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:sharing-and-visibility-architect-certification"
+   ],
+   "concepts": [
+    "kt:organization-wide-defaults",
+    "kt:salesforce-sharing-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/organization-wide-defaults.md"
   }
  ]
 }

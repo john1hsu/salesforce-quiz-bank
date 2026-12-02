@@ -1,0 +1,18 @@
+id: sf-002306
+product_area: identity
+true_statement: Turning on SLAS Strict Client Auth for PWA Kit or Storefront Next private clients causes 401 errors, because they don't yet send the x-slas-client-auth header.
+false_statement: Turning on SLAS Strict Client Auth for PWA Kit or Storefront Next private clients works without changes, because they already send the x-slas-client-auth header.
+explanation: Strict Client Auth requires that header on login and authorize calls, and these storefronts don't send it yet. Enabling it for them breaks login with 401 responses.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/shopper-login-and-api-access-service.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 081a35327ed74c71f7402919216a2d0fd6e5c589
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:shopper-login-and-api-access-service
+- kt:composable-storefront
+difficulty: 3
+created: '2026-12-02'
+status: active

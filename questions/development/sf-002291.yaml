@@ -1,0 +1,18 @@
+id: sf-002291
+product_area: development
+true_statement: 'Crypto.sign takes a raw private key that must be in PKCS #8 format, while signWithCertificate uses a certificate stored in the org.'
+false_statement: 'Crypto.sign takes a raw private key that must be in PKCS #1 format, while signWithCertificate uses a certificate stored in the org.'
+explanation: 'The private key passed to sign must be PKCS #8. Methods that take a certificate name read the key pair from Certificate and Key Management instead.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-crypto-class.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 311afab6e2c34a8ab9e011d8b5ea84a2b4b16361
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-crypto-class
+- kt:certificate-and-key-management
+difficulty: 2
+created: '2026-12-02'
+status: active

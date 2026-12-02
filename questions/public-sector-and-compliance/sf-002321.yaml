@@ -1,0 +1,19 @@
+id: sf-002321
+product_area: public-sector-and-compliance
+true_statement: FedRAMP 20x makes CMVP-validated cryptographic modules mandatory at the High impact level but only recommended at Moderate.
+false_statement: FedRAMP 20x makes CMVP-validated cryptographic modules mandatory at both the Moderate and High impact levels.
+explanation: At High, validated modules or their update streams are required. At Moderate they are recommended, and a decision not to use them must be documented.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/fips-140-3.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: eb2475160663a96e9898a43b13f6f008149d300a
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:fips-140-3
+- kt:fedramp-20x
+- kt:fedramp-high
+difficulty: 2
+created: '2026-12-02'
+status: active

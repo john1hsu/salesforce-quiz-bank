@@ -1,0 +1,18 @@
+id: sf-002270
+product_area: automation
+true_statement: When a flow interview pauses, its current and active stages are saved as FlowStageRelation records linked to the interview.
+false_statement: When a flow interview pauses, its stage state is discarded and $Flow.ActiveStages resets to the active-by-default stages on resume.
+explanation: Salesforce writes one FlowStageRelation per current or active stage, tied to the interview by ParentId, so a resumed interview keeps its stage state.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-stages.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 86944d469d8aa726eb58d35d8ddab6f4a60d2ecc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-stages
+- kt:paused-flow-interviews
+difficulty: 3
+created: '2026-12-02'
+status: active

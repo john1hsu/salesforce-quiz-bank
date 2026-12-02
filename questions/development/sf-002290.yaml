@@ -1,0 +1,18 @@
+id: sf-002290
+product_area: development
+true_statement: Crypto.encryptWithManagedIV generates a random IV and prepends it to the ciphertext, so the receiver must strip that prefix before decrypting.
+false_statement: Crypto.encryptWithManagedIV reuses a fixed IV stored in the org, so the receiver must be given that IV separately before decrypting.
+explanation: The managed-IV methods create a fresh random IV per call and put it in front of the ciphertext. A receiving system removes those bytes to get the IV; nothing is stored or reused.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-crypto-class.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 311afab6e2c34a8ab9e011d8b5ea84a2b4b16361
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-crypto-class
+- kt:apex-callouts
+difficulty: 3
+created: '2026-12-02'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002294
+product_area: development
+true_statement: An inbound message to an Apex email service can be about 25 MB, counting the body text, HTML body and attachments.
+false_statement: An inbound message to an Apex email service can be about 10 MB, counting the body text, HTML body and attachments.
+explanation: The governor limits page sets the inbound message size at about 25 MB. Larger messages are rejected and the sender is notified.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-email-services.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: 8fbf564b89964cc510b2108031bd0b2f954bb862
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-email-services
+- kt:governor-limits
+difficulty: 2
+created: '2026-12-02'
+status: active

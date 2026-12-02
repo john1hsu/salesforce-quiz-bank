@@ -1,0 +1,18 @@
+id: sf-002327
+product_area: security-and-sharing
+true_statement: In the XACML reference architecture, the Policy Information Point supplies attribute values, while the Policy Administration Point manages policies.
+false_statement: In the XACML reference architecture, the Policy Administration Point supplies attribute values, while the Policy Information Point manages policies.
+explanation: A PIP is an attribute source such as a directory or HR system. The PAP is where policies and policy sets are created and maintained.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/xacml.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: d02d79e66635adbb03688a252027286e03d4c0cd
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:xacml
+- kt:access-control-models
+difficulty: 2
+created: '2026-12-02'
+status: active

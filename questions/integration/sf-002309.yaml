@@ -1,0 +1,19 @@
+id: sf-002309
+product_area: integration
+true_statement: In Salesforce Voice, contact attributes prefixed with sfdc- that are set before calling InvokeTelephonyIntegrationApiFunction fill custom VoiceCall fields.
+false_statement: In Salesforce Voice, contact attributes prefixed with vc- that are set before calling InvokeTelephonyIntegrationApiFunction fill custom VoiceCall fields.
+explanation: The sfdc- prefix is what maps a contact attribute onto a custom VoiceCall field. Other prefixes aren't picked up.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/aws-lambda.md
+  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
+  blob: ef54e195dc4e166f14c0bbf30dbc12c7d6bc2b32
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:aws-lambda
+- kt:salesforce-voice
+- kt:amazon-connect
+difficulty: 3
+created: '2026-12-02'
+status: active
