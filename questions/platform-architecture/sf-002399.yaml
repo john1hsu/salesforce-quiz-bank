@@ -1,0 +1,18 @@
+id: sf-002399
+product_area: platform-architecture
+true_statement: The LightningExitByPageMetrics object records the page a user was on when they switched from Lightning Experience to Salesforce Classic.
+false_statement: The LightningToggleMetrics object records the page a user was on when they switched from Lightning Experience to Salesforce Classic.
+explanation: LightningExitByPageMetrics ties each exit to a page, which helps find problem pages. LightningToggleMetrics counts uses of the switcher without the page context.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/lightning-usage-app.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 56354d58af62497074af2692fa8669510071e0d0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-usage-app
+- kt:salesforce-classic
+difficulty: 3
+created: '2026-12-03'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002397
+product_area: integration
+true_statement: A custom Apex webservice method runs in system context, so sharing is enforced only if its class is declared with sharing.
+false_statement: A custom Apex webservice method runs in user context, so sharing is enforced unless its class is declared without sharing.
+explanation: 'The documented default is permissive: webservice calls ignore object permissions, field-level security and sharing unless the code adds checks or the class uses with sharing.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/apex-soap-web-services.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: b4ff424a85398751fcdacbc860149b593f8c36de
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-soap-web-services
+- kt:apex-security-with-sharing
+difficulty: 2
+created: '2026-12-03'
+status: active

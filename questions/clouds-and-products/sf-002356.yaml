@@ -1,0 +1,18 @@
+id: sf-002356
+product_area: clouds-and-products
+true_statement: In Enhanced Chat user verification, the Salesforce-issued authorization token lasts 60 minutes by default and can be changed in Messaging Settings.
+false_statement: In Enhanced Chat user verification, the Salesforce-issued authorization token lasts 24 hours by default and can be changed in Messaging Settings.
+explanation: After the site passes a signed identity token, Salesforce issues its own authorization token with a one-hour default lifetime. A full day is not the default.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/messaging-for-in-app-and-web.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: f0ab06735e60f893d9c9437a1669e56e5dce7699
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:messaging-for-in-app-and-web
+- kt:json-web-token
+difficulty: 2
+created: '2026-12-03'
+status: active

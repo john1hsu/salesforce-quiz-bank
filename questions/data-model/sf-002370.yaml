@@ -1,0 +1,18 @@
+id: sf-002370
+product_area: data-model
+true_statement: When a trigger changes a record's owner, the running user generally needs read access to the new owner's user record unless the code runs in system mode.
+false_statement: When a trigger changes a record's owner, the running user generally needs edit access to the new owner's user record unless the code runs in system mode.
+explanation: Ownership changes made in user context check that the running user can read the new owner's user record. Edit access to that user record isn't what the check requires.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/record-ownership.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 4b91fcc8ec91ef884cb581ebc860571fbd7427a9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:record-ownership
+- kt:apex-managed-sharing
+difficulty: 3
+created: '2026-12-03'
+status: active

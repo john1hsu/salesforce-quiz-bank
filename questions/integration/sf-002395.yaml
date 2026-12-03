@@ -1,0 +1,18 @@
+id: sf-002395
+product_area: integration
+true_statement: Apex webservice methods can't take or return Maps or Sets, because those types have no SOAP equivalent.
+false_statement: Apex webservice methods can take and return Maps, but not Sets, because only Sets lack a SOAP equivalent.
+explanation: Maps and Sets are both barred as webservice parameters and return values, along with Pattern, Matcher and Exception objects. Maps get no exception.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/apex-soap-web-services.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: b4ff424a85398751fcdacbc860149b593f8c36de
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-soap-web-services
+- kt:apex
+difficulty: 2
+created: '2026-12-03'
+status: active

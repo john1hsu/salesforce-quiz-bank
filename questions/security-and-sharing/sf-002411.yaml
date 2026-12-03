@@ -1,0 +1,17 @@
+id: sf-002411
+product_area: security-and-sharing
+true_statement: On the Deliverability page, Salesforce's default outbound TLS policy is Preferred, and a non-default policy can be limited to listed recipient domains.
+false_statement: On the Deliverability page, Salesforce's default outbound TLS policy is Required, and a non-default policy can be limited to listed recipient domains.
+explanation: Preferred is the default, so Salesforce uses TLS when the receiver supports it but still delivers otherwise. Required would refuse delivery to servers without TLS.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/email-administration.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: d0f863579fb5566ccb1a077e2d30a264fd6480e3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:email-administration
+difficulty: 2
+created: '2026-12-03'
+status: active

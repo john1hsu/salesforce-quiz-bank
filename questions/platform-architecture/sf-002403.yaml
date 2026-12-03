@@ -1,0 +1,18 @@
+id: sf-002403
+product_area: platform-architecture
+true_statement: A Salesforce Classic user on a mobile device can be reported with the theme Theme4t instead of Theme3, so Visualforce code should test for the sforce.one object.
+false_statement: A Salesforce Classic user on a mobile device can be reported with the theme Theme4t instead of Theme3, so Visualforce code should test the $User.UIThemeDisplayed value.
+explanation: Because the theme value can be wrong in this case, UIThemeDisplayed is unreliable. The recommended check is whether the sforce.one JavaScript object exists, since it is absent in Classic.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/salesforce-classic.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: c59c9aa5a46c84fb41c8c3aabd65b75f84718ed9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-classic
+- kt:visualforce
+difficulty: 3
+created: '2026-12-03'
+status: active

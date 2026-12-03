@@ -1,0 +1,18 @@
+id: sf-002407
+product_area: security-and-sharing
+true_statement: Salesforce rotates an org's DKIM keys automatically every 30 days, with activation creating a secondary inactive key for the next rotation.
+false_statement: Salesforce rotates an org's DKIM keys automatically every 90 days, with activation creating a secondary inactive key for the next rotation.
+explanation: Rotation happens every 30 days without admin action, which is why each key has an alternate CNAME. 90 days is not the documented cycle.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/dkim-keys.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: d03d191659c8d1ad5895e0ff9b03c80aa6b15d36
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dkim-keys
+- kt:domainkeys-identified-mail
+difficulty: 2
+created: '2026-12-03'
+status: active

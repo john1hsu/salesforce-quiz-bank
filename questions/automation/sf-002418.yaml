@@ -1,0 +1,17 @@
+id: sf-002418
+product_area: automation
+true_statement: If deleting a classic approval process fails, the delete can be retried after 2 days, once the process is inactive and its requests are removed.
+false_statement: If deleting a classic approval process fails, the delete can be retried after 30 days, once the process is inactive and its requests are removed.
+explanation: Salesforce documents a 2-day wait before retrying a failed delete. Thirty days greatly overstates it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/approval-processes.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 8bc55a870eaf3db16a7eabed9253f3db32451555
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:approval-processes
+difficulty: 3
+created: '2026-12-03'
+status: active

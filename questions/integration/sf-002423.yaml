@@ -1,0 +1,20 @@
+id: sf-002423
+product_area: integration
+true_statement: Salesforce Connect's SQL adapter for Snowflake needs its own add-on license on top of the base Salesforce Connect license.
+false_statement: Salesforce Connect's SQL adapter for Snowflake is included in the base Salesforce Connect license at no extra cost.
+explanation: The architect guidance notes that the Snowflake SQL adapter is a separate add-on, so licensing should be confirmed in a sandbox first. It isn't bundled with base Salesforce Connect.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/data-virtualization.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: ce9a729c2280ca695d5144508c81520955ecdd6e
+verified_release: Winter '27
+feature_status: concept
+certs:
+- kt:integration-architect-certification
+concepts:
+- kt:data-virtualization
+- kt:salesforce-connect
+difficulty: 2
+created: '2026-12-03'
+status: active

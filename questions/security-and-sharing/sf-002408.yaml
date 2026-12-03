@@ -1,0 +1,18 @@
+id: sf-002408
+product_area: security-and-sharing
+true_statement: DKIM keys can't be imported between Salesforce orgs, so after a sandbox refresh the keys must be recreated and their CNAMEs republished.
+false_statement: DKIM keys are copied into a sandbox when it is refreshed, so the source org's CNAMEs keep working without any changes.
+explanation: Keys aren't portable between orgs, including from production to a refreshed sandbox. Each sandbox needs its own keys and DNS records.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/dkim-keys.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: d03d191659c8d1ad5895e0ff9b03c80aa6b15d36
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dkim-keys
+- kt:sandbox-types
+difficulty: 2
+created: '2026-12-03'
+status: active

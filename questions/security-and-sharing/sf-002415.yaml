@@ -1,0 +1,18 @@
+id: sf-002415
+product_area: security-and-sharing
+true_statement: After the domain verification change, an Experience Cloud site's sender address is set in the site's Administration workspace, because Network emailSenderAddress updates are ignored.
+false_statement: After the domain verification change, an Experience Cloud site's sender address is set through the Network emailSenderAddress field, because Administration workspace changes are ignored.
+explanation: Salesforce stopped honouring the Network Metadata API field for the sender address, so admins set it in the site's Administration workspace. The false statement reverses which route still works.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/email-domain-verification.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: f843e9b6232c460bfe108861cc3bd0f3aec66f85
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:email-domain-verification
+- kt:experience-cloud
+difficulty: 3
+created: '2026-12-03'
+status: active

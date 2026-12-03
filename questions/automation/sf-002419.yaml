@@ -1,0 +1,18 @@
+id: sf-002419
+product_area: automation
+true_statement: The message shown by a Flow Custom Error element is capped at 255 characters.
+false_statement: The message shown by a Flow Custom Error element is capped at 1,000 characters.
+explanation: Custom Error messages have a 255-character limit, so long guidance needs trimming. 1,000 characters is not the cap.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-fault-handling.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 1de2bfc5dfa04f103c68d9432c54447ad92a01c5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-fault-handling
+- kt:flow-custom-error-element
+difficulty: 2
+created: '2026-12-03'
+status: active

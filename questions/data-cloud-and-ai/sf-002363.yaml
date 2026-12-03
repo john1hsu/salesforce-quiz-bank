@@ -1,0 +1,18 @@
+id: sf-002363
+product_area: data-cloud-and-ai
+true_statement: Custom Lightning types for agent actions support an editor in Experience Builder sites, but renderer.json isn't supported in that channel.
+false_statement: Custom Lightning types for agent actions support a renderer in Experience Builder sites, but editor.json isn't supported in that channel.
+explanation: The experienceBuilder channel folder accepts editors only, so custom output rendering isn't available there. The false statement swaps which artifact is allowed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce-custom-lightning-types.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 4ed0dab308f9ac0f7a1a1c76dccd3b08044364c5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-custom-lightning-types
+- kt:experience-builder
+difficulty: 3
+created: '2026-12-03'
+status: active

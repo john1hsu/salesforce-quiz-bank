@@ -1,0 +1,18 @@
+id: sf-002353
+product_area: automation
+true_statement: In flow translation, each merge field counts as 66 characters toward the 1,000-character part of the primary label that translations can reference.
+false_statement: In flow translation, each merge field counts as 255 characters toward the 1,000-character part of the primary label that translations can reference.
+explanation: Translations can only use merge fields that sit within the first 1,000 characters of the primary label, and every merge field is charged at 66 characters. 255 is the limit for translated flow names, not the merge field charge.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-translation.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: eda826ef2488d664d973b15955937ae5d46604ef
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-translation
+- kt:translation-workbench
+difficulty: 3
+created: '2026-12-03'
+status: active

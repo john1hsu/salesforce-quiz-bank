@@ -1,0 +1,18 @@
+id: sf-002425
+product_area: security-and-sharing
+true_statement: With Shield or the Event Monitoring add-on, EventLogFile records are kept 30 days by default and the retention can be extended to 365 days.
+false_statement: With Shield or the Event Monitoring add-on, EventLogFile records are kept 7 days by default and the retention can be extended to 90 days.
+explanation: Paid event log files default to 30 days of retention and can be extended to a full year. The 7-day and 90-day figures are wrong on both counts.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/salesforce-shield.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 0eddc0f553672a49f4e598c9b5b481df1b2023e6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-shield
+- kt:event-monitoring
+difficulty: 2
+created: '2026-12-03'
+status: active

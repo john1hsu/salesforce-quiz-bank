@@ -1,0 +1,18 @@
+id: sf-002388
+product_area: identity
+true_statement: Browsers cache the Embedded Login widget script and its CORS responses for 24 hours by default, so allowlist fixes may not show at once.
+false_statement: Browsers cache the Embedded Login widget script and its CORS responses for 7 days by default, so allowlist fixes may not show at once.
+explanation: The default caching window for the widget and CORS responses is 24 hours. A week is far longer than the documented default.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/embedded-login.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 302cfd309a5a0f9b7bb2367b6f4bc5e5eee5fd6a
+verified_release: Winter '27
+feature_status: deprecated
+concepts:
+- kt:embedded-login
+- kt:cross-origin-resource-sharing
+difficulty: 3
+created: '2026-12-03'
+status: active

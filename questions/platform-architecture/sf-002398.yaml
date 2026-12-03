@@ -1,0 +1,18 @@
+id: sf-002398
+product_area: platform-architecture
+true_statement: Lightning usage page metrics count only Experienced Page Time values from 150 ms to 90,000 ms as valid; out-of-range loads are recorded with an EPT of zero.
+false_statement: Lightning usage page metrics count only Experienced Page Time values from 150 ms to 30,000 ms as valid; out-of-range loads are recorded with an EPT of zero.
+explanation: The valid EPT window runs up to 90,000 ms, so loads up to 90 seconds are still averaged. A 30-second ceiling is not the documented cutoff.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/lightning-usage-app.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 56354d58af62497074af2692fa8669510071e0d0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-usage-app
+- kt:lightning-experience-performance
+difficulty: 3
+created: '2026-12-03'
+status: active

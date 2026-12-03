@@ -1,0 +1,19 @@
+id: sf-002440
+product_area: development
+true_statement: The org limit now named DailyBulkApiBatches was called DailyBulkApiRequests in API version 48.0 and earlier.
+false_statement: The org limit now named DailyBulkApiBatches was called DailyBulkApiJobs in API version 48.0 and earlier.
+explanation: Older API versions exposed the same Bulk API batch allocation as DailyBulkApiRequests, so code keyed on names should check the map first. DailyBulkApiJobs was never its name.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/orglimits-class.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 58d451d61d06b72b7c15a951bc99b60c2fca5411
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:orglimits-class
+- kt:bulk-api-allocations
+- kt:rest-api-limits-resource
+difficulty: 3
+created: '2026-12-03'
+status: active

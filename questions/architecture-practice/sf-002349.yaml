@@ -1,0 +1,18 @@
+id: sf-002349
+product_area: architecture-practice
+true_statement: Salesforce's architect blog recommends an operating steering committee with one named representative for each business unit that uses Salesforce.
+false_statement: Salesforce's architect blog recommends an operating steering committee with one named representative for each Salesforce org in the estate.
+explanation: The blog sizes the operating committee by business unit, with each unit's lead turning strategy into priorities and owning the business backlog. Seats are not allocated per org.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/steering-committee.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: f3a94666c436ccb9256b7a51ce2399413d9cb13b
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:steering-committee
+- kt:product-backlog-management
+difficulty: 2
+created: '2026-12-03'
+status: active

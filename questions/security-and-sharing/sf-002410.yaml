@@ -1,0 +1,18 @@
+id: sf-002410
+product_area: security-and-sharing
+true_statement: A new Salesforce sandbox starts with Access to Send Email set to System email only, so it can't email real customers by default.
+false_statement: A new Salesforce sandbox starts with Access to Send Email set to No access, so it can't email real customers by default.
+explanation: Sandboxes default to System email only, which still allows automatic messages such as password resets and new-user emails. No access is a separate, stricter level.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/email-administration.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: d0f863579fb5566ccb1a077e2d30a264fd6480e3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:email-administration
+- kt:sandbox-types
+difficulty: 2
+created: '2026-12-03'
+status: active

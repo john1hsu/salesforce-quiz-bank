@@ -1,0 +1,18 @@
+id: sf-002369
+product_area: data-model
+true_statement: Every Salesforce record is owned by a user, though records of custom objects, cases and leads can instead be owned by a queue.
+false_statement: Every Salesforce record is owned by a user, though records of custom objects, cases and leads can instead be owned by a public group.
+explanation: Queues are the non-user owners Salesforce supports for these objects. Public groups can receive shared access through sharing rules but can't hold ownership.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/record-ownership.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 4b91fcc8ec91ef884cb581ebc860571fbd7427a9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:record-ownership
+- kt:queues
+difficulty: 1
+created: '2026-12-03'
+status: active

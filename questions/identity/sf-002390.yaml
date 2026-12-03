@@ -1,0 +1,18 @@
+id: sf-002390
+product_area: identity
+true_statement: RFC 4513 makes TLS, set up with the StartTLS operation, the mandatory-to-implement protection for LDAP name and password binds.
+false_statement: RFC 4513 makes SASL Kerberos, set up with the Bind operation, the mandatory-to-implement protection for LDAP name and password binds.
+explanation: Because simple binds can send credentials as clear text, RFC 4513 requires implementations to support TLS via StartTLS. SASL mechanisms are allowed but aren't the mandatory protection.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/ldap.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: a13d4ce277ebcdd3082158979482a86de554e4b6
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:ldap
+- kt:integration-security
+difficulty: 2
+created: '2026-12-03'
+status: active

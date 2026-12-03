@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 2331,
- "active": 2331,
+ "count": 2428,
+ "active": 2428,
  "questions": [
   {
    "id": "sf-000001",
@@ -39951,6 +39951,1664 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/organization-wide-defaults.md"
+  },
+  {
+   "id": "sf-002344",
+   "area": "architecture-practice",
+   "t": "Trailhead reports that about 70% of Salesforce's own teams use Scrum and about 20% use Kanban, with the rest mixing the two.",
+   "f": "Trailhead reports that about 70% of Salesforce's own teams use Kanban and about 20% use Scrum, with the rest mixing the two.",
+   "x": "Scrum is the majority method inside Salesforce at roughly 70%, while Kanban covers about a fifth of teams. The false statement swaps the two shares.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:kanban",
+    "kt:scrum"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/kanban.md"
+  },
+  {
+   "id": "sf-002345",
+   "area": "architecture-practice",
+   "t": "Trailhead suggests Kanban over Scrum for a team when at least 25% of its work changes in the middle of a sprint.",
+   "f": "Trailhead suggests Kanban over Scrum for a team when at least 75% of its work changes in the middle of a sprint.",
+   "x": "The threshold Trailhead gives for interruption-driven teams is a quarter of the work shifting mid-sprint. Requiring three quarters sets the bar far higher than the guidance.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:kanban",
+    "kt:scrum",
+    "kt:agile-delivery"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/kanban.md"
+  },
+  {
+   "id": "sf-002346",
+   "area": "architecture-practice",
+   "t": "An opportunity Kanban view in Salesforce groups cards by Stage by default and sums Amount for each column.",
+   "f": "An opportunity Kanban view in Salesforce groups cards by Forecast Category by default and sums Amount for each column.",
+   "x": "Opportunity Kanban boards default to Stage as the grouping field, with Amount totalled per column; Kanban Settings can change both. Forecast Category is not the default grouping.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:kanban"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/kanban.md"
+  },
+  {
+   "id": "sf-002347",
+   "area": "architecture-practice",
+   "t": "On a steering committee, the project sponsor is accountable for the project's overall success, while the project owner is accountable for realizing its benefits.",
+   "f": "On a steering committee, the project owner is accountable for the project's overall success, while the project sponsor is accountable for realizing its benefits.",
+   "x": "Governance guidance gives the sponsor accountability for overall success and the project owner accountability for delivering the benefits. The false statement swaps the two roles.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:steering-committee",
+    "kt:benefits-realization"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/steering-committee.md"
+  },
+  {
+   "id": "sf-002348",
+   "area": "architecture-practice",
+   "t": "Imperial College's project board guidance expects decisions by consensus where possible, with the chair deciding when consensus fails.",
+   "f": "Imperial College's project board guidance expects decisions by consensus where possible, with a simple majority vote deciding when consensus fails.",
+   "x": "The fallback when the board cannot agree is the chair's decision, and decisions must be documented. A majority vote is not the tie-breaker the guidance describes.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:steering-committee"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/steering-committee.md"
+  },
+  {
+   "id": "sf-002349",
+   "area": "architecture-practice",
+   "t": "Salesforce's architect blog recommends an operating steering committee with one named representative for each business unit that uses Salesforce.",
+   "f": "Salesforce's architect blog recommends an operating steering committee with one named representative for each Salesforce org in the estate.",
+   "x": "The blog sizes the operating committee by business unit, with each unit's lead turning strategy into priorities and owning the business backlog. Seats are not allocated per org.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:steering-committee",
+    "kt:product-backlog-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/steering-committee.md"
+  },
+  {
+   "id": "sf-002350",
+   "area": "automation",
+   "t": "A Flow text template used as the body of a Chatter post should be set to plain text, or the post shows stray HTML tags.",
+   "f": "A Flow text template used as the body of a Chatter post should be set to rich text, or the post shows stray Markdown symbols.",
+   "x": "Rich text templates carry HTML formatting, which the Post to Chatter action displays as raw tags. Switching the template to plain text avoids that.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-text-templates",
+    "kt:flow-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-text-templates.md"
+  },
+  {
+   "id": "sf-002351",
+   "area": "automation",
+   "t": "A new Flow text template defaults to rich text, which supports fonts, colors, alignment, HTML links and bulleted or numbered lists.",
+   "f": "A new Flow text template defaults to plain text, and rich text formatting such as fonts, colors and lists must be enabled per template.",
+   "x": "Rich text is the default view of a text template, with formatting controls built in; plain text is the alternative chosen from the same drop-down. The false statement reverses the default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-text-templates"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-text-templates.md"
+  },
+  {
+   "id": "sf-002352",
+   "area": "automation",
+   "t": "The Submit for Approval action in a flow can take a text template as the comment sent to the approver.",
+   "f": "The Submit for Approval action in a flow can take a text template as the name of the approval process to run.",
+   "x": "Trailhead lists approval submission comments as one use of a text template, alongside Chatter posts and email bodies. The template supplies message text, not the selection of which approval process runs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-text-templates"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-text-templates.md"
+  },
+  {
+   "id": "sf-002353",
+   "area": "automation",
+   "t": "In flow translation, each merge field counts as 66 characters toward the 1,000-character part of the primary label that translations can reference.",
+   "f": "In flow translation, each merge field counts as 255 characters toward the 1,000-character part of the primary label that translations can reference.",
+   "x": "Translations can only use merge fields that sit within the first 1,000 characters of the primary label, and every merge field is charged at 66 characters. 255 is the limit for translated flow names, not the merge field charge.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-translation",
+    "kt:translation-workbench"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-translation.md"
+  },
+  {
+   "id": "sf-002354",
+   "area": "automation",
+   "t": "Translation Workbench loads its Flow list only when a flow type has 1,000 or fewer flows, counting active and inactive flows together.",
+   "f": "Translation Workbench loads its Flow list only when a flow type has 1,000 or fewer flows, counting active flows only.",
+   "x": "The 1,000-flow threshold counts every flow of that type, active or not, so inactive flows also push an org over it. Counting only active flows understates the total.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-translation",
+    "kt:translation-workbench"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-translation.md"
+  },
+  {
+   "id": "sf-002355",
+   "area": "automation",
+   "t": "When a new flow version is saved, translations carry over by each label's unique name, so renaming a label's API name orphans its translations.",
+   "f": "When a new flow version is saved, translations carry over by each label's display text, so editing a label's visible text orphans its translations.",
+   "x": "Salesforce matches translations between versions on the label's unique name, which is why API names should be settled before translating. Changing only the visible text keeps the match.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-translation",
+    "kt:flow-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-translation.md"
+  },
+  {
+   "id": "sf-002356",
+   "area": "clouds-and-products",
+   "t": "In Enhanced Chat user verification, the Salesforce-issued authorization token lasts 60 minutes by default and can be changed in Messaging Settings.",
+   "f": "In Enhanced Chat user verification, the Salesforce-issued authorization token lasts 24 hours by default and can be changed in Messaging Settings.",
+   "x": "After the site passes a signed identity token, Salesforce issues its own authorization token with a one-hour default lifetime. A full day is not the default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:messaging-for-in-app-and-web",
+    "kt:json-web-token"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/messaging-for-in-app-and-web.md"
+  },
+  {
+   "id": "sf-002357",
+   "area": "clouds-and-products",
+   "t": "After Enhanced Chat fires its identity-token-expired event, the site has 30 seconds to send a new identity token before the client clears the session.",
+   "f": "After Enhanced Chat fires its identity-token-expired event, the site has 5 minutes to send a new identity token before the client clears the session.",
+   "x": "The web client allows only a 30-second window to supply a fresh token once onEmbeddedMessagingIdentityTokenExpired fires. Five minutes is far longer than the client waits.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:messaging-for-in-app-and-web",
+    "kt:json-web-token"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/messaging-for-in-app-and-web.md"
+  },
+  {
+   "id": "sf-002358",
+   "area": "clouds-and-products",
+   "t": "In Enhanced Chat, routing to reps, queues or AI agents is controlled by an Omni-Channel flow rather than by changes to the website's code.",
+   "f": "In Enhanced Chat, routing to reps, queues or AI agents is controlled by settings in the website's embed code rather than by an Omni-Channel flow.",
+   "x": "Enhanced Chat moves routing into an Omni-Channel flow, which can also use pre-chat inputs to find records. Legacy Chat was the channel that needed website code changes for routing.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:messaging-for-in-app-and-web",
+    "kt:omni-channel",
+    "kt:legacy-chat"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/messaging-for-in-app-and-web.md"
+  },
+  {
+   "id": "sf-002359",
+   "area": "clouds-and-products",
+   "t": "Sales Engagement is included in Performance and Unlimited Editions and is a paid add-on in Professional and Enterprise Editions.",
+   "f": "Sales Engagement is included in Enterprise and Unlimited Editions and is a paid add-on in Professional and Performance Editions.",
+   "x": "Only Performance and Unlimited include Sales Engagement; Professional and Enterprise orgs have to buy it. The false statement moves Enterprise into the included group and Performance out of it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:sales-engagement",
+    "kt:sales-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/sales-engagement.md"
+  },
+  {
+   "id": "sf-002360",
+   "area": "clouds-and-products",
+   "t": "In Sales Engagement settings, User Cadence Assignment Availability and Skip Weekends can't be turned on at the same time.",
+   "f": "In Sales Engagement settings, User Cadence Assignment Availability and Skip Weekends must be turned on together.",
+   "x": "The two scheduling options are mutually exclusive: one limits work to a rep's set days and hours, the other pushes weekend steps to Monday. They are not a required combination.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:sales-engagement"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/sales-engagement.md"
+  },
+  {
+   "id": "sf-002361",
+   "area": "clouds-and-products",
+   "t": "A report used to add Sales Engagement cadence targets in bulk must be based on Lead, Contact or Account and can't be a grouped or matrix report.",
+   "f": "A report used to add Sales Engagement cadence targets in bulk must be based on Lead, Contact or Account and must be a grouped or matrix report.",
+   "x": "Bulk enrollment from a report needs a Lead, Contact or Account report type, and grouped or matrix formats aren't accepted. Requiring a grouped report gets the format rule backwards.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:sales-engagement"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/sales-engagement.md"
+  },
+  {
+   "id": "sf-002362",
+   "area": "data-cloud-and-ai",
+   "t": "A custom Lightning type bundle must contain a schema.json, while its editor.json and renderer.json files are optional.",
+   "f": "A custom Lightning type bundle must contain a renderer.json, while its schema.json and editor.json files are optional.",
+   "x": "The schema is the one required artifact because it defines the type's structure and validation; editors and renderers only customize the input and output UI per channel.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-custom-lightning-types",
+    "kt:metadata-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-custom-lightning-types.md"
+  },
+  {
+   "id": "sf-002363",
+   "area": "data-cloud-and-ai",
+   "t": "Custom Lightning types for agent actions support an editor in Experience Builder sites, but renderer.json isn't supported in that channel.",
+   "f": "Custom Lightning types for agent actions support a renderer in Experience Builder sites, but editor.json isn't supported in that channel.",
+   "x": "The experienceBuilder channel folder accepts editors only, so custom output rendering isn't available there. The false statement swaps which artifact is allowed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-custom-lightning-types",
+    "kt:experience-builder"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-custom-lightning-types.md"
+  },
+  {
+   "id": "sf-002364",
+   "area": "data-cloud-and-ai",
+   "t": "A Lightning web component that renders an agent action's output for a custom Lightning type uses the lightning__AgentforceOutput target.",
+   "f": "A Lightning web component that renders an agent action's output for a custom Lightning type uses the lightning__AgentforceInput target.",
+   "x": "Renderers declare lightning__AgentforceOutput with a sourceType naming the type they display; lightning__AgentforceInput is the target for editors that collect input.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-custom-lightning-types",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-custom-lightning-types.md"
+  },
+  {
+   "id": "sf-002365",
+   "area": "data-cloud-and-ai",
+   "t": "Agentforce Grid doesn't appear in the App Launcher until the user is assigned the Manage Agentforce Grids system permission.",
+   "f": "Agentforce Grid doesn't appear in the App Launcher until the user is assigned the Manage Prompt Templates system permission.",
+   "x": "Grid access hinges on its own Manage Agentforce Grids permission, with Agentforce turned on in the org. Prompt template permissions don't unlock it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-grid",
+    "kt:agentforce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-grid.md"
+  },
+  {
+   "id": "sf-002366",
+   "area": "data-cloud-and-ai",
+   "t": "Salesforce's product page says Agentforce Grid can run up to 1000 rows per worksheet in parallel.",
+   "f": "Salesforce's product page says Agentforce Grid can run up to 200 rows per worksheet in parallel.",
+   "x": "The stated parallel limit is 1000 rows per worksheet. 200 is a common Salesforce batch number but not Grid's figure.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-grid"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-grid.md"
+  },
+  {
+   "id": "sf-002367",
+   "area": "data-cloud-and-ai",
+   "t": "Enabling Agentforce Grid costs nothing, but each AI execution in the grid consumes Flex Credits.",
+   "f": "Enabling Agentforce Grid requires a per-user license, after which AI executions in the grid consume no Flex Credits.",
+   "x": "Grid is free to switch on and billed per execution in Flex Credits, so every row in every AI column adds consumption. It isn't sold as a per-user license with free executions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-grid",
+    "kt:digital-wallet"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-grid.md"
+  },
+  {
+   "id": "sf-002368",
+   "area": "data-model",
+   "t": "A Salesforce record can be transferred only to a user with at least Read permission on that object, and the person transferring it needs the Transfer Record permission.",
+   "f": "A Salesforce record can be transferred only to a user with at least Edit permission on that object, and the person transferring it needs the Transfer Record permission.",
+   "x": "The new owner only needs Read on the object type; Edit is not the minimum. The user doing the transfer separately needs Transfer Record.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:record-ownership"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/record-ownership.md"
+  },
+  {
+   "id": "sf-002369",
+   "area": "data-model",
+   "t": "Every Salesforce record is owned by a user, though records of custom objects, cases and leads can instead be owned by a queue.",
+   "f": "Every Salesforce record is owned by a user, though records of custom objects, cases and leads can instead be owned by a public group.",
+   "x": "Queues are the non-user owners Salesforce supports for these objects. Public groups can receive shared access through sharing rules but can't hold ownership.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:record-ownership",
+    "kt:queues"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/record-ownership.md"
+  },
+  {
+   "id": "sf-002370",
+   "area": "data-model",
+   "t": "When a trigger changes a record's owner, the running user generally needs read access to the new owner's user record unless the code runs in system mode.",
+   "f": "When a trigger changes a record's owner, the running user generally needs edit access to the new owner's user record unless the code runs in system mode.",
+   "x": "Ownership changes made in user context check that the running user can read the new owner's user record. Edit access to that user record isn't what the check requires.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:record-ownership",
+    "kt:apex-managed-sharing"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/record-ownership.md"
+  },
+  {
+   "id": "sf-002371",
+   "area": "data-model",
+   "t": "When a unique field's caseSensitive attribute is true, the values ABC and abc are saved as two different values.",
+   "f": "When a unique field's caseSensitive attribute is true, the values ABC and abc collide as the same value.",
+   "x": "Case-sensitive comparison treats different capitalisation as different values, so both can be saved. They collide only when caseSensitive is false.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:unique-and-case-sensitive-fields",
+    "kt:custom-fields"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/unique-and-case-sensitive-fields.md"
+  },
+  {
+   "id": "sf-002372",
+   "area": "data-model",
+   "t": "Saving a value that already exists in a Unique custom field fails that record with the DUPLICATE_VALUE status code.",
+   "f": "Saving a value that already exists in a Unique custom field fails that record with the DUPLICATE_EXTERNAL_ID status code.",
+   "x": "The Unique constraint rejects repeats at insert or update time as DUPLICATE_VALUE. DUPLICATE_EXTERNAL_ID is the upsert error raised when a non-unique external ID matches several records.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:unique-and-case-sensitive-fields",
+    "kt:external-id-fields"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/unique-and-case-sensitive-fields.md"
+  },
+  {
+   "id": "sf-002373",
+   "area": "data-model",
+   "t": "A Unique custom field on Event makes a recurring event series fail, because the series copies the parent event's field values to every occurrence.",
+   "f": "A Unique custom field on Event is left blank on later occurrences of a recurring event series, so the series saves without a uniqueness error.",
+   "x": "Recurring series duplicate the parent's values into each occurrence, which breaks the uniqueness rule. The only workarounds are clearing the Unique attribute or leaving the field empty.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:unique-and-case-sensitive-fields"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/unique-and-case-sensitive-fields.md"
+  },
+  {
+   "id": "sf-002374",
+   "area": "development",
+   "t": "In Apex, an enum value's ordinal() method returns its position in the declaration as an Integer counting from zero.",
+   "f": "In Apex, an enum value's ordinal() method returns its position in the declaration as an Integer counting from one.",
+   "x": "ordinal() is zero-based, so the first declared value returns 0. Because it follows declaration order, storing name() is safer than storing ordinals.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-enums",
+    "kt:apex"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-enums.md"
+  },
+  {
+   "id": "sf-002375",
+   "area": "development",
+   "t": "A webservice Apex method may use user-defined enums in its signature, but system-defined enums aren't allowed there.",
+   "f": "A webservice Apex method may use system-defined enums in its signature, but user-defined enums aren't allowed there.",
+   "x": "User-defined enums can appear in webservice signatures, and the generated WSDL lists their values. System enums such as StatusCode can't be used there; the false statement reverses the rule.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-enums",
+    "kt:apex-soap-web-services"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-enums.md"
+  },
+  {
+   "id": "sf-002376",
+   "area": "development",
+   "t": "Salesforce recommends a when else block in Apex switch statements on enums, because a managed package may add enum values in a later version.",
+   "f": "Salesforce recommends omitting when else in Apex switch statements on enums, because the compiler already rejects any enum value the switch doesn't list.",
+   "x": "New values can arrive in a later package version, and the default branch catches values the code didn't anticipate. The compiler does not force a switch to list every enum value.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-enums",
+    "kt:second-generation-managed-packages"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-enums.md"
+  },
+  {
+   "id": "sf-002377",
+   "area": "development",
+   "t": "From Apex API version 61.0, a subclass method with the same signature as a private parent method no longer overrides it; classes at 60.0 or earlier keep the old behaviour.",
+   "f": "From Apex API version 55.0, a subclass method with the same signature as a private parent method no longer overrides it; classes at 54.0 or earlier keep the old behaviour.",
+   "x": "The change to private-method overriding arrived with API version 61.0, so a class's saved version decides which rule applies. Version 55.0 is not the cutover.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-inheritance-and-virtual-classes",
+    "kt:api-version-lifecycle"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-inheritance-and-virtual-classes.md"
+  },
+  {
+   "id": "sf-002378",
+   "area": "development",
+   "t": "In Apex, the super keyword can be used only in a class that extends a virtual or abstract class, and only inside methods marked override.",
+   "f": "In Apex, the super keyword can be used only in a class that extends a virtual or abstract class, and only inside methods marked virtual.",
+   "x": "Salesforce restricts super to overriding methods of a subclass, where it calls the parent's implementation. Marking a method virtual doesn't make super available.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-inheritance-and-virtual-classes",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-inheritance-and-virtual-classes.md"
+  },
+  {
+   "id": "sf-002379",
+   "area": "development",
+   "t": "After a virtual class ships in a Managed - Released package version, any new method added to it must be virtual and have a body.",
+   "f": "After a virtual class ships in a Managed - Released package version, any new method added to it must be abstract and have no body.",
+   "x": "Released virtual classes can gain only virtual methods with implementations, and abstract methods can't be added to a released global class. The false statement describes exactly what is forbidden.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-inheritance-and-virtual-classes",
+    "kt:second-generation-managed-packages"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-inheritance-and-virtual-classes.md"
+  },
+  {
+   "id": "sf-002380",
+   "area": "devops-and-alm",
+   "t": "A Developer Console checkpoint captures variables and heap at a line during the next run without pausing execution.",
+   "f": "A Developer Console checkpoint pauses execution at a line during the next run so variables and heap can be inspected live.",
+   "x": "Checkpoints are deliberately not breakpoints: holding a transaction open on shared infrastructure is avoided, so state is recorded and inspected afterwards. Pausing live code is what interactive debuggers do.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:developer-console",
+    "kt:apex-interactive-debugger"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/developer-console.md"
+  },
+  {
+   "id": "sf-002381",
+   "area": "devops-and-alm",
+   "t": "Salesforce debug log levels are cumulative, so a category set to FINE also logs DEBUG, INFO, WARN and ERROR events.",
+   "f": "Salesforce debug log levels are cumulative, so a category set to DEBUG also logs FINE, FINER and FINEST events.",
+   "x": "Each level includes everything less verbose than itself. FINE therefore covers DEBUG and below, but DEBUG doesn't pull in the more detailed FINE, FINER or FINEST levels.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:developer-console",
+    "kt:apex-logging-and-debug-logs"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/developer-console.md"
+  },
+  {
+   "id": "sf-002382",
+   "area": "devops-and-alm",
+   "t": "If an org generates more than 1,000 MB of debug logs within 15 minutes, Salesforce disables its trace flags.",
+   "f": "If an org generates more than 250 MB of debug logs within 15 minutes, Salesforce disables its trace flags.",
+   "x": "The throttle threshold is 1,000 MB in a 15-minute window; once stored logs exceed 1,000 MB, trace flags also can't be added or edited. 250 MB is not the documented trigger.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:developer-console",
+    "kt:apex-logging-and-debug-logs"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/developer-console.md"
+  },
+  {
+   "id": "sf-002383",
+   "area": "devops-and-alm",
+   "t": "The SLDS Linter report command writes results in SARIF format by default, with CSV available as an alternative.",
+   "f": "The SLDS Linter report command writes results in CSV format by default, with SARIF available as an alternative.",
+   "x": "SARIF is the default report format, which suits CI pipelines that keep it as a build artifact; CSV must be requested. The false statement swaps the default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:slds-linter",
+    "kt:continuous-integration-for-salesforce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/slds-linter.md"
+  },
+  {
+   "id": "sf-002384",
+   "area": "devops-and-alm",
+   "t": "Of SLDS Linter's fifteen documented rules, fourteen are on by default, while no-important-tag has to be enabled explicitly.",
+   "f": "Of SLDS Linter's fifteen documented rules, fourteen are on by default, while no-hardcoded-values-slds2 has to be enabled explicitly.",
+   "x": "The only opt-in rule is no-important-tag. no-hardcoded-values-slds2, which flags literal colours and spacing, is among the rules enabled by default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:slds-linter"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/slds-linter.md"
+  },
+  {
+   "id": "sf-002385",
+   "area": "devops-and-alm",
+   "t": "The SLDS Linter rule lwc-token-to-slds-hook replaces --lwc design tokens with --slds global styling hooks, keeping the old token as a fallback.",
+   "f": "The SLDS Linter rule lwc-token-to-slds-hook replaces --slds global styling hooks with --lwc design tokens, keeping the old hook as a fallback.",
+   "x": "Migration to SLDS 2 moves away from --lwc tokens toward --slds hooks, and the rule keeps the token as a fallback value. The false statement runs the migration backwards.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:slds-linter",
+    "kt:salesforce-lightning-design-system"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/slds-linter.md"
+  },
+  {
+   "id": "sf-002386",
+   "area": "identity",
+   "t": "Salesforce Embedded Login has been disabled by default since Summer '24 because it relies on third-party cookies.",
+   "f": "Salesforce Embedded Login has been disabled by default since Spring '22 because it relies on third-party cookies.",
+   "x": "The default switched off in Summer '24, and Help now recommends redirect-based OAuth flows instead. Spring '22 is not when the change happened.",
+   "release": "Winter '27",
+   "featureStatus": "deprecated",
+   "certs": [],
+   "concepts": [
+    "kt:embedded-login",
+    "kt:web-server-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/embedded-login.md"
+  },
+  {
+   "id": "sf-002387",
+   "area": "identity",
+   "t": "With an Embedded Login server-side callback, the page receives a one-time authorization code and exchanges it for tokens, keeping the access token off the client.",
+   "f": "With an Embedded Login client-side callback, the page receives a one-time authorization code and exchanges it for tokens, keeping the access token off the client.",
+   "x": "The server-side callback does the code exchange at the token endpoint and can also get a refresh token. A client-side callback receives the access token directly in the browser.",
+   "release": "Winter '27",
+   "featureStatus": "deprecated",
+   "certs": [],
+   "concepts": [
+    "kt:embedded-login",
+    "kt:web-server-flow",
+    "kt:user-agent-flow"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/embedded-login.md"
+  },
+  {
+   "id": "sf-002388",
+   "area": "identity",
+   "t": "Browsers cache the Embedded Login widget script and its CORS responses for 24 hours by default, so allowlist fixes may not show at once.",
+   "f": "Browsers cache the Embedded Login widget script and its CORS responses for 7 days by default, so allowlist fixes may not show at once.",
+   "x": "The default caching window for the widget and CORS responses is 24 hours. A week is far longer than the documented default.",
+   "release": "Winter '27",
+   "featureStatus": "deprecated",
+   "certs": [],
+   "concepts": [
+    "kt:embedded-login",
+    "kt:cross-origin-resource-sharing"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/embedded-login.md"
+  },
+  {
+   "id": "sf-002389",
+   "area": "identity",
+   "t": "LDAP's IANA-assigned default is TCP port 389, with messages described in ASN.1 and encoded using a subset of the Basic Encoding Rules.",
+   "f": "LDAP's IANA-assigned default is TCP port 443, with messages described in ASN.1 and encoded using a subset of the Basic Encoding Rules.",
+   "x": "RFC 4511 sets 389 as LDAP's default TCP port. 443 is the HTTPS port and isn't LDAP's assignment.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:ldap"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/ldap.md"
+  },
+  {
+   "id": "sf-002390",
+   "area": "identity",
+   "t": "RFC 4513 makes TLS, set up with the StartTLS operation, the mandatory-to-implement protection for LDAP name and password binds.",
+   "f": "RFC 4513 makes SASL Kerberos, set up with the Bind operation, the mandatory-to-implement protection for LDAP name and password binds.",
+   "x": "Because simple binds can send credentials as clear text, RFC 4513 requires implementations to support TLS via StartTLS. SASL mechanisms are allowed but aren't the mandatory protection.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:ldap",
+    "kt:integration-security"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/ldap.md"
+  },
+  {
+   "id": "sf-002391",
+   "area": "identity",
+   "t": "An LDAP bind with an empty password may succeed as an unauthenticated bind rather than a real login.",
+   "f": "An LDAP bind with an empty password always fails with an invalid credentials error, so it can never succeed.",
+   "x": "RFC 4513 defines an unauthenticated bind as a name with no password, and a server may accept it without checking credentials. A login check that treats that success as authentication can be bypassed.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:ldap",
+    "kt:delegated-authentication"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/ldap.md"
+  },
+  {
+   "id": "sf-002392",
+   "area": "integration",
+   "t": "On a classic rule-based Amazon EventBridge bus, each rule can have at most five targets, and that limit can't be raised.",
+   "f": "On a classic rule-based Amazon EventBridge bus, each rule can have at most ten targets, and that limit can be raised on request.",
+   "x": "The target limit per rule is five and is a hard quota. Fanning out further means adding more rules rather than requesting a higher limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:amazon-eventbridge"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/amazon-eventbridge.md"
+  },
+  {
+   "id": "sf-002393",
+   "area": "integration",
+   "t": "Each Amazon EventBridge API destination is limited to 300 invocations per second, and throttled calls are delayed rather than dropped.",
+   "f": "Each Amazon EventBridge API destination is limited to 50 invocations per second, and throttled calls are delayed rather than dropped.",
+   "x": "API destinations, such as a Salesforce endpoint receiving events back from AWS, top out at 300 calls per second. 50 understates the documented rate.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:amazon-eventbridge",
+    "kt:platform-events"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/amazon-eventbridge.md"
+  },
+  {
+   "id": "sf-002394",
+   "area": "integration",
+   "t": "Salesforce Event Relay has no charge of its own, but every event it delivers to EventBridge counts against the org's event delivery entitlement.",
+   "f": "Salesforce Event Relay has no charge of its own, and events it delivers to EventBridge don't count against the org's event delivery entitlement.",
+   "x": "Relayed events draw on the same delivery entitlement as other subscribers, which platform event add-ons can raise. Only the relay feature itself is free.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:amazon-eventbridge",
+    "kt:event-relay",
+    "kt:platform-event-allocations"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/amazon-eventbridge.md"
+  },
+  {
+   "id": "sf-002395",
+   "area": "integration",
+   "t": "Apex webservice methods can't take or return Maps or Sets, because those types have no SOAP equivalent.",
+   "f": "Apex webservice methods can take and return Maps, but not Sets, because only Sets lack a SOAP equivalent.",
+   "x": "Maps and Sets are both barred as webservice parameters and return values, along with Pattern, Matcher and Exception objects. Maps get no exception.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-soap-web-services",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/apex-soap-web-services.md"
+  },
+  {
+   "id": "sf-002396",
+   "area": "integration",
+   "t": "Two webservice methods with the same name in one Apex class fail at compile time, because SOAP and WSDL handle overloading poorly.",
+   "f": "Two webservice methods with the same name in one Apex class are allowed if their parameter lists differ, because the WSDL names each overload.",
+   "x": "Overloading isn't supported for webservice methods, so the class won't compile with duplicate method names. Different parameter lists don't help.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-soap-web-services"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/apex-soap-web-services.md"
+  },
+  {
+   "id": "sf-002397",
+   "area": "integration",
+   "t": "A custom Apex webservice method runs in system context, so sharing is enforced only if its class is declared with sharing.",
+   "f": "A custom Apex webservice method runs in user context, so sharing is enforced unless its class is declared without sharing.",
+   "x": "The documented default is permissive: webservice calls ignore object permissions, field-level security and sharing unless the code adds checks or the class uses with sharing.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-soap-web-services",
+    "kt:apex-security-with-sharing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/apex-soap-web-services.md"
+  },
+  {
+   "id": "sf-002398",
+   "area": "platform-architecture",
+   "t": "Lightning usage page metrics count only Experienced Page Time values from 150 ms to 90,000 ms as valid; out-of-range loads are recorded with an EPT of zero.",
+   "f": "Lightning usage page metrics count only Experienced Page Time values from 150 ms to 30,000 ms as valid; out-of-range loads are recorded with an EPT of zero.",
+   "x": "The valid EPT window runs up to 90,000 ms, so loads up to 90 seconds are still averaged. A 30-second ceiling is not the documented cutoff.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-usage-app",
+    "kt:lightning-experience-performance"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/lightning-usage-app.md"
+  },
+  {
+   "id": "sf-002399",
+   "area": "platform-architecture",
+   "t": "The LightningExitByPageMetrics object records the page a user was on when they switched from Lightning Experience to Salesforce Classic.",
+   "f": "The LightningToggleMetrics object records the page a user was on when they switched from Lightning Experience to Salesforce Classic.",
+   "x": "LightningExitByPageMetrics ties each exit to a page, which helps find problem pages. LightningToggleMetrics counts uses of the switcher without the page context.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-usage-app",
+    "kt:salesforce-classic"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/lightning-usage-app.md"
+  },
+  {
+   "id": "sf-002400",
+   "area": "platform-architecture",
+   "t": "Lightning Usage App page metrics come from a daily job over the day's logs, so they aren't real time and may not match Event Monitoring counts.",
+   "f": "Lightning Usage App page metrics are streamed in real time from each page view, so they always match Event Monitoring counts.",
+   "x": "The app shows daily aggregates rather than per-view data. Event Monitoring's Lightning Page View events record each view, so the two can differ.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-usage-app",
+    "kt:event-monitoring"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/lightning-usage-app.md"
+  },
+  {
+   "id": "sf-002401",
+   "area": "platform-architecture",
+   "t": "Salesforce stopped adding features to Salesforce Classic when Lightning Experience launched in the Winter '16 release.",
+   "f": "Salesforce stopped adding features to Salesforce Classic when Lightning Experience launched in the Spring '18 release.",
+   "x": "Lightning Experience arrived with Winter '16, and Classic has been feature-frozen since then. Spring '18 is years after the launch.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-classic",
+    "kt:lightning-experience"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/salesforce-classic.md"
+  },
+  {
+   "id": "sf-002402",
+   "area": "platform-architecture",
+   "t": "Salesforce's feature-retirement policy promises customers 12 months' written notice before a feature such as Salesforce Classic is closed.",
+   "f": "Salesforce's feature-retirement policy promises customers 6 months' written notice before a feature such as Salesforce Classic is closed.",
+   "x": "The policy gives a year's written notice, and no retirement date for Classic has been announced. Six months is half the promised notice.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-classic"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/salesforce-classic.md"
+  },
+  {
+   "id": "sf-002403",
+   "area": "platform-architecture",
+   "t": "A Salesforce Classic user on a mobile device can be reported with the theme Theme4t instead of Theme3, so Visualforce code should test for the sforce.one object.",
+   "f": "A Salesforce Classic user on a mobile device can be reported with the theme Theme4t instead of Theme3, so Visualforce code should test the $User.UIThemeDisplayed value.",
+   "x": "Because the theme value can be wrong in this case, UIThemeDisplayed is unreliable. The recommended check is whether the sforce.one JavaScript object exists, since it is absent in Classic.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-classic",
+    "kt:visualforce"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/salesforce-classic.md"
+  },
+  {
+   "id": "sf-002404",
+   "area": "public-sector-and-compliance",
+   "t": "The Wharton School, founded in 1881 at the University of Pennsylvania, describes itself as the world's first collegiate business school.",
+   "f": "The Wharton School, founded in 1908 at the University of Pennsylvania, describes itself as the world's first collegiate business school.",
+   "x": "Wharton dates from 1881, funded by Joseph Wharton's gift. 1908 is the year Harvard set up its graduate business program.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:business-administration"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/business-administration.md"
+  },
+  {
+   "id": "sf-002405",
+   "area": "public-sector-and-compliance",
+   "t": "In 1908 Harvard set up what it calls the first U.S. graduate program in business administration, a two-year degree on a five-year trial.",
+   "f": "In 1908 Harvard set up what it calls the first U.S. graduate program in business administration, a one-year degree on a ten-year trial.",
+   "x": "Harvard's program was a two-year degree placed on a five-year trial inside the Faculty of Arts and Sciences. The one-year and ten-year figures are wrong.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:business-administration"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/business-administration.md"
+  },
+  {
+   "id": "sf-002406",
+   "area": "public-sector-and-compliance",
+   "t": "Harvard Business School's second dean, Wallace B. Donham, introduced the case method in 1919, borrowing it from legal education.",
+   "f": "Harvard Business School's first dean, Edwin F. Gay, introduced the case method in 1908, borrowing it from medical education.",
+   "x": "Donham brought in the case method in 1919, adapting it from law schools. Gay was the first dean who shaped the early curriculum of accounting, law and industrial organization.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:business-administration",
+    "kt:management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/business-administration.md"
+  },
+  {
+   "id": "sf-002407",
+   "area": "security-and-sharing",
+   "t": "Salesforce rotates an org's DKIM keys automatically every 30 days, with activation creating a secondary inactive key for the next rotation.",
+   "f": "Salesforce rotates an org's DKIM keys automatically every 90 days, with activation creating a secondary inactive key for the next rotation.",
+   "x": "Rotation happens every 30 days without admin action, which is why each key has an alternate CNAME. 90 days is not the documented cycle.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dkim-keys",
+    "kt:domainkeys-identified-mail"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/dkim-keys.md"
+  },
+  {
+   "id": "sf-002408",
+   "area": "security-and-sharing",
+   "t": "DKIM keys can't be imported between Salesforce orgs, so after a sandbox refresh the keys must be recreated and their CNAMEs republished.",
+   "f": "DKIM keys are copied into a sandbox when it is refreshed, so the source org's CNAMEs keep working without any changes.",
+   "x": "Keys aren't portable between orgs, including from production to a refreshed sandbox. Each sandbox needs its own keys and DNS records.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dkim-keys",
+    "kt:sandbox-types"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/dkim-keys.md"
+  },
+  {
+   "id": "sf-002409",
+   "area": "security-and-sharing",
+   "t": "Salesforce signs outbound mail with DKIM canonicalization fixed at relaxed for headers and simple for the body, and admins can't change it.",
+   "f": "Salesforce signs outbound mail with DKIM canonicalization fixed at simple for headers and relaxed for the body, and admins can't change it.",
+   "x": "The fixed setting is relaxed header canonicalization with simple body canonicalization. The false statement swaps the two.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dkim-keys",
+    "kt:domainkeys-identified-mail"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/dkim-keys.md"
+  },
+  {
+   "id": "sf-002410",
+   "area": "security-and-sharing",
+   "t": "A new Salesforce sandbox starts with Access to Send Email set to System email only, so it can't email real customers by default.",
+   "f": "A new Salesforce sandbox starts with Access to Send Email set to No access, so it can't email real customers by default.",
+   "x": "Sandboxes default to System email only, which still allows automatic messages such as password resets and new-user emails. No access is a separate, stricter level.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-administration",
+    "kt:sandbox-types"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-administration.md"
+  },
+  {
+   "id": "sf-002411",
+   "area": "security-and-sharing",
+   "t": "On the Deliverability page, Salesforce's default outbound TLS policy is Preferred, and a non-default policy can be limited to listed recipient domains.",
+   "f": "On the Deliverability page, Salesforce's default outbound TLS policy is Required, and a non-default policy can be limited to listed recipient domains.",
+   "x": "Preferred is the default, so Salesforce uses TLS when the receiver supports it but still delivers otherwise. Required would refuse delivery to servers without TLS.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-administration"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-administration.md"
+  },
+  {
+   "id": "sf-002412",
+   "area": "security-and-sharing",
+   "t": "A Salesforce email relay must use one of the supported ports 25, 587, 10025 or 11025 on the company's SMTP host.",
+   "f": "A Salesforce email relay must use one of the supported ports 25, 465, 2525 or 8025 on the company's SMTP host.",
+   "x": "The relay port list is 25, 587, 10025 and 11025. Ports 465, 2525 and 8025 aren't among the supported choices.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-administration",
+    "kt:email-relay"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-administration.md"
+  },
+  {
+   "id": "sf-002413",
+   "area": "security-and-sharing",
+   "t": "An Authorized Email Domain verification code is the 15-character org ID, an equals sign, and the AuthorizedEmailDomain record ID.",
+   "f": "An Authorized Email Domain verification code is the 18-character org ID, an equals sign, and the AuthorizedEmailDomain record ID.",
+   "x": "The TXT value uses the 15-character form of the org ID before the equals sign. The 18-character ID is the wrong format for this code.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-domain-verification",
+    "kt:tooling-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-domain-verification.md"
+  },
+  {
+   "id": "sf-002414",
+   "area": "security-and-sharing",
+   "t": "With Salesforce's substitute-address setting for unverified domains, mail goes out from an sfcustomeremail.com address, provided the individual address is verified.",
+   "f": "With Salesforce's substitute-address setting for unverified domains, mail goes out from a salesforce.com no-reply address, even if the individual address isn't verified.",
+   "x": "The April 2026 Deliverability option swaps in an sfcustomeremail.com sender, and it still requires the individual address to be verified. It isn't a salesforce.com no-reply fallback.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-domain-verification",
+    "kt:email-administration"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-domain-verification.md"
+  },
+  {
+   "id": "sf-002415",
+   "area": "security-and-sharing",
+   "t": "After the domain verification change, an Experience Cloud site's sender address is set in the site's Administration workspace, because Network emailSenderAddress updates are ignored.",
+   "f": "After the domain verification change, an Experience Cloud site's sender address is set through the Network emailSenderAddress field, because Administration workspace changes are ignored.",
+   "x": "Salesforce stopped honouring the Network Metadata API field for the sender address, so admins set it in the site's Administration workspace. The false statement reverses which route still works.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-domain-verification",
+    "kt:experience-cloud"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-domain-verification.md"
+  },
+  {
+   "id": "sf-002416",
+   "area": "automation",
+   "t": "Users with Modify All on an object, or Modify All Data, can approve or reject pending requests in a classic approval process without being named as approvers.",
+   "f": "Users with View All on an object, or View All Data, can approve or reject pending requests in a classic approval process without being named as approvers.",
+   "x": "Modify All and Modify All Data make a user an approval admin who can act on requests and edit locked records. View-level permissions only grant read access.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:approval-processes",
+    "kt:record-locking"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/approval-processes.md"
+  },
+  {
+   "id": "sf-002417",
+   "area": "automation",
+   "t": "Both autolaunched and record-triggered Flow Approval Processes run as the Automated Process user in system context by default.",
+   "f": "Both autolaunched and record-triggered Flow Approval Processes run as the submitting user in user context by default.",
+   "x": "Flow approvals default to the Automated Process user with system context, so the submitter's permissions don't limit the process. The false statement describes user context instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:approval-processes",
+    "kt:flow-orchestrator"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/approval-processes.md"
+  },
+  {
+   "id": "sf-002418",
+   "area": "automation",
+   "t": "If deleting a classic approval process fails, the delete can be retried after 2 days, once the process is inactive and its requests are removed.",
+   "f": "If deleting a classic approval process fails, the delete can be retried after 30 days, once the process is inactive and its requests are removed.",
+   "x": "Salesforce documents a 2-day wait before retrying a failed delete. Thirty days greatly overstates it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:approval-processes"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/approval-processes.md"
+  },
+  {
+   "id": "sf-002419",
+   "area": "automation",
+   "t": "The message shown by a Flow Custom Error element is capped at 255 characters.",
+   "f": "The message shown by a Flow Custom Error element is capped at 1,000 characters.",
+   "x": "Custom Error messages have a 255-character limit, so long guidance needs trimming. 1,000 characters is not the cap.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-fault-handling",
+    "kt:flow-custom-error-element"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-fault-handling.md"
+  },
+  {
+   "id": "sf-002420",
+   "area": "automation",
+   "t": "In a screen flow, Roll Back Records undoes only the current transaction, so changes committed before an earlier screen stay saved.",
+   "f": "In a screen flow, Roll Back Records undoes every change made since the flow started, including changes committed before earlier screens.",
+   "x": "Each Screen element ends one transaction and starts another, so a rollback can reach back only to the last screen. Earlier committed work isn't reverted.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-fault-handling",
+    "kt:screen-flow",
+    "kt:transaction-control"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-fault-handling.md"
+  },
+  {
+   "id": "sf-002421",
+   "area": "automation",
+   "t": "To deliberately ignore an element's error in a flow, Salesforce suggests pointing its fault connector at the same element as its normal connector.",
+   "f": "To deliberately ignore an element's error in a flow, Salesforce suggests pointing its fault connector back at the failing element so it retries.",
+   "x": "Routing the fault path to the same next element as the normal path lets the flow carry on as if nothing failed. Looping back to the failing element is not the documented pattern.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-fault-handling",
+    "kt:flow-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-fault-handling.md"
+  },
+  {
+   "id": "sf-002422",
+   "area": "integration",
+   "t": "In a custom Salesforce Connect adapter, sync() describes the external table structure, while query() fetches rows each time a user opens records.",
+   "f": "In a custom Salesforce Connect adapter, query() describes the external table structure, while sync() fetches rows each time a user opens records.",
+   "x": "A DataSource.Connection subclass uses sync() to define the external object's schema and query() to retrieve live data on demand. The false statement swaps the two methods.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [
+    "kt:integration-architect-certification"
+   ],
+   "concepts": [
+    "kt:data-virtualization",
+    "kt:salesforce-connect",
+    "kt:external-objects"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/data-virtualization.md"
+  },
+  {
+   "id": "sf-002423",
+   "area": "integration",
+   "t": "Salesforce Connect's SQL adapter for Snowflake needs its own add-on license on top of the base Salesforce Connect license.",
+   "f": "Salesforce Connect's SQL adapter for Snowflake is included in the base Salesforce Connect license at no extra cost.",
+   "x": "The architect guidance notes that the Snowflake SQL adapter is a separate add-on, so licensing should be confirmed in a sandbox first. It isn't bundled with base Salesforce Connect.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [
+    "kt:integration-architect-certification"
+   ],
+   "concepts": [
+    "kt:data-virtualization",
+    "kt:salesforce-connect"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/data-virtualization.md"
+  },
+  {
+   "id": "sf-002424",
+   "area": "integration",
+   "t": "Salesforce's virtualization guidance warns that joins across external objects aren't supported, so pre-joined views should be exposed at the source.",
+   "f": "Salesforce's virtualization guidance says joins across external objects are pushed to the source as SQL joins, so pre-joined views aren't needed.",
+   "x": "External objects can't be joined in a query, which is why the guide recommends curated views with joins materialized at the source. Salesforce doesn't push such joins down.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [
+    "kt:integration-architect-certification"
+   ],
+   "concepts": [
+    "kt:data-virtualization",
+    "kt:external-objects"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/data-virtualization.md"
+  },
+  {
+   "id": "sf-002425",
+   "area": "security-and-sharing",
+   "t": "With Shield or the Event Monitoring add-on, EventLogFile records are kept 30 days by default and the retention can be extended to 365 days.",
+   "f": "With Shield or the Event Monitoring add-on, EventLogFile records are kept 7 days by default and the retention can be extended to 90 days.",
+   "x": "Paid event log files default to 30 days of retention and can be extended to a full year. The 7-day and 90-day figures are wrong on both counts.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-shield",
+    "kt:event-monitoring"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/salesforce-shield.md"
+  },
+  {
+   "id": "sf-002426",
+   "area": "security-and-sharing",
+   "t": "Shield Platform Encryption needs a Shield or Platform Encryption licence in Enterprise, Performance and Unlimited Editions, but is free in Developer Edition.",
+   "f": "Shield Platform Encryption needs a Shield or Platform Encryption licence in Enterprise, Performance, Unlimited and Developer Editions alike.",
+   "x": "Developer Edition orgs get Platform Encryption at no cost for building and testing. Paid editions require the Shield suite or the standalone licence.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-shield",
+    "kt:shield-platform-encryption"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/salesforce-shield.md"
+  },
+  {
+   "id": "sf-002427",
+   "area": "security-and-sharing",
+   "t": "Trailhead contrasts 20 tracked fields per object with standard field history against 60 per object with Field Audit Trail.",
+   "f": "Trailhead contrasts 20 tracked fields per object with standard field history against 100 per object with Field Audit Trail.",
+   "x": "Field Audit Trail raises the per-object tracked-field ceiling from 20 to 60 in Trailhead's comparison. 100 overstates the increase.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-shield",
+    "kt:field-audit-trail"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/salesforce-shield.md"
+  },
+  {
+   "id": "sf-002428",
+   "area": "data-model",
+   "t": "Referencing another formula field adds that formula's whole compiled size, so splitting logic into helper formulas doesn't shrink the total.",
+   "f": "Referencing another formula field adds only a fixed pointer to the compiled size, so splitting logic into helper formulas shrinks the total.",
+   "x": "Each referenced field contributes its own compiled size, and a referenced formula brings its entire query with it. Helper formulas therefore don't get around the compile limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:platform-app-builder-certification",
+    "kt:platform-administrator-certification"
+   ],
+   "concepts": [
+    "kt:formula-fields",
+    "kt:custom-fields"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/formula-fields.md"
+  },
+  {
+   "id": "sf-002429",
+   "area": "data-model",
+   "t": "For a formula field, the blank-field option Treat blank fields as zeroes suits numeric math, while Treat blank fields as blanks suits text results.",
+   "f": "For a formula field, the blank-field option Treat blank fields as blanks suits numeric math, while Treat blank fields as zeroes suits text results.",
+   "x": "Treating blanks as zero keeps arithmetic from returning empty values, whereas text formulas should keep blanks as blanks. The false statement swaps the two recommendations.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:platform-app-builder-certification",
+    "kt:platform-administrator-certification"
+   ],
+   "concepts": [
+    "kt:formula-fields"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/formula-fields.md"
+  },
+  {
+   "id": "sf-002430",
+   "area": "data-model",
+   "t": "To cut a formula's compiled size, Salesforce advises using CASE() instead of nested IF() and putting the most common result in the CASE() default.",
+   "f": "To cut a formula's compiled size, Salesforce advises using nested IF() instead of CASE() and putting the most common result in the innermost IF().",
+   "x": "The formula-size tip sheet favours CASE() over nested IF(), with the most frequent outcome as the default. Nested IF() statements tend to grow the compiled size.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:platform-app-builder-certification",
+    "kt:platform-administrator-certification"
+   ],
+   "concepts": [
+    "kt:formula-fields"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/formula-fields.md"
+  },
+  {
+   "id": "sf-002431",
+   "area": "platform-architecture",
+   "t": "Heroku dynos have an ephemeral filesystem, so files written locally are lost when the dyno restarts and shared state belongs in an add-on.",
+   "f": "Heroku dynos have a persistent filesystem, so files written locally survive dyno restarts and can safely hold shared state.",
+   "x": "Dyno file changes disappear on restart, so durable or shared data goes in a database or another add-on. Relying on the local disk loses data.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:platform-as-a-service",
+    "kt:heroku"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/platform-as-a-service.md"
+  },
+  {
+   "id": "sf-002432",
+   "area": "platform-architecture",
+   "t": "In Salesforce's PaaS explainer, PaaS customers manage only their applications and data, while IaaS customers also manage the operating system, middleware and runtime.",
+   "f": "In Salesforce's PaaS explainer, PaaS customers manage their applications, data and runtime, while IaaS customers also manage the operating system and middleware.",
+   "x": "Under PaaS the provider runs the runtime along with the rest of the stack below the application. The false statement wrongly hands the runtime to the PaaS customer.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:platform-as-a-service",
+    "kt:infrastructure-as-a-service",
+    "kt:shared-responsibility-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/platform-as-a-service.md"
+  },
+  {
+   "id": "sf-002433",
+   "area": "platform-architecture",
+   "t": "Salesforce has used the PaaS label since at least its Summer '07 release, when it presented Apex Code and Intelligent Workflow as products.",
+   "f": "Salesforce has used the PaaS label since at least its Winter '11 release, when it presented Apex Code and Intelligent Workflow as products.",
+   "x": "A Summer '07 developer blog post framed Apex Code for programmers and Intelligent Workflow for non-programmers as PaaS moving from preview to product. Winter '11 is years later.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:platform-as-a-service",
+    "kt:salesforce-platform"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/platform-as-a-service.md"
+  },
+  {
+   "id": "sf-002434",
+   "area": "identity",
+   "t": "Salesforce posts to a delegated authentication gateway only on port 80 for HTTP, port 443 for HTTPS, or ports 1024 and higher.",
+   "f": "Salesforce posts to a delegated authentication gateway only on port 443 for HTTPS or on ports 8000 to 8999.",
+   "x": "For security the gateway URL is restricted to 80, 443 or any port from 1024 up. A narrow 8000-8999 range isn't the documented rule.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:delegated-authentication"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/delegated-authentication.md"
+  },
+  {
+   "id": "sf-002435",
+   "area": "identity",
+   "t": "With Force Delegated Authentication Callout selected, Salesforce calls the endpoint on every login attempt, even ones it would reject because of a restriction.",
+   "f": "With Force Delegated Authentication Callout selected, Salesforce calls the endpoint only for login attempts that already pass its own restriction checks.",
+   "x": "The option forces a callout on all attempts, including those Salesforce would otherwise refuse up front. Without it, restricted attempts can fail before the endpoint is called.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:delegated-authentication",
+    "kt:login-ip-ranges-and-trusted-ip-ranges"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/delegated-authentication.md"
+  },
+  {
+   "id": "sf-002436",
+   "area": "identity",
+   "t": "For delegated authentication users, Salesforce doesn't enforce password expiration, minimum length or lockout; the customer's endpoint must enforce them.",
+   "f": "For delegated authentication users, Salesforce still enforces its password expiration, minimum length and lockout policies alongside the customer's endpoint.",
+   "x": "Password checking moves to the external service, so Salesforce's password policies stop applying to these users. Any expiry or lockout rules have to live in the endpoint.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:delegated-authentication",
+    "kt:password-policies"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/delegated-authentication.md"
+  },
+  {
+   "id": "sf-002437",
+   "area": "architecture-practice",
+   "t": "The User Acceptance section of the Salesforce Business Analyst exam carries 12% of the exam weight.",
+   "f": "The User Acceptance section of the Salesforce Business Analyst exam carries 18% of the exam weight.",
+   "x": "User Acceptance is weighted at 12%, covering test scripts, stakeholder sign-off and go/no-go decisions. 18% overstates its share.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [
+    "kt:business-analyst-certification"
+   ],
+   "concepts": [
+    "kt:user-acceptance-testing",
+    "kt:business-analyst-certification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/user-acceptance-testing.md"
+  },
+  {
+   "id": "sf-002438",
+   "area": "architecture-practice",
+   "t": "In Salesforce's own business analysis practice, the business analyst owns UAT, choosing testers, coordinating the cycle and collecting written sign-off.",
+   "f": "In Salesforce's own business analysis practice, the release manager owns UAT, choosing testers, coordinating the cycle and collecting written sign-off.",
+   "x": "Salesforce's BA team puts UAT ownership with the business analyst, who gathers the final business sign-off. The release manager handles deployment rather than running acceptance testing.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [
+    "kt:business-analyst-certification"
+   ],
+   "concepts": [
+    "kt:user-acceptance-testing",
+    "kt:business-analyst"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/user-acceptance-testing.md"
+  },
+  {
+   "id": "sf-002439",
+   "area": "architecture-practice",
+   "t": "Apex unit tests are needed only in orgs with custom code, whereas manual functional and acceptance testing applies to every Salesforce org.",
+   "f": "Manual acceptance testing is needed only in orgs with custom code, whereas Apex unit tests apply to every Salesforce org.",
+   "x": "Trailhead contrasts the two: unit tests exist to cover Apex, while business users still need to accept declarative changes. The false statement reverses which one is universal.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [
+    "kt:business-analyst-certification"
+   ],
+   "concepts": [
+    "kt:user-acceptance-testing",
+    "kt:apex-testing",
+    "kt:testing-strategy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/user-acceptance-testing.md"
+  },
+  {
+   "id": "sf-002440",
+   "area": "development",
+   "t": "The org limit now named DailyBulkApiBatches was called DailyBulkApiRequests in API version 48.0 and earlier.",
+   "f": "The org limit now named DailyBulkApiBatches was called DailyBulkApiJobs in API version 48.0 and earlier.",
+   "x": "Older API versions exposed the same Bulk API batch allocation as DailyBulkApiRequests, so code keyed on names should check the map first. DailyBulkApiJobs was never its name.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:orglimits-class",
+    "kt:bulk-api-allocations",
+    "kt:rest-api-limits-resource"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/orglimits-class.md"
   }
  ]
 }

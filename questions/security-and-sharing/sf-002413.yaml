@@ -1,0 +1,18 @@
+id: sf-002413
+product_area: security-and-sharing
+true_statement: An Authorized Email Domain verification code is the 15-character org ID, an equals sign, and the AuthorizedEmailDomain record ID.
+false_statement: An Authorized Email Domain verification code is the 18-character org ID, an equals sign, and the AuthorizedEmailDomain record ID.
+explanation: The TXT value uses the 15-character form of the org ID before the equals sign. The 18-character ID is the wrong format for this code.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/email-domain-verification.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: f843e9b6232c460bfe108861cc3bd0f3aec66f85
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:email-domain-verification
+- kt:tooling-api
+difficulty: 3
+created: '2026-12-03'
+status: active

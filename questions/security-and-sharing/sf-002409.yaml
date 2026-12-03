@@ -1,0 +1,18 @@
+id: sf-002409
+product_area: security-and-sharing
+true_statement: Salesforce signs outbound mail with DKIM canonicalization fixed at relaxed for headers and simple for the body, and admins can't change it.
+false_statement: Salesforce signs outbound mail with DKIM canonicalization fixed at simple for headers and relaxed for the body, and admins can't change it.
+explanation: The fixed setting is relaxed header canonicalization with simple body canonicalization. The false statement swaps the two.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/dkim-keys.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: d03d191659c8d1ad5895e0ff9b03c80aa6b15d36
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dkim-keys
+- kt:domainkeys-identified-mail
+difficulty: 3
+created: '2026-12-03'
+status: active

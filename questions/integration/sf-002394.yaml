@@ -1,0 +1,19 @@
+id: sf-002394
+product_area: integration
+true_statement: Salesforce Event Relay has no charge of its own, but every event it delivers to EventBridge counts against the org's event delivery entitlement.
+false_statement: Salesforce Event Relay has no charge of its own, and events it delivers to EventBridge don't count against the org's event delivery entitlement.
+explanation: Relayed events draw on the same delivery entitlement as other subscribers, which platform event add-ons can raise. Only the relay feature itself is free.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/amazon-eventbridge.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: e2639566f902419f233d296bc88c4540657656bc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:amazon-eventbridge
+- kt:event-relay
+- kt:platform-event-allocations
+difficulty: 2
+created: '2026-12-03'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002435
+product_area: identity
+true_statement: With Force Delegated Authentication Callout selected, Salesforce calls the endpoint on every login attempt, even ones it would reject because of a restriction.
+false_statement: With Force Delegated Authentication Callout selected, Salesforce calls the endpoint only for login attempts that already pass its own restriction checks.
+explanation: The option forces a callout on all attempts, including those Salesforce would otherwise refuse up front. Without it, restricted attempts can fail before the endpoint is called.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/delegated-authentication.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: ca2c9f0a64461e197ff2a40443c1033701d64b01
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:delegated-authentication
+- kt:login-ip-ranges-and-trusted-ip-ranges
+difficulty: 3
+created: '2026-12-03'
+status: active

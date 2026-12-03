@@ -1,0 +1,20 @@
+id: sf-002424
+product_area: integration
+true_statement: Salesforce's virtualization guidance warns that joins across external objects aren't supported, so pre-joined views should be exposed at the source.
+false_statement: Salesforce's virtualization guidance says joins across external objects are pushed to the source as SQL joins, so pre-joined views aren't needed.
+explanation: External objects can't be joined in a query, which is why the guide recommends curated views with joins materialized at the source. Salesforce doesn't push such joins down.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/data-virtualization.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: ce9a729c2280ca695d5144508c81520955ecdd6e
+verified_release: Winter '27
+feature_status: concept
+certs:
+- kt:integration-architect-certification
+concepts:
+- kt:data-virtualization
+- kt:external-objects
+difficulty: 3
+created: '2026-12-03'
+status: active

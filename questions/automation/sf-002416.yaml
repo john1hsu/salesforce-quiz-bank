@@ -1,0 +1,18 @@
+id: sf-002416
+product_area: automation
+true_statement: Users with Modify All on an object, or Modify All Data, can approve or reject pending requests in a classic approval process without being named as approvers.
+false_statement: Users with View All on an object, or View All Data, can approve or reject pending requests in a classic approval process without being named as approvers.
+explanation: Modify All and Modify All Data make a user an approval admin who can act on requests and edit locked records. View-level permissions only grant read access.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/approval-processes.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 8bc55a870eaf3db16a7eabed9253f3db32451555
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:approval-processes
+- kt:record-locking
+difficulty: 2
+created: '2026-12-03'
+status: active

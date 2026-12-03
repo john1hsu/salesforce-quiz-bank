@@ -1,0 +1,18 @@
+id: sf-002393
+product_area: integration
+true_statement: Each Amazon EventBridge API destination is limited to 300 invocations per second, and throttled calls are delayed rather than dropped.
+false_statement: Each Amazon EventBridge API destination is limited to 50 invocations per second, and throttled calls are delayed rather than dropped.
+explanation: API destinations, such as a Salesforce endpoint receiving events back from AWS, top out at 300 calls per second. 50 understates the documented rate.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/amazon-eventbridge.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: e2639566f902419f233d296bc88c4540657656bc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:amazon-eventbridge
+- kt:platform-events
+difficulty: 3
+created: '2026-12-03'
+status: active

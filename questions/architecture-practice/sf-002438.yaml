@@ -1,0 +1,20 @@
+id: sf-002438
+product_area: architecture-practice
+true_statement: In Salesforce's own business analysis practice, the business analyst owns UAT, choosing testers, coordinating the cycle and collecting written sign-off.
+false_statement: In Salesforce's own business analysis practice, the release manager owns UAT, choosing testers, coordinating the cycle and collecting written sign-off.
+explanation: Salesforce's BA team puts UAT ownership with the business analyst, who gathers the final business sign-off. The release manager handles deployment rather than running acceptance testing.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/user-acceptance-testing.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 7b5a22cdcd8b1459d6907e32a9b8fd7860bc85dc
+verified_release: Winter '27
+feature_status: concept
+certs:
+- kt:business-analyst-certification
+concepts:
+- kt:user-acceptance-testing
+- kt:business-analyst
+difficulty: 1
+created: '2026-12-03'
+status: active

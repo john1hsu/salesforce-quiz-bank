@@ -1,0 +1,20 @@
+id: sf-002429
+product_area: data-model
+true_statement: For a formula field, the blank-field option Treat blank fields as zeroes suits numeric math, while Treat blank fields as blanks suits text results.
+false_statement: For a formula field, the blank-field option Treat blank fields as blanks suits numeric math, while Treat blank fields as zeroes suits text results.
+explanation: Treating blanks as zero keeps arithmetic from returning empty values, whereas text formulas should keep blanks as blanks. The false statement swaps the two recommendations.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/formula-fields.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 0d390af8c033f4eb4400ed180191fe3046f98ce9
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:platform-app-builder-certification
+- kt:platform-administrator-certification
+concepts:
+- kt:formula-fields
+difficulty: 1
+created: '2026-12-03'
+status: active

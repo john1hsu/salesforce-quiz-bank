@@ -1,0 +1,19 @@
+id: sf-002420
+product_area: automation
+true_statement: In a screen flow, Roll Back Records undoes only the current transaction, so changes committed before an earlier screen stay saved.
+false_statement: In a screen flow, Roll Back Records undoes every change made since the flow started, including changes committed before earlier screens.
+explanation: Each Screen element ends one transaction and starts another, so a rollback can reach back only to the last screen. Earlier committed work isn't reverted.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-fault-handling.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 1de2bfc5dfa04f103c68d9432c54447ad92a01c5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-fault-handling
+- kt:screen-flow
+- kt:transaction-control
+difficulty: 2
+created: '2026-12-03'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002377
+product_area: development
+true_statement: From Apex API version 61.0, a subclass method with the same signature as a private parent method no longer overrides it; classes at 60.0 or earlier keep the old behaviour.
+false_statement: From Apex API version 55.0, a subclass method with the same signature as a private parent method no longer overrides it; classes at 54.0 or earlier keep the old behaviour.
+explanation: The change to private-method overriding arrived with API version 61.0, so a class's saved version decides which rule applies. Version 55.0 is not the cutover.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-inheritance-and-virtual-classes.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 222714b2e22fc3946cabb6fa24610c3c1ced5973
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-inheritance-and-virtual-classes
+- kt:api-version-lifecycle
+difficulty: 3
+created: '2026-12-03'
+status: active

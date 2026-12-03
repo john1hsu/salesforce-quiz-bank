@@ -1,0 +1,19 @@
+id: sf-002387
+product_area: identity
+true_statement: With an Embedded Login server-side callback, the page receives a one-time authorization code and exchanges it for tokens, keeping the access token off the client.
+false_statement: With an Embedded Login client-side callback, the page receives a one-time authorization code and exchanges it for tokens, keeping the access token off the client.
+explanation: The server-side callback does the code exchange at the token endpoint and can also get a refresh token. A client-side callback receives the access token directly in the browser.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/embedded-login.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 302cfd309a5a0f9b7bb2367b6f4bc5e5eee5fd6a
+verified_release: Winter '27
+feature_status: deprecated
+concepts:
+- kt:embedded-login
+- kt:web-server-flow
+- kt:user-agent-flow
+difficulty: 3
+created: '2026-12-03'
+status: active

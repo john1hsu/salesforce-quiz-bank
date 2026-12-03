@@ -1,0 +1,17 @@
+id: sf-002366
+product_area: data-cloud-and-ai
+true_statement: Salesforce's product page says Agentforce Grid can run up to 1000 rows per worksheet in parallel.
+false_statement: Salesforce's product page says Agentforce Grid can run up to 200 rows per worksheet in parallel.
+explanation: The stated parallel limit is 1000 rows per worksheet. 200 is a common Salesforce batch number but not Grid's figure.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce-grid.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: faea9fd3c9c79a3ec1b9cf3ab55325cf94ef99b1
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-grid
+difficulty: 2
+created: '2026-12-03'
+status: active

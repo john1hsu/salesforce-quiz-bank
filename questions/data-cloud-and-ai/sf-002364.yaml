@@ -1,0 +1,18 @@
+id: sf-002364
+product_area: data-cloud-and-ai
+true_statement: A Lightning web component that renders an agent action's output for a custom Lightning type uses the lightning__AgentforceOutput target.
+false_statement: A Lightning web component that renders an agent action's output for a custom Lightning type uses the lightning__AgentforceInput target.
+explanation: Renderers declare lightning__AgentforceOutput with a sourceType naming the type they display; lightning__AgentforceInput is the target for editors that collect input.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce-custom-lightning-types.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 4ed0dab308f9ac0f7a1a1c76dccd3b08044364c5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-custom-lightning-types
+- kt:lightning-web-components
+difficulty: 2
+created: '2026-12-03'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002355
+product_area: automation
+true_statement: When a new flow version is saved, translations carry over by each label's unique name, so renaming a label's API name orphans its translations.
+false_statement: When a new flow version is saved, translations carry over by each label's display text, so editing a label's visible text orphans its translations.
+explanation: Salesforce matches translations between versions on the label's unique name, which is why API names should be settled before translating. Changing only the visible text keeps the match.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-translation.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: eda826ef2488d664d973b15955937ae5d46604ef
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-translation
+- kt:flow-builder
+difficulty: 2
+created: '2026-12-03'
+status: active

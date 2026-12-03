@@ -1,0 +1,21 @@
+id: sf-002439
+product_area: architecture-practice
+true_statement: Apex unit tests are needed only in orgs with custom code, whereas manual functional and acceptance testing applies to every Salesforce org.
+false_statement: Manual acceptance testing is needed only in orgs with custom code, whereas Apex unit tests apply to every Salesforce org.
+explanation: 'Trailhead contrasts the two: unit tests exist to cover Apex, while business users still need to accept declarative changes. The false statement reverses which one is universal.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/user-acceptance-testing.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 7b5a22cdcd8b1459d6907e32a9b8fd7860bc85dc
+verified_release: Winter '27
+feature_status: concept
+certs:
+- kt:business-analyst-certification
+concepts:
+- kt:user-acceptance-testing
+- kt:apex-testing
+- kt:testing-strategy
+difficulty: 2
+created: '2026-12-03'
+status: active

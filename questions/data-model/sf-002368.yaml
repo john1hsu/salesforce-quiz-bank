@@ -1,0 +1,17 @@
+id: sf-002368
+product_area: data-model
+true_statement: A Salesforce record can be transferred only to a user with at least Read permission on that object, and the person transferring it needs the Transfer Record permission.
+false_statement: A Salesforce record can be transferred only to a user with at least Edit permission on that object, and the person transferring it needs the Transfer Record permission.
+explanation: The new owner only needs Read on the object type; Edit is not the minimum. The user doing the transfer separately needs Transfer Record.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/record-ownership.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 4b91fcc8ec91ef884cb581ebc860571fbd7427a9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:record-ownership
+difficulty: 2
+created: '2026-12-03'
+status: active

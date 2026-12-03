@@ -1,0 +1,18 @@
+id: sf-002414
+product_area: security-and-sharing
+true_statement: With Salesforce's substitute-address setting for unverified domains, mail goes out from an sfcustomeremail.com address, provided the individual address is verified.
+false_statement: With Salesforce's substitute-address setting for unverified domains, mail goes out from a salesforce.com no-reply address, even if the individual address isn't verified.
+explanation: The April 2026 Deliverability option swaps in an sfcustomeremail.com sender, and it still requires the individual address to be verified. It isn't a salesforce.com no-reply fallback.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/email-domain-verification.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: f843e9b6232c460bfe108861cc3bd0f3aec66f85
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:email-domain-verification
+- kt:email-administration
+difficulty: 3
+created: '2026-12-03'
+status: active

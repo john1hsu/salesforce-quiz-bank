@@ -1,0 +1,18 @@
+id: sf-002436
+product_area: identity
+true_statement: For delegated authentication users, Salesforce doesn't enforce password expiration, minimum length or lockout; the customer's endpoint must enforce them.
+false_statement: For delegated authentication users, Salesforce still enforces its password expiration, minimum length and lockout policies alongside the customer's endpoint.
+explanation: Password checking moves to the external service, so Salesforce's password policies stop applying to these users. Any expiry or lockout rules have to live in the endpoint.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/delegated-authentication.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: ca2c9f0a64461e197ff2a40443c1033701d64b01
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:delegated-authentication
+- kt:password-policies
+difficulty: 2
+created: '2026-12-03'
+status: active

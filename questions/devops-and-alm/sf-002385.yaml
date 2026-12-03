@@ -1,0 +1,18 @@
+id: sf-002385
+product_area: devops-and-alm
+true_statement: The SLDS Linter rule lwc-token-to-slds-hook replaces --lwc design tokens with --slds global styling hooks, keeping the old token as a fallback.
+false_statement: The SLDS Linter rule lwc-token-to-slds-hook replaces --slds global styling hooks with --lwc design tokens, keeping the old hook as a fallback.
+explanation: Migration to SLDS 2 moves away from --lwc tokens toward --slds hooks, and the rule keeps the token as a fallback value. The false statement runs the migration backwards.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/slds-linter.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: a7e8bc03ee172311b148d71d0b428f17ff611fe0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:slds-linter
+- kt:salesforce-lightning-design-system
+difficulty: 2
+created: '2026-12-03'
+status: active

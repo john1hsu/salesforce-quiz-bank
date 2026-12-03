@@ -1,0 +1,18 @@
+id: sf-002367
+product_area: data-cloud-and-ai
+true_statement: Enabling Agentforce Grid costs nothing, but each AI execution in the grid consumes Flex Credits.
+false_statement: Enabling Agentforce Grid requires a per-user license, after which AI executions in the grid consume no Flex Credits.
+explanation: Grid is free to switch on and billed per execution in Flex Credits, so every row in every AI column adds consumption. It isn't sold as a per-user license with free executions.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce-grid.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: faea9fd3c9c79a3ec1b9cf3ab55325cf94ef99b1
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-grid
+- kt:digital-wallet
+difficulty: 2
+created: '2026-12-03'
+status: active

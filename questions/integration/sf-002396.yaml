@@ -1,0 +1,17 @@
+id: sf-002396
+product_area: integration
+true_statement: Two webservice methods with the same name in one Apex class fail at compile time, because SOAP and WSDL handle overloading poorly.
+false_statement: Two webservice methods with the same name in one Apex class are allowed if their parameter lists differ, because the WSDL names each overload.
+explanation: Overloading isn't supported for webservice methods, so the class won't compile with duplicate method names. Different parameter lists don't help.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/apex-soap-web-services.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: b4ff424a85398751fcdacbc860149b593f8c36de
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-soap-web-services
+difficulty: 2
+created: '2026-12-03'
+status: active

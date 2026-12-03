@@ -1,0 +1,17 @@
+id: sf-002373
+product_area: data-model
+true_statement: A Unique custom field on Event makes a recurring event series fail, because the series copies the parent event's field values to every occurrence.
+false_statement: A Unique custom field on Event is left blank on later occurrences of a recurring event series, so the series saves without a uniqueness error.
+explanation: Recurring series duplicate the parent's values into each occurrence, which breaks the uniqueness rule. The only workarounds are clearing the Unique attribute or leaving the field empty.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/unique-and-case-sensitive-fields.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 1103834cdbd83a08af7d34aeff886047d02addf6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:unique-and-case-sensitive-fields
+difficulty: 3
+created: '2026-12-03'
+status: active

@@ -1,0 +1,17 @@
+id: sf-002434
+product_area: identity
+true_statement: Salesforce posts to a delegated authentication gateway only on port 80 for HTTP, port 443 for HTTPS, or ports 1024 and higher.
+false_statement: Salesforce posts to a delegated authentication gateway only on port 443 for HTTPS or on ports 8000 to 8999.
+explanation: For security the gateway URL is restricted to 80, 443 or any port from 1024 up. A narrow 8000-8999 range isn't the documented rule.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/delegated-authentication.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: ca2c9f0a64461e197ff2a40443c1033701d64b01
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:delegated-authentication
+difficulty: 3
+created: '2026-12-03'
+status: active

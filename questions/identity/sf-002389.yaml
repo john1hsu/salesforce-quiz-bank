@@ -1,0 +1,17 @@
+id: sf-002389
+product_area: identity
+true_statement: LDAP's IANA-assigned default is TCP port 389, with messages described in ASN.1 and encoded using a subset of the Basic Encoding Rules.
+false_statement: LDAP's IANA-assigned default is TCP port 443, with messages described in ASN.1 and encoded using a subset of the Basic Encoding Rules.
+explanation: RFC 4511 sets 389 as LDAP's default TCP port. 443 is the HTTPS port and isn't LDAP's assignment.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/ldap.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: a13d4ce277ebcdd3082158979482a86de554e4b6
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:ldap
+difficulty: 1
+created: '2026-12-03'
+status: active

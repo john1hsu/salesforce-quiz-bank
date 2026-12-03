@@ -1,0 +1,18 @@
+id: sf-002365
+product_area: data-cloud-and-ai
+true_statement: Agentforce Grid doesn't appear in the App Launcher until the user is assigned the Manage Agentforce Grids system permission.
+false_statement: Agentforce Grid doesn't appear in the App Launcher until the user is assigned the Manage Prompt Templates system permission.
+explanation: Grid access hinges on its own Manage Agentforce Grids permission, with Agentforce turned on in the org. Prompt template permissions don't unlock it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce-grid.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: faea9fd3c9c79a3ec1b9cf3ab55325cf94ef99b1
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-grid
+- kt:agentforce
+difficulty: 2
+created: '2026-12-03'
+status: active

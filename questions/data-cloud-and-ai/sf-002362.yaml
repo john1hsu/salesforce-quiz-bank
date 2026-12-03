@@ -1,0 +1,18 @@
+id: sf-002362
+product_area: data-cloud-and-ai
+true_statement: A custom Lightning type bundle must contain a schema.json, while its editor.json and renderer.json files are optional.
+false_statement: A custom Lightning type bundle must contain a renderer.json, while its schema.json and editor.json files are optional.
+explanation: The schema is the one required artifact because it defines the type's structure and validation; editors and renderers only customize the input and output UI per channel.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce-custom-lightning-types.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 4ed0dab308f9ac0f7a1a1c76dccd3b08044364c5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-custom-lightning-types
+- kt:metadata-api
+difficulty: 2
+created: '2026-12-03'
+status: active

@@ -1,0 +1,19 @@
+id: sf-002358
+product_area: clouds-and-products
+true_statement: In Enhanced Chat, routing to reps, queues or AI agents is controlled by an Omni-Channel flow rather than by changes to the website's code.
+false_statement: In Enhanced Chat, routing to reps, queues or AI agents is controlled by settings in the website's embed code rather than by an Omni-Channel flow.
+explanation: Enhanced Chat moves routing into an Omni-Channel flow, which can also use pre-chat inputs to find records. Legacy Chat was the channel that needed website code changes for routing.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/messaging-for-in-app-and-web.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: f0ab06735e60f893d9c9437a1669e56e5dce7699
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:messaging-for-in-app-and-web
+- kt:omni-channel
+- kt:legacy-chat
+difficulty: 2
+created: '2026-12-03'
+status: active

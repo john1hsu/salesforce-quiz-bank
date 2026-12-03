@@ -1,0 +1,18 @@
+id: sf-002386
+product_area: identity
+true_statement: Salesforce Embedded Login has been disabled by default since Summer '24 because it relies on third-party cookies.
+false_statement: Salesforce Embedded Login has been disabled by default since Spring '22 because it relies on third-party cookies.
+explanation: The default switched off in Summer '24, and Help now recommends redirect-based OAuth flows instead. Spring '22 is not when the change happened.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/embedded-login.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 302cfd309a5a0f9b7bb2367b6f4bc5e5eee5fd6a
+verified_release: Winter '27
+feature_status: deprecated
+concepts:
+- kt:embedded-login
+- kt:web-server-flow
+difficulty: 2
+created: '2026-12-03'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002371
+product_area: data-model
+true_statement: When a unique field's caseSensitive attribute is true, the values ABC and abc are saved as two different values.
+false_statement: When a unique field's caseSensitive attribute is true, the values ABC and abc collide as the same value.
+explanation: Case-sensitive comparison treats different capitalisation as different values, so both can be saved. They collide only when caseSensitive is false.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/unique-and-case-sensitive-fields.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 1103834cdbd83a08af7d34aeff886047d02addf6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:unique-and-case-sensitive-fields
+- kt:custom-fields
+difficulty: 1
+created: '2026-12-03'
+status: active

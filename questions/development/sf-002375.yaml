@@ -1,0 +1,18 @@
+id: sf-002375
+product_area: development
+true_statement: A webservice Apex method may use user-defined enums in its signature, but system-defined enums aren't allowed there.
+false_statement: A webservice Apex method may use system-defined enums in its signature, but user-defined enums aren't allowed there.
+explanation: User-defined enums can appear in webservice signatures, and the generated WSDL lists their values. System enums such as StatusCode can't be used there; the false statement reverses the rule.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-enums.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 646d00b9313e4da460b8f0d994f7824fa08557e5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-enums
+- kt:apex-soap-web-services
+difficulty: 3
+created: '2026-12-03'
+status: active

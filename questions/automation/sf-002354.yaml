@@ -1,0 +1,18 @@
+id: sf-002354
+product_area: automation
+true_statement: Translation Workbench loads its Flow list only when a flow type has 1,000 or fewer flows, counting active and inactive flows together.
+false_statement: Translation Workbench loads its Flow list only when a flow type has 1,000 or fewer flows, counting active flows only.
+explanation: The 1,000-flow threshold counts every flow of that type, active or not, so inactive flows also push an org over it. Counting only active flows understates the total.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-translation.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: eda826ef2488d664d973b15955937ae5d46604ef
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-translation
+- kt:translation-workbench
+difficulty: 3
+created: '2026-12-03'
+status: active

@@ -1,0 +1,21 @@
+id: sf-002422
+product_area: integration
+true_statement: In a custom Salesforce Connect adapter, sync() describes the external table structure, while query() fetches rows each time a user opens records.
+false_statement: In a custom Salesforce Connect adapter, query() describes the external table structure, while sync() fetches rows each time a user opens records.
+explanation: A DataSource.Connection subclass uses sync() to define the external object's schema and query() to retrieve live data on demand. The false statement swaps the two methods.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/data-virtualization.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: ce9a729c2280ca695d5144508c81520955ecdd6e
+verified_release: Winter '27
+feature_status: concept
+certs:
+- kt:integration-architect-certification
+concepts:
+- kt:data-virtualization
+- kt:salesforce-connect
+- kt:external-objects
+difficulty: 2
+created: '2026-12-03'
+status: active

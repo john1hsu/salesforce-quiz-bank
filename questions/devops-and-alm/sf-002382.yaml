@@ -1,0 +1,18 @@
+id: sf-002382
+product_area: devops-and-alm
+true_statement: If an org generates more than 1,000 MB of debug logs within 15 minutes, Salesforce disables its trace flags.
+false_statement: If an org generates more than 250 MB of debug logs within 15 minutes, Salesforce disables its trace flags.
+explanation: The throttle threshold is 1,000 MB in a 15-minute window; once stored logs exceed 1,000 MB, trace flags also can't be added or edited. 250 MB is not the documented trigger.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/developer-console.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: caa256376c4a544e3fac9736a7ce7a8d509385c7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:developer-console
+- kt:apex-logging-and-debug-logs
+difficulty: 3
+created: '2026-12-03'
+status: active

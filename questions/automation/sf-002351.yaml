@@ -1,0 +1,17 @@
+id: sf-002351
+product_area: automation
+true_statement: A new Flow text template defaults to rich text, which supports fonts, colors, alignment, HTML links and bulleted or numbered lists.
+false_statement: A new Flow text template defaults to plain text, and rich text formatting such as fonts, colors and lists must be enabled per template.
+explanation: Rich text is the default view of a text template, with formatting controls built in; plain text is the alternative chosen from the same drop-down. The false statement reverses the default.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-text-templates.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 5e4963e98be54e9d2b40114cf7209b9c7af88a0b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-text-templates
+difficulty: 1
+created: '2026-12-03'
+status: active

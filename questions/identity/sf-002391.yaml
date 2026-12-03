@@ -1,0 +1,18 @@
+id: sf-002391
+product_area: identity
+true_statement: An LDAP bind with an empty password may succeed as an unauthenticated bind rather than a real login.
+false_statement: An LDAP bind with an empty password always fails with an invalid credentials error, so it can never succeed.
+explanation: RFC 4513 defines an unauthenticated bind as a name with no password, and a server may accept it without checking credentials. A login check that treats that success as authentication can be bypassed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/ldap.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: a13d4ce277ebcdd3082158979482a86de554e4b6
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:ldap
+- kt:delegated-authentication
+difficulty: 3
+created: '2026-12-03'
+status: active

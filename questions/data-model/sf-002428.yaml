@@ -1,0 +1,21 @@
+id: sf-002428
+product_area: data-model
+true_statement: Referencing another formula field adds that formula's whole compiled size, so splitting logic into helper formulas doesn't shrink the total.
+false_statement: Referencing another formula field adds only a fixed pointer to the compiled size, so splitting logic into helper formulas shrinks the total.
+explanation: Each referenced field contributes its own compiled size, and a referenced formula brings its entire query with it. Helper formulas therefore don't get around the compile limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/formula-fields.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 0d390af8c033f4eb4400ed180191fe3046f98ce9
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:platform-app-builder-certification
+- kt:platform-administrator-certification
+concepts:
+- kt:formula-fields
+- kt:custom-fields
+difficulty: 3
+created: '2026-12-03'
+status: active

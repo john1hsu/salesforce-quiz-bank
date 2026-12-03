@@ -1,0 +1,17 @@
+id: sf-002392
+product_area: integration
+true_statement: On a classic rule-based Amazon EventBridge bus, each rule can have at most five targets, and that limit can't be raised.
+false_statement: On a classic rule-based Amazon EventBridge bus, each rule can have at most ten targets, and that limit can be raised on request.
+explanation: The target limit per rule is five and is a hard quota. Fanning out further means adding more rules rather than requesting a higher limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/amazon-eventbridge.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: e2639566f902419f233d296bc88c4540657656bc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:amazon-eventbridge
+difficulty: 2
+created: '2026-12-03'
+status: active

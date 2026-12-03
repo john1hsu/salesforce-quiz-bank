@@ -1,0 +1,18 @@
+id: sf-002421
+product_area: automation
+true_statement: To deliberately ignore an element's error in a flow, Salesforce suggests pointing its fault connector at the same element as its normal connector.
+false_statement: To deliberately ignore an element's error in a flow, Salesforce suggests pointing its fault connector back at the failing element so it retries.
+explanation: Routing the fault path to the same next element as the normal path lets the flow carry on as if nothing failed. Looping back to the failing element is not the documented pattern.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-fault-handling.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 1de2bfc5dfa04f103c68d9432c54447ad92a01c5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-fault-handling
+- kt:flow-builder
+difficulty: 2
+created: '2026-12-03'
+status: active

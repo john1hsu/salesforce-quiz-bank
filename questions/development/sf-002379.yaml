@@ -1,0 +1,18 @@
+id: sf-002379
+product_area: development
+true_statement: After a virtual class ships in a Managed - Released package version, any new method added to it must be virtual and have a body.
+false_statement: After a virtual class ships in a Managed - Released package version, any new method added to it must be abstract and have no body.
+explanation: Released virtual classes can gain only virtual methods with implementations, and abstract methods can't be added to a released global class. The false statement describes exactly what is forbidden.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-inheritance-and-virtual-classes.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 222714b2e22fc3946cabb6fa24610c3c1ced5973
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-inheritance-and-virtual-classes
+- kt:second-generation-managed-packages
+difficulty: 3
+created: '2026-12-03'
+status: active

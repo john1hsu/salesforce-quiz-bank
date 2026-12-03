@@ -1,0 +1,18 @@
+id: sf-002383
+product_area: devops-and-alm
+true_statement: The SLDS Linter report command writes results in SARIF format by default, with CSV available as an alternative.
+false_statement: The SLDS Linter report command writes results in CSV format by default, with SARIF available as an alternative.
+explanation: SARIF is the default report format, which suits CI pipelines that keep it as a build artifact; CSV must be requested. The false statement swaps the default.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/slds-linter.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: a7e8bc03ee172311b148d71d0b428f17ff611fe0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:slds-linter
+- kt:continuous-integration-for-salesforce
+difficulty: 2
+created: '2026-12-03'
+status: active

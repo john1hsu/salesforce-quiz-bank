@@ -1,0 +1,17 @@
+id: sf-002352
+product_area: automation
+true_statement: The Submit for Approval action in a flow can take a text template as the comment sent to the approver.
+false_statement: The Submit for Approval action in a flow can take a text template as the name of the approval process to run.
+explanation: Trailhead lists approval submission comments as one use of a text template, alongside Chatter posts and email bodies. The template supplies message text, not the selection of which approval process runs.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-text-templates.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 5e4963e98be54e9d2b40114cf7209b9c7af88a0b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-text-templates
+difficulty: 2
+created: '2026-12-03'
+status: active

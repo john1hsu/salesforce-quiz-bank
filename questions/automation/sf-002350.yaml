@@ -1,0 +1,18 @@
+id: sf-002350
+product_area: automation
+true_statement: A Flow text template used as the body of a Chatter post should be set to plain text, or the post shows stray HTML tags.
+false_statement: A Flow text template used as the body of a Chatter post should be set to rich text, or the post shows stray Markdown symbols.
+explanation: Rich text templates carry HTML formatting, which the Post to Chatter action displays as raw tags. Switching the template to plain text avoids that.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-text-templates.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 5e4963e98be54e9d2b40114cf7209b9c7af88a0b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-text-templates
+- kt:flow-builder
+difficulty: 2
+created: '2026-12-03'
+status: active

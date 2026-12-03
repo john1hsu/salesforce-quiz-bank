@@ -1,0 +1,18 @@
+id: sf-002400
+product_area: platform-architecture
+true_statement: Lightning Usage App page metrics come from a daily job over the day's logs, so they aren't real time and may not match Event Monitoring counts.
+false_statement: Lightning Usage App page metrics are streamed in real time from each page view, so they always match Event Monitoring counts.
+explanation: The app shows daily aggregates rather than per-view data. Event Monitoring's Lightning Page View events record each view, so the two can differ.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/lightning-usage-app.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 56354d58af62497074af2692fa8669510071e0d0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-usage-app
+- kt:event-monitoring
+difficulty: 2
+created: '2026-12-03'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002372
+product_area: data-model
+true_statement: Saving a value that already exists in a Unique custom field fails that record with the DUPLICATE_VALUE status code.
+false_statement: Saving a value that already exists in a Unique custom field fails that record with the DUPLICATE_EXTERNAL_ID status code.
+explanation: The Unique constraint rejects repeats at insert or update time as DUPLICATE_VALUE. DUPLICATE_EXTERNAL_ID is the upsert error raised when a non-unique external ID matches several records.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/unique-and-case-sensitive-fields.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 1103834cdbd83a08af7d34aeff886047d02addf6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:unique-and-case-sensitive-fields
+- kt:external-id-fields
+difficulty: 2
+created: '2026-12-03'
+status: active

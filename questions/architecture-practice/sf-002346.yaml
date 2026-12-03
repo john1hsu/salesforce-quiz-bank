@@ -1,0 +1,17 @@
+id: sf-002346
+product_area: architecture-practice
+true_statement: An opportunity Kanban view in Salesforce groups cards by Stage by default and sums Amount for each column.
+false_statement: An opportunity Kanban view in Salesforce groups cards by Forecast Category by default and sums Amount for each column.
+explanation: Opportunity Kanban boards default to Stage as the grouping field, with Amount totalled per column; Kanban Settings can change both. Forecast Category is not the default grouping.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/kanban.md
+  commit: 2286183d2a12c736fe4cc527a6500624b5044154
+  blob: 1aed4868755d785835cfdb33c92bf9ca43814a09
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:kanban
+difficulty: 2
+created: '2026-12-03'
+status: active
