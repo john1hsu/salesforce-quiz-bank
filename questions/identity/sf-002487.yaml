@@ -1,0 +1,17 @@
+id: sf-002487
+product_area: identity
+true_statement: 'Account reconciliation in User Provisioning for Connected Apps is manual: an admin reruns the wizard, as there is no automatic interval setting.'
+false_statement: Account reconciliation in User Provisioning for Connected Apps runs automatically at an interval the admin sets in the connected app's policies.
+explanation: Salesforce offers no scheduled reconciliation; collecting and linking third-party accounts happens when the User Provisioning Wizard is run again. Teams must plan those reruns themselves.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/user-provisioning.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 3beb0018a192abefd323f0b15638fbbad9f8a5d8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:user-provisioning
+difficulty: 2
+created: '2026-12-05'
+status: active

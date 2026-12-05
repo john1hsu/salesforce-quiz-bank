@@ -1,0 +1,18 @@
+id: sf-002488
+product_area: identity
+true_statement: Running the User Provisioning Wizard requires the View Setup and Configuration and Manage Users permissions.
+false_statement: Running the User Provisioning Wizard requires the Customize Application and Manage Connected Apps permissions.
+explanation: The wizard works with user records and setup data, so it needs View Setup and Configuration plus Manage Users. The permissions named in the false statement aren't the documented requirement.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/user-provisioning.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 3beb0018a192abefd323f0b15638fbbad9f8a5d8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:user-provisioning
+- kt:user-management
+difficulty: 2
+created: '2026-12-05'
+status: active

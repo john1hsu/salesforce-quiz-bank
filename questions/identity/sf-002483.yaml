@@ -1,0 +1,18 @@
+id: sf-002483
+product_area: identity
+true_statement: Contactless users, external User records with no associated Contact, are available only with the External Identity license.
+false_statement: Contactless users, external User records with no associated Contact, are available with the External Identity or Customer Community license.
+explanation: Salesforce offers contactless users solely under External Identity. Community licenses require a contact, which is why upgrading a contactless user starts by adding one.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/contactless-users.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 03909b247422f00e9b649c8ed6aeba116a0c5847
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:contactless-users
+- kt:external-identity-license
+difficulty: 2
+created: '2026-12-05'
+status: active

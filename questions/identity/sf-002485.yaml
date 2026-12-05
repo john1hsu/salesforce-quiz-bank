@@ -1,0 +1,18 @@
+id: sf-002485
+product_area: identity
+true_statement: To upgrade a contactless user to Customer Community, you first create and associate a contact, then switch the user's license.
+false_statement: To upgrade a contactless user to Customer Community, you first switch the user's license, and Salesforce then creates the contact automatically.
+explanation: Community licenses need a contact, so the contact must be created and linked before the license change. Salesforce doesn't generate one as part of the switch.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/contactless-users.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 03909b247422f00e9b649c8ed6aeba116a0c5847
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:contactless-users
+- kt:customer-community-licenses
+difficulty: 2
+created: '2026-12-05'
+status: active

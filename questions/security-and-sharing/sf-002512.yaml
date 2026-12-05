@@ -1,0 +1,18 @@
+id: sf-002512
+product_area: security-and-sharing
+true_statement: SPF checks the domains in the HELO greeting and the MAIL FROM envelope sender, not the visible From header.
+false_statement: SPF checks the domain in the visible From header, not the HELO greeting or the MAIL FROM envelope sender.
+explanation: SPF authorizes hosts for the SMTP identities used between servers. Tying those results to the visible From domain is the job DMARC alignment adds on top.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/sender-policy-framework.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 71ac98b86419a76089e4b2b29694f30b8951349a
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:sender-policy-framework
+- kt:dmarc
+difficulty: 2
+created: '2026-12-05'
+status: active

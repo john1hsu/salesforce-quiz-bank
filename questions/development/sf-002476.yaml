@@ -1,0 +1,18 @@
+id: sf-002476
+product_area: development
+true_statement: The Apex Stub API can't stub a method that uses an iterator as its return type or as a parameter type.
+false_statement: The Apex Stub API can't stub a method that uses a Map as its return type or as a parameter type.
+explanation: Iterators are specifically excluded as return and parameter types for stubbed methods. Maps carry no such restriction.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-stub-api.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: a32724e5ec29acbaec1a14b16817a02428e2a010
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-stub-api
+- kt:apex-custom-iterators
+difficulty: 3
+created: '2026-12-05'
+status: active

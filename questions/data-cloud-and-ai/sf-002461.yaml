@@ -1,0 +1,18 @@
+id: sf-002461
+product_area: data-cloud-and-ai
+true_statement: Sellers get Agentforce Sales Coach through the Use Agentforce Sales Coach permission, while admins get Manage Agentforce Sales Coach.
+false_statement: Sellers get Agentforce Sales Coach through the Manage Agentforce Sales Coach permission, while admins get Use Agentforce Sales Coach.
+explanation: 'The setup unit splits access by role: Manage for administrators and Use for the reps who practice with the coach. The false version swaps them.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce-sales-coach.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 9cb71d204cda0e57c973f76068c4d4516d9d86d8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-sales-coach
+- kt:permission-sets
+difficulty: 1
+created: '2026-12-05'
+status: active

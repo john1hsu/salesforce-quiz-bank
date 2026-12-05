@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 2428,
- "active": 2428,
+ "count": 2504,
+ "active": 2504,
  "questions": [
   {
    "id": "sf-000001",
@@ -41609,6 +41609,1289 @@
    "difficulty": 3,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/orglimits-class.md"
+  },
+  {
+   "id": "sf-002441",
+   "area": "architecture-practice",
+   "t": "In the 2020 Scrum Guide, the Definition of Done is the commitment attached to the Increment, while the Sprint Goal is the commitment for the Sprint Backlog.",
+   "f": "In the 2020 Scrum Guide, the Definition of Done is the commitment attached to the Sprint Backlog, while the Sprint Goal is the commitment for the Increment.",
+   "x": "The Scrum Guide pairs each artifact with one commitment: Product Goal with the Product Backlog, Sprint Goal with the Sprint Backlog, and the Definition of Done with the Increment. The false version swaps two of them.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:definition-of-done",
+    "kt:scrum"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/definition-of-done.md"
+  },
+  {
+   "id": "sf-002442",
+   "area": "architecture-practice",
+   "t": "Under the Scrum Guide, a backlog item that doesn't meet the Definition of Done can't be shown at the Sprint Review and returns to the Product Backlog.",
+   "f": "Under the Scrum Guide, a backlog item that doesn't meet the Definition of Done can be shown at the Sprint Review as partially done and stays in the Increment.",
+   "x": "Done is binary: an item only becomes part of the Increment once it meets the DoD, so unfinished work is neither released nor demonstrated. It goes back to the Product Backlog for later consideration.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:definition-of-done",
+    "kt:scrum"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/definition-of-done.md"
+  },
+  {
+   "id": "sf-002443",
+   "area": "architecture-practice",
+   "t": "When an organization sets a Definition of Done as a standard, each Scrum team must meet it as a minimum and may add stricter criteria of its own.",
+   "f": "When an organization sets a Definition of Done as a standard, each Scrum team may replace it with its own criteria if the team agrees in a retrospective.",
+   "x": "An organizational DoD is a floor that every team follows; teams can only build on top of it. Teams write their own DoD only when the organization has no standard.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:definition-of-done",
+    "kt:scrum"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/definition-of-done.md"
+  },
+  {
+   "id": "sf-002444",
+   "area": "architecture-practice",
+   "t": "In SAFe, an Agile Release Train is a long-lived team of teams that usually has 50 to 125 people.",
+   "f": "In SAFe, an Agile Release Train is a long-lived team of teams that usually has 150 to 300 people.",
+   "x": "SAFe sizes an ART at roughly 50-125 people organized around one or more value streams. Groups in the hundreds are what Full SAFe and multi-train solutions address, not a single train.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:scaled-agile-framework"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/scaled-agile-framework.md"
+  },
+  {
+   "id": "sf-002445",
+   "area": "architecture-practice",
+   "t": "SAFe PI Planning is typically a two-day event that an Agile Release Train holds every 8 to 12 weeks.",
+   "f": "SAFe PI Planning is typically a two-day event that an Agile Release Train holds every 2 to 4 weeks.",
+   "x": "PI Planning opens each Planning Interval, which runs about 8-12 weeks. A 2-4 week rhythm matches a team iteration, not the train-level planning cadence.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:scaled-agile-framework"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/scaled-agile-framework.md"
+  },
+  {
+   "id": "sf-002446",
+   "area": "architecture-practice",
+   "t": "On a SAFe Agile Release Train, the Release Train Engineer acts as chief Scrum Master, while the System Architect owns technical direction.",
+   "f": "On a SAFe Agile Release Train, the System Architect acts as chief Scrum Master, while the Release Train Engineer owns technical direction.",
+   "x": "The RTE coaches the train and facilitates events such as PI Planning, and the System Architect sets the technical direction. The false version swaps the two roles.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:scaled-agile-framework",
+    "kt:scrum"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/scaled-agile-framework.md"
+  },
+  {
+   "id": "sf-002447",
+   "area": "automation",
+   "t": "Creating, editing or running an irreversible Salesforce macro requires the Manage Macros Users Can't Undo permission.",
+   "f": "Creating, editing or running an irreversible Salesforce macro requires the Customize Application permission.",
+   "x": "Macros with a Submit Action step can't be rolled back, so Salesforce gates them behind their own dedicated permission. Customize Application is not the control for them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:macros",
+    "kt:permission-sets"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/macros.md"
+  },
+  {
+   "id": "sf-002448",
+   "area": "automation",
+   "t": "A Salesforce Quick Text snippet can hold up to 4,000 characters, including merge fields, line breaks and lists.",
+   "f": "A Salesforce Quick Text snippet can hold up to 1,000 characters, including merge fields, line breaks and lists.",
+   "x": "Quick Text messages allow up to 4,000 characters, enough for full canned replies that a macro can insert. The 1,000 figure understates the limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:macros",
+    "kt:quick-text"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/macros.md"
+  },
+  {
+   "id": "sf-002449",
+   "area": "automation",
+   "t": "Once macro folders are enabled in Lightning Experience, a macro kept outside any folder is visible only to its owner, its creator and admins.",
+   "f": "Once macro folders are enabled in Lightning Experience, a macro kept outside any folder is visible to every user with read access to the macro object.",
+   "x": "Folder sharing takes over from item-level sharing, so an unfiled macro stays private to its owner, creator and admins. Object read access alone doesn't expose it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:macros"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/macros.md"
+  },
+  {
+   "id": "sf-002450",
+   "area": "automation",
+   "t": "When a user creates a Quick Text message, Email is the channel selected by default.",
+   "f": "When a user creates a Quick Text message, Chat is the channel selected by default.",
+   "x": "Email is the default channel, tying the message to the email action. Chat is available for Service Console chat but must be chosen explicitly.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:quick-text"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/quick-text.md"
+  },
+  {
+   "id": "sf-002451",
+   "area": "automation",
+   "t": "Quick Text messages on the Phone channel can be inserted through the Log a Call action.",
+   "f": "Quick Text messages on the Phone channel can be inserted only through the Open CTI softphone in the utility bar.",
+   "x": "Each channel maps to an action: Email to the email action, Chat to console chat, and Phone to Log a Call. The softphone is not where Phone-channel snippets are used.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:quick-text",
+    "kt:quick-actions"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/quick-text.md"
+  },
+  {
+   "id": "sf-002452",
+   "area": "automation",
+   "t": "In orgs created after Spring '18, every profile has read access to the Quick Text object by default.",
+   "f": "In orgs created after Spring '18, only the System Administrator profile has read access to the Quick Text object by default.",
+   "x": "Newer orgs grant read access on Quick Text to all profiles out of the box. Admins add create, edit and delete rights through a permission set for the users who author messages.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:quick-text",
+    "kt:permission-sets"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/quick-text.md"
+  },
+  {
+   "id": "sf-002453",
+   "area": "clouds-and-products",
+   "t": "A Salesforce dynamic dashboard, which runs as the viewing user, can't be saved in a private folder.",
+   "f": "A Salesforce dynamic dashboard, which runs as the viewing user, can be saved only in a private folder.",
+   "x": "Dynamic dashboards are meant to be shared so that each viewer sees their own data, and Salesforce blocks saving them to private folders. The false version reverses the restriction.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:reports-and-dashboards"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/reports-and-dashboards.md"
+  },
+  {
+   "id": "sf-002454",
+   "area": "clouds-and-products",
+   "t": "Rows returned by a synchronous Apex report run count toward the 50,000-row SOQL governor limit, but rows from an asynchronous run don't.",
+   "f": "Rows returned by an asynchronous Apex report run count toward the 50,000-row SOQL governor limit, but rows from a synchronous run don't.",
+   "x": "A synchronous run returns its rows inside the transaction, so they consume the query-row limit. Async runs deliver results separately and don't count, which the false version swaps.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:reports-and-dashboards",
+    "kt:governor-limits"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/reports-and-dashboards.md"
+  },
+  {
+   "id": "sf-002455",
+   "area": "clouds-and-products",
+   "t": "Each Salesforce user can subscribe to at most 5 reports.",
+   "f": "Each Salesforce user can subscribe to at most 20 reports.",
+   "x": "Report subscriptions are capped at five per user. Twenty is a different number in the same limits list: the cap on concurrent synchronous report runs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:reports-and-dashboards"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/reports-and-dashboards.md"
+  },
+  {
+   "id": "sf-002456",
+   "area": "clouds-and-products",
+   "t": "In Salesforce Maps, a schedule optimizes up to one week of appointments at a time, while a route optimizes up to one day.",
+   "f": "In Salesforce Maps, a route optimizes up to one week of stops at a time, while a schedule optimizes up to one day.",
+   "x": "Schedules cover multi-day planning and create calendar events; routes are single-day and create no events. The false version swaps their horizons.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-maps"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-maps.md"
+  },
+  {
+   "id": "sf-002457",
+   "area": "clouds-and-products",
+   "t": "Salesforce Maps Advanced can plan visits up to four months ahead using rules such as visit cadence, time windows and priority.",
+   "f": "Salesforce Maps Advanced can plan visits up to twelve months ahead using rules such as visit cadence, time windows and priority.",
+   "x": "Maps Advanced's constraint-based optimizer looks up to four months ahead, keeping fixed appointments and rescheduling missed ones. Twelve months overstates the planning window.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-maps"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-maps.md"
+  },
+  {
+   "id": "sf-002458",
+   "area": "clouds-and-products",
+   "t": "The Salesforce Maps BatchGeocode Apex method allows up to 120 requests per minute, each carrying up to 50 addresses.",
+   "f": "The Salesforce Maps BatchGeocode Apex method allows up to 120 requests per minute, each carrying up to 500 addresses.",
+   "x": "The documented allocation caps each geocoding request at 50 addresses, with up to 120 requests a minute. Larger address batches have to be split.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-maps",
+    "kt:apex",
+    "kt:apex-callouts"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-maps.md"
+  },
+  {
+   "id": "sf-002459",
+   "area": "data-cloud-and-ai",
+   "t": "Agentforce Sales Coach's Opportunity Coaching subagent covers five opportunity stages, each with its own prompt template for grounding, criteria and feedback format.",
+   "f": "Agentforce Sales Coach's Opportunity Coaching subagent covers five opportunity stages through one shared prompt template that holds the grounding, criteria and feedback format.",
+   "x": "Every stage from Qualification to Negotiation/Review has a separate template, which is why admins customize feedback one stage at a time in Prompt Builder. There isn't a single shared template.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-sales-coach",
+    "kt:prompt-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-sales-coach.md"
+  },
+  {
+   "id": "sf-002460",
+   "area": "data-cloud-and-ai",
+   "t": "To change an Agentforce Sales Coach agent's subagent instructions, an admin must deactivate the agent first and reactivate it afterwards.",
+   "f": "An admin can change an Agentforce Sales Coach agent's subagent instructions while it is active, and the edits apply on the next session.",
+   "x": "The agent can't be edited while active, so admins deactivate it, update the instructions and then reactivate it. Live editing of an active agent isn't supported.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-sales-coach",
+    "kt:agentforce-subagents"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-sales-coach.md"
+  },
+  {
+   "id": "sf-002461",
+   "area": "data-cloud-and-ai",
+   "t": "Sellers get Agentforce Sales Coach through the Use Agentforce Sales Coach permission, while admins get Manage Agentforce Sales Coach.",
+   "f": "Sellers get Agentforce Sales Coach through the Manage Agentforce Sales Coach permission, while admins get Use Agentforce Sales Coach.",
+   "x": "The setup unit splits access by role: Manage for administrators and Use for the reps who practice with the coach. The false version swaps them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce-sales-coach",
+    "kt:permission-sets"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-sales-coach.md"
+  },
+  {
+   "id": "sf-002462",
+   "area": "data-cloud-and-ai",
+   "t": "Data 360 Code Extension isn't supported in orgs that have Bring Your Own Key (BYOK) enabled.",
+   "f": "Data 360 Code Extension is supported only in orgs that have Bring Your Own Key (BYOK) enabled.",
+   "x": "BYOK orgs are explicitly excluded from Code Extension, which matters when weighing key-management choices. BYOK is a blocker, not a prerequisite.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-code-extension",
+    "kt:shield-platform-encryption"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-code-extension.md"
+  },
+  {
+   "id": "sf-002463",
+   "area": "data-cloud-and-ai",
+   "t": "A Data 360 Code Extension script must read and write the same object family, either data lake objects to data lake objects or data model objects to data model objects.",
+   "f": "A Data 360 Code Extension script must read from data lake objects and write to data model objects, so its output joins the harmonized model directly.",
+   "x": "Scripts can't cross families: DLO input goes to DLO output and DMO input to DMO output, with DMO output landing in a transform-type DMO. Reading DLOs and writing DMOs isn't allowed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-code-extension",
+    "kt:data-lake-objects",
+    "kt:data-model-objects"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-code-extension.md"
+  },
+  {
+   "id": "sf-002464",
+   "area": "data-cloud-and-ai",
+   "t": "A local Data 360 Code Extension run samples the first 1,000 rows, while a deployed run has no default read limit.",
+   "f": "A local Data 360 Code Extension run samples the first 100,000 rows, while a deployed run has no default read limit.",
+   "x": "Local runs only read a 1,000-row sample, which is why skew and memory problems often appear only once the job is deployed. The 100,000 figure is wrong.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-code-extension",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-code-extension.md"
+  },
+  {
+   "id": "sf-002465",
+   "area": "data-model",
+   "t": "With the Salesforce Data Export service, Professional and Developer Edition orgs can export only every 29 days, while weekly exports need Enterprise, Performance or Unlimited.",
+   "f": "With the Salesforce Data Export service, Professional and Developer Edition orgs can export every 7 days, while monthly exports apply only to Database.com.",
+   "x": "The 7-day weekly cadence is limited to Enterprise, Performance and Unlimited Editions; Professional and Developer are held to the 29-day monthly cadence. Database.com is the edition excluded from monthly export.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-export-service"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/data-export-service.md"
+  },
+  {
+   "id": "sf-002466",
+   "area": "data-model",
+   "t": "Data Export service files must be downloaded one at a time with a 60-second wait between downloads, or Salesforce returns an HTTP 429 error.",
+   "f": "Data Export service files can be downloaded in parallel, and Salesforce returns an HTTP 429 error only after 10 downloads in a minute.",
+   "x": "Downloads are throttled to one file per minute, and fetching faster triggers a 429 Too Many Requests response. Parallel downloading is exactly what the throttle prevents.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-export-service"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/data-export-service.md"
+  },
+  {
+   "id": "sf-002467",
+   "area": "data-model",
+   "t": "Formula and roll-up summary fields are always left out of a Salesforce Data Export service archive.",
+   "f": "Formula and roll-up summary fields are included in a Salesforce Data Export service archive when Include all data is selected.",
+   "x": "Derived fields are never exported, whatever objects are chosen, so they must be recalculated or rebuilt from the underlying data. Include all data controls which objects are exported, not derived fields.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-export-service",
+    "kt:formula-fields"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/data-export-service.md"
+  },
+  {
+   "id": "sf-002468",
+   "area": "data-model",
+   "t": "Drawing on OMB Circular A-130, NIST describes the information life cycle in six stages, ending with disposition, which includes destruction and deletion.",
+   "f": "Drawing on OMB Circular A-130, NIST describes the information life cycle in four stages, ending with storage, which includes archiving and backup.",
+   "x": "The six stages are creation or collection, processing, dissemination, use, storage and disposition. Disposition, where information is destroyed or deleted, is the final stage rather than storage.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:information-management",
+    "kt:nist-risk-management-framework"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/information-management.md"
+  },
+  {
+   "id": "sf-002469",
+   "area": "data-model",
+   "t": "Under 36 CFR Part 1220, unscheduled U.S. federal records must be treated as permanent until a disposition is approved.",
+   "f": "Under 36 CFR Part 1220, unscheduled U.S. federal records may be treated as temporary and destroyed until a disposition is approved.",
+   "x": "Records without an approved schedule default to permanent so nothing evidential is lost by accident. Only scheduled temporary records may be destroyed when their retention period ends.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:information-management",
+    "kt:records-management"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/information-management.md"
+  },
+  {
+   "id": "sf-002470",
+   "area": "data-model",
+   "t": "The U.S. federal records management regulations in 36 CFR Part 1220 state that they conform to ISO 15489-1.",
+   "f": "The U.S. federal records management regulations in 36 CFR Part 1220 state that they conform to ISO/IEC 27001.",
+   "x": "ISO 15489-1 is the international records management standard that the federal regulations align with. ISO/IEC 27001 is an information security management standard instead.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:information-management",
+    "kt:records-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/information-management.md"
+  },
+  {
+   "id": "sf-002471",
+   "area": "development",
+   "t": "A Batch Apex start method returning a Database.QueryLocator can bypass the SOQL total-rows limit, but one returning an Iterable cannot.",
+   "f": "A Batch Apex start method returning an Iterable can bypass the SOQL total-rows limit, but one returning a Database.QueryLocator cannot.",
+   "x": "A QueryLocator escapes the query-row governor limit and can return up to 50 million records, while an Iterable stays subject to it. The false version swaps the two options.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-custom-iterators",
+    "kt:batch-apex",
+    "kt:database-querylocator",
+    "kt:governor-limits"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-custom-iterators.md"
+  },
+  {
+   "id": "sf-002472",
+   "area": "development",
+   "t": "In Batch Apex, a QueryLocator caps the batch scope size at 2,000 records, while an Iterable has no upper bound on scope size.",
+   "f": "In Batch Apex, an Iterable caps the batch scope size at 2,000 records, while a QueryLocator has no upper bound on scope size.",
+   "x": "The 2,000 scope ceiling applies to QueryLocator-based batches; Iterable scopes are unbounded, though big chunks can hit other limits. The default chunk size is 200 either way.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-custom-iterators",
+    "kt:batch-apex",
+    "kt:database-querylocator"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-custom-iterators.md"
+  },
+  {
+   "id": "sf-002473",
+   "area": "development",
+   "t": "From Apex API version 62.0, removing elements from a Set while iterating over it throws a System.FinalException.",
+   "f": "From Apex API version 62.0, removing elements from a Set while iterating over it is allowed, and the loop skips the removed elements.",
+   "x": "Winter '25 made mutating a Set during iteration an error at API 62.0 and later. Earlier API versions tolerated it, which is the behaviour the false statement describes.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-custom-iterators",
+    "kt:apex-collections"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-custom-iterators.md"
+  },
+  {
+   "id": "sf-002474",
+   "area": "development",
+   "t": "Every call to any method on an Apex stub is routed to the single handleMethodCall() method of its StubProvider.",
+   "f": "Every method on an Apex stub needs its own StubProvider method with a matching name and signature.",
+   "x": "StubProvider is a one-method callback interface: handleMethodCall() receives the method name, types and arguments and decides what to return. There is no per-method mapping to implement.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-stub-api",
+    "kt:apex-testing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-stub-api.md"
+  },
+  {
+   "id": "sf-002475",
+   "area": "development",
+   "t": "Test.createStub() takes the Type of the class to fake and a StubProvider, and returns an Object that the test casts to the faked type.",
+   "f": "Test.createStub() takes the Type of the class to fake and a StubProvider, and returns an instance already typed as the faked class, so no cast is needed.",
+   "x": "The method's return type is Object, so tests cast the result back to the class being replaced before injecting it. The platform builds that object as an anonymous subclass at run time.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-stub-api",
+    "kt:apex-inheritance-and-virtual-classes"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-stub-api.md"
+  },
+  {
+   "id": "sf-002476",
+   "area": "development",
+   "t": "The Apex Stub API can't stub a method that uses an iterator as its return type or as a parameter type.",
+   "f": "The Apex Stub API can't stub a method that uses a Map as its return type or as a parameter type.",
+   "x": "Iterators are specifically excluded as return and parameter types for stubbed methods. Maps carry no such restriction.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-stub-api",
+    "kt:apex-custom-iterators"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-stub-api.md"
+  },
+  {
+   "id": "sf-002477",
+   "area": "devops-and-alm",
+   "t": "In Live Preview, adding a new @api property to a Lightning web component needs a deploy, while editing logic inside an existing method updates the preview automatically.",
+   "f": "In Live Preview, adding a new @api property to a Lightning web component updates the preview automatically, while editing logic inside an existing method needs a deploy.",
+   "x": "Hot module replacement covers changes that leave a component's public API alone, such as method bodies, HTML and CSS. New @api members change the public API and require a deploy and restart.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:live-preview",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/live-preview.md"
+  },
+  {
+   "id": "sf-002478",
+   "area": "devops-and-alm",
+   "t": "Live Preview's sf lightning dev site command previews an LWR Experience Cloud site on desktop only, because mobile preview is limited to Lightning apps.",
+   "f": "Live Preview's sf lightning dev site command previews an LWR Experience Cloud site on desktop, iOS or Android, like a Lightning app preview.",
+   "x": "The --device-type option for iOS and Android simulators belongs to app previews. Site previews run on desktop only and require the site to be published.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:live-preview",
+    "kt:experience-cloud",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/live-preview.md"
+  },
+  {
+   "id": "sf-002479",
+   "area": "devops-and-alm",
+   "t": "Turning on Live Preview in an org requires the View Setup and Customize Application permissions.",
+   "f": "Turning on Live Preview in an org requires the Modify All Data and Author Apex permissions.",
+   "x": "The first preview run asks to enable the feature, and that needs View Setup plus Customize Application. Modify All Data and Author Apex aren't the documented requirements.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:live-preview"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/live-preview.md"
+  },
+  {
+   "id": "sf-002480",
+   "area": "devops-and-alm",
+   "t": "The @IsTest critical and testFor parameters that steer RunRelevantTests must be set on a test class; putting them on a test method is a compile error.",
+   "f": "The @IsTest critical and testFor parameters that steer RunRelevantTests can be set on individual test methods, so only those methods are forced into the run.",
+   "x": "Both parameters are class-level only, and placing them on a method fails compilation. Selection therefore works at the granularity of whole test classes.",
+   "release": "Winter '27",
+   "featureStatus": "beta",
+   "certs": [],
+   "concepts": [
+    "kt:runrelevanttests-test-level",
+    "kt:apex-testing"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/runrelevanttests-test-level.md"
+  },
+  {
+   "id": "sf-002481",
+   "area": "devops-and-alm",
+   "t": "RunRelevantTests picks tests from the compile-time dependency graph, so it can miss dependencies created through Type.forName unless testFor names them.",
+   "f": "RunRelevantTests picks tests from runtime execution traces, so it catches dependencies created through Type.forName without any testFor annotations.",
+   "x": "Selection is static analysis, which can't see classes resolved dynamically or injected at run time. The testFor parameter exists to link such code to its tests explicitly.",
+   "release": "Winter '27",
+   "featureStatus": "beta",
+   "certs": [],
+   "concepts": [
+    "kt:runrelevanttests-test-level",
+    "kt:apex-stub-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/runrelevanttests-test-level.md"
+  },
+  {
+   "id": "sf-002482",
+   "area": "devops-and-alm",
+   "t": "The RunLocalTests deployment test level runs every test in the org except those that come from installed managed and unlocked packages.",
+   "f": "The RunLocalTests deployment test level runs every test in the org, including those that come from installed managed and unlocked packages.",
+   "x": "Package tests are excluded from RunLocalTests; running them too is what RunAllTestsInOrg does. Even so, RunLocalTests grows with the org rather than with the change.",
+   "release": "Winter '27",
+   "featureStatus": "beta",
+   "certs": [],
+   "concepts": [
+    "kt:runrelevanttests-test-level",
+    "kt:metadata-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/runrelevanttests-test-level.md"
+  },
+  {
+   "id": "sf-002483",
+   "area": "identity",
+   "t": "Contactless users, external User records with no associated Contact, are available only with the External Identity license.",
+   "f": "Contactless users, external User records with no associated Contact, are available with the External Identity or Customer Community license.",
+   "x": "Salesforce offers contactless users solely under External Identity. Community licenses require a contact, which is why upgrading a contactless user starts by adding one.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:contactless-users",
+    "kt:external-identity-license"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/contactless-users.md"
+  },
+  {
+   "id": "sf-002484",
+   "area": "identity",
+   "t": "Support staff can't use Login As to impersonate a contactless user, because that feature relies on a contact.",
+   "f": "Support staff can use Login As to impersonate a contactless user, but delegated administrators can't manage one.",
+   "x": "Login As depends on the user having a contact, so it isn't available for contactless users at all. The delegated admin restriction is real, but it doesn't make Login As possible.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:contactless-users",
+    "kt:grant-login-access"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/contactless-users.md"
+  },
+  {
+   "id": "sf-002485",
+   "area": "identity",
+   "t": "To upgrade a contactless user to Customer Community, you first create and associate a contact, then switch the user's license.",
+   "f": "To upgrade a contactless user to Customer Community, you first switch the user's license, and Salesforce then creates the contact automatically.",
+   "x": "Community licenses need a contact, so the contact must be created and linked before the license change. Salesforce doesn't generate one as part of the switch.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:contactless-users",
+    "kt:customer-community-licenses"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/contactless-users.md"
+  },
+  {
+   "id": "sf-002486",
+   "area": "identity",
+   "t": "User Provisioning for Connected Apps provisions only the users whose profile or permission set grants access to that connected app.",
+   "f": "User Provisioning for Connected Apps provisions every active Salesforce user to the connected app, whatever their profile or permission sets.",
+   "x": "App access through a profile or permission set is what scopes outbound provisioning. Granting or removing that access is itself one of the events that creates a Create or Deactivate request.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:user-provisioning",
+    "kt:connected-apps",
+    "kt:permission-sets"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/user-provisioning.md"
+  },
+  {
+   "id": "sf-002487",
+   "area": "identity",
+   "t": "Account reconciliation in User Provisioning for Connected Apps is manual: an admin reruns the wizard, as there is no automatic interval setting.",
+   "f": "Account reconciliation in User Provisioning for Connected Apps runs automatically at an interval the admin sets in the connected app's policies.",
+   "x": "Salesforce offers no scheduled reconciliation; collecting and linking third-party accounts happens when the User Provisioning Wizard is run again. Teams must plan those reruns themselves.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:user-provisioning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/user-provisioning.md"
+  },
+  {
+   "id": "sf-002488",
+   "area": "identity",
+   "t": "Running the User Provisioning Wizard requires the View Setup and Configuration and Manage Users permissions.",
+   "f": "Running the User Provisioning Wizard requires the Customize Application and Manage Connected Apps permissions.",
+   "x": "The wizard works with user records and setup data, so it needs View Setup and Configuration plus Manage Users. The permissions named in the false statement aren't the documented requirement.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:user-provisioning",
+    "kt:user-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/user-provisioning.md"
+  },
+  {
+   "id": "sf-002489",
+   "area": "integration",
+   "t": "A MuleSoft for Flow External System Change-Triggered Flow detects changes by polling the other system, so it is near-real-time at best.",
+   "f": "A MuleSoft for Flow External System Change-Triggered Flow detects changes through webhooks pushed by the other system, so it runs in real time.",
+   "x": "These flows check the external system periodically and start when they find new data. Because they poll rather than receive pushes, there is always some delay.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mulesoft-for-flow-integration",
+    "kt:external-system-change-triggered-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/mulesoft-for-flow-integration.md"
+  },
+  {
+   "id": "sf-002490",
+   "area": "integration",
+   "t": "Creating and managing MuleSoft for Flow connections requires the Manage Integration Connections permission.",
+   "f": "Creating and managing MuleSoft for Flow connections requires the Manage Connected Apps permission.",
+   "x": "Manage Integration Connections controls who can create the authorized connections that flows reuse, so Trailhead advises granting it sparingly. Manage Connected Apps governs a different feature.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mulesoft-for-flow-integration",
+    "kt:flow-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/mulesoft-for-flow-integration.md"
+  },
+  {
+   "id": "sf-002491",
+   "area": "integration",
+   "t": "Trailhead points HR employee-data integrations with systems such as Workday or SAP SuccessFactors to MuleSoft Direct rather than MuleSoft for Flow.",
+   "f": "Trailhead points HR employee-data integrations with systems such as Workday or SAP SuccessFactors to MuleSoft Composer rather than MuleSoft for Flow.",
+   "x": "For HR employee data, Trailhead's guidance names MuleSoft Direct as the right MuleSoft option. Composer is a different low-code product and isn't the one recommended for that case.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mulesoft-for-flow-integration",
+    "kt:mulesoft-composer"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/mulesoft-for-flow-integration.md"
+  },
+  {
+   "id": "sf-002492",
+   "area": "platform-architecture",
+   "t": "Upgrading a custom Classic app in App Manager copies it into a new Lightning app and leaves the original Classic app in place.",
+   "f": "Upgrading a custom Classic app in App Manager converts it into a Lightning app in place, so the original Classic app no longer exists.",
+   "x": "The Upgrade option creates a separate Lightning copy, so both versions then appear in App Manager. It isn't offered for standard Classic apps.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:app-manager",
+    "kt:lightning-apps"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/app-manager.md"
+  },
+  {
+   "id": "sf-002493",
+   "area": "platform-architecture",
+   "t": "In App Manager, a connected app the org built shows Edit and Manage in its row menu, while one installed from a managed package shows only Manage.",
+   "f": "In App Manager, a connected app the org built shows Edit and Manage in its row menu, while one installed from a managed package shows only Edit.",
+   "x": "An installing org can manage an installed app's policies but can't edit its definition, which belongs to the publisher. So installed apps offer Manage alone.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:app-manager",
+    "kt:connected-apps"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/app-manager.md"
+  },
+  {
+   "id": "sf-002494",
+   "area": "platform-architecture",
+   "t": "A Lightning app's image in App Manager must be a JPG, PNG, BMP or GIF under 5 MB, and 128 by 128 pixels gives the best result.",
+   "f": "A Lightning app's image in App Manager must be a JPG, PNG, BMP or GIF under 1 MB, and 512 by 512 pixels gives the best result.",
+   "x": "The wizard accepts images up to 5 MB and recommends 128 x 128 pixels, resizing anything larger. The false version shrinks the size cap and inflates the recommended dimensions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:app-manager"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/app-manager.md"
+  },
+  {
+   "id": "sf-002495",
+   "area": "platform-architecture",
+   "t": "A Lightning app's navigation style, Standard or Console, is fixed once the app is created, so switching styles means building a new app.",
+   "f": "A Lightning app's navigation style, Standard or Console, can be switched at any time in App Manager without rebuilding the app.",
+   "x": "The CustomApplication navType field can't be changed after creation, so the choice between record-by-record and console navigation has to be made up front.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-apps",
+    "kt:app-manager"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/lightning-apps.md"
+  },
+  {
+   "id": "sf-002496",
+   "area": "platform-architecture",
+   "t": "A profile-specific page override on a Lightning app can't be removed with destructiveChanges.xml; you retrieve the app, reset the override to default and redeploy.",
+   "f": "A profile-specific page override on a Lightning app is removed by listing it in destructiveChanges.xml and deploying, without redeploying the app.",
+   "x": "Metadata API destructive changes don't reach profileActionOverrides, so the fix is to edit the app's metadata back to the default override and deploy it again.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-apps",
+    "kt:metadata-api",
+    "kt:profiles"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/lightning-apps.md"
+  },
+  {
+   "id": "sf-002497",
+   "area": "platform-architecture",
+   "t": "In CustomApplication metadata, a Lightning console app is identified by navType Console, while the isServiceCloudConsole flag is true only for Classic consoles.",
+   "f": "In CustomApplication metadata, a Lightning console app is identified by isServiceCloudConsole set to true, while navType Console marks only Classic consoles.",
+   "x": "The older isServiceCloudConsole flag describes Classic Service Cloud consoles; Lightning console apps use navType Console. The false statement swaps the two markers.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-apps",
+    "kt:lightning-service-console",
+    "kt:metadata-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/lightning-apps.md"
+  },
+  {
+   "id": "sf-002498",
+   "area": "public-sector-and-compliance",
+   "t": "Under WCAG 2.2, normal text needs a contrast ratio of at least 4.5:1, while large text and meaningful graphics need at least 3:1.",
+   "f": "Under WCAG 2.2, normal text needs a contrast ratio of at least 3:1, while large text and meaningful graphics need at least 4.5:1.",
+   "x": "Smaller text is harder to read, so it carries the stricter 4.5:1 minimum; large text and graphics such as icons and input borders need 3:1. The false version inverts the thresholds.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:digital-accessibility",
+    "kt:wcag"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/digital-accessibility.md"
+  },
+  {
+   "id": "sf-002499",
+   "area": "public-sector-and-compliance",
+   "t": "The U.S. Department of Justice's 2024 ADA Title II rule sets WCAG 2.1 Level AA as the standard for state and local government web content and mobile apps.",
+   "f": "The U.S. Department of Justice's 2024 ADA Title II rule sets WCAG 2.2 Level AAA as the standard for state and local government web content and mobile apps.",
+   "x": "The Title II rule adopts WCAG 2.1 at Level AA, with exceptions such as archived content. It doesn't require the newer 2.2 version or the stricter AAA level.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:digital-accessibility",
+    "kt:wcag"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/digital-accessibility.md"
+  },
+  {
+   "id": "sf-002500",
+   "area": "public-sector-and-compliance",
+   "t": "The European Accessibility Act has applied since 28 June 2025 and covers products and services including websites and mobile apps.",
+   "f": "The European Accessibility Act has applied since 28 June 2023 and covers products and services including websites and mobile apps.",
+   "x": "The EAA's obligations took effect on 28 June 2025, with penalties for non-compliance. The 2023 date is two years too early.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:digital-accessibility",
+    "kt:european-accessibility-act"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/digital-accessibility.md"
+  },
+  {
+   "id": "sf-002501",
+   "area": "public-sector-and-compliance",
+   "t": "Under the European Accessibility Act, microenterprises providing services are exempt, meaning fewer than 10 staff and no more than EUR 2 million in annual turnover or balance sheet.",
+   "f": "Under the European Accessibility Act, small enterprises providing services are exempt, meaning fewer than 50 staff and no more than EUR 10 million in annual turnover or balance sheet.",
+   "x": "The services exemption covers only microenterprises, defined by the under-10 headcount and EUR 2 million thresholds. The 50-person, EUR 10 million figures describe small enterprises, which are not exempt.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:european-accessibility-act"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/european-accessibility-act.md"
+  },
+  {
+   "id": "sf-002502",
+   "area": "public-sector-and-compliance",
+   "t": "Services that a business provides only to other businesses fall outside the European Accessibility Act's services scope, which covers services to consumers.",
+   "f": "Services that a business provides only to other businesses fall inside the European Accessibility Act's services scope whenever they are sold within the EU.",
+   "x": "The EAA defines a consumer as a natural person acting outside their trade or profession, and its services obligations apply to services for consumers. Purely B2B offerings are therefore out of scope.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:european-accessibility-act"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/european-accessibility-act.md"
+  },
+  {
+   "id": "sf-002503",
+   "area": "public-sector-and-compliance",
+   "t": "EN 301 549, the main harmonised accessibility standard for ICT products and services in Europe, was developed jointly by CEN, CENELEC and ETSI.",
+   "f": "EN 301 549, the main harmonised accessibility standard for ICT products and services in Europe, was developed jointly by ISO, IEC and W3C.",
+   "x": "EN 301 549 is a European Norm produced by the three European standards organisations, CEN, CENELEC and ETSI. ISO, IEC and W3C are international bodies and didn't author it.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:european-accessibility-act",
+    "kt:en-301-549"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/european-accessibility-act.md"
+  },
+  {
+   "id": "sf-002504",
+   "area": "public-sector-and-compliance",
+   "t": "WCAG 2.2 removes success criterion 4.1.1 Parsing as obsolete, the one exception to the rule that later WCAG 2 versions only add criteria.",
+   "f": "WCAG 2.2 removes success criterion 1.4.3 Contrast (Minimum) as obsolete, the one exception to the rule that later WCAG 2 versions only add criteria.",
+   "x": "Backward compatibility holds across WCAG 2.0, 2.1 and 2.2 except for 4.1.1 Parsing, which 2.2 drops. Contrast requirements remain in force.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:wcag"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/wcag.md"
+  },
+  {
+   "id": "sf-002505",
+   "area": "public-sector-and-compliance",
+   "t": "WCAG 2.2's Target Size (Minimum) criterion requires pointer targets of at least 24 by 24 CSS pixels, or enough spacing around smaller ones.",
+   "f": "WCAG 2.2's Target Size (Minimum) criterion requires pointer targets of at least 44 by 44 CSS pixels, with no allowance for spacing around smaller ones.",
+   "x": "The Level AA minimum is 24 x 24 CSS pixels, and a smaller target can still pass if it has sufficient spacing. The false version overstates the size and drops the spacing allowance.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:wcag"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/wcag.md"
+  },
+  {
+   "id": "sf-002506",
+   "area": "public-sector-and-compliance",
+   "t": "WCAG 2.2's Redundant Entry criterion, at Level A, says users shouldn't be asked to re-enter the same information in one session.",
+   "f": "WCAG 2.2's Redundant Entry criterion, at Level AAA, says users shouldn't be asked to re-enter the same information in one session.",
+   "x": "Redundant Entry is a Level A criterion, so any AA target includes it, which matters for long multi-screen forms. It is not one of the three AAA additions in 2.2.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:wcag"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/wcag.md"
+  },
+  {
+   "id": "sf-002507",
+   "area": "security-and-sharing",
+   "t": "A message passes DMARC if at least one passing identifier, from SPF or DKIM, is aligned with the visible From domain.",
+   "f": "A message passes DMARC only if both SPF and DKIM pass and each of them is aligned with the visible From domain.",
+   "x": "DMARC needs just one aligned pass, from either mechanism. A DKIM signature from an unrelated domain doesn't count, because it isn't aligned.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:email-spoofing",
+    "kt:dmarc",
+    "kt:sender-policy-framework",
+    "kt:dkim-keys"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-spoofing.md"
+  },
+  {
+   "id": "sf-002508",
+   "area": "security-and-sharing",
+   "t": "DMARC identifier alignment is relaxed by default, so a match on the same organizational domain is enough; strict mode requires an exact domain match.",
+   "f": "DMARC identifier alignment is strict by default, requiring an exact domain match; relaxed mode, which accepts the same organizational domain, must be requested.",
+   "x": "RFC 7489 makes relaxed alignment the default, so a subdomain of the same organizational domain aligns. Domain owners opt into strict mode when they want exact matches.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:email-spoofing",
+    "kt:dmarc"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-spoofing.md"
+  },
+  {
+   "id": "sf-002509",
+   "area": "security-and-sharing",
+   "t": "Salesforce's older Email Security Compliance bounce setting rewrites a message's envelope sender to a bnc.salesforce.com address.",
+   "f": "Salesforce's older Email Security Compliance bounce setting rewrites a message's visible From address to a bnc.salesforce.com address.",
+   "x": "Bounce management changes the SMTP return path, not the From header the recipient sees. Salesforce recommends turning it off once SPF and DKIM are set up for the domain.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:email-spoofing",
+    "kt:email-administration"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-spoofing.md"
+  },
+  {
+   "id": "sf-002510",
+   "area": "security-and-sharing",
+   "t": "An SPF evaluation may use at most 10 DNS-querying terms such as include, a, mx and redirect, and exceeding that returns permerror.",
+   "f": "An SPF evaluation may use at most 20 DNS-querying terms such as include, a, mx and redirect, and exceeding that returns softfail.",
+   "x": "RFC 7208 caps DNS-querying mechanisms and modifiers at 10 per evaluation; ip4, ip6, all and exp don't count. Going over the cap is a permanent error, not a softfail.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:sender-policy-framework"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/sender-policy-framework.md"
+  },
+  {
+   "id": "sf-002511",
+   "area": "security-and-sharing",
+   "t": "To authorize Salesforce to send mail for a domain, the domain's SPF record adds include:_spf.salesforce.com rather than listing Salesforce IP ranges.",
+   "f": "To authorize Salesforce to send mail for a domain, the domain's SPF record adds include:salesforce.com rather than listing Salesforce IP ranges.",
+   "x": "Salesforce publishes its mail-sending policy at _spf.salesforce.com and warns against its other salesforce.com SPF records, which serve other purposes. The include covers its mail servers dynamically.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:sender-policy-framework",
+    "kt:email-administration"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/sender-policy-framework.md"
+  },
+  {
+   "id": "sf-002512",
+   "area": "security-and-sharing",
+   "t": "SPF checks the domains in the HELO greeting and the MAIL FROM envelope sender, not the visible From header.",
+   "f": "SPF checks the domain in the visible From header, not the HELO greeting or the MAIL FROM envelope sender.",
+   "x": "SPF authorizes hosts for the SMTP identities used between servers. Tying those results to the visible From domain is the job DMARC alignment adds on top.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:sender-policy-framework",
+    "kt:dmarc"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/sender-policy-framework.md"
+  },
+  {
+   "id": "sf-002513",
+   "area": "architecture-practice",
+   "t": "In SAFe, architectural features are built incrementally in the main code base and must each finish within an increment, so the system runs at every increment boundary.",
+   "f": "In SAFe, architectural features are built on a long-lived branch across several increments and merged in one step, so feature work isn't disrupted.",
+   "x": "SAFe rejects big-bang merges for runway work: each architectural feature lands within an increment in the main code base, and new infrastructure can be switched on for users later.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:architectural-runway",
+    "kt:scaled-agile-framework"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/architectural-runway.md"
+  },
+  {
+   "id": "sf-002514",
+   "area": "architecture-practice",
+   "t": "SAFe argues that larger systems with higher team velocity need more architectural runway, because fast delivery consumes it.",
+   "f": "SAFe argues that larger systems with higher team velocity need less architectural runway, because fast delivery builds it as a side effect.",
+   "x": "Fast teams, feature pressure, technology change and shifting customer needs all use runway up. So more velocity and scale call for more continuous investment, not less.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:architectural-runway",
+    "kt:scaled-agile-framework"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/architectural-runway.md"
+  },
+  {
+   "id": "sf-002515",
+   "area": "architecture-practice",
+   "t": "SEI guidance says the order in which architectural runway features are built should follow the architecturally significant quality-attribute requirements.",
+   "f": "SEI guidance says the order in which architectural runway features are built should follow the business value ranking of the user-facing features.",
+   "x": "In the SEI approach the architect sequences runway work by the quality attributes that shape the architecture, such as performance or security. Business feature ranking doesn't set that order.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:architectural-runway",
+    "kt:non-functional-requirements"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/architectural-runway.md"
+  },
+  {
+   "id": "sf-002516",
+   "area": "architecture-practice",
+   "t": "Nielsen Norman Group says an MVP's value hypothesis can often be tested with paper or clickable prototypes, while a solution hypothesis usually needs live code and analytics.",
+   "f": "Nielsen Norman Group says an MVP's solution hypothesis can often be tested with paper or clickable prototypes, while a value hypothesis usually needs live code and analytics.",
+   "x": "Whether users want something at all can be probed cheaply with prototypes or a Wizard-of-Oz setup. Whether a specific implementation delivers the value needs working software and data, so the false version swaps the two.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:minimum-viable-product"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/minimum-viable-product.md"
   }
  ]
 }

@@ -1,0 +1,19 @@
+id: sf-002463
+product_area: data-cloud-and-ai
+true_statement: A Data 360 Code Extension script must read and write the same object family, either data lake objects to data lake objects or data model objects to data model objects.
+false_statement: A Data 360 Code Extension script must read from data lake objects and write to data model objects, so its output joins the harmonized model directly.
+explanation: 'Scripts can''t cross families: DLO input goes to DLO output and DMO input to DMO output, with DMO output landing in a transform-type DMO. Reading DLOs and writing DMOs isn''t allowed.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-code-extension.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: a78e71d4e1b16cf8c4b6d6fd2f985bfc971c065c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-code-extension
+- kt:data-lake-objects
+- kt:data-model-objects
+difficulty: 3
+created: '2026-12-05'
+status: active

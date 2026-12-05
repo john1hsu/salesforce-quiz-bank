@@ -1,0 +1,19 @@
+id: sf-002472
+product_area: development
+true_statement: In Batch Apex, a QueryLocator caps the batch scope size at 2,000 records, while an Iterable has no upper bound on scope size.
+false_statement: In Batch Apex, an Iterable caps the batch scope size at 2,000 records, while a QueryLocator has no upper bound on scope size.
+explanation: The 2,000 scope ceiling applies to QueryLocator-based batches; Iterable scopes are unbounded, though big chunks can hit other limits. The default chunk size is 200 either way.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-custom-iterators.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: ccaccb987a893381c1207bc299701870a499d531
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-custom-iterators
+- kt:batch-apex
+- kt:database-querylocator
+difficulty: 3
+created: '2026-12-05'
+status: active

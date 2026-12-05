@@ -1,0 +1,18 @@
+id: sf-002477
+product_area: devops-and-alm
+true_statement: In Live Preview, adding a new @api property to a Lightning web component needs a deploy, while editing logic inside an existing method updates the preview automatically.
+false_statement: In Live Preview, adding a new @api property to a Lightning web component updates the preview automatically, while editing logic inside an existing method needs a deploy.
+explanation: Hot module replacement covers changes that leave a component's public API alone, such as method bodies, HTML and CSS. New @api members change the public API and require a deploy and restart.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/live-preview.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: bf1ba6d7c3c121275673fc413b6c33dcbdb52dd9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:live-preview
+- kt:lightning-web-components
+difficulty: 2
+created: '2026-12-05'
+status: active

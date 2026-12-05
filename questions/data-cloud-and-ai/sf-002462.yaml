@@ -1,0 +1,18 @@
+id: sf-002462
+product_area: data-cloud-and-ai
+true_statement: Data 360 Code Extension isn't supported in orgs that have Bring Your Own Key (BYOK) enabled.
+false_statement: Data 360 Code Extension is supported only in orgs that have Bring Your Own Key (BYOK) enabled.
+explanation: BYOK orgs are explicitly excluded from Code Extension, which matters when weighing key-management choices. BYOK is a blocker, not a prerequisite.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-code-extension.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: a78e71d4e1b16cf8c4b6d6fd2f985bfc971c065c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-code-extension
+- kt:shield-platform-encryption
+difficulty: 3
+created: '2026-12-05'
+status: active

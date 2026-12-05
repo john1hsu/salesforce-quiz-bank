@@ -1,0 +1,17 @@
+id: sf-002455
+product_area: clouds-and-products
+true_statement: Each Salesforce user can subscribe to at most 5 reports.
+false_statement: Each Salesforce user can subscribe to at most 20 reports.
+explanation: 'Report subscriptions are capped at five per user. Twenty is a different number in the same limits list: the cap on concurrent synchronous report runs.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/reports-and-dashboards.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 72b0f7bbf12681b804aa8def454254a015677cab
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:reports-and-dashboards
+difficulty: 2
+created: '2026-12-05'
+status: active

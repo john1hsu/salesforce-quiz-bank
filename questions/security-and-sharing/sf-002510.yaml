@@ -1,0 +1,17 @@
+id: sf-002510
+product_area: security-and-sharing
+true_statement: An SPF evaluation may use at most 10 DNS-querying terms such as include, a, mx and redirect, and exceeding that returns permerror.
+false_statement: An SPF evaluation may use at most 20 DNS-querying terms such as include, a, mx and redirect, and exceeding that returns softfail.
+explanation: RFC 7208 caps DNS-querying mechanisms and modifiers at 10 per evaluation; ip4, ip6, all and exp don't count. Going over the cap is a permanent error, not a softfail.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/sender-policy-framework.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 71ac98b86419a76089e4b2b29694f30b8951349a
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:sender-policy-framework
+difficulty: 2
+created: '2026-12-05'
+status: active

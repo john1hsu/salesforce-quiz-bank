@@ -1,0 +1,18 @@
+id: sf-002498
+product_area: public-sector-and-compliance
+true_statement: Under WCAG 2.2, normal text needs a contrast ratio of at least 4.5:1, while large text and meaningful graphics need at least 3:1.
+false_statement: Under WCAG 2.2, normal text needs a contrast ratio of at least 3:1, while large text and meaningful graphics need at least 4.5:1.
+explanation: Smaller text is harder to read, so it carries the stricter 4.5:1 minimum; large text and graphics such as icons and input borders need 3:1. The false version inverts the thresholds.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/digital-accessibility.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 9863914d8027ca17f14795ee6b8d5baadc21f52a
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:digital-accessibility
+- kt:wcag
+difficulty: 2
+created: '2026-12-05'
+status: active

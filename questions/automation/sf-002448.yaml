@@ -1,0 +1,18 @@
+id: sf-002448
+product_area: automation
+true_statement: A Salesforce Quick Text snippet can hold up to 4,000 characters, including merge fields, line breaks and lists.
+false_statement: A Salesforce Quick Text snippet can hold up to 1,000 characters, including merge fields, line breaks and lists.
+explanation: Quick Text messages allow up to 4,000 characters, enough for full canned replies that a macro can insert. The 1,000 figure understates the limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/macros.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 931921cc292acaf349e0741e6e513ad7c44d5058
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:macros
+- kt:quick-text
+difficulty: 2
+created: '2026-12-05'
+status: active

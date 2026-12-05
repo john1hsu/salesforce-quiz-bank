@@ -1,0 +1,18 @@
+id: sf-002473
+product_area: development
+true_statement: From Apex API version 62.0, removing elements from a Set while iterating over it throws a System.FinalException.
+false_statement: From Apex API version 62.0, removing elements from a Set while iterating over it is allowed, and the loop skips the removed elements.
+explanation: Winter '25 made mutating a Set during iteration an error at API 62.0 and later. Earlier API versions tolerated it, which is the behaviour the false statement describes.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-custom-iterators.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: ccaccb987a893381c1207bc299701870a499d531
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-custom-iterators
+- kt:apex-collections
+difficulty: 2
+created: '2026-12-05'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002464
+product_area: data-cloud-and-ai
+true_statement: A local Data 360 Code Extension run samples the first 1,000 rows, while a deployed run has no default read limit.
+false_statement: A local Data 360 Code Extension run samples the first 100,000 rows, while a deployed run has no default read limit.
+explanation: Local runs only read a 1,000-row sample, which is why skew and memory problems often appear only once the job is deployed. The 100,000 figure is wrong.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-code-extension.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: a78e71d4e1b16cf8c4b6d6fd2f985bfc971c065c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-code-extension
+- kt:salesforce-cli
+difficulty: 2
+created: '2026-12-05'
+status: active

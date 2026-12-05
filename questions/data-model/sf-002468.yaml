@@ -1,0 +1,18 @@
+id: sf-002468
+product_area: data-model
+true_statement: Drawing on OMB Circular A-130, NIST describes the information life cycle in six stages, ending with disposition, which includes destruction and deletion.
+false_statement: Drawing on OMB Circular A-130, NIST describes the information life cycle in four stages, ending with storage, which includes archiving and backup.
+explanation: The six stages are creation or collection, processing, dissemination, use, storage and disposition. Disposition, where information is destroyed or deleted, is the final stage rather than storage.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/information-management.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 846c8997937b9127cb9a19af86a6869bdd99cd5e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:information-management
+- kt:nist-risk-management-framework
+difficulty: 2
+created: '2026-12-05'
+status: active

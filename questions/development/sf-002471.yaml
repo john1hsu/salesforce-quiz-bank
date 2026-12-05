@@ -1,0 +1,20 @@
+id: sf-002471
+product_area: development
+true_statement: A Batch Apex start method returning a Database.QueryLocator can bypass the SOQL total-rows limit, but one returning an Iterable cannot.
+false_statement: A Batch Apex start method returning an Iterable can bypass the SOQL total-rows limit, but one returning a Database.QueryLocator cannot.
+explanation: A QueryLocator escapes the query-row governor limit and can return up to 50 million records, while an Iterable stays subject to it. The false version swaps the two options.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-custom-iterators.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: ccaccb987a893381c1207bc299701870a499d531
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-custom-iterators
+- kt:batch-apex
+- kt:database-querylocator
+- kt:governor-limits
+difficulty: 3
+created: '2026-12-05'
+status: active

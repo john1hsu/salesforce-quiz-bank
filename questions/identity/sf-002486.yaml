@@ -1,0 +1,19 @@
+id: sf-002486
+product_area: identity
+true_statement: User Provisioning for Connected Apps provisions only the users whose profile or permission set grants access to that connected app.
+false_statement: User Provisioning for Connected Apps provisions every active Salesforce user to the connected app, whatever their profile or permission sets.
+explanation: App access through a profile or permission set is what scopes outbound provisioning. Granting or removing that access is itself one of the events that creates a Create or Deactivate request.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/user-provisioning.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 3beb0018a192abefd323f0b15638fbbad9f8a5d8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:user-provisioning
+- kt:connected-apps
+- kt:permission-sets
+difficulty: 2
+created: '2026-12-05'
+status: active

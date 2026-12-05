@@ -1,0 +1,18 @@
+id: sf-002515
+product_area: architecture-practice
+true_statement: SEI guidance says the order in which architectural runway features are built should follow the architecturally significant quality-attribute requirements.
+false_statement: SEI guidance says the order in which architectural runway features are built should follow the business value ranking of the user-facing features.
+explanation: In the SEI approach the architect sequences runway work by the quality attributes that shape the architecture, such as performance or security. Business feature ranking doesn't set that order.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/architectural-runway.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: cc0b5ba22a1a69582713e9e0fa4824fa139232aa
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:architectural-runway
+- kt:non-functional-requirements
+difficulty: 3
+created: '2026-12-05'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002481
+product_area: devops-and-alm
+true_statement: RunRelevantTests picks tests from the compile-time dependency graph, so it can miss dependencies created through Type.forName unless testFor names them.
+false_statement: RunRelevantTests picks tests from runtime execution traces, so it catches dependencies created through Type.forName without any testFor annotations.
+explanation: Selection is static analysis, which can't see classes resolved dynamically or injected at run time. The testFor parameter exists to link such code to its tests explicitly.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/runrelevanttests-test-level.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: d4bd671a4e926497655330fff010153809c9a971
+verified_release: Winter '27
+feature_status: beta
+concepts:
+- kt:runrelevanttests-test-level
+- kt:apex-stub-api
+difficulty: 3
+created: '2026-12-05'
+status: active

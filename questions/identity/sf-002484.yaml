@@ -1,0 +1,18 @@
+id: sf-002484
+product_area: identity
+true_statement: Support staff can't use Login As to impersonate a contactless user, because that feature relies on a contact.
+false_statement: Support staff can use Login As to impersonate a contactless user, but delegated administrators can't manage one.
+explanation: Login As depends on the user having a contact, so it isn't available for contactless users at all. The delegated admin restriction is real, but it doesn't make Login As possible.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/contactless-users.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 03909b247422f00e9b649c8ed6aeba116a0c5847
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:contactless-users
+- kt:grant-login-access
+difficulty: 2
+created: '2026-12-05'
+status: active

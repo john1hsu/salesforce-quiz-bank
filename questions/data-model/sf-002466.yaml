@@ -1,0 +1,17 @@
+id: sf-002466
+product_area: data-model
+true_statement: Data Export service files must be downloaded one at a time with a 60-second wait between downloads, or Salesforce returns an HTTP 429 error.
+false_statement: Data Export service files can be downloaded in parallel, and Salesforce returns an HTTP 429 error only after 10 downloads in a minute.
+explanation: Downloads are throttled to one file per minute, and fetching faster triggers a 429 Too Many Requests response. Parallel downloading is exactly what the throttle prevents.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/data-export-service.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: e692c584358ea98e2f4f5bdf873d75208848e5a5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-export-service
+difficulty: 2
+created: '2026-12-05'
+status: active

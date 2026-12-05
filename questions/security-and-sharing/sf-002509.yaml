@@ -1,0 +1,18 @@
+id: sf-002509
+product_area: security-and-sharing
+true_statement: Salesforce's older Email Security Compliance bounce setting rewrites a message's envelope sender to a bnc.salesforce.com address.
+false_statement: Salesforce's older Email Security Compliance bounce setting rewrites a message's visible From address to a bnc.salesforce.com address.
+explanation: Bounce management changes the SMTP return path, not the From header the recipient sees. Salesforce recommends turning it off once SPF and DKIM are set up for the domain.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/email-spoofing.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 0838710de25ff3924e103e6113b948c39b96fc72
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:email-spoofing
+- kt:email-administration
+difficulty: 3
+created: '2026-12-05'
+status: active

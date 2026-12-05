@@ -1,0 +1,17 @@
+id: sf-002494
+product_area: platform-architecture
+true_statement: A Lightning app's image in App Manager must be a JPG, PNG, BMP or GIF under 5 MB, and 128 by 128 pixels gives the best result.
+false_statement: A Lightning app's image in App Manager must be a JPG, PNG, BMP or GIF under 1 MB, and 512 by 512 pixels gives the best result.
+explanation: The wizard accepts images up to 5 MB and recommends 128 x 128 pixels, resizing anything larger. The false version shrinks the size cap and inflates the recommended dimensions.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/app-manager.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 495b061d1302b8960a6367179429a2692fd6f58b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:app-manager
+difficulty: 1
+created: '2026-12-05'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002475
+product_area: development
+true_statement: Test.createStub() takes the Type of the class to fake and a StubProvider, and returns an Object that the test casts to the faked type.
+false_statement: Test.createStub() takes the Type of the class to fake and a StubProvider, and returns an instance already typed as the faked class, so no cast is needed.
+explanation: The method's return type is Object, so tests cast the result back to the class being replaced before injecting it. The platform builds that object as an anonymous subclass at run time.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-stub-api.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: a32724e5ec29acbaec1a14b16817a02428e2a010
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-stub-api
+- kt:apex-inheritance-and-virtual-classes
+difficulty: 2
+created: '2026-12-05'
+status: active

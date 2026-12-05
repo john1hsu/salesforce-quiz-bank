@@ -1,0 +1,18 @@
+id: sf-002490
+product_area: integration
+true_statement: Creating and managing MuleSoft for Flow connections requires the Manage Integration Connections permission.
+false_statement: Creating and managing MuleSoft for Flow connections requires the Manage Connected Apps permission.
+explanation: Manage Integration Connections controls who can create the authorized connections that flows reuse, so Trailhead advises granting it sparingly. Manage Connected Apps governs a different feature.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/mulesoft-for-flow-integration.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: c85714c13ce9b577296ecbcdb5d44afcf306746a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mulesoft-for-flow-integration
+- kt:flow-builder
+difficulty: 2
+created: '2026-12-05'
+status: active

@@ -1,0 +1,17 @@
+id: sf-002456
+product_area: clouds-and-products
+true_statement: In Salesforce Maps, a schedule optimizes up to one week of appointments at a time, while a route optimizes up to one day.
+false_statement: In Salesforce Maps, a route optimizes up to one week of stops at a time, while a schedule optimizes up to one day.
+explanation: Schedules cover multi-day planning and create calendar events; routes are single-day and create no events. The false version swaps their horizons.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/salesforce-maps.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: d5ccb687160a1872a359afcb0af970af8d7122ec
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-maps
+difficulty: 2
+created: '2026-12-05'
+status: active

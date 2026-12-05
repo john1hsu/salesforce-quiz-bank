@@ -1,0 +1,19 @@
+id: sf-002458
+product_area: clouds-and-products
+true_statement: The Salesforce Maps BatchGeocode Apex method allows up to 120 requests per minute, each carrying up to 50 addresses.
+false_statement: The Salesforce Maps BatchGeocode Apex method allows up to 120 requests per minute, each carrying up to 500 addresses.
+explanation: The documented allocation caps each geocoding request at 50 addresses, with up to 120 requests a minute. Larger address batches have to be split.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/salesforce-maps.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: d5ccb687160a1872a359afcb0af970af8d7122ec
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-maps
+- kt:apex
+- kt:apex-callouts
+difficulty: 3
+created: '2026-12-05'
+status: active

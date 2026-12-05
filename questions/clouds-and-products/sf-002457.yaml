@@ -1,0 +1,17 @@
+id: sf-002457
+product_area: clouds-and-products
+true_statement: Salesforce Maps Advanced can plan visits up to four months ahead using rules such as visit cadence, time windows and priority.
+false_statement: Salesforce Maps Advanced can plan visits up to twelve months ahead using rules such as visit cadence, time windows and priority.
+explanation: Maps Advanced's constraint-based optimizer looks up to four months ahead, keeping fixed appointments and rescheduling missed ones. Twelve months overstates the planning window.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/salesforce-maps.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: d5ccb687160a1872a359afcb0af970af8d7122ec
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-maps
+difficulty: 2
+created: '2026-12-05'
+status: active

@@ -1,0 +1,19 @@
+id: sf-002478
+product_area: devops-and-alm
+true_statement: Live Preview's sf lightning dev site command previews an LWR Experience Cloud site on desktop only, because mobile preview is limited to Lightning apps.
+false_statement: Live Preview's sf lightning dev site command previews an LWR Experience Cloud site on desktop, iOS or Android, like a Lightning app preview.
+explanation: The --device-type option for iOS and Android simulators belongs to app previews. Site previews run on desktop only and require the site to be published.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/live-preview.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: bf1ba6d7c3c121275673fc413b6c33dcbdb52dd9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:live-preview
+- kt:experience-cloud
+- kt:salesforce-cli
+difficulty: 2
+created: '2026-12-05'
+status: active

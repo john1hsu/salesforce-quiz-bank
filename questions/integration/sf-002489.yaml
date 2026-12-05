@@ -1,0 +1,18 @@
+id: sf-002489
+product_area: integration
+true_statement: A MuleSoft for Flow External System Change-Triggered Flow detects changes by polling the other system, so it is near-real-time at best.
+false_statement: A MuleSoft for Flow External System Change-Triggered Flow detects changes through webhooks pushed by the other system, so it runs in real time.
+explanation: These flows check the external system periodically and start when they find new data. Because they poll rather than receive pushes, there is always some delay.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/mulesoft-for-flow-integration.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: c85714c13ce9b577296ecbcdb5d44afcf306746a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mulesoft-for-flow-integration
+- kt:external-system-change-triggered-flow
+difficulty: 2
+created: '2026-12-05'
+status: active

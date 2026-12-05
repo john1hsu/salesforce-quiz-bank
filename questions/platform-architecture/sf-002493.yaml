@@ -1,0 +1,18 @@
+id: sf-002493
+product_area: platform-architecture
+true_statement: In App Manager, a connected app the org built shows Edit and Manage in its row menu, while one installed from a managed package shows only Manage.
+false_statement: In App Manager, a connected app the org built shows Edit and Manage in its row menu, while one installed from a managed package shows only Edit.
+explanation: An installing org can manage an installed app's policies but can't edit its definition, which belongs to the publisher. So installed apps offer Manage alone.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/app-manager.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 495b061d1302b8960a6367179429a2692fd6f58b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:app-manager
+- kt:connected-apps
+difficulty: 2
+created: '2026-12-05'
+status: active

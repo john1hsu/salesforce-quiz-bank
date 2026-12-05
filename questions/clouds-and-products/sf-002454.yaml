@@ -1,0 +1,18 @@
+id: sf-002454
+product_area: clouds-and-products
+true_statement: Rows returned by a synchronous Apex report run count toward the 50,000-row SOQL governor limit, but rows from an asynchronous run don't.
+false_statement: Rows returned by an asynchronous Apex report run count toward the 50,000-row SOQL governor limit, but rows from a synchronous run don't.
+explanation: A synchronous run returns its rows inside the transaction, so they consume the query-row limit. Async runs deliver results separately and don't count, which the false version swaps.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/reports-and-dashboards.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 72b0f7bbf12681b804aa8def454254a015677cab
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:reports-and-dashboards
+- kt:governor-limits
+difficulty: 3
+created: '2026-12-05'
+status: active

@@ -1,0 +1,19 @@
+id: sf-002496
+product_area: platform-architecture
+true_statement: A profile-specific page override on a Lightning app can't be removed with destructiveChanges.xml; you retrieve the app, reset the override to default and redeploy.
+false_statement: A profile-specific page override on a Lightning app is removed by listing it in destructiveChanges.xml and deploying, without redeploying the app.
+explanation: Metadata API destructive changes don't reach profileActionOverrides, so the fix is to edit the app's metadata back to the default override and deploy it again.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/lightning-apps.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 2527bde75aa24c2840272fbc9e810bf6fc544baf
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-apps
+- kt:metadata-api
+- kt:profiles
+difficulty: 3
+created: '2026-12-05'
+status: active

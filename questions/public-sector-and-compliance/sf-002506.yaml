@@ -1,0 +1,17 @@
+id: sf-002506
+product_area: public-sector-and-compliance
+true_statement: WCAG 2.2's Redundant Entry criterion, at Level A, says users shouldn't be asked to re-enter the same information in one session.
+false_statement: WCAG 2.2's Redundant Entry criterion, at Level AAA, says users shouldn't be asked to re-enter the same information in one session.
+explanation: Redundant Entry is a Level A criterion, so any AA target includes it, which matters for long multi-screen forms. It is not one of the three AAA additions in 2.2.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/wcag.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 2634d12850976d6f0f623151c9c07b24fff796f2
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:wcag
+difficulty: 2
+created: '2026-12-05'
+status: active

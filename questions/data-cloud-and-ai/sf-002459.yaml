@@ -1,0 +1,18 @@
+id: sf-002459
+product_area: data-cloud-and-ai
+true_statement: Agentforce Sales Coach's Opportunity Coaching subagent covers five opportunity stages, each with its own prompt template for grounding, criteria and feedback format.
+false_statement: Agentforce Sales Coach's Opportunity Coaching subagent covers five opportunity stages through one shared prompt template that holds the grounding, criteria and feedback format.
+explanation: Every stage from Qualification to Negotiation/Review has a separate template, which is why admins customize feedback one stage at a time in Prompt Builder. There isn't a single shared template.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce-sales-coach.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 9cb71d204cda0e57c973f76068c4d4516d9d86d8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-sales-coach
+- kt:prompt-builder
+difficulty: 2
+created: '2026-12-05'
+status: active

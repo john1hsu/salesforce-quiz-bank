@@ -1,0 +1,19 @@
+id: sf-002497
+product_area: platform-architecture
+true_statement: In CustomApplication metadata, a Lightning console app is identified by navType Console, while the isServiceCloudConsole flag is true only for Classic consoles.
+false_statement: In CustomApplication metadata, a Lightning console app is identified by isServiceCloudConsole set to true, while navType Console marks only Classic consoles.
+explanation: The older isServiceCloudConsole flag describes Classic Service Cloud consoles; Lightning console apps use navType Console. The false statement swaps the two markers.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/lightning-apps.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 2527bde75aa24c2840272fbc9e810bf6fc544baf
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-apps
+- kt:lightning-service-console
+- kt:metadata-api
+difficulty: 3
+created: '2026-12-05'
+status: active

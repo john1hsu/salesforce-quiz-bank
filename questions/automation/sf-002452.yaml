@@ -1,0 +1,18 @@
+id: sf-002452
+product_area: automation
+true_statement: In orgs created after Spring '18, every profile has read access to the Quick Text object by default.
+false_statement: In orgs created after Spring '18, only the System Administrator profile has read access to the Quick Text object by default.
+explanation: Newer orgs grant read access on Quick Text to all profiles out of the box. Admins add create, edit and delete rights through a permission set for the users who author messages.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/quick-text.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: fbb82ae6ddd735817dfb5f5655993cd1ff254072
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:quick-text
+- kt:permission-sets
+difficulty: 2
+created: '2026-12-05'
+status: active

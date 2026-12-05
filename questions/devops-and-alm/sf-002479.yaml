@@ -1,0 +1,17 @@
+id: sf-002479
+product_area: devops-and-alm
+true_statement: Turning on Live Preview in an org requires the View Setup and Customize Application permissions.
+false_statement: Turning on Live Preview in an org requires the Modify All Data and Author Apex permissions.
+explanation: The first preview run asks to enable the feature, and that needs View Setup plus Customize Application. Modify All Data and Author Apex aren't the documented requirements.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/live-preview.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: bf1ba6d7c3c121275673fc413b6c33dcbdb52dd9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:live-preview
+difficulty: 2
+created: '2026-12-05'
+status: active

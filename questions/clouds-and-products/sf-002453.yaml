@@ -1,0 +1,17 @@
+id: sf-002453
+product_area: clouds-and-products
+true_statement: A Salesforce dynamic dashboard, which runs as the viewing user, can't be saved in a private folder.
+false_statement: A Salesforce dynamic dashboard, which runs as the viewing user, can be saved only in a private folder.
+explanation: Dynamic dashboards are meant to be shared so that each viewer sees their own data, and Salesforce blocks saving them to private folders. The false version reverses the restriction.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/reports-and-dashboards.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 72b0f7bbf12681b804aa8def454254a015677cab
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:reports-and-dashboards
+difficulty: 2
+created: '2026-12-05'
+status: active

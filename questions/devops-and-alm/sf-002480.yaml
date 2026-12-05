@@ -1,0 +1,18 @@
+id: sf-002480
+product_area: devops-and-alm
+true_statement: The @IsTest critical and testFor parameters that steer RunRelevantTests must be set on a test class; putting them on a test method is a compile error.
+false_statement: The @IsTest critical and testFor parameters that steer RunRelevantTests can be set on individual test methods, so only those methods are forced into the run.
+explanation: Both parameters are class-level only, and placing them on a method fails compilation. Selection therefore works at the granularity of whole test classes.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/runrelevanttests-test-level.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: d4bd671a4e926497655330fff010153809c9a971
+verified_release: Winter '27
+feature_status: beta
+concepts:
+- kt:runrelevanttests-test-level
+- kt:apex-testing
+difficulty: 3
+created: '2026-12-05'
+status: active

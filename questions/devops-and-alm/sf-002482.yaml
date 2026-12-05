@@ -1,0 +1,18 @@
+id: sf-002482
+product_area: devops-and-alm
+true_statement: The RunLocalTests deployment test level runs every test in the org except those that come from installed managed and unlocked packages.
+false_statement: The RunLocalTests deployment test level runs every test in the org, including those that come from installed managed and unlocked packages.
+explanation: Package tests are excluded from RunLocalTests; running them too is what RunAllTestsInOrg does. Even so, RunLocalTests grows with the org rather than with the change.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/runrelevanttests-test-level.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: d4bd671a4e926497655330fff010153809c9a971
+verified_release: Winter '27
+feature_status: beta
+concepts:
+- kt:runrelevanttests-test-level
+- kt:metadata-api
+difficulty: 2
+created: '2026-12-05'
+status: active

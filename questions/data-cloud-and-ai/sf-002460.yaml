@@ -1,0 +1,18 @@
+id: sf-002460
+product_area: data-cloud-and-ai
+true_statement: To change an Agentforce Sales Coach agent's subagent instructions, an admin must deactivate the agent first and reactivate it afterwards.
+false_statement: An admin can change an Agentforce Sales Coach agent's subagent instructions while it is active, and the edits apply on the next session.
+explanation: The agent can't be edited while active, so admins deactivate it, update the instructions and then reactivate it. Live editing of an active agent isn't supported.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce-sales-coach.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 9cb71d204cda0e57c973f76068c4d4516d9d86d8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce-sales-coach
+- kt:agentforce-subagents
+difficulty: 2
+created: '2026-12-05'
+status: active

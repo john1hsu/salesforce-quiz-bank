@@ -1,0 +1,18 @@
+id: sf-002511
+product_area: security-and-sharing
+true_statement: To authorize Salesforce to send mail for a domain, the domain's SPF record adds include:_spf.salesforce.com rather than listing Salesforce IP ranges.
+false_statement: To authorize Salesforce to send mail for a domain, the domain's SPF record adds include:salesforce.com rather than listing Salesforce IP ranges.
+explanation: Salesforce publishes its mail-sending policy at _spf.salesforce.com and warns against its other salesforce.com SPF records, which serve other purposes. The include covers its mail servers dynamically.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/sender-policy-framework.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: 71ac98b86419a76089e4b2b29694f30b8951349a
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:sender-policy-framework
+- kt:email-administration
+difficulty: 2
+created: '2026-12-05'
+status: active

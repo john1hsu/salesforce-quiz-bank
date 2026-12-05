@@ -1,0 +1,17 @@
+id: sf-002450
+product_area: automation
+true_statement: When a user creates a Quick Text message, Email is the channel selected by default.
+false_statement: When a user creates a Quick Text message, Chat is the channel selected by default.
+explanation: Email is the default channel, tying the message to the email action. Chat is available for Service Console chat but must be chosen explicitly.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/quick-text.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: fbb82ae6ddd735817dfb5f5655993cd1ff254072
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:quick-text
+difficulty: 2
+created: '2026-12-05'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002513
+product_area: architecture-practice
+true_statement: In SAFe, architectural features are built incrementally in the main code base and must each finish within an increment, so the system runs at every increment boundary.
+false_statement: In SAFe, architectural features are built on a long-lived branch across several increments and merged in one step, so feature work isn't disrupted.
+explanation: 'SAFe rejects big-bang merges for runway work: each architectural feature lands within an increment in the main code base, and new infrastructure can be switched on for users later.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/architectural-runway.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: cc0b5ba22a1a69582713e9e0fa4824fa139232aa
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:architectural-runway
+- kt:scaled-agile-framework
+difficulty: 2
+created: '2026-12-05'
+status: active

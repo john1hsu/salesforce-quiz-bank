@@ -1,0 +1,18 @@
+id: sf-002474
+product_area: development
+true_statement: Every call to any method on an Apex stub is routed to the single handleMethodCall() method of its StubProvider.
+false_statement: Every method on an Apex stub needs its own StubProvider method with a matching name and signature.
+explanation: 'StubProvider is a one-method callback interface: handleMethodCall() receives the method name, types and arguments and decides what to return. There is no per-method mapping to implement.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-stub-api.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: a32724e5ec29acbaec1a14b16817a02428e2a010
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-stub-api
+- kt:apex-testing
+difficulty: 2
+created: '2026-12-05'
+status: active

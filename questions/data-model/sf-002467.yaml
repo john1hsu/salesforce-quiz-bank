@@ -1,0 +1,18 @@
+id: sf-002467
+product_area: data-model
+true_statement: Formula and roll-up summary fields are always left out of a Salesforce Data Export service archive.
+false_statement: Formula and roll-up summary fields are included in a Salesforce Data Export service archive when Include all data is selected.
+explanation: Derived fields are never exported, whatever objects are chosen, so they must be recalculated or rebuilt from the underlying data. Include all data controls which objects are exported, not derived fields.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/data-export-service.md
+  commit: ea71154aa00c3ac708b46f20de71e3a715fd6347
+  blob: e692c584358ea98e2f4f5bdf873d75208848e5a5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-export-service
+- kt:formula-fields
+difficulty: 2
+created: '2026-12-05'
+status: active
