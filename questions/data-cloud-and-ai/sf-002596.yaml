@@ -1,0 +1,17 @@
+id: sf-002596
+product_area: data-cloud-and-ai
+true_statement: Data 360 Document AI allows 50 extraction calls per minute per tenant, with typical latency of 5 to 15 seconds per call.
+false_statement: Data 360 Document AI allows 500 extraction calls per minute per tenant, with typical latency under one second per call.
+explanation: Throughput is capped at 50 calls a minute per tenant and each call usually takes 5 to 15 seconds, so callers should wait at least 30 seconds before timing out. Sub-second latency isn't realistic for LLM-based extraction.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-document-ai.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: d522153f91f8d05ae5eeb56eb23c9efc7100c9d5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-document-ai
+difficulty: 3
+created: '2026-12-06'
+status: active

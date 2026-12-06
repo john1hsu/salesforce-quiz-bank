@@ -1,0 +1,18 @@
+id: sf-002602
+product_area: data-model
+true_statement: Records removed with the Mass Delete Records tool are soft-deleted to the Recycle Bin, so a mistaken run can be undone with undelete.
+false_statement: Records removed with the Mass Delete Records tool are hard-deleted and bypass the Recycle Bin, so a mistaken run can't be undone.
+explanation: Mass Delete sends records to the Recycle Bin, where they can be restored. Bypassing the bin is a property of hard delete through Data Loader with the Bulk API, not of this Setup tool.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/mass-delete-records.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 24d1a8689e8edc70491cdd9da7287aeec97649a3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mass-delete-records
+- kt:recycle-bin
+difficulty: 1
+created: '2026-12-06'
+status: active

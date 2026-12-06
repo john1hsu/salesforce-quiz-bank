@@ -1,0 +1,19 @@
+id: sf-002600
+product_area: data-cloud-and-ai
+true_statement: Salesforce's outlier-profile calculated insight counts matched contact points per unified individual, and an unusually high count points to a data quality problem.
+false_statement: Salesforce's outlier-profile calculated insight counts unified individuals per identity resolution ruleset, and an unusually low count points to a data quality problem.
+explanation: The insight flags profiles where, for example, hundreds of source records share one email address. The admin then opens that Unified Individual ID in Profile Explorer to investigate.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-profile-explorer.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: b2f1481d9ff021085c0ad2949b6a846403813b2b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-profile-explorer
+- kt:calculated-insights
+- kt:identity-resolution
+difficulty: 3
+created: '2026-12-06'
+status: active

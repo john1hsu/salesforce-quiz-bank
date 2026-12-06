@@ -1,0 +1,18 @@
+id: sf-002562
+product_area: platform-architecture
+true_statement: Running the Lightning Experience Configuration Converter requires both the Customize Application and Modify All Data permissions.
+false_statement: Running the Lightning Experience Configuration Converter requires only the Customize Application and View Setup and Configuration permissions.
+explanation: Opening the Transition Assistant needs View Setup and Configuration plus Customize Application, but the converter itself also needs Modify All Data because it creates new components.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/lightning-experience-transition-assistant.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: cdf1e5dc697564c0cb4bdb1c2f3837c64b2fcee7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-experience-transition-assistant
+- kt:lightning-experience-configuration-converter
+difficulty: 2
+created: '2026-12-06'
+status: active

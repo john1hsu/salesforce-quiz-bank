@@ -1,0 +1,18 @@
+id: sf-002527
+product_area: clouds-and-products
+true_statement: Over-limit Web-to-Case requests wait in a pending queue shared with Web-to-Lead, which holds 50,000 requests in total before new ones are rejected.
+false_statement: Over-limit Web-to-Case requests wait in a pending queue kept separate from Web-to-Lead's, which holds 50,000 case requests of its own before new ones are rejected.
+explanation: Web-to-Case and Web-to-Lead overflow into one shared 50,000-request queue, so a spam flood on one form can crowd out the other. Requests rejected after the queue is full can't be recovered.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/web-to-case.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: c108b6554bd0b7526d62dc3e2ea0c78d86fbd56c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:web-to-case
+- kt:web-to-lead
+difficulty: 3
+created: '2026-12-06'
+status: active

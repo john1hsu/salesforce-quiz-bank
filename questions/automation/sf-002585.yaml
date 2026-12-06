@@ -1,0 +1,19 @@
+id: sf-002585
+product_area: automation
+true_statement: Trailhead warns that a work item routed by an Omni-Channel flow uses either queue-based or skills-based routing, never both at once.
+false_statement: Trailhead notes that a work item routed by an Omni-Channel flow can combine queue-based and skills-based routing, matching skills within the queue.
+explanation: The two routing models are mutually exclusive for a given work item. Queue-based items follow the queue's routing configuration, while skills-based items are matched on required skills.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/omni-channel-flow.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 8fd571e4c14eba65c41cf3d17fef125f36b4747f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omni-channel-flow
+- kt:skills-based-routing
+- kt:queues
+difficulty: 3
+created: '2026-12-06'
+status: active

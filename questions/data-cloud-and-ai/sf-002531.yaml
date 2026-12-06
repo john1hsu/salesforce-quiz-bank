@@ -1,0 +1,18 @@
+id: sf-002531
+product_area: data-cloud-and-ai
+true_statement: When a Data Explorer table has more than 10 columns, its Copy SOQL action includes only the 10 columns that are visible.
+false_statement: When a Data Explorer table has more than 10 columns, its Copy SOQL action includes every field on the object, visible or not.
+explanation: Copy SOQL reflects the visible table, and with more than 10 columns only the ten shown make it into the query. Add the missing fields by hand before running it elsewhere.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-data-explorer.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: dd373a06ae099c0689a74d3472895ae81bb8b5fd
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-data-explorer
+- kt:soql
+difficulty: 3
+created: '2026-12-06'
+status: active

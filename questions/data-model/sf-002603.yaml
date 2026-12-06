@@ -1,0 +1,19 @@
+id: sf-002603
+product_area: data-model
+true_statement: Data Loader's hard delete, which bypasses the Recycle Bin, is available only when Data Loader uses the Bulk API and is off until an admin enables it.
+false_statement: Data Loader's hard delete, which bypasses the Recycle Bin, is available only when Data Loader uses the SOAP API and is on by default for admins.
+explanation: Hard delete requires Data Loader to be set to the Bulk API, plus the user permission, which administrators must turn on. It is the recommended route for very large deletions.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/mass-delete-records.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 24d1a8689e8edc70491cdd9da7287aeec97649a3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mass-delete-records
+- kt:data-loader
+- kt:bulk-api-2
+difficulty: 3
+created: '2026-12-06'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002559
+product_area: integration
+true_statement: In API Community Manager, minor and patch updates to an Exchange asset are imported into every community automatically, while a new major version waits for an admin.
+false_statement: In API Community Manager, every new version of an Exchange asset, including minor and patch updates, waits for an admin to add it to each community.
+explanation: Updates such as 3.0.0 to 3.0.1 flow into communities on their own. A new major version needs the admin to publish it, and the old major stays live until it is deprecated and removed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/api-community-manager.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 1733399fcfb2fa731dcf4741aeed6332b1ee8716
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:api-community-manager
+- kt:anypoint-exchange
+difficulty: 2
+created: '2026-12-06'
+status: active

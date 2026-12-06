@@ -1,0 +1,18 @@
+id: sf-002546
+product_area: development
+true_statement: In a Developer Edition org that contains a managed package with translations, Translation Workbench can't be disabled once it has been enabled.
+false_statement: In a Developer Edition org that contains a managed package with translations, Translation Workbench can be disabled only after uninstalling that package's translations.
+explanation: In that situation the Disable option is simply unavailable for good, so enabling the workbench there is a one-way decision. There is no documented path to disable it by removing the package's translations.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/translation-workbench.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: e3a236f711a818f758aa60de868a55e9a51e0439
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:translation-workbench
+- kt:second-generation-managed-packages
+difficulty: 3
+created: '2026-12-06'
+status: active

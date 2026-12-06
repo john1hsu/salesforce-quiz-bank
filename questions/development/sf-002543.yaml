@@ -1,0 +1,17 @@
+id: sf-002543
+product_area: development
+true_statement: Database.insert and Database.update both report per-record outcomes as Database.SaveResult objects, while Database.delete returns Database.DeleteResult objects.
+false_statement: Database.insert returns Database.SaveResult objects, while Database.update reports per-record outcomes as Database.UpdateResult objects.
+explanation: Insert and update share the SaveResult type; upsert and delete have their own UpsertResult and DeleteResult. There is no UpdateResult class.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-dml.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: d68a6d8c8cc7f1b7a8c5b9fb430a41b7c4f4fcb0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-dml
+difficulty: 2
+created: '2026-12-06'
+status: active

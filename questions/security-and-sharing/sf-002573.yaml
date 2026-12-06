@@ -1,0 +1,17 @@
+id: sf-002573
+product_area: security-and-sharing
+true_statement: Under RFC 9989, receivers find DMARC policy with a DNS tree walk instead of the Public Suffix List, capped at eight queries.
+false_statement: Under RFC 9989, receivers find DMARC policy by consulting the Public Suffix List, capped at eight DNS queries.
+explanation: The new standard drops its reliance on the Public Suffix List and walks up _dmarc names, stopping at a psd=y or psd=n record or after eight lookups. Consulting the Public Suffix List was the older approach.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/dmarc.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 1d2df2402864e57d047bb4ed05b9b3f4957f965a
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:dmarc
+difficulty: 3
+created: '2026-12-06'
+status: active

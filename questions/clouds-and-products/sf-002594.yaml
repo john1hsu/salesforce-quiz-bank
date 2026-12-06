@@ -1,0 +1,19 @@
+id: sf-002594
+product_area: clouds-and-products
+true_statement: Access to Pipeline Inspection is granted with either the Revenue Intelligence Admin or the Revenue Intelligence User permission set.
+false_statement: Access to Pipeline Inspection is granted with the CRM Analytics Plus User permission set, which every Pipeline Inspection user needs.
+explanation: Either Revenue Intelligence permission set lets a user work in Pipeline Inspection. CRM Analytics is needed only for the Revenue Insights dashboards in the wider Revenue Intelligence package.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/pipeline-inspection.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 14e1240908645ba516f6c784b6727f9c67289feb
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:pipeline-inspection
+- kt:permission-sets
+- kt:revenue-intelligence
+difficulty: 2
+created: '2026-12-06'
+status: active

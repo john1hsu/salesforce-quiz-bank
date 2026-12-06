@@ -1,0 +1,17 @@
+id: sf-002587
+product_area: automation
+true_statement: The legacy Check If Users Are Connected to Slack flow action accepts at most 1,000 user IDs and returns connected and unconnected lists.
+false_statement: The legacy Check If Users Are Connected to Slack flow action accepts at most 200 user IDs and returns connected and unconnected lists.
+explanation: The Actions Developer Guide caps this action's input at 1,000 user IDs. The 200 figure is a common DML batch size, not this action's limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/slack-actions-in-flow.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: ba70f9ffec2656c050a0f4b2b71841ce97e13864
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:slack-actions-in-flow
+difficulty: 3
+created: '2026-12-06'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002521
+product_area: automation
+true_statement: In Flow Logging data, the Flow Run object describes one execution of a flow, and its child Flow Element Run object records the individual element executions.
+false_statement: In Flow Logging data, the Flow Run object describes one execution of a flow, and its child Flow Interview Step object records the individual element executions.
+explanation: Run data is modelled as a Flow Run DMO keyed on Flow Run ID with a Flow Element Run child for each element that executed. There is no Flow Interview Step object in this model.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-logging.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: b2d87cc5ac6ee5e716aaa52afe4ec5f9ff470371
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-logging
+- kt:data-model-objects
+difficulty: 2
+created: '2026-12-06'
+status: active

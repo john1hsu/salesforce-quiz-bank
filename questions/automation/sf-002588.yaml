@@ -1,0 +1,17 @@
+id: sf-002588
+product_area: automation
+true_statement: Slack truncates messages over 40,000 characters, and Salesforce advises keeping messages sent from flow Slack actions to 4,000 characters or fewer.
+false_statement: Slack truncates messages over 4,000 characters, and Salesforce advises keeping messages sent from flow Slack actions to 1,000 characters or fewer.
+explanation: Slack's hard truncation point is 40,000 characters, while Salesforce's own guidance is a 4,000-character ceiling. The false statement shifts both numbers down.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/slack-actions-in-flow.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: ba70f9ffec2656c050a0f4b2b71841ce97e13864
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:slack-actions-in-flow
+difficulty: 2
+created: '2026-12-06'
+status: active

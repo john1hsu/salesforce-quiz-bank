@@ -1,0 +1,19 @@
+id: sf-002541
+product_area: development
+true_statement: An Apex transaction may issue at most 150 DML statements, and a DML call on a list of records counts as one statement.
+false_statement: An Apex transaction may issue at most 150 DML statements, and a DML call on a list counts as one statement per record in the list.
+explanation: The limit counts calls, not rows, so writing a whole list in one DML call uses a single statement. That is why collecting records and writing them once is the standard bulk pattern.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-dml.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: d68a6d8c8cc7f1b7a8c5b9fb430a41b7c4f4fcb0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-dml
+- kt:governor-limits
+- kt:bulkification
+difficulty: 2
+created: '2026-12-06'
+status: active

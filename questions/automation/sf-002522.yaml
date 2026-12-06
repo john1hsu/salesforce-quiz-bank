@@ -1,0 +1,18 @@
+id: sf-002522
+product_area: automation
+true_statement: Once persistent Flow Logging is set up for an org, logging is switched on or off flow by flow, and the Flow Logs tab lists each flow that has it enabled.
+false_statement: Once persistent Flow Logging is set up for an org, logging applies automatically to every active flow, and the Flow Logs tab lists any flows excluded from it.
+explanation: The org-level setup only makes logging possible; each flow is then enabled individually, which matters because every logged flow costs Data 360 credits. Nothing is logged org-wide by default.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-logging.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: b2d87cc5ac6ee5e716aaa52afe4ec5f9ff470371
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-logging
+- kt:automation-lightning-app
+difficulty: 2
+created: '2026-12-06'
+status: active

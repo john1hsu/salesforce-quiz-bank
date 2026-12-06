@@ -1,0 +1,17 @@
+id: sf-002595
+product_area: data-cloud-and-ai
+true_statement: Data 360 Document AI accepts files of up to 10 MB per extraction request, and password-protected PDFs aren't supported.
+false_statement: Data 360 Document AI accepts files of up to 50 MB per extraction request, and password-protected PDFs aren't supported.
+explanation: The architect guide caps each request at 10 MB, and dense documents can also run into the model's context window. An older blog's 20 MB figure is superseded, and 50 MB was never the limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-document-ai.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: d522153f91f8d05ae5eeb56eb23c9efc7100c9d5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-document-ai
+difficulty: 2
+created: '2026-12-06'
+status: active

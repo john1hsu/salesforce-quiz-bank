@@ -1,0 +1,18 @@
+id: sf-002540
+product_area: data-model
+true_statement: Since API version 15.0, writing a value longer than a text field allows fails with STRING_TOO_LONG unless the caller sets AllowFieldTruncationHeader.
+false_statement: Since API version 15.0, writing a value longer than a text field allows is silently truncated unless the caller sets AllowFieldTruncationHeader.
+explanation: Modern API versions reject over-length values with STRING_TOO_LONG; truncation happens only when the caller opts in with AllowFieldTruncationHeader. The false statement reverses that default.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/text-and-long-text-area-fields.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 9db86d1e3b134bdbce2398a9cd4ade0e555179bb
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:text-and-long-text-area-fields
+- kt:soap-api
+difficulty: 3
+created: '2026-12-06'
+status: active

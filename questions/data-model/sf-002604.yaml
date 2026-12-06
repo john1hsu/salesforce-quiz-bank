@@ -1,0 +1,19 @@
+id: sf-002604
+product_area: data-model
+true_statement: The Mass Transfer Records tool handles accounts, leads, service contracts and custom objects, but not opportunities, cases or activities.
+false_statement: The Mass Transfer Records tool handles accounts, leads, opportunities and cases, but not service contracts or custom objects.
+explanation: Opportunities, cases and activities are outside the tool's scope, so Salesforce points admins to Data Loader for them. Custom objects and service contracts are supported.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/mass-transfer-records.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 32ced2b7107d44576d77ecaca4d8d1db14ea196c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mass-transfer-records
+- kt:record-ownership
+- kt:data-loader
+difficulty: 2
+created: '2026-12-06'
+status: active

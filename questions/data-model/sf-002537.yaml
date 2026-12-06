@@ -1,0 +1,18 @@
+id: sf-002537
+product_area: data-model
+true_statement: When an Apex merge reparents child records to the master, those child records don't fire their own triggers.
+false_statement: When an Apex merge reparents child records to the master, those child records fire their update triggers like any reparenting edit.
+explanation: Merging contacts runs only contact delete and update triggers; reparented children such as opportunities stay silent. Rollups kept up by child triggers therefore won't recalculate on their own.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/merge-records.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: f46b121d04756cfc41cc0120195bdc61423b7af7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:merge-records
+- kt:apex-triggers
+difficulty: 3
+created: '2026-12-06'
+status: active

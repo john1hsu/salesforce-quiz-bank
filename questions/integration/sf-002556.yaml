@@ -1,0 +1,18 @@
+id: sf-002556
+product_area: integration
+true_statement: Anypoint MQ FIFO queues give strict ordering and exactly-once delivery, while standard queues give at-least-once delivery with no guaranteed order.
+false_statement: Anypoint MQ standard queues give strict ordering and exactly-once delivery, while FIFO queues give at-least-once delivery with no guaranteed order.
+explanation: FIFO queues trade throughput for ordering and exactly-once delivery. Standard queues allow far more in-flight messages but may deliver out of order and occasionally duplicate.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/anypoint-mq.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 95df5e68d703420c470b4026dd8d77e4c52a95a7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:anypoint-mq
+- kt:event-driven-architecture
+difficulty: 1
+created: '2026-12-06'
+status: active

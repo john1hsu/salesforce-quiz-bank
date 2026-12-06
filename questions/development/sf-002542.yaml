@@ -1,0 +1,18 @@
+id: sf-002542
+product_area: development
+true_statement: Apex lead conversion is done with the Database.convertLead method, which has no equivalent DML statement form.
+false_statement: Apex lead conversion can be done either with a convert DML statement or with the equivalent Database.convertLead method.
+explanation: Unlike insert, update or delete, lead conversion exists only as a Database class method. There is no convert keyword in Apex DML.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-dml.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: d68a6d8c8cc7f1b7a8c5b9fb430a41b7c4f4fcb0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-dml
+- kt:lead-conversion
+difficulty: 2
+created: '2026-12-06'
+status: active

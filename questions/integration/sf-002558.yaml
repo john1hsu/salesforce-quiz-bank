@@ -1,0 +1,17 @@
+id: sf-002558
+product_area: integration
+true_statement: An Anypoint MQ message exchange can bind up to 450 queues, but only 25 when routing rules are used.
+false_statement: An Anypoint MQ message exchange can bind up to 25 queues, but as many as 450 when routing rules are used.
+explanation: Plain fan-out exchanges support up to 450 bound queues; adding routing rules drops the cap to 25. The false statement reverses the two figures.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/anypoint-mq.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 95df5e68d703420c470b4026dd8d77e4c52a95a7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:anypoint-mq
+difficulty: 3
+created: '2026-12-06'
+status: active

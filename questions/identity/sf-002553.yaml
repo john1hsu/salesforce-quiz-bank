@@ -1,0 +1,18 @@
+id: sf-002553
+product_area: identity
+true_statement: A registration handler's createUser method may return a new, uninserted User record, and Salesforce inserts it.
+false_statement: A registration handler's createUser method must insert the new User record itself before returning it to Salesforce.
+explanation: createUser can hand back either an existing user or a new User that hasn't been saved yet; Salesforce performs the insert. The handler doesn't have to insert the user itself.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/registration-handler.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: c2f8b4d4307f410d27ccd988bfb8170187dea5ac
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:registration-handler
+- kt:apex-interfaces
+difficulty: 2
+created: '2026-12-06'
+status: active

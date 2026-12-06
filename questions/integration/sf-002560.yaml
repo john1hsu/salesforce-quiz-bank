@@ -1,0 +1,18 @@
+id: sf-002560
+product_area: integration
+true_statement: MuleSoft provisions a dedicated Salesforce org with an API Community Manager license, and existing Salesforce licenses can't be reused for it.
+false_statement: API Community Manager is installed into the customer's existing Salesforce org, reusing its current Experience Cloud licenses.
+explanation: ACM runs as a managed package in a Salesforce org that MuleSoft provisions as part of the license. Customers can't point it at their own org or reuse licenses they already hold.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/api-community-manager.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 1733399fcfb2fa731dcf4741aeed6332b1ee8716
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:api-community-manager
+- kt:experience-cloud
+difficulty: 2
+created: '2026-12-06'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002529
+product_area: data-cloud-and-ai
+true_statement: Data 360 Data Explorer shows at most 100 rows of an object, so larger result sets belong in the Query Editor.
+false_statement: Data 360 Data Explorer shows at most 2,000 rows of an object, so larger result sets belong in the Query Editor.
+explanation: The Data Explorer table stops at 100 rows, and its Copy SOQL output even carries a LIMIT 100 clause. For more rows, run the copied query in the Query Editor or use the Query API.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-data-explorer.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: dd373a06ae099c0689a74d3472895ae81bb8b5fd
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-data-explorer
+- kt:data-360-query-editor
+difficulty: 2
+created: '2026-12-06'
+status: active

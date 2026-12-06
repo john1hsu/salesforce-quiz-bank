@@ -1,0 +1,18 @@
+id: sf-002563
+product_area: platform-architecture
+true_statement: When the Configuration Converter converts a JavaScript button into a quick action or Lightning component, the original button is left untouched.
+false_statement: When the Configuration Converter converts a JavaScript button into a quick action or Lightning component, the original button is deleted.
+explanation: The converter creates a replacement alongside the original rather than removing it. Partial conversions are incomplete, so Salesforce warns against deploying them unchanged.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/lightning-experience-transition-assistant.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: cdf1e5dc697564c0cb4bdb1c2f3837c64b2fcee7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-experience-transition-assistant
+- kt:lightning-experience-configuration-converter
+difficulty: 2
+created: '2026-12-06'
+status: active

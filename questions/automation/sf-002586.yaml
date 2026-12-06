@@ -1,0 +1,18 @@
+id: sf-002586
+product_area: automation
+true_statement: If a legacy Slack flow action is given no Salesforce user ID, it runs as the Slack app rather than as a person.
+false_statement: If a legacy Slack flow action is given no Salesforce user ID, it fails, because the user ID is a required input.
+explanation: Only the Slack app ID and workspace ID are required; the Salesforce user ID is optional. Without it, the action acts as the Slack app itself.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/slack-actions-in-flow.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: ba70f9ffec2656c050a0f4b2b71841ce97e13864
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:slack-actions-in-flow
+- kt:slack-platform
+difficulty: 2
+created: '2026-12-06'
+status: active

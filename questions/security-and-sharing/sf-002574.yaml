@@ -1,0 +1,18 @@
+id: sf-002574
+product_area: security-and-sharing
+true_statement: A DKIM signature must list the From header field in its h= tag; otherwise the verifier ignores the signature and returns PERMFAIL.
+false_statement: A DKIM signature must list the Subject header field in its h= tag; otherwise the verifier ignores the signature and returns PERMFAIL.
+explanation: RFC 6376 makes From the one header that every signature has to cover. Subject is commonly signed but not mandatory.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/domainkeys-identified-mail.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 49569a44db03293cfa0900a26511f72d99a5b0bc
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:domainkeys-identified-mail
+- kt:email-authentication
+difficulty: 2
+created: '2026-12-06'
+status: active

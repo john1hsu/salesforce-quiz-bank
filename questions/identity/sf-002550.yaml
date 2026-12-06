@@ -1,0 +1,19 @@
+id: sf-002550
+product_area: identity
+true_statement: In the Salesforce asset token flow, the client exchanges an ordinary Salesforce access token for an asset token using the RFC 8693 token-exchange grant.
+false_statement: In the Salesforce asset token flow, the client exchanges an ordinary Salesforce access token for an asset token using the RFC 8628 device authorization grant.
+explanation: The asset token request posts the access token as subject_token with the token-exchange grant type from RFC 8693. RFC 8628 defines the device flow, which is a different flow for human-approved device sign-in.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/asset-token-flow.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 0be48e9bc35bdce6e36329db5488380470af8784
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:asset-token-flow
+- kt:oauth-2-0
+- kt:token-exchange-flow
+difficulty: 2
+created: '2026-12-06'
+status: active

@@ -1,0 +1,19 @@
+id: sf-002584
+product_area: automation
+true_statement: Cases, leads and custom object records reach an Omni-Channel flow by being passed from a parent flow that calls it as a subflow.
+false_statement: Cases, leads and custom object records reach an Omni-Channel flow by assigning the flow directly to the object in its routing configuration.
+explanation: Only real-time channels assign the flow directly to a channel. Non-real-time records are routed by calling the Omni-Channel flow as a subflow from, for example, a record-triggered flow on case creation.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/omni-channel-flow.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 8fd571e4c14eba65c41cf3d17fef125f36b4747f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omni-channel-flow
+- kt:subflows
+- kt:record-triggered-flow
+difficulty: 2
+created: '2026-12-06'
+status: active

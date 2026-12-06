@@ -1,0 +1,18 @@
+id: sf-002534
+product_area: data-cloud-and-ai
+true_statement: In Data 360 SQL, a record is uniquely identified by combining its primary ID with the key qualifier field KQ_Id__c, which records its source.
+false_statement: In Data 360 SQL, a record is uniquely identified by its primary ID alone, because the key qualifier field KQ_Id__c is used only for display.
+explanation: The same primary ID can arrive from different sources, so uniqueness comes from the primary ID plus the KQ_Id__c key qualifier. That is also why joins should include key qualifiers.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-query-editor.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 051a24df0c717b7bd7144315023b199020d4d8e1
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-query-editor
+- kt:data-360-sql
+difficulty: 3
+created: '2026-12-06'
+status: active

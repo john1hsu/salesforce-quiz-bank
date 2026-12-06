@@ -1,0 +1,17 @@
+id: sf-002557
+product_area: integration
+true_statement: An Anypoint MQ message can be at most 10 MB, so larger data calls for splitting the message or a claim-check pattern with blob storage.
+false_statement: An Anypoint MQ message can be at most 1 MB, so larger data calls for splitting the message or a claim-check pattern with blob storage.
+explanation: The per-message cap is 10 MB, and payloads converted to strings can grow past it. 1 MB is the Salesforce event bus message limit, not Anypoint MQ's.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/anypoint-mq.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 95df5e68d703420c470b4026dd8d77e4c52a95a7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:anypoint-mq
+difficulty: 2
+created: '2026-12-06'
+status: active

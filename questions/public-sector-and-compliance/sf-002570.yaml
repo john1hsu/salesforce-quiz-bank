@@ -1,0 +1,18 @@
+id: sf-002570
+product_area: public-sector-and-compliance
+true_statement: Anypoint Studio isn't part of MuleSoft Government Cloud, so teams build applications offline and deploy them to the government control plane manually.
+false_statement: Anypoint Code Builder is the supported IDE for MuleSoft Government Cloud, deploying applications straight to the government control plane.
+explanation: 'Neither IDE is integrated: Studio sits outside the environment and Code Builder is listed as unsupported. Apps are built offline and deployed to the government control plane by hand.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/mulesoft-government-cloud.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: dc4a6b336a748afee86a1a4df261545f80772862
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mulesoft-government-cloud
+- kt:mulesoft-anypoint-platform
+difficulty: 2
+created: '2026-12-06'
+status: active

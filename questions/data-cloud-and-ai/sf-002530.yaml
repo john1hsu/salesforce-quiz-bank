@@ -1,0 +1,17 @@
+id: sf-002530
+product_area: data-cloud-and-ai
+true_statement: In Data 360 Data Explorer, null or empty Boolean fields always display as false, so the view can't be used to audit missing Booleans.
+false_statement: In Data 360 Data Explorer, null or empty Boolean fields display as blank cells, so the view is a reliable way to audit missing Booleans.
+explanation: Data Explorer renders a missing Boolean as false, hiding the difference between an explicit false and no value. Querying the data is the way to find genuinely empty Booleans.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-data-explorer.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: dd373a06ae099c0689a74d3472895ae81bb8b5fd
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-data-explorer
+difficulty: 3
+created: '2026-12-06'
+status: active

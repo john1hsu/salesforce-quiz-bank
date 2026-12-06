@@ -1,0 +1,18 @@
+id: sf-002523
+product_area: clouds-and-products
+true_statement: Email-to-Case accepts at most 250 inbound emails per case per day, counted over a rolling 24-hour window.
+false_statement: Email-to-Case accepts at most 1,000 inbound emails per case per day, counted over a rolling 24-hour window.
+explanation: The per-case cap is 250 emails in any rolling 24 hours. The 1,000 figure belongs to the separate org-wide email services allowance, which is counted per user license.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/email-to-case.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: c868dbe5111a39f730e196a4aaf7e0550cbbbccc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:email-to-case
+- kt:service-cloud
+difficulty: 2
+created: '2026-12-06'
+status: active

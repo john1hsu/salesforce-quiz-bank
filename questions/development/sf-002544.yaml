@@ -1,0 +1,17 @@
+id: sf-002544
+product_area: development
+true_statement: When Translation Workbench has no translation of a customized component for a user's language, the user sees the org's default-language value.
+false_statement: When Translation Workbench has no translation of a customized component for a user's language, the user sees the value in English regardless of the org default.
+explanation: Missing translations fall back to the org's default language, which may or may not be English. That same fallback is what users of a deactivated language see.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/translation-workbench.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: e3a236f711a818f758aa60de868a55e9a51e0439
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:translation-workbench
+difficulty: 1
+created: '2026-12-06'
+status: active

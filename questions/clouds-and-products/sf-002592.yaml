@@ -1,0 +1,18 @@
+id: sf-002592
+product_area: clouds-and-products
+true_statement: Pipeline Inspection metrics roll up cumulatively by default, so its Best Case metric also counts Commit and Closed Won deals.
+false_statement: Pipeline Inspection metrics roll up by single category by default, so its Best Case metric counts only deals in the Best Case category.
+explanation: The default is cumulative, with each metric including the later categories. Admins can switch to single-category rollup, which changes what every metric means.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/pipeline-inspection.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 14e1240908645ba516f6c784b6727f9c67289feb
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:pipeline-inspection
+- kt:collaborative-forecasts
+difficulty: 2
+created: '2026-12-06'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002552
+product_area: identity
+true_statement: The AssetTokenEvent published after each asset token exchange can be consumed by Apex triggers, Pub/Sub API and CometD, but not by flows.
+false_statement: The AssetTokenEvent published after each asset token exchange can be consumed by flows and Apex triggers, but not by Pub/Sub API or CometD.
+explanation: AssetTokenEvent supports code and streaming subscribers but not flows or processes, and it can't be queried with SOQL. The false statement swaps which subscribers are supported.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/asset-token-flow.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 0be48e9bc35bdce6e36329db5488380470af8784
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:asset-token-flow
+- kt:platform-events
+difficulty: 3
+created: '2026-12-06'
+status: active

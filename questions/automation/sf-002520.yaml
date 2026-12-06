@@ -1,0 +1,19 @@
+id: sf-002520
+product_area: automation
+true_statement: Flow Logging persists each logged run's completion time, status and errors in Data 360 data model objects instead of short-lived debug logs.
+false_statement: Flow Logging persists each logged run's completion time, status and errors in a core-org big object instead of short-lived debug logs.
+explanation: Persistent flow run data is written to Data 360, which is why Data 360 must be set up first and why logging consumes credits. It isn't stored in a big object in the core org.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-logging.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: b2d87cc5ac6ee5e716aaa52afe4ec5f9ff470371
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-logging
+- kt:data-cloud
+- kt:data-model-objects
+difficulty: 1
+created: '2026-12-06'
+status: active

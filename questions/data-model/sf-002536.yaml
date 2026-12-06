@@ -1,0 +1,19 @@
+id: sf-002536
+product_area: data-model
+true_statement: In an Apex merge, the losing records' MasterRecordId field is populated only in the after delete trigger context.
+false_statement: In an Apex merge, the losing records' MasterRecordId field is populated already in the before delete trigger context.
+explanation: The system stamps MasterRecordId while deleting the losers, between before delete and after delete. Trigger code that needs to know which record survived must look in after delete.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/merge-records.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: f46b121d04756cfc41cc0120195bdc61423b7af7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:merge-records
+- kt:apex-triggers
+- kt:order-of-execution
+difficulty: 3
+created: '2026-12-06'
+status: active

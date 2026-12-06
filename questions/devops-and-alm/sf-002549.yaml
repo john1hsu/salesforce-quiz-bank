@@ -1,0 +1,18 @@
+id: sf-002549
+product_area: devops-and-alm
+true_statement: A SandboxPostCopy class used when cloning a sandbox must exist in the source sandbox, not only in the production org.
+false_statement: A SandboxPostCopy class used when cloning a sandbox must exist in the production org, and the source sandbox doesn't need a copy of it.
+explanation: Because the clone's metadata comes from the source sandbox, the post-copy class has to be present there. Having it only in production isn't enough for a clone.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/sandbox-cloning.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: c368675f5b7811e19331b8f4137654a072cd6a59
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:sandbox-cloning
+- kt:sandboxpostcopy-interface
+difficulty: 3
+created: '2026-12-06'
+status: active

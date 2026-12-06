@@ -1,0 +1,17 @@
+id: sf-002555
+product_area: identity
+true_statement: The Auth.ConfirmUserRegistrationHandler interface adds a confirmUser() step during updates to check that the external identity still maps to the right user.
+false_statement: The Auth.ConfirmUserRegistrationHandler interface adds a confirmUser() step only during first-time user creation to check the external identity's email.
+explanation: confirmUser() is a companion step that runs on updates, re-checking that the external identity is linked to the correct Salesforce user. It isn't limited to user creation.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/registration-handler.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: c2f8b4d4307f410d27ccd988bfb8170187dea5ac
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:registration-handler
+difficulty: 3
+created: '2026-12-06'
+status: active

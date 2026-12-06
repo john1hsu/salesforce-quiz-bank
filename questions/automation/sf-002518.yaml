@@ -1,0 +1,18 @@
+id: sf-002518
+product_area: automation
+true_statement: The FlowSettings field enableFlowsLightningApp first appears in Metadata API version 68.0, so a deployment pinned to an older API version can't carry it.
+false_statement: The FlowSettings field enableFlowsLightningApp first appears in Metadata API version 61.0, so any deployment from Summer '24 onward can carry it.
+explanation: The Metadata API guide lists the switch as new in version 68.0 (Winter '27), even though the app itself dates back to Summer '24. Deployments using an earlier API version simply can't include the setting.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/automation-lightning-app.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: a284457e980c150b63f7c35f2203dc9b150ecccf
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:automation-lightning-app
+- kt:metadata-api
+difficulty: 3
+created: '2026-12-06'
+status: active

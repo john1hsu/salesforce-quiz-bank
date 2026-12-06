@@ -1,0 +1,18 @@
+id: sf-002583
+product_area: automation
+true_statement: An Omni-Channel flow needs a Text input variable with the API name recordId, which receives the ID of the work record being routed.
+false_statement: An Omni-Channel flow needs a Text input variable with the API name workItemId, which receives the ID of the work record being routed.
+explanation: The flow is handed the work record, such as a voice call or messaging session, through an input-enabled Text variable named recordId. Route Work then uses that variable.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/omni-channel-flow.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 8fd571e4c14eba65c41cf3d17fef125f36b4747f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omni-channel-flow
+- kt:flow-builder
+difficulty: 2
+created: '2026-12-06'
+status: active

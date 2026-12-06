@@ -1,0 +1,17 @@
+id: sf-002528
+product_area: clouds-and-products
+true_statement: Web-to-Case forms don't support attachments, and a form posted as multipart/form-data creates no case.
+false_statement: Web-to-Case forms support file attachments, provided the form is posted as multipart/form-data.
+explanation: Attachments aren't supported at all, and a multipart/form-data post produces no case. Scenarios needing file uploads are better served by an Experience Cloud site or a custom integration.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/web-to-case.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: c108b6554bd0b7526d62dc3e2ea0c78d86fbd56c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:web-to-case
+difficulty: 2
+created: '2026-12-06'
+status: active

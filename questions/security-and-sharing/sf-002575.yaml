@@ -1,0 +1,17 @@
+id: sf-002575
+product_area: security-and-sharing
+true_statement: Under RFC 8301, DKIM signers must sign with rsa-sha256, and rsa-sha1 must not be used for signing or verifying.
+false_statement: Under RFC 8301, DKIM signers should prefer rsa-sha256, but rsa-sha1 is still accepted for signing and verifying.
+explanation: RFC 8301 moved rsa-sha1 to historic status, ruling it out entirely. rsa-sha256 is now the required signing algorithm.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/domainkeys-identified-mail.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 49569a44db03293cfa0900a26511f72d99a5b0bc
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:domainkeys-identified-mail
+difficulty: 2
+created: '2026-12-06'
+status: active

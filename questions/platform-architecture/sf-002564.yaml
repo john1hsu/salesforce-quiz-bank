@@ -1,0 +1,18 @@
+id: sf-002564
+product_area: platform-architecture
+true_statement: The Transition Assistant's Scheduled Switcher moves Lightning-enabled users back out of Salesforce Classic on a daily or weekly schedule.
+false_statement: The Transition Assistant's Scheduled Switcher permanently removes the Switch to Salesforce Classic link for Lightning-enabled users.
+explanation: The Scheduled Switcher periodically returns users to Lightning but leaves the switch link in place. Removing the link entirely is the job of the Hide Option to Switch to Salesforce Classic permission.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/lightning-experience-transition-assistant.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: cdf1e5dc697564c0cb4bdb1c2f3837c64b2fcee7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-experience-transition-assistant
+- kt:salesforce-classic
+difficulty: 2
+created: '2026-12-06'
+status: active

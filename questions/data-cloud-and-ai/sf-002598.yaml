@@ -1,0 +1,19 @@
+id: sf-002598
+product_area: data-cloud-and-ai
+true_statement: The Data 360 Profile Insights app on a Profile Explorer page displays a single measure taken from a calculated insight you choose.
+false_statement: The Data 360 Profile Insights app on a Profile Explorer page displays every measure from all calculated insights linked to the unified individual.
+explanation: Profile Insights surfaces one measure from one chosen calculated insight, so admins have to decide which metric matters most. It doesn't list all insight measures.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-profile-explorer.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: b2f1481d9ff021085c0ad2949b6a846403813b2b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-profile-explorer
+- kt:calculated-insights
+- kt:lightning-app-builder
+difficulty: 2
+created: '2026-12-06'
+status: active

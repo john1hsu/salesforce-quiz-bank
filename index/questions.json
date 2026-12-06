@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 2504,
- "active": 2504,
+ "count": 2592,
+ "active": 2592,
  "questions": [
   {
    "id": "sf-000001",
@@ -42892,6 +42892,1496 @@
    "difficulty": 3,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/minimum-viable-product.md"
+  },
+  {
+   "id": "sf-002517",
+   "area": "automation",
+   "t": "The Automation Lightning App stays off until an admin selects Enable the Automation Lightning App on the Process Automation Settings page in Setup.",
+   "f": "The Automation Lightning App stays off until an admin enables it for each profile from the App Manager page in Setup.",
+   "x": "The app is switched on with a single checkbox in Process Automation Settings, not through App Manager. Enabling it doesn't grant flow access by itself; users still need Manage Flow.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:automation-lightning-app",
+    "kt:process-automation-settings"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/automation-lightning-app.md"
+  },
+  {
+   "id": "sf-002518",
+   "area": "automation",
+   "t": "The FlowSettings field enableFlowsLightningApp first appears in Metadata API version 68.0, so a deployment pinned to an older API version can't carry it.",
+   "f": "The FlowSettings field enableFlowsLightningApp first appears in Metadata API version 61.0, so any deployment from Summer '24 onward can carry it.",
+   "x": "The Metadata API guide lists the switch as new in version 68.0 (Winter '27), even though the app itself dates back to Summer '24. Deployments using an earlier API version simply can't include the setting.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:automation-lightning-app",
+    "kt:metadata-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/automation-lightning-app.md"
+  },
+  {
+   "id": "sf-002519",
+   "area": "automation",
+   "t": "When isManageFlowRequiredForAutomationCharts is on, users with only View Setup and Configuration see just the Total Started Automations by Process Type chart on Automation Home.",
+   "f": "When isManageFlowRequiredForAutomationCharts is on, users with only View Setup and Configuration see every Automation Home chart except Total Started Automations by Process Type.",
+   "x": "The setting reserves the full chart set for Manage Flow users and leaves View Setup users with one chart, Total Started Automations by Process Type. The false statement flips which chart they keep.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:automation-lightning-app"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/automation-lightning-app.md"
+  },
+  {
+   "id": "sf-002520",
+   "area": "automation",
+   "t": "Flow Logging persists each logged run's completion time, status and errors in Data 360 data model objects instead of short-lived debug logs.",
+   "f": "Flow Logging persists each logged run's completion time, status and errors in a core-org big object instead of short-lived debug logs.",
+   "x": "Persistent flow run data is written to Data 360, which is why Data 360 must be set up first and why logging consumes credits. It isn't stored in a big object in the core org.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-logging",
+    "kt:data-cloud",
+    "kt:data-model-objects"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-logging.md"
+  },
+  {
+   "id": "sf-002521",
+   "area": "automation",
+   "t": "In Flow Logging data, the Flow Run object describes one execution of a flow, and its child Flow Element Run object records the individual element executions.",
+   "f": "In Flow Logging data, the Flow Run object describes one execution of a flow, and its child Flow Interview Step object records the individual element executions.",
+   "x": "Run data is modelled as a Flow Run DMO keyed on Flow Run ID with a Flow Element Run child for each element that executed. There is no Flow Interview Step object in this model.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-logging",
+    "kt:data-model-objects"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-logging.md"
+  },
+  {
+   "id": "sf-002522",
+   "area": "automation",
+   "t": "Once persistent Flow Logging is set up for an org, logging is switched on or off flow by flow, and the Flow Logs tab lists each flow that has it enabled.",
+   "f": "Once persistent Flow Logging is set up for an org, logging applies automatically to every active flow, and the Flow Logs tab lists any flows excluded from it.",
+   "x": "The org-level setup only makes logging possible; each flow is then enabled individually, which matters because every logged flow costs Data 360 credits. Nothing is logged org-wide by default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-logging",
+    "kt:automation-lightning-app"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-logging.md"
+  },
+  {
+   "id": "sf-002523",
+   "area": "clouds-and-products",
+   "t": "Email-to-Case accepts at most 250 inbound emails per case per day, counted over a rolling 24-hour window.",
+   "f": "Email-to-Case accepts at most 1,000 inbound emails per case per day, counted over a rolling 24-hour window.",
+   "x": "The per-case cap is 250 emails in any rolling 24 hours. The 1,000 figure belongs to the separate org-wide email services allowance, which is counted per user license.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-to-case",
+    "kt:service-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/email-to-case.md"
+  },
+  {
+   "id": "sf-002524",
+   "area": "clouds-and-products",
+   "t": "Setting an explicit Case Owner on an Email-to-Case routing address bypasses auto-assignment rules, so owners and queue members aren't notified by default.",
+   "f": "Setting an explicit Case Owner on an Email-to-Case routing address is overridden by the active case assignment rule, which then notifies the new owner.",
+   "x": "A case owner chosen on the routing address takes the place of assignment rules, which is why the usual owner and queue notifications don't fire unless you arrange them. Assignment rules apply only when no explicit owner is set.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-to-case",
+    "kt:assignment-rules",
+    "kt:queues"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/email-to-case.md"
+  },
+  {
+   "id": "sf-002525",
+   "area": "clouds-and-products",
+   "t": "Because Email-to-Case creates cases through the API, a custom text field whose default value exceeds the field length makes case creation fail.",
+   "f": "Because Email-to-Case creates cases through the API, a custom text field whose default value exceeds the field length is silently truncated on the new case.",
+   "x": "Over-length default values cause API inserts to fail, so emails quietly stop becoming cases. Truncation is what happens with manual entry in the UI, not with the API path Email-to-Case uses.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-to-case"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/email-to-case.md"
+  },
+  {
+   "id": "sf-002526",
+   "area": "clouds-and-products",
+   "t": "Web-to-Case can create up to 5,000 cases in a 24-hour period, and Salesforce Support can raise that daily limit.",
+   "f": "Web-to-Case can create up to 500 cases in a 24-hour period, and Salesforce Support can raise that daily limit.",
+   "x": "The default ceiling is 5,000 new cases per 24 hours, which a Support case can raise temporarily. 500 understates the limit by a factor of ten.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:web-to-case",
+    "kt:service-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/web-to-case.md"
+  },
+  {
+   "id": "sf-002527",
+   "area": "clouds-and-products",
+   "t": "Over-limit Web-to-Case requests wait in a pending queue shared with Web-to-Lead, which holds 50,000 requests in total before new ones are rejected.",
+   "f": "Over-limit Web-to-Case requests wait in a pending queue kept separate from Web-to-Lead's, which holds 50,000 case requests of its own before new ones are rejected.",
+   "x": "Web-to-Case and Web-to-Lead overflow into one shared 50,000-request queue, so a spam flood on one form can crowd out the other. Requests rejected after the queue is full can't be recovered.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:web-to-case",
+    "kt:web-to-lead"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/web-to-case.md"
+  },
+  {
+   "id": "sf-002528",
+   "area": "clouds-and-products",
+   "t": "Web-to-Case forms don't support attachments, and a form posted as multipart/form-data creates no case.",
+   "f": "Web-to-Case forms support file attachments, provided the form is posted as multipart/form-data.",
+   "x": "Attachments aren't supported at all, and a multipart/form-data post produces no case. Scenarios needing file uploads are better served by an Experience Cloud site or a custom integration.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:web-to-case"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/web-to-case.md"
+  },
+  {
+   "id": "sf-002529",
+   "area": "data-cloud-and-ai",
+   "t": "Data 360 Data Explorer shows at most 100 rows of an object, so larger result sets belong in the Query Editor.",
+   "f": "Data 360 Data Explorer shows at most 2,000 rows of an object, so larger result sets belong in the Query Editor.",
+   "x": "The Data Explorer table stops at 100 rows, and its Copy SOQL output even carries a LIMIT 100 clause. For more rows, run the copied query in the Query Editor or use the Query API.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-data-explorer",
+    "kt:data-360-query-editor"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-data-explorer.md"
+  },
+  {
+   "id": "sf-002530",
+   "area": "data-cloud-and-ai",
+   "t": "In Data 360 Data Explorer, null or empty Boolean fields always display as false, so the view can't be used to audit missing Booleans.",
+   "f": "In Data 360 Data Explorer, null or empty Boolean fields display as blank cells, so the view is a reliable way to audit missing Booleans.",
+   "x": "Data Explorer renders a missing Boolean as false, hiding the difference between an explicit false and no value. Querying the data is the way to find genuinely empty Booleans.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-data-explorer"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-data-explorer.md"
+  },
+  {
+   "id": "sf-002531",
+   "area": "data-cloud-and-ai",
+   "t": "When a Data Explorer table has more than 10 columns, its Copy SOQL action includes only the 10 columns that are visible.",
+   "f": "When a Data Explorer table has more than 10 columns, its Copy SOQL action includes every field on the object, visible or not.",
+   "x": "Copy SOQL reflects the visible table, and with more than 10 columns only the ten shown make it into the query. Add the missing fields by hand before running it elsewhere.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-data-explorer",
+    "kt:soql"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-data-explorer.md"
+  },
+  {
+   "id": "sf-002532",
+   "area": "data-cloud-and-ai",
+   "t": "A Data 360 Query Editor workspace is tied to the data space chosen when it is created; to query another data space you create a new workspace.",
+   "f": "A Data 360 Query Editor workspace can switch to a different data space at any time from its settings, keeping its saved queries.",
+   "x": "The data space is fixed at workspace creation and sets both what data is reachable and which security applies. If the wrong one was picked, the documented fix is a new workspace.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-query-editor",
+    "kt:data-spaces"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-query-editor.md"
+  },
+  {
+   "id": "sf-002533",
+   "area": "data-cloud-and-ai",
+   "t": "Calculated insights and streaming data transforms use a different SQL dialect from Query Editor, so a query that runs in Query Editor may not be valid there.",
+   "f": "Calculated insights and streaming data transforms use the same Data 360 SQL dialect as Query Editor, so a query that runs in Query Editor is valid there too.",
+   "x": "Query Editor speaks Data 360 SQL, shared with the Query API and Tableau Hyper API. Calculated insights and streaming transforms use another dialect, so drafts need checking before reuse.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-query-editor",
+    "kt:data-360-sql",
+    "kt:calculated-insights"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-query-editor.md"
+  },
+  {
+   "id": "sf-002534",
+   "area": "data-cloud-and-ai",
+   "t": "In Data 360 SQL, a record is uniquely identified by combining its primary ID with the key qualifier field KQ_Id__c, which records its source.",
+   "f": "In Data 360 SQL, a record is uniquely identified by its primary ID alone, because the key qualifier field KQ_Id__c is used only for display.",
+   "x": "The same primary ID can arrive from different sources, so uniqueness comes from the primary ID plus the KQ_Id__c key qualifier. That is also why joins should include key qualifiers.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-query-editor",
+    "kt:data-360-sql"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-query-editor.md"
+  },
+  {
+   "id": "sf-002535",
+   "area": "data-model",
+   "t": "A single Salesforce merge combines at most three records of the same object: one master record plus up to two duplicates.",
+   "f": "A single Salesforce merge combines at most five records of the same object: one master record plus up to four duplicates.",
+   "x": "Both the UI and the Apex merge operation cap a merge at three records, the master and two duplicates, all of one sObject type. Larger duplicate sets need several merges.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:merge-records",
+    "kt:duplicate-management"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/merge-records.md"
+  },
+  {
+   "id": "sf-002536",
+   "area": "data-model",
+   "t": "In an Apex merge, the losing records' MasterRecordId field is populated only in the after delete trigger context.",
+   "f": "In an Apex merge, the losing records' MasterRecordId field is populated already in the before delete trigger context.",
+   "x": "The system stamps MasterRecordId while deleting the losers, between before delete and after delete. Trigger code that needs to know which record survived must look in after delete.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:merge-records",
+    "kt:apex-triggers",
+    "kt:order-of-execution"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/merge-records.md"
+  },
+  {
+   "id": "sf-002537",
+   "area": "data-model",
+   "t": "When an Apex merge reparents child records to the master, those child records don't fire their own triggers.",
+   "f": "When an Apex merge reparents child records to the master, those child records fire their update triggers like any reparenting edit.",
+   "x": "Merging contacts runs only contact delete and update triggers; reparented children such as opportunities stay silent. Rollups kept up by child triggers therefore won't recalculate on their own.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:merge-records",
+    "kt:apex-triggers"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/merge-records.md"
+  },
+  {
+   "id": "sf-002538",
+   "area": "data-model",
+   "t": "A new Text Area (Long) custom field's length defaults to 32,768 characters, though the admin can set any length from 256 upward.",
+   "f": "A new Text Area (Long) custom field's length defaults to 255 characters, though the admin can set any length from 256 upward.",
+   "x": "The long text type starts at a 32,768-character default and can be sized between 256 and the maximum. 255 is the cap for Text and Text Area, not the long type's default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:text-and-long-text-area-fields",
+    "kt:custom-fields"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/text-and-long-text-area-fields.md"
+  },
+  {
+   "id": "sf-002539",
+   "area": "data-model",
+   "t": "SOQL can't use a long text area field in a WHERE condition, so textarea values have to be filtered while processing the query results.",
+   "f": "SOQL can use a long text area field in a WHERE condition only with the LIKE operator, so textarea values can be filtered in the query itself.",
+   "x": "Long text area fields are not filterable in SOQL at all, along with encrypted and base64 fields. Filtering has to happen in Apex or the client after the rows come back.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:text-and-long-text-area-fields",
+    "kt:soql"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/text-and-long-text-area-fields.md"
+  },
+  {
+   "id": "sf-002540",
+   "area": "data-model",
+   "t": "Since API version 15.0, writing a value longer than a text field allows fails with STRING_TOO_LONG unless the caller sets AllowFieldTruncationHeader.",
+   "f": "Since API version 15.0, writing a value longer than a text field allows is silently truncated unless the caller sets AllowFieldTruncationHeader.",
+   "x": "Modern API versions reject over-length values with STRING_TOO_LONG; truncation happens only when the caller opts in with AllowFieldTruncationHeader. The false statement reverses that default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:text-and-long-text-area-fields",
+    "kt:soap-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/text-and-long-text-area-fields.md"
+  },
+  {
+   "id": "sf-002541",
+   "area": "development",
+   "t": "An Apex transaction may issue at most 150 DML statements, and a DML call on a list of records counts as one statement.",
+   "f": "An Apex transaction may issue at most 150 DML statements, and a DML call on a list counts as one statement per record in the list.",
+   "x": "The limit counts calls, not rows, so writing a whole list in one DML call uses a single statement. That is why collecting records and writing them once is the standard bulk pattern.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-dml",
+    "kt:governor-limits",
+    "kt:bulkification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-dml.md"
+  },
+  {
+   "id": "sf-002542",
+   "area": "development",
+   "t": "Apex lead conversion is done with the Database.convertLead method, which has no equivalent DML statement form.",
+   "f": "Apex lead conversion can be done either with a convert DML statement or with the equivalent Database.convertLead method.",
+   "x": "Unlike insert, update or delete, lead conversion exists only as a Database class method. There is no convert keyword in Apex DML.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-dml",
+    "kt:lead-conversion"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-dml.md"
+  },
+  {
+   "id": "sf-002543",
+   "area": "development",
+   "t": "Database.insert and Database.update both report per-record outcomes as Database.SaveResult objects, while Database.delete returns Database.DeleteResult objects.",
+   "f": "Database.insert returns Database.SaveResult objects, while Database.update reports per-record outcomes as Database.UpdateResult objects.",
+   "x": "Insert and update share the SaveResult type; upsert and delete have their own UpsertResult and DeleteResult. There is no UpdateResult class.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-dml"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-dml.md"
+  },
+  {
+   "id": "sf-002544",
+   "area": "development",
+   "t": "When Translation Workbench has no translation of a customized component for a user's language, the user sees the org's default-language value.",
+   "f": "When Translation Workbench has no translation of a customized component for a user's language, the user sees the value in English regardless of the org default.",
+   "x": "Missing translations fall back to the org's default language, which may or may not be English. That same fallback is what users of a deactivated language see.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:translation-workbench"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/translation-workbench.md"
+  },
+  {
+   "id": "sf-002545",
+   "area": "development",
+   "t": "Deactivating a Translation Workbench language keeps its translations stored, but users who selected that language see default-language values until it's reactivated.",
+   "f": "Deactivating a Translation Workbench language deletes its stored translations, so they must be re-imported if the language is reactivated later.",
+   "x": "Deactivation hides translations rather than removing them; they come back when the language is reactivated. The risk is that affected users quietly see default-language text in the meantime.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:translation-workbench"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/translation-workbench.md"
+  },
+  {
+   "id": "sf-002546",
+   "area": "development",
+   "t": "In a Developer Edition org that contains a managed package with translations, Translation Workbench can't be disabled once it has been enabled.",
+   "f": "In a Developer Edition org that contains a managed package with translations, Translation Workbench can be disabled only after uninstalling that package's translations.",
+   "x": "In that situation the Disable option is simply unavailable for good, so enabling the workbench there is a one-way decision. There is no documented path to disable it by removing the package's translations.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:translation-workbench",
+    "kt:second-generation-managed-packages"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/translation-workbench.md"
+  },
+  {
+   "id": "sf-002547",
+   "area": "devops-and-alm",
+   "t": "A cloned sandbox uses the same license type as its source sandbox, so cloning a Full sandbox needs a free Full sandbox license.",
+   "f": "A cloned sandbox always uses a Developer sandbox license, whatever the source sandbox's type, so cloning a Full sandbox needs a free Developer license.",
+   "x": "Clones inherit the source's license type, along with its storage and refresh interval. Cloning a Full sandbox therefore consumes another Full license.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:sandbox-cloning",
+    "kt:sandbox-types"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandbox-cloning.md"
+  },
+  {
+   "id": "sf-002548",
+   "area": "devops-and-alm",
+   "t": "If a cloned sandbox's source sandbox has been deleted, refreshing the clone copies from the production org instead.",
+   "f": "If a cloned sandbox's source sandbox has been deleted, the clone can no longer be refreshed and must be recreated from production.",
+   "x": "With the source gone, the refresh simply falls back to production as its source. The Create From value can also be pointed at another sandbox or at production deliberately.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:sandbox-cloning"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandbox-cloning.md"
+  },
+  {
+   "id": "sf-002549",
+   "area": "devops-and-alm",
+   "t": "A SandboxPostCopy class used when cloning a sandbox must exist in the source sandbox, not only in the production org.",
+   "f": "A SandboxPostCopy class used when cloning a sandbox must exist in the production org, and the source sandbox doesn't need a copy of it.",
+   "x": "Because the clone's metadata comes from the source sandbox, the post-copy class has to be present there. Having it only in production isn't enough for a clone.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:sandbox-cloning",
+    "kt:sandboxpostcopy-interface"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandbox-cloning.md"
+  },
+  {
+   "id": "sf-002550",
+   "area": "identity",
+   "t": "In the Salesforce asset token flow, the client exchanges an ordinary Salesforce access token for an asset token using the RFC 8693 token-exchange grant.",
+   "f": "In the Salesforce asset token flow, the client exchanges an ordinary Salesforce access token for an asset token using the RFC 8628 device authorization grant.",
+   "x": "The asset token request posts the access token as subject_token with the token-exchange grant type from RFC 8693. RFC 8628 defines the device flow, which is a different flow for human-approved device sign-in.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:asset-token-flow",
+    "kt:oauth-2-0",
+    "kt:token-exchange-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/asset-token-flow.md"
+  },
+  {
+   "id": "sf-002551",
+   "area": "identity",
+   "t": "When an asset token request's actor token includes a cnf claim with the device's public key, the actor token must be signed by the matching private key.",
+   "f": "When an asset token request's actor token includes a cnf claim with the device's public key, the actor token must be signed by the org's certificate instead.",
+   "x": "The cnf claim holds the device's RSA public key as a JWK and gives proof of possession, so the device signs the actor token with its own private key. Leaving cnf out means anyone holding the asset token can present it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:asset-token-flow",
+    "kt:json-web-token"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/asset-token-flow.md"
+  },
+  {
+   "id": "sf-002552",
+   "area": "identity",
+   "t": "The AssetTokenEvent published after each asset token exchange can be consumed by Apex triggers, Pub/Sub API and CometD, but not by flows.",
+   "f": "The AssetTokenEvent published after each asset token exchange can be consumed by flows and Apex triggers, but not by Pub/Sub API or CometD.",
+   "x": "AssetTokenEvent supports code and streaming subscribers but not flows or processes, and it can't be queried with SOQL. The false statement swaps which subscribers are supported.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:asset-token-flow",
+    "kt:platform-events"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/asset-token-flow.md"
+  },
+  {
+   "id": "sf-002553",
+   "area": "identity",
+   "t": "A registration handler's createUser method may return a new, uninserted User record, and Salesforce inserts it.",
+   "f": "A registration handler's createUser method must insert the new User record itself before returning it to Salesforce.",
+   "x": "createUser can hand back either an existing user or a new User that hasn't been saved yet; Salesforce performs the insert. The handler doesn't have to insert the user itself.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:registration-handler",
+    "kt:apex-interfaces"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/registration-handler.md"
+  },
+  {
+   "id": "sf-002554",
+   "area": "identity",
+   "t": "In Auth.RegistrationHandler, updateUser runs when someone who has already logged in through that auth provider logs in again.",
+   "f": "In Auth.RegistrationHandler, updateUser runs only when an admin edits the linked user record after the first social login.",
+   "x": "Repeat logins through the same provider call updateUser, giving the handler a chance to refresh profile data. First-time logins go to createUser instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:registration-handler",
+    "kt:social-sign-on"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/registration-handler.md"
+  },
+  {
+   "id": "sf-002555",
+   "area": "identity",
+   "t": "The Auth.ConfirmUserRegistrationHandler interface adds a confirmUser() step during updates to check that the external identity still maps to the right user.",
+   "f": "The Auth.ConfirmUserRegistrationHandler interface adds a confirmUser() step only during first-time user creation to check the external identity's email.",
+   "x": "confirmUser() is a companion step that runs on updates, re-checking that the external identity is linked to the correct Salesforce user. It isn't limited to user creation.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:registration-handler"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/registration-handler.md"
+  },
+  {
+   "id": "sf-002556",
+   "area": "integration",
+   "t": "Anypoint MQ FIFO queues give strict ordering and exactly-once delivery, while standard queues give at-least-once delivery with no guaranteed order.",
+   "f": "Anypoint MQ standard queues give strict ordering and exactly-once delivery, while FIFO queues give at-least-once delivery with no guaranteed order.",
+   "x": "FIFO queues trade throughput for ordering and exactly-once delivery. Standard queues allow far more in-flight messages but may deliver out of order and occasionally duplicate.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-mq",
+    "kt:event-driven-architecture"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-mq.md"
+  },
+  {
+   "id": "sf-002557",
+   "area": "integration",
+   "t": "An Anypoint MQ message can be at most 10 MB, so larger data calls for splitting the message or a claim-check pattern with blob storage.",
+   "f": "An Anypoint MQ message can be at most 1 MB, so larger data calls for splitting the message or a claim-check pattern with blob storage.",
+   "x": "The per-message cap is 10 MB, and payloads converted to strings can grow past it. 1 MB is the Salesforce event bus message limit, not Anypoint MQ's.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-mq"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-mq.md"
+  },
+  {
+   "id": "sf-002558",
+   "area": "integration",
+   "t": "An Anypoint MQ message exchange can bind up to 450 queues, but only 25 when routing rules are used.",
+   "f": "An Anypoint MQ message exchange can bind up to 25 queues, but as many as 450 when routing rules are used.",
+   "x": "Plain fan-out exchanges support up to 450 bound queues; adding routing rules drops the cap to 25. The false statement reverses the two figures.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-mq"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-mq.md"
+  },
+  {
+   "id": "sf-002559",
+   "area": "integration",
+   "t": "In API Community Manager, minor and patch updates to an Exchange asset are imported into every community automatically, while a new major version waits for an admin.",
+   "f": "In API Community Manager, every new version of an Exchange asset, including minor and patch updates, waits for an admin to add it to each community.",
+   "x": "Updates such as 3.0.0 to 3.0.1 flow into communities on their own. A new major version needs the admin to publish it, and the old major stays live until it is deprecated and removed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:api-community-manager",
+    "kt:anypoint-exchange"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/api-community-manager.md"
+  },
+  {
+   "id": "sf-002560",
+   "area": "integration",
+   "t": "MuleSoft provisions a dedicated Salesforce org with an API Community Manager license, and existing Salesforce licenses can't be reused for it.",
+   "f": "API Community Manager is installed into the customer's existing Salesforce org, reusing its current Experience Cloud licenses.",
+   "x": "ACM runs as a managed package in a Salesforce org that MuleSoft provisions as part of the license. Customers can't point it at their own org or reuse licenses they already hold.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:api-community-manager",
+    "kt:experience-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/api-community-manager.md"
+  },
+  {
+   "id": "sf-002561",
+   "area": "integration",
+   "t": "Since September 25, 2024, API Community Manager analytics are delivered through Anypoint Monitoring instead of the product's earlier built-in pipeline.",
+   "f": "Since September 25, 2024, API Community Manager analytics are delivered through CRM Analytics dashboards instead of the product's earlier built-in pipeline.",
+   "x": "ACM's analytics moved to Anypoint Monitoring on that date. CRM Analytics is not the analytics source for ACM communities.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:api-community-manager",
+    "kt:anypoint-monitoring"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/api-community-manager.md"
+  },
+  {
+   "id": "sf-002562",
+   "area": "platform-architecture",
+   "t": "Running the Lightning Experience Configuration Converter requires both the Customize Application and Modify All Data permissions.",
+   "f": "Running the Lightning Experience Configuration Converter requires only the Customize Application and View Setup and Configuration permissions.",
+   "x": "Opening the Transition Assistant needs View Setup and Configuration plus Customize Application, but the converter itself also needs Modify All Data because it creates new components.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-experience-transition-assistant",
+    "kt:lightning-experience-configuration-converter"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/lightning-experience-transition-assistant.md"
+  },
+  {
+   "id": "sf-002563",
+   "area": "platform-architecture",
+   "t": "When the Configuration Converter converts a JavaScript button into a quick action or Lightning component, the original button is left untouched.",
+   "f": "When the Configuration Converter converts a JavaScript button into a quick action or Lightning component, the original button is deleted.",
+   "x": "The converter creates a replacement alongside the original rather than removing it. Partial conversions are incomplete, so Salesforce warns against deploying them unchanged.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-experience-transition-assistant",
+    "kt:lightning-experience-configuration-converter"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/lightning-experience-transition-assistant.md"
+  },
+  {
+   "id": "sf-002564",
+   "area": "platform-architecture",
+   "t": "The Transition Assistant's Scheduled Switcher moves Lightning-enabled users back out of Salesforce Classic on a daily or weekly schedule.",
+   "f": "The Transition Assistant's Scheduled Switcher permanently removes the Switch to Salesforce Classic link for Lightning-enabled users.",
+   "x": "The Scheduled Switcher periodically returns users to Lightning but leaves the switch link in place. Removing the link entirely is the job of the Hide Option to Switch to Salesforce Classic permission.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-experience-transition-assistant",
+    "kt:salesforce-classic"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/lightning-experience-transition-assistant.md"
+  },
+  {
+   "id": "sf-002565",
+   "area": "platform-architecture",
+   "t": "Citing Boehm's 1970s studies, Easterbrook notes that a requirements error found after delivery can cost about a hundred times as much to fix.",
+   "f": "Citing Boehm's 1970s studies, Easterbrook notes that a requirements error found after delivery costs about the same to fix as one found during programming.",
+   "x": "The cost of fixing errors rises steeply the later they surface, reaching roughly a hundredfold for requirements errors found after delivery. That escalation is the main argument for investing in requirements work early.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:requirements-engineering"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/requirements-engineering.md"
+  },
+  {
+   "id": "sf-002566",
+   "area": "platform-architecture",
+   "t": "ISO/IEC/IEEE 29148:2018 is the international standard that specifies requirements engineering processes across the system and software life cycle.",
+   "f": "ISO/IEC 25010:2023 is the international standard that specifies requirements engineering processes across the system and software life cycle.",
+   "x": "29148 defines the requirements engineering processes and the information items they produce. ISO/IEC 25010 is a product quality model that non-functional requirements draw on, not a process standard.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:requirements-engineering",
+    "kt:iso-iec-25010"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/requirements-engineering.md"
+  },
+  {
+   "id": "sf-002567",
+   "area": "platform-architecture",
+   "t": "Steve Easterbrook defines software quality as fitness for purpose, meaning a system is only as good as its fit to the problem it was built for.",
+   "f": "Steve Easterbrook defines software quality as conformance to specification, meaning a system is good if it matches its written requirements.",
+   "x": "Easterbrook ties quality to how well the system fits the real-world problem, which is why requirements engineering bridges user needs and software capabilities. A system can match its specification and still be unfit for purpose.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:requirements-engineering",
+    "kt:software-engineering"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/requirements-engineering.md"
+  },
+  {
+   "id": "sf-002568",
+   "area": "public-sector-and-compliance",
+   "t": "MuleSoft Government Cloud is authorized at the FedRAMP Moderate impact level, so FedRAMP High workloads point to MuleSoft Government Cloud Plus instead.",
+   "f": "MuleSoft Government Cloud is authorized at the FedRAMP High impact level, so it already covers workloads that need the High baseline.",
+   "x": "The original MuleSoft Government Cloud holds a Moderate authorization. High and DoD Impact Level needs are met by the separate Government Cloud Plus platform, which inherits its authorizations from Salesforce Government Cloud Plus.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mulesoft-government-cloud",
+    "kt:fedramp",
+    "kt:government-cloud-plus"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/mulesoft-government-cloud.md"
+  },
+  {
+   "id": "sf-002569",
+   "area": "public-sector-and-compliance",
+   "t": "MuleSoft Government Cloud runs only LTS-channel Mule runtimes, because the Edge release channel is not FedRAMP approved.",
+   "f": "MuleSoft Government Cloud runs both LTS and Edge channel Mule runtimes, because both release channels are FedRAMP approved.",
+   "x": "Only Long Term Support Mule 4 versions are offered in the government environment. The Edge channel is excluded because it lacks FedRAMP approval.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mulesoft-government-cloud",
+    "kt:mule-runtime-engine"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/mulesoft-government-cloud.md"
+  },
+  {
+   "id": "sf-002570",
+   "area": "public-sector-and-compliance",
+   "t": "Anypoint Studio isn't part of MuleSoft Government Cloud, so teams build applications offline and deploy them to the government control plane manually.",
+   "f": "Anypoint Code Builder is the supported IDE for MuleSoft Government Cloud, deploying applications straight to the government control plane.",
+   "x": "Neither IDE is integrated: Studio sits outside the environment and Code Builder is listed as unsupported. Apps are built offline and deployed to the government control plane by hand.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mulesoft-government-cloud",
+    "kt:mulesoft-anypoint-platform"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/mulesoft-government-cloud.md"
+  },
+  {
+   "id": "sf-002571",
+   "area": "security-and-sharing",
+   "t": "RFC 9989, a Standards Track document published in May 2026, obsoletes RFC 7489 as the DMARC specification.",
+   "f": "RFC 9989, published in May 2026, only defines DMARC aggregate reports, while RFC 7489 remains the current DMARC specification.",
+   "x": "RFC 9989 replaces the Informational RFC 7489 and RFC 9091 as the core DMARC standard. Aggregate reporting moved to a companion document, RFC 9990.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:dmarc",
+    "kt:email-authentication"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/dmarc.md"
+  },
+  {
+   "id": "sf-002572",
+   "area": "security-and-sharing",
+   "t": "A DMARC record that lacks a valid p tag is treated as if it specified p=none.",
+   "f": "A DMARC record that lacks a valid p tag is treated as if it specified p=quarantine.",
+   "x": "Without a usable policy tag the domain owner has stated no preference, so receivers apply none. Only an explicit quarantine or reject value asks receivers to act on failing mail.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:dmarc"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/dmarc.md"
+  },
+  {
+   "id": "sf-002573",
+   "area": "security-and-sharing",
+   "t": "Under RFC 9989, receivers find DMARC policy with a DNS tree walk instead of the Public Suffix List, capped at eight queries.",
+   "f": "Under RFC 9989, receivers find DMARC policy by consulting the Public Suffix List, capped at eight DNS queries.",
+   "x": "The new standard drops its reliance on the Public Suffix List and walks up _dmarc names, stopping at a psd=y or psd=n record or after eight lookups. Consulting the Public Suffix List was the older approach.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:dmarc"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/dmarc.md"
+  },
+  {
+   "id": "sf-002574",
+   "area": "security-and-sharing",
+   "t": "A DKIM signature must list the From header field in its h= tag; otherwise the verifier ignores the signature and returns PERMFAIL.",
+   "f": "A DKIM signature must list the Subject header field in its h= tag; otherwise the verifier ignores the signature and returns PERMFAIL.",
+   "x": "RFC 6376 makes From the one header that every signature has to cover. Subject is commonly signed but not mandatory.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:domainkeys-identified-mail",
+    "kt:email-authentication"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/domainkeys-identified-mail.md"
+  },
+  {
+   "id": "sf-002575",
+   "area": "security-and-sharing",
+   "t": "Under RFC 8301, DKIM signers must sign with rsa-sha256, and rsa-sha1 must not be used for signing or verifying.",
+   "f": "Under RFC 8301, DKIM signers should prefer rsa-sha256, but rsa-sha1 is still accepted for signing and verifying.",
+   "x": "RFC 8301 moved rsa-sha1 to historic status, ruling it out entirely. rsa-sha256 is now the required signing algorithm.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:domainkeys-identified-mail"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/domainkeys-identified-mail.md"
+  },
+  {
+   "id": "sf-002576",
+   "area": "security-and-sharing",
+   "t": "In a DKIM public key DNS record, an empty p= tag means the key has been revoked.",
+   "f": "In a DKIM public key DNS record, an empty p= tag means the record is in test mode and failures are ignored.",
+   "x": "The p tag carries the public key, and leaving it empty signals revocation, so signatures made with that key fail. It does not mark the record as being in a testing state.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:domainkeys-identified-mail"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/domainkeys-identified-mail.md"
+  },
+  {
+   "id": "sf-002577",
+   "area": "architecture-practice",
+   "t": "Salesforce's Technology & Products organization moved to agile Scrum teams in 2006, after rapid growth had stretched the time between its major releases.",
+   "f": "Salesforce's Technology & Products organization moved to agile Scrum teams in 2012, after rapid growth had stretched the time between its major releases.",
+   "x": "Following a pilot, Salesforce reorganized about 150 people into small cross-functional Scrum teams in 2006. The trigger was slowing innovation as releases grew further apart.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:agile-delivery",
+    "kt:scrum"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/agile-delivery.md"
+  },
+  {
+   "id": "sf-002578",
+   "area": "architecture-practice",
+   "t": "GSA contrasts funding models: waterfall commits one initial investment, while agile releases funding in phases so the team can course-correct while budget remains.",
+   "f": "GSA contrasts funding models: agile commits one initial investment for the whole product, while waterfall releases funding phase by phase as each stage completes.",
+   "x": "Phased funding is the agile approach, letting the team learn and redirect spending. Waterfall ties the whole budget to the up-front plan, so the false statement swaps the two models.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:agile-delivery",
+    "kt:waterfall-delivery"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/agile-delivery.md"
+  },
+  {
+   "id": "sf-002579",
+   "area": "architecture-practice",
+   "t": "In the Salesforce-style agile cadence described on Trailhead, a self-organizing team has three to nine people.",
+   "f": "In the Salesforce-style agile cadence described on Trailhead, a self-organizing team has ten to fifteen people.",
+   "x": "Teams are kept small, between three and nine members, with roles treated as responsibilities rather than titles. Ten to fifteen is larger than the guidance allows.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:agile-delivery",
+    "kt:scrum"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/agile-delivery.md"
+  },
+  {
+   "id": "sf-002580",
+   "area": "architecture-practice",
+   "t": "The UK FABRIC framework distinguishes a target, a specific performance level aimed for, from a standard, the minimum acceptable level.",
+   "f": "The UK FABRIC framework distinguishes a standard, a specific performance level aimed for, from a target, the minimum acceptable level.",
+   "x": "In FABRIC a target is the level a team is reaching for, while a standard is the floor it must not fall below. The false statement swaps the two definitions.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:success-metrics-and-kpis"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/success-metrics-and-kpis.md"
+  },
+  {
+   "id": "sf-002581",
+   "area": "architecture-practice",
+   "t": "Washington State's performance guide observes that managing more than 10 to 15 measures at once at any one level is difficult.",
+   "f": "Washington State's performance guide observes that managing more than 40 to 50 measures at once at any one level is difficult.",
+   "x": "The guide's caution is to keep the active set small, around 10 to 15 measures per level. Forty or fifty would be far beyond what it considers manageable.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:success-metrics-and-kpis",
+    "kt:salesforce-governance"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/success-metrics-and-kpis.md"
+  },
+  {
+   "id": "sf-002582",
+   "area": "architecture-practice",
+   "t": "Trailhead advises reviewing CRM adoption metrics, such as login rate and records updated in the last 30 days, at least once a month.",
+   "f": "Trailhead advises reviewing CRM adoption metrics, such as login rate and records updated in the last 30 days, at least once a quarter.",
+   "x": "Adoption metrics are early indicators, so Trailhead recommends a monthly review at minimum. Quarterly business reviews are where it suggests revisiting revenue and attainment goals instead.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:success-metrics-and-kpis",
+    "kt:change-management-and-adoption",
+    "kt:reports-and-dashboards"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/success-metrics-and-kpis.md"
+  },
+  {
+   "id": "sf-002583",
+   "area": "automation",
+   "t": "An Omni-Channel flow needs a Text input variable with the API name recordId, which receives the ID of the work record being routed.",
+   "f": "An Omni-Channel flow needs a Text input variable with the API name workItemId, which receives the ID of the work record being routed.",
+   "x": "The flow is handed the work record, such as a voice call or messaging session, through an input-enabled Text variable named recordId. Route Work then uses that variable.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omni-channel-flow",
+    "kt:flow-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/omni-channel-flow.md"
+  },
+  {
+   "id": "sf-002584",
+   "area": "automation",
+   "t": "Cases, leads and custom object records reach an Omni-Channel flow by being passed from a parent flow that calls it as a subflow.",
+   "f": "Cases, leads and custom object records reach an Omni-Channel flow by assigning the flow directly to the object in its routing configuration.",
+   "x": "Only real-time channels assign the flow directly to a channel. Non-real-time records are routed by calling the Omni-Channel flow as a subflow from, for example, a record-triggered flow on case creation.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omni-channel-flow",
+    "kt:subflows",
+    "kt:record-triggered-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/omni-channel-flow.md"
+  },
+  {
+   "id": "sf-002585",
+   "area": "automation",
+   "t": "Trailhead warns that a work item routed by an Omni-Channel flow uses either queue-based or skills-based routing, never both at once.",
+   "f": "Trailhead notes that a work item routed by an Omni-Channel flow can combine queue-based and skills-based routing, matching skills within the queue.",
+   "x": "The two routing models are mutually exclusive for a given work item. Queue-based items follow the queue's routing configuration, while skills-based items are matched on required skills.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omni-channel-flow",
+    "kt:skills-based-routing",
+    "kt:queues"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/omni-channel-flow.md"
+  },
+  {
+   "id": "sf-002586",
+   "area": "automation",
+   "t": "If a legacy Slack flow action is given no Salesforce user ID, it runs as the Slack app rather than as a person.",
+   "f": "If a legacy Slack flow action is given no Salesforce user ID, it fails, because the user ID is a required input.",
+   "x": "Only the Slack app ID and workspace ID are required; the Salesforce user ID is optional. Without it, the action acts as the Slack app itself.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:slack-actions-in-flow",
+    "kt:slack-platform"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/slack-actions-in-flow.md"
+  },
+  {
+   "id": "sf-002587",
+   "area": "automation",
+   "t": "The legacy Check If Users Are Connected to Slack flow action accepts at most 1,000 user IDs and returns connected and unconnected lists.",
+   "f": "The legacy Check If Users Are Connected to Slack flow action accepts at most 200 user IDs and returns connected and unconnected lists.",
+   "x": "The Actions Developer Guide caps this action's input at 1,000 user IDs. The 200 figure is a common DML batch size, not this action's limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:slack-actions-in-flow"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/slack-actions-in-flow.md"
+  },
+  {
+   "id": "sf-002588",
+   "area": "automation",
+   "t": "Slack truncates messages over 40,000 characters, and Salesforce advises keeping messages sent from flow Slack actions to 4,000 characters or fewer.",
+   "f": "Slack truncates messages over 4,000 characters, and Salesforce advises keeping messages sent from flow Slack actions to 1,000 characters or fewer.",
+   "x": "Slack's hard truncation point is 40,000 characters, while Salesforce's own guidance is a 4,000-character ceiling. The false statement shifts both numbers down.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:slack-actions-in-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/slack-actions-in-flow.md"
+  },
+  {
+   "id": "sf-002589",
+   "area": "clouds-and-products",
+   "t": "Emails captured by Einstein Activity Capture are stored outside standard Salesforce records, so they don't appear in standard reports.",
+   "f": "Emails captured by Einstein Activity Capture are stored as standard EmailMessage records, so they appear in standard activity reports.",
+   "x": "Captured email lives in Salesforce's AWS infrastructure rather than as records, which is why the Activities dashboard and Activity Metrics are the analysis tools. Synced events and contacts, by contrast, do become standard records.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-activity-capture",
+    "kt:activity-data-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/einstein-activity-capture.md"
+  },
+  {
+   "id": "sf-002590",
+   "area": "clouds-and-products",
+   "t": "Einstein Activity Capture runs only in Lightning Experience, unlike the Gmail and Outlook integrations, which also run in Salesforce Classic.",
+   "f": "Einstein Activity Capture runs in both Lightning Experience and Salesforce Classic, unlike the Gmail and Outlook integrations, which are Lightning-only.",
+   "x": "EAC is a Lightning Experience feature. The Gmail and Outlook integrations are the ones that also support Classic, so the false statement swaps them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-activity-capture",
+    "kt:sales-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/einstein-activity-capture.md"
+  },
+  {
+   "id": "sf-002591",
+   "area": "clouds-and-products",
+   "t": "With a hybrid Exchange deployment, Einstein Activity Capture supports only activity capture, not syncing.",
+   "f": "With a hybrid Exchange deployment, Einstein Activity Capture supports only contact and event syncing, not activity capture.",
+   "x": "Trailhead's setup unit notes that hybrid Exchange environments are limited to capture. Full contact and event sync needs a supported on-premises Exchange version or Exchange Online.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-activity-capture",
+    "kt:lightning-sync"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/einstein-activity-capture.md"
+  },
+  {
+   "id": "sf-002592",
+   "area": "clouds-and-products",
+   "t": "Pipeline Inspection metrics roll up cumulatively by default, so its Best Case metric also counts Commit and Closed Won deals.",
+   "f": "Pipeline Inspection metrics roll up by single category by default, so its Best Case metric counts only deals in the Best Case category.",
+   "x": "The default is cumulative, with each metric including the later categories. Admins can switch to single-category rollup, which changes what every metric means.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:pipeline-inspection",
+    "kt:collaborative-forecasts"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/pipeline-inspection.md"
+  },
+  {
+   "id": "sf-002593",
+   "area": "clouds-and-products",
+   "t": "In Pipeline Inspection, up to 200 opportunities can be bookmarked as important and shown in My Important Opportunities.",
+   "f": "In Pipeline Inspection, up to 50 opportunities can be bookmarked as important and shown in My Important Opportunities.",
+   "x": "Trailhead puts the cap on important opportunities at 200. Fifty understates the limit, though bookmarks are still best kept to a short list.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:pipeline-inspection"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/pipeline-inspection.md"
+  },
+  {
+   "id": "sf-002594",
+   "area": "clouds-and-products",
+   "t": "Access to Pipeline Inspection is granted with either the Revenue Intelligence Admin or the Revenue Intelligence User permission set.",
+   "f": "Access to Pipeline Inspection is granted with the CRM Analytics Plus User permission set, which every Pipeline Inspection user needs.",
+   "x": "Either Revenue Intelligence permission set lets a user work in Pipeline Inspection. CRM Analytics is needed only for the Revenue Insights dashboards in the wider Revenue Intelligence package.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:pipeline-inspection",
+    "kt:permission-sets",
+    "kt:revenue-intelligence"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/pipeline-inspection.md"
+  },
+  {
+   "id": "sf-002595",
+   "area": "data-cloud-and-ai",
+   "t": "Data 360 Document AI accepts files of up to 10 MB per extraction request, and password-protected PDFs aren't supported.",
+   "f": "Data 360 Document AI accepts files of up to 50 MB per extraction request, and password-protected PDFs aren't supported.",
+   "x": "The architect guide caps each request at 10 MB, and dense documents can also run into the model's context window. An older blog's 20 MB figure is superseded, and 50 MB was never the limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-document-ai"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-document-ai.md"
+  },
+  {
+   "id": "sf-002596",
+   "area": "data-cloud-and-ai",
+   "t": "Data 360 Document AI allows 50 extraction calls per minute per tenant, with typical latency of 5 to 15 seconds per call.",
+   "f": "Data 360 Document AI allows 500 extraction calls per minute per tenant, with typical latency under one second per call.",
+   "x": "Throughput is capped at 50 calls a minute per tenant and each call usually takes 5 to 15 seconds, so callers should wait at least 30 seconds before timing out. Sub-second latency isn't realistic for LLM-based extraction.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-document-ai"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-document-ai.md"
+  },
+  {
+   "id": "sf-002597",
+   "area": "data-cloud-and-ai",
+   "t": "Batch Document AI processing persists its extracted results as data lake objects, while a transactional API call returns the fields as JSON synchronously.",
+   "f": "Batch Document AI processing returns its extracted results as JSON to the caller, while a transactional API call persists the fields as data lake objects.",
+   "x": "The batch pipeline works over an unstructured data model object and stores results in data lake objects for mapping. The transactional API sends one file and gets JSON back right away, so the false statement swaps the two.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-document-ai",
+    "kt:data-lake-objects"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-document-ai.md"
+  },
+  {
+   "id": "sf-002598",
+   "area": "data-cloud-and-ai",
+   "t": "The Data 360 Profile Insights app on a Profile Explorer page displays a single measure taken from a calculated insight you choose.",
+   "f": "The Data 360 Profile Insights app on a Profile Explorer page displays every measure from all calculated insights linked to the unified individual.",
+   "x": "Profile Insights surfaces one measure from one chosen calculated insight, so admins have to decide which metric matters most. It doesn't list all insight measures.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-profile-explorer",
+    "kt:calculated-insights",
+    "kt:lightning-app-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-profile-explorer.md"
+  },
+  {
+   "id": "sf-002599",
+   "area": "data-cloud-and-ai",
+   "t": "Trailhead describes a unified profile as the Unified Individual object together with the unified link object that ties it back to each contributing source record.",
+   "f": "Trailhead describes a unified profile as the Unified Individual object alone, with contributing source records merged into it and then removed.",
+   "x": "Source data is kept, and the unified link object preserves lineage back to each source record. That is also why unified profiles stay mutable as rules or data change.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-profile-explorer",
+    "kt:identity-resolution",
+    "kt:data-model-objects"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-profile-explorer.md"
+  },
+  {
+   "id": "sf-002600",
+   "area": "data-cloud-and-ai",
+   "t": "Salesforce's outlier-profile calculated insight counts matched contact points per unified individual, and an unusually high count points to a data quality problem.",
+   "f": "Salesforce's outlier-profile calculated insight counts unified individuals per identity resolution ruleset, and an unusually low count points to a data quality problem.",
+   "x": "The insight flags profiles where, for example, hundreds of source records share one email address. The admin then opens that Unified Individual ID in Profile Explorer to investigate.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-profile-explorer",
+    "kt:calculated-insights",
+    "kt:identity-resolution"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-profile-explorer.md"
+  },
+  {
+   "id": "sf-002601",
+   "area": "data-model",
+   "t": "The Mass Delete Records tool in Setup removes at most 250 records per run, so bigger cleanups take several passes.",
+   "f": "The Mass Delete Records tool in Setup removes at most 50,000 records per run, matching the Data Import Wizard's capacity.",
+   "x": "Salesforce's import-undo guide caps each Mass Delete run at 250 records. Larger or repeatable deletions belong in Data Loader or the Bulk API.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mass-delete-records",
+    "kt:data-import-wizard"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/mass-delete-records.md"
+  },
+  {
+   "id": "sf-002602",
+   "area": "data-model",
+   "t": "Records removed with the Mass Delete Records tool are soft-deleted to the Recycle Bin, so a mistaken run can be undone with undelete.",
+   "f": "Records removed with the Mass Delete Records tool are hard-deleted and bypass the Recycle Bin, so a mistaken run can't be undone.",
+   "x": "Mass Delete sends records to the Recycle Bin, where they can be restored. Bypassing the bin is a property of hard delete through Data Loader with the Bulk API, not of this Setup tool.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mass-delete-records",
+    "kt:recycle-bin"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/mass-delete-records.md"
+  },
+  {
+   "id": "sf-002603",
+   "area": "data-model",
+   "t": "Data Loader's hard delete, which bypasses the Recycle Bin, is available only when Data Loader uses the Bulk API and is off until an admin enables it.",
+   "f": "Data Loader's hard delete, which bypasses the Recycle Bin, is available only when Data Loader uses the SOAP API and is on by default for admins.",
+   "x": "Hard delete requires Data Loader to be set to the Bulk API, plus the user permission, which administrators must turn on. It is the recommended route for very large deletions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mass-delete-records",
+    "kt:data-loader",
+    "kt:bulk-api-2"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/mass-delete-records.md"
+  },
+  {
+   "id": "sf-002604",
+   "area": "data-model",
+   "t": "The Mass Transfer Records tool handles accounts, leads, service contracts and custom objects, but not opportunities, cases or activities.",
+   "f": "The Mass Transfer Records tool handles accounts, leads, opportunities and cases, but not service contracts or custom objects.",
+   "x": "Opportunities, cases and activities are outside the tool's scope, so Salesforce points admins to Data Loader for them. Custom objects and service contracts are supported.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mass-transfer-records",
+    "kt:record-ownership",
+    "kt:data-loader"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/mass-transfer-records.md"
   }
  ]
 }

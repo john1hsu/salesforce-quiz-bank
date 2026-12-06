@@ -1,0 +1,17 @@
+id: sf-002525
+product_area: clouds-and-products
+true_statement: Because Email-to-Case creates cases through the API, a custom text field whose default value exceeds the field length makes case creation fail.
+false_statement: Because Email-to-Case creates cases through the API, a custom text field whose default value exceeds the field length is silently truncated on the new case.
+explanation: Over-length default values cause API inserts to fail, so emails quietly stop becoming cases. Truncation is what happens with manual entry in the UI, not with the API path Email-to-Case uses.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/email-to-case.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: c868dbe5111a39f730e196a4aaf7e0550cbbbccc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:email-to-case
+difficulty: 3
+created: '2026-12-06'
+status: active

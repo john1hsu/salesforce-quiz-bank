@@ -1,0 +1,18 @@
+id: sf-002601
+product_area: data-model
+true_statement: The Mass Delete Records tool in Setup removes at most 250 records per run, so bigger cleanups take several passes.
+false_statement: The Mass Delete Records tool in Setup removes at most 50,000 records per run, matching the Data Import Wizard's capacity.
+explanation: Salesforce's import-undo guide caps each Mass Delete run at 250 records. Larger or repeatable deletions belong in Data Loader or the Bulk API.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/mass-delete-records.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 24d1a8689e8edc70491cdd9da7287aeec97649a3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mass-delete-records
+- kt:data-import-wizard
+difficulty: 2
+created: '2026-12-06'
+status: active

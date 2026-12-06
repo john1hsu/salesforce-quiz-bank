@@ -1,0 +1,17 @@
+id: sf-002548
+product_area: devops-and-alm
+true_statement: If a cloned sandbox's source sandbox has been deleted, refreshing the clone copies from the production org instead.
+false_statement: If a cloned sandbox's source sandbox has been deleted, the clone can no longer be refreshed and must be recreated from production.
+explanation: With the source gone, the refresh simply falls back to production as its source. The Create From value can also be pointed at another sandbox or at production deliberately.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/sandbox-cloning.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: c368675f5b7811e19331b8f4137654a072cd6a59
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:sandbox-cloning
+difficulty: 3
+created: '2026-12-06'
+status: active

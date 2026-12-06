@@ -1,0 +1,17 @@
+id: sf-002519
+product_area: automation
+true_statement: When isManageFlowRequiredForAutomationCharts is on, users with only View Setup and Configuration see just the Total Started Automations by Process Type chart on Automation Home.
+false_statement: When isManageFlowRequiredForAutomationCharts is on, users with only View Setup and Configuration see every Automation Home chart except Total Started Automations by Process Type.
+explanation: The setting reserves the full chart set for Manage Flow users and leaves View Setup users with one chart, Total Started Automations by Process Type. The false statement flips which chart they keep.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/automation-lightning-app.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: a284457e980c150b63f7c35f2203dc9b150ecccf
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:automation-lightning-app
+difficulty: 3
+created: '2026-12-06'
+status: active

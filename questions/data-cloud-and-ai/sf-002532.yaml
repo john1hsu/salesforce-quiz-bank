@@ -1,0 +1,18 @@
+id: sf-002532
+product_area: data-cloud-and-ai
+true_statement: A Data 360 Query Editor workspace is tied to the data space chosen when it is created; to query another data space you create a new workspace.
+false_statement: A Data 360 Query Editor workspace can switch to a different data space at any time from its settings, keeping its saved queries.
+explanation: The data space is fixed at workspace creation and sets both what data is reachable and which security applies. If the wrong one was picked, the documented fix is a new workspace.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-query-editor.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 051a24df0c717b7bd7144315023b199020d4d8e1
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-query-editor
+- kt:data-spaces
+difficulty: 2
+created: '2026-12-06'
+status: active

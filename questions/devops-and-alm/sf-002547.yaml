@@ -1,0 +1,18 @@
+id: sf-002547
+product_area: devops-and-alm
+true_statement: A cloned sandbox uses the same license type as its source sandbox, so cloning a Full sandbox needs a free Full sandbox license.
+false_statement: A cloned sandbox always uses a Developer sandbox license, whatever the source sandbox's type, so cloning a Full sandbox needs a free Developer license.
+explanation: Clones inherit the source's license type, along with its storage and refresh interval. Cloning a Full sandbox therefore consumes another Full license.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/sandbox-cloning.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: c368675f5b7811e19331b8f4137654a072cd6a59
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:sandbox-cloning
+- kt:sandbox-types
+difficulty: 2
+created: '2026-12-06'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002597
+product_area: data-cloud-and-ai
+true_statement: Batch Document AI processing persists its extracted results as data lake objects, while a transactional API call returns the fields as JSON synchronously.
+false_statement: Batch Document AI processing returns its extracted results as JSON to the caller, while a transactional API call persists the fields as data lake objects.
+explanation: The batch pipeline works over an unstructured data model object and stores results in data lake objects for mapping. The transactional API sends one file and gets JSON back right away, so the false statement swaps the two.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-document-ai.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: d522153f91f8d05ae5eeb56eb23c9efc7100c9d5
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-document-ai
+- kt:data-lake-objects
+difficulty: 2
+created: '2026-12-06'
+status: active

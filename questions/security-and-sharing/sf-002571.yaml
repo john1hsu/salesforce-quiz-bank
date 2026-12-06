@@ -1,0 +1,18 @@
+id: sf-002571
+product_area: security-and-sharing
+true_statement: RFC 9989, a Standards Track document published in May 2026, obsoletes RFC 7489 as the DMARC specification.
+false_statement: RFC 9989, published in May 2026, only defines DMARC aggregate reports, while RFC 7489 remains the current DMARC specification.
+explanation: RFC 9989 replaces the Informational RFC 7489 and RFC 9091 as the core DMARC standard. Aggregate reporting moved to a companion document, RFC 9990.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/dmarc.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 1d2df2402864e57d047bb4ed05b9b3f4957f965a
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:dmarc
+- kt:email-authentication
+difficulty: 2
+created: '2026-12-06'
+status: active

@@ -1,0 +1,19 @@
+id: sf-002524
+product_area: clouds-and-products
+true_statement: Setting an explicit Case Owner on an Email-to-Case routing address bypasses auto-assignment rules, so owners and queue members aren't notified by default.
+false_statement: Setting an explicit Case Owner on an Email-to-Case routing address is overridden by the active case assignment rule, which then notifies the new owner.
+explanation: A case owner chosen on the routing address takes the place of assignment rules, which is why the usual owner and queue notifications don't fire unless you arrange them. Assignment rules apply only when no explicit owner is set.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/email-to-case.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: c868dbe5111a39f730e196a4aaf7e0550cbbbccc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:email-to-case
+- kt:assignment-rules
+- kt:queues
+difficulty: 2
+created: '2026-12-06'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002539
+product_area: data-model
+true_statement: SOQL can't use a long text area field in a WHERE condition, so textarea values have to be filtered while processing the query results.
+false_statement: SOQL can use a long text area field in a WHERE condition only with the LIKE operator, so textarea values can be filtered in the query itself.
+explanation: Long text area fields are not filterable in SOQL at all, along with encrypted and base64 fields. Filtering has to happen in Apex or the client after the rows come back.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/text-and-long-text-area-fields.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 9db86d1e3b134bdbce2398a9cd4ade0e555179bb
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:text-and-long-text-area-fields
+- kt:soql
+difficulty: 2
+created: '2026-12-06'
+status: active

@@ -1,0 +1,17 @@
+id: sf-002545
+product_area: development
+true_statement: Deactivating a Translation Workbench language keeps its translations stored, but users who selected that language see default-language values until it's reactivated.
+false_statement: Deactivating a Translation Workbench language deletes its stored translations, so they must be re-imported if the language is reactivated later.
+explanation: Deactivation hides translations rather than removing them; they come back when the language is reactivated. The risk is that affected users quietly see default-language text in the meantime.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/translation-workbench.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: e3a236f711a818f758aa60de868a55e9a51e0439
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:translation-workbench
+difficulty: 2
+created: '2026-12-06'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002554
+product_area: identity
+true_statement: In Auth.RegistrationHandler, updateUser runs when someone who has already logged in through that auth provider logs in again.
+false_statement: In Auth.RegistrationHandler, updateUser runs only when an admin edits the linked user record after the first social login.
+explanation: Repeat logins through the same provider call updateUser, giving the handler a chance to refresh profile data. First-time logins go to createUser instead.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/registration-handler.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: c2f8b4d4307f410d27ccd988bfb8170187dea5ac
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:registration-handler
+- kt:social-sign-on
+difficulty: 1
+created: '2026-12-06'
+status: active

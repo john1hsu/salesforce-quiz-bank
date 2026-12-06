@@ -1,0 +1,17 @@
+id: sf-002576
+product_area: security-and-sharing
+true_statement: In a DKIM public key DNS record, an empty p= tag means the key has been revoked.
+false_statement: In a DKIM public key DNS record, an empty p= tag means the record is in test mode and failures are ignored.
+explanation: The p tag carries the public key, and leaving it empty signals revocation, so signatures made with that key fail. It does not mark the record as being in a testing state.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/domainkeys-identified-mail.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 49569a44db03293cfa0900a26511f72d99a5b0bc
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:domainkeys-identified-mail
+difficulty: 3
+created: '2026-12-06'
+status: active

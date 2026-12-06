@@ -1,0 +1,18 @@
+id: sf-002517
+product_area: automation
+true_statement: The Automation Lightning App stays off until an admin selects Enable the Automation Lightning App on the Process Automation Settings page in Setup.
+false_statement: The Automation Lightning App stays off until an admin enables it for each profile from the App Manager page in Setup.
+explanation: The app is switched on with a single checkbox in Process Automation Settings, not through App Manager. Enabling it doesn't grant flow access by itself; users still need Manage Flow.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/automation-lightning-app.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: a284457e980c150b63f7c35f2203dc9b150ecccf
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:automation-lightning-app
+- kt:process-automation-settings
+difficulty: 1
+created: '2026-12-06'
+status: active

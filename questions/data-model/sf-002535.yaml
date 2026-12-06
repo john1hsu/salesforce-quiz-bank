@@ -1,0 +1,18 @@
+id: sf-002535
+product_area: data-model
+true_statement: 'A single Salesforce merge combines at most three records of the same object: one master record plus up to two duplicates.'
+false_statement: 'A single Salesforce merge combines at most five records of the same object: one master record plus up to four duplicates.'
+explanation: Both the UI and the Apex merge operation cap a merge at three records, the master and two duplicates, all of one sObject type. Larger duplicate sets need several merges.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/merge-records.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: f46b121d04756cfc41cc0120195bdc61423b7af7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:merge-records
+- kt:duplicate-management
+difficulty: 1
+created: '2026-12-06'
+status: active

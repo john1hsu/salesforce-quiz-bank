@@ -1,0 +1,18 @@
+id: sf-002551
+product_area: identity
+true_statement: When an asset token request's actor token includes a cnf claim with the device's public key, the actor token must be signed by the matching private key.
+false_statement: When an asset token request's actor token includes a cnf claim with the device's public key, the actor token must be signed by the org's certificate instead.
+explanation: The cnf claim holds the device's RSA public key as a JWK and gives proof of possession, so the device signs the actor token with its own private key. Leaving cnf out means anyone holding the asset token can present it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/asset-token-flow.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 0be48e9bc35bdce6e36329db5488380470af8784
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:asset-token-flow
+- kt:json-web-token
+difficulty: 3
+created: '2026-12-06'
+status: active

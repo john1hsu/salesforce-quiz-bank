@@ -1,0 +1,19 @@
+id: sf-002533
+product_area: data-cloud-and-ai
+true_statement: Calculated insights and streaming data transforms use a different SQL dialect from Query Editor, so a query that runs in Query Editor may not be valid there.
+false_statement: Calculated insights and streaming data transforms use the same Data 360 SQL dialect as Query Editor, so a query that runs in Query Editor is valid there too.
+explanation: Query Editor speaks Data 360 SQL, shared with the Query API and Tableau Hyper API. Calculated insights and streaming transforms use another dialect, so drafts need checking before reuse.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-query-editor.md
+  commit: 71c8e25a0c36dad48e02a64d104b82f0fa3d01ae
+  blob: 051a24df0c717b7bd7144315023b199020d4d8e1
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-query-editor
+- kt:data-360-sql
+- kt:calculated-insights
+difficulty: 3
+created: '2026-12-06'
+status: active
