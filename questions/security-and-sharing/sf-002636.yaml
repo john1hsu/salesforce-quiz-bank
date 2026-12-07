@@ -1,0 +1,18 @@
+id: sf-002636
+product_area: security-and-sharing
+true_statement: An ARC receiver may use a valid chain in its local policy but isn't obliged to trust the intermediaries that sealed it.
+false_statement: An ARC receiver that finds a valid chain must deliver the message, because ARC obliges it to trust the intermediaries that sealed it.
+explanation: ARC records a chain of custody for forwarded mail, but whether to honour it is the receiver's local decision. A valid chain creates no obligation to trust the sealers.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/email-authentication.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: d9dc37c09b0df38b0d641d5ef801f0b0d39cfe57
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:email-authentication
+- kt:authenticated-received-chain
+difficulty: 2
+created: '2026-12-07'
+status: active

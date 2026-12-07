@@ -1,0 +1,19 @@
+id: sf-002690
+product_area: identity
+true_statement: When a Salesforce app only allows DPoP, it issues DPoP-bound tokens but still accepts Bearer tokens; switching it to required logs out users on Bearer sessions.
+false_statement: When a Salesforce app only allows DPoP, it rejects Bearer tokens; switching it to required only stops new logins while Bearer sessions keep working.
+explanation: The allowed posture validates proofs yet still accepts Bearer tokens, easing migration. Required accepts only bound tokens, so remaining Bearer sessions are logged out.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/demonstrating-proof-of-possession.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 00df55ea56262ae2c9bce905ef8457e99b21811b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:demonstrating-proof-of-possession
+- kt:external-client-apps
+- kt:connected-apps
+difficulty: 3
+created: '2026-12-07'
+status: active

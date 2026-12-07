@@ -1,0 +1,18 @@
+id: sf-002652
+product_area: automation
+true_statement: Admin lookup filters don't apply to Lightning Record Picker; restrictions are set in the component's own filter object instead.
+false_statement: Lightning Record Picker automatically applies the admin lookup filters defined on the object, so it has no filter attribute of its own.
+explanation: Only lightning-input-field lookups honour admin lookup filters. The record picker isn't tied to a relationship field, so developers express restrictions in its filter criteria and filterLogic.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/lightning-record-picker.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 840631a9d13e0bdcd37c9ca607f14800fa9c3fc7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-record-picker
+- kt:lookup-filters
+difficulty: 2
+created: '2026-12-07'
+status: active

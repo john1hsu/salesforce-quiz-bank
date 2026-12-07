@@ -1,0 +1,18 @@
+id: sf-002680
+product_area: devops-and-alm
+true_statement: A Developer Edition org starts empty, with no production metadata or data, unlike a sandbox, which is copied from a production org.
+false_statement: A Developer Edition org starts with a copy of a production org's metadata but no data, much like a Developer sandbox.
+explanation: Developer Edition is a standalone org created from scratch, which makes it suited to learning and proofs of concept. Copying metadata from production is what sandboxes do.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/developer-edition.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 5649db289346b848970727aea8cb7963a80967e4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:developer-edition
+- kt:sandbox-types
+difficulty: 1
+created: '2026-12-07'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002611
+product_area: devops-and-alm
+true_statement: In Pete Hodgson's feature toggle taxonomy, release toggles should normally be removed within a week or two, while permissioning toggles can last for years.
+false_statement: In Pete Hodgson's feature toggle taxonomy, permissioning toggles should normally be removed within a week or two, while release toggles can last for years.
+explanation: Release toggles only hide unfinished work until it ships, so they are short-lived; permissioning toggles gate features for particular users and can persist for years. The false version swaps the two lifespans.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/feature-flags.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: dc76809c1c9ece9d0cec2a9449cd59bed94f1c27
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:feature-flags
+- kt:release-management
+difficulty: 2
+created: '2026-12-07'
+status: active

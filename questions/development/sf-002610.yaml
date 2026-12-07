@@ -1,0 +1,18 @@
+id: sf-002610
+product_area: development
+true_statement: To share a static value between before insert and after insert, declare it in an Apex class, because a static declared in the trigger itself isn't kept.
+false_statement: To share a static value between before insert and after insert, declare it in the trigger itself, because statics in helper classes reset between trigger contexts.
+explanation: Statics declared in the trigger body are not preserved across trigger contexts, so state shared between them, such as a recursion flag, must be declared in a helper class.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-static-and-instance-members.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: d2a2ac4843537168662b1b4044bd23bb36256496
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-static-and-instance-members
+- kt:apex-triggers
+difficulty: 2
+created: '2026-12-07'
+status: active

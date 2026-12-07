@@ -1,0 +1,18 @@
+id: sf-002608
+product_area: development
+true_statement: Unlike Java, Apex allows static methods and static variables only in top-level classes, so an inner class can't declare static members.
+false_statement: As in Java, Apex allows static methods and static variables in inner classes as well as in top-level classes.
+explanation: Apex restricts static members to outer classes; inner classes may hold instance variables only. The false version wrongly carries Java's rule over to Apex.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-static-and-instance-members.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: d2a2ac4843537168662b1b4044bd23bb36256496
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-static-and-instance-members
+- kt:apex
+difficulty: 2
+created: '2026-12-07'
+status: active

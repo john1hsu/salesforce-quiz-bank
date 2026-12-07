@@ -1,0 +1,18 @@
+id: sf-002661
+product_area: data-cloud-and-ai
+true_statement: The Data 360 Marketing Cloud Engagement connector creates automations in Automation Studio to move data, and these shouldn't be edited because the integration depends on them.
+false_statement: The Data 360 Marketing Cloud Engagement connector moves data without Automation Studio, so admins must build their own automations to schedule each transfer.
+explanation: The connector provisions its own Automation Studio automations and activities in the MCE account. Changing them can break the integration, and no hand-built schedule is required.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-marketing-cloud-engagement-connector.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 5bff17844c51d1ea13d2290a6936270fde30a866
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-marketing-cloud-engagement-connector
+- kt:automation-studio
+difficulty: 2
+created: '2026-12-07'
+status: active

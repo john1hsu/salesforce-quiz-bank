@@ -1,0 +1,18 @@
+id: sf-002679
+product_area: devops-and-alm
+true_statement: An org can run at most the greater of 500 or 10 times its number of test classes per 24 hours, with a 20 times multiplier in sandboxes and Developer Edition.
+false_statement: An org can run at most the greater of 1,000 or 5 times its number of test classes per 24 hours, with a 10 times multiplier in sandboxes and Developer Edition.
+explanation: The daily async test quota is the larger of 500 or 10 × the org's test classes, doubled to 20 × in sandboxes and Developer Edition orgs. The false figures change both the floor and the multipliers.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/apex-test-suites.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 682b6ac55bdfce3942565fb1d56aa4a54c83960a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-test-suites
+- kt:apex-testing
+difficulty: 2
+created: '2026-12-07'
+status: active

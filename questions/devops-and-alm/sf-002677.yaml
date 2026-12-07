@@ -1,0 +1,18 @@
+id: sf-002677
+product_area: devops-and-alm
+true_statement: In the Tooling API, a class is added to an Apex test suite by inserting a TestSuiteMembership record, and neither object can be changed through Apex DML.
+false_statement: In the Tooling API, a class is added to an Apex test suite by updating the suite's TestClassNames field, which Apex DML can also change.
+explanation: Suite membership lives in separate TestSuiteMembership records that are inserted or deleted through the API. ApexTestSuite and TestSuiteMembership are both off-limits to Apex DML.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/apex-test-suites.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 682b6ac55bdfce3942565fb1d56aa4a54c83960a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-test-suites
+- kt:tooling-api
+difficulty: 3
+created: '2026-12-07'
+status: active

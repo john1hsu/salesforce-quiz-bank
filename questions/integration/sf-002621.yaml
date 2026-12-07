@@ -1,0 +1,18 @@
+id: sf-002621
+product_area: integration
+true_statement: An AWS PrivateLink endpoint policy defaults to allowing every action by every principal, so it should be tightened deliberately.
+false_statement: An AWS PrivateLink endpoint policy defaults to denying every action by every principal, so access must be granted deliberately.
+explanation: The default endpoint policy is fully permissive, which is why AWS expects you to narrow it. It also never overrides IAM or service-specific policies such as S3 bucket policies.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/aws-privatelink.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 52b2f0a2a794357e62e75c713f41ef54042b93a4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:aws-privatelink
+- kt:integration-security
+difficulty: 2
+created: '2026-12-07'
+status: active

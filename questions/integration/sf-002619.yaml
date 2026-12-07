@@ -1,0 +1,17 @@
+id: sf-002619
+product_area: integration
+true_statement: To update Salesforce records by an external ID field, an Amazon AppFlow flow must use the upsert record preference, because plain update accepts only record IDs.
+false_statement: To update Salesforce records by an external ID field, an Amazon AppFlow flow must use the update record preference, because upsert accepts only record IDs.
+explanation: AppFlow's update option matches on the Salesforce record ID, so matching on an external ID requires upsert. The false version swaps the two preferences.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/amazon-appflow.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: f2155e88cc9f3d4ea7998ad8f4565a7370014357
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:amazon-appflow
+difficulty: 2
+created: '2026-12-07'
+status: active

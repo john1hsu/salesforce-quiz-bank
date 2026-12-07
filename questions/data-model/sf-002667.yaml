@@ -1,0 +1,18 @@
+id: sf-002667
+product_area: data-model
+true_statement: The API checks access to the opportunity, not the contact, for OpportunityContactRole, so a query can return contact IDs the user can't see.
+false_statement: The API checks access to both the opportunity and the contact for OpportunityContactRole, so a query never returns contact IDs the user can't see.
+explanation: OpportunityContactRole visibility follows the parent opportunity only. Results can therefore include IDs of contacts the user lacks access to, or that have been deleted.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/contact-roles.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 5add7bcc59a4ac3135aab6a4bdcd313a9eb13d8f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:contact-roles
+- kt:salesforce-sharing-model
+difficulty: 3
+created: '2026-12-07'
+status: active

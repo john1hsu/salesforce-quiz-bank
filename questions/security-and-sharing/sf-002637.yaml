@@ -1,0 +1,18 @@
+id: sf-002637
+product_area: security-and-sharing
+true_statement: In Marketing Cloud Next, a branded tracking domain can be set up only after the sending domain is fully authenticated under Authenticated Domains.
+false_statement: In Marketing Cloud Next, a branded tracking domain must be set up before the sending domain can be authenticated under Authenticated Domains.
+explanation: Sending-domain authentication, with its CNAME, DKIM and DMARC records published, is the prerequisite for branded tracking domains. The false version reverses that order.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/email-authentication.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: d9dc37c09b0df38b0d641d5ef801f0b0d39cfe57
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:email-authentication
+- kt:marketing-cloud-next
+difficulty: 2
+created: '2026-12-07'
+status: active

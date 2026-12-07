@@ -1,0 +1,18 @@
+id: sf-002666
+product_area: data-model
+true_statement: Creating an opportunity from a contact's page makes that contact the primary contact role but doesn't assign it a role value.
+false_statement: Creating an opportunity from a contact's page adds that contact as a Decision Maker role but doesn't mark it as primary.
+explanation: Starting an opportunity from a contact sets that contact as primary with an empty Role, so users still need to pick the role. Neither a role value is assigned nor is the primary flag withheld.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/contact-roles.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 5add7bcc59a4ac3135aab6a4bdcd313a9eb13d8f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:contact-roles
+- kt:sales-cloud
+difficulty: 2
+created: '2026-12-07'
+status: active

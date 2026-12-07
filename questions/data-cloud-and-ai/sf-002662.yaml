@@ -1,0 +1,18 @@
+id: sf-002662
+product_area: data-cloud-and-ai
+true_statement: The Salesforce Interactions SDK silently drops events that don't match the uploaded schema, and event field names must be lowerCamelCase without underscores.
+false_statement: The Salesforce Interactions SDK stores events that don't match the uploaded schema in an error stream, and event field names must be snake_case with underscores.
+explanation: Non-conforming events simply vanish rather than landing anywhere for review, and the naming rule is lowerCamelCase with no underscores. Both details are reversed in the false version.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/salesforce-interactions-sdk.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: fe585fa48d633874e4707753f141cb954b2436b2
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-interactions-sdk
+- kt:data-streams
+difficulty: 2
+created: '2026-12-07'
+status: active

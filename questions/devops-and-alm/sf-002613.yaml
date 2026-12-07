@@ -1,0 +1,18 @@
+id: sf-002613
+product_area: devops-and-alm
+true_statement: FeatureManagement set methods perform DML on setup objects, so mixed-DML rules apply when a test method calls them.
+false_statement: FeatureManagement set methods only write to the platform cache, so mixed-DML rules don't apply when a test method calls them.
+explanation: Setting feature values through FeatureManagement changes setup objects, which means tests that also do ordinary DML must respect mixed-DML restrictions. They are not cache-only writes.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/feature-flags.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: dc76809c1c9ece9d0cec2a9449cd59bed94f1c27
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:feature-flags
+- kt:feature-management-app
+difficulty: 3
+created: '2026-12-07'
+status: active

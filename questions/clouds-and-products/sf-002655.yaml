@@ -1,0 +1,18 @@
+id: sf-002655
+product_area: clouds-and-products
+true_statement: In skills-based routing, DropAdditionalSkillsTimeout sets how long Omni-Channel waits before dropping additional skills and routing to the best-matched rep.
+false_statement: In skills-based routing, DropAdditionalSkillsTimeout sets how long Omni-Channel waits before dropping required skills and routing to any available rep.
+explanation: Only skills marked as additional can be dropped after the timeout so the item reaches the closest match. Required skills are never dropped by this setting.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/skills-based-routing.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: d38fabf885ff0d8faa7e306d8bb3249f703ea4c1
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:skills-based-routing
+- kt:omni-channel-flow
+difficulty: 3
+created: '2026-12-07'
+status: active

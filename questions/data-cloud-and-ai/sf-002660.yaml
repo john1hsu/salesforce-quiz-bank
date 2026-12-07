@@ -1,0 +1,19 @@
+id: sf-002660
+product_area: data-cloud-and-ai
+true_statement: In the Data 360 Marketing Cloud Engagement bundle, SFMC Subscriber leaves out inactive subscribers, while SFMC Contact Point Email keeps every subscriber status.
+false_statement: In the Data 360 Marketing Cloud Engagement bundle, SFMC Contact Point Email leaves out inactive subscribers, while SFMC Subscriber keeps every subscriber status.
+explanation: SFMC Subscriber is drawn from All Contacts and filters out non-active subscribers, whereas the email contact-point stream comes from All Subscribers with all statuses. The false version swaps the two streams.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-marketing-cloud-engagement-connector.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 5bff17844c51d1ea13d2290a6936270fde30a866
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-marketing-cloud-engagement-connector
+- kt:data-streams
+- kt:data-model-objects
+difficulty: 3
+created: '2026-12-07'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002627
+product_area: platform-architecture
+true_statement: The System Overview page truncates object-limit percentages rather than rounding them, so 95.55% usage is displayed as 95%.
+false_statement: The System Overview page rounds object-limit percentages to the nearest whole number, so 95.55% usage is displayed as 96%.
+explanation: Percentages on the page are truncated, which means usage can be slightly higher than shown. Rounding up to 96% is not how the page behaves.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/system-overview-page.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 4da79882e719b04c1842955f88aa1f8fcdbbbb3e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:system-overview-page
+- kt:object-limits-and-allocations
+difficulty: 2
+created: '2026-12-07'
+status: active

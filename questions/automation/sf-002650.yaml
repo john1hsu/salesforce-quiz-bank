@@ -1,0 +1,18 @@
+id: sf-002650
+product_area: automation
+true_statement: Lightning Record Picker matches search terms in contains mode by default, and its reference suggests startsWith for better performance on large datasets.
+false_statement: Lightning Record Picker matches search terms in startsWith mode by default, and its reference suggests contains for better performance on large datasets.
+explanation: The default matchingInfo mode is contains; switching to startsWith is the recommended tweak for big tables. The false version swaps default and recommendation.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/lightning-record-picker.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 840631a9d13e0bdcd37c9ca607f14800fa9c3fc7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-record-picker
+- kt:lightning-web-components
+difficulty: 2
+created: '2026-12-07'
+status: active

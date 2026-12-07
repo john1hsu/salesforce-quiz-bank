@@ -1,0 +1,17 @@
+id: sf-002624
+product_area: integration
+true_statement: Only provisioned Salesforce Private Connect connections count toward the license; unprovisioned ones are free, unlimited and can be packaged.
+false_statement: Every Salesforce Private Connect connection, provisioned or not, counts toward the license, so unprovisioned ones should be deleted.
+explanation: License consumption starts at provisioning, so teams can keep any number of unprovisioned connections and even include them in packages. The false version counts all of them.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/salesforce-private-connect.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: d6b56e6abcda8b4ba44e17a4875342f6453a3c24
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-private-connect
+difficulty: 2
+created: '2026-12-07'
+status: active

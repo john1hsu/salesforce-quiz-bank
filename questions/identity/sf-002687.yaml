@@ -1,0 +1,18 @@
+id: sf-002687
+product_area: identity
+true_statement: Under RFC 6750, a resource server answers an expired, revoked or malformed bearer token with the invalid_token error and HTTP 401.
+false_statement: Under RFC 6750, a resource server answers an expired, revoked or malformed bearer token with the insufficient_scope error and HTTP 403.
+explanation: invalid_token with 401 covers bad or expired tokens; insufficient_scope with 403 is for a valid token that lacks the needed privileges.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/bearer-token-security.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 0dc0c30bce90dce95ce8c521ee561b1d28b198fb
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:bearer-token-security
+- kt:oauth-2-0
+difficulty: 2
+created: '2026-12-07'
+status: active

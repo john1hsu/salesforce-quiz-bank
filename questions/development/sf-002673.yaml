@@ -1,0 +1,18 @@
+id: sf-002673
+product_area: development
+true_statement: LWR sites support custom URL paths without the /s segment, such as a page at the root of a custom domain.
+false_statement: LWR sites require every page URL to include the /s segment, while Aura sites can serve pages at the root of a custom domain.
+explanation: Dropping the /s path segment is one of LWR's differences from Aura sites, letting pages sit directly at a custom domain's root. The false version reverses which template allows it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lightning-web-runtime.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 25b71f1d47a22c83371b6b0dcaebe14ea58632a0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-web-runtime
+- kt:aura-components
+difficulty: 2
+created: '2026-12-07'
+status: active

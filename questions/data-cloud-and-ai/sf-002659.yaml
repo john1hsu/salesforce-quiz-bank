@@ -1,0 +1,19 @@
+id: sf-002659
+product_area: data-cloud-and-ai
+true_statement: Segments that Data 360 activates to a Marketing Cloud Engagement business unit land as data extensions in a Data Cloud Segments folder inside Shared Data Extensions.
+false_statement: Segments that Data 360 activates to a Marketing Cloud Engagement business unit land as lists in the business unit's All Subscribers list.
+explanation: Activation writes each segment to a shared data extension under a Data Cloud Segments folder, where Journey Builder can pick it as an entry audience. They don't become subscriber lists.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-marketing-cloud-engagement-connector.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 5bff17844c51d1ea13d2290a6936270fde30a866
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-marketing-cloud-engagement-connector
+- kt:data-cloud-activation
+- kt:journey-builder
+difficulty: 2
+created: '2026-12-07'
+status: active

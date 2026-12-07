@@ -1,0 +1,18 @@
+id: sf-002674
+product_area: development
+true_statement: The @NamespaceAccessible annotation can't be placed on @AuraEnabled or @InvocableMethod methods.
+false_statement: The @NamespaceAccessible annotation is required on @AuraEnabled and @InvocableMethod methods that sibling packages call.
+explanation: Apex disallows combining @NamespaceAccessible with Lightning or Flow entry-point annotations. Those methods follow their own visibility rules instead.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/namespaceaccessible-annotation.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: b8642db191048fbc5b2bafeee9edc5b550b5859f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:namespaceaccessible-annotation
+- kt:invocable-apex-actions
+difficulty: 2
+created: '2026-12-07'
+status: active

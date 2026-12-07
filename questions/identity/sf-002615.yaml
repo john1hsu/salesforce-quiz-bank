@@ -1,0 +1,18 @@
+id: sf-002615
+product_area: identity
+true_statement: An auth provider's Icon URL field changes the login button on Experience Cloud login pages only, not on the org's own login page.
+false_statement: An auth provider's Icon URL field changes the login button on the org's own login page only, not on Experience Cloud login pages.
+explanation: The icon setting is honoured only on Experience Cloud site login pages. The org's standard login page doesn't use it, which is the reverse of the false statement.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/social-sign-on.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 386ecbbbb48bf2a61636d9b3a738ee4830d1e19b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:social-sign-on
+- kt:experience-cloud-identity
+difficulty: 2
+created: '2026-12-07'
+status: active

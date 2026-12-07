@@ -1,0 +1,18 @@
+id: sf-002631
+product_area: public-sector-and-compliance
+true_statement: Salesforce's Accessibility Conformance Reports use the International edition of the VPAT, which reports against WCAG, Section 508 and EN 301 549 together.
+false_statement: Salesforce's Accessibility Conformance Reports use the Section 508 edition of the VPAT, which reports only against the US federal requirements.
+explanation: The International VPAT edition lets one report cover WCAG, Section 508 and EN 301 549, which is why European buyers can use Salesforce's ACRs. A 508-only edition would omit EN 301 549.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/en-301-549.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 01da0c4e68505d96f407d9558749e3f93ceefc5a
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:en-301-549
+- kt:section-508-accessibility
+difficulty: 2
+created: '2026-12-07'
+status: active

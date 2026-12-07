@@ -1,0 +1,18 @@
+id: sf-002623
+product_area: integration
+true_statement: A Salesforce Private Connect outbound connection can carry traffic only once its status is Ready, and admins use Sync to refresh the displayed status.
+false_statement: A Salesforce Private Connect outbound connection can carry traffic once its status is PendingAcceptance, and the displayed status refreshes itself in real time.
+explanation: Outbound traffic flows only at Ready; PendingAcceptance means the AWS side hasn't accepted yet. The status shown is the last polled value, so Sync is needed to update it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/salesforce-private-connect.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: d6b56e6abcda8b4ba44e17a4875342f6453a3c24
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-private-connect
+- kt:aws-privatelink
+difficulty: 2
+created: '2026-12-07'
+status: active

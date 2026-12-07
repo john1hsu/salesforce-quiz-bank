@@ -1,0 +1,18 @@
+id: sf-002665
+product_area: data-model
+true_statement: Case contact roles have no Primary option; a case's primary contact is the one in its Contact Name field.
+false_statement: Case contact roles have a Primary checkbox, and checking it on a role overwrites the case's Contact Name field.
+explanation: Unlike opportunity contact roles, case contact roles carry no primary flag. The Contact Name field on the case itself identifies its primary contact.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/contact-roles.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 5add7bcc59a4ac3135aab6a4bdcd313a9eb13d8f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:contact-roles
+- kt:standard-objects
+difficulty: 2
+created: '2026-12-07'
+status: active

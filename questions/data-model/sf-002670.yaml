@@ -1,0 +1,18 @@
+id: sf-002670
+product_area: data-model
+true_statement: A quote's GrandTotal field can't be referenced in a custom formula field, so Salesforce suggests calculating from the line items instead.
+false_statement: A quote's GrandTotal field can be referenced in custom formula fields, but it can't be used in a roll-up summary on the line items.
+explanation: GrandTotal is blocked from custom formulas; Salesforce points to a roll-up or calculation over QuoteLineItem instead. The false version inverts where the restriction lies.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/quotes-and-quote-line-items.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: f7e470f8485c401275141ad651cf1d12fbfe2718
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:quotes-and-quote-line-items
+- kt:roll-up-summary-field
+difficulty: 2
+created: '2026-12-07'
+status: active

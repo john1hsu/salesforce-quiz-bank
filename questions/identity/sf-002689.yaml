@@ -1,0 +1,18 @@
+id: sf-002689
+product_area: identity
+true_statement: From Mobile SDK 14.0, DPoP is on by default, with one non-exportable key pair per user account kept in the Android Keystore or iOS Keychain.
+false_statement: From Mobile SDK 14.0, DPoP is off by default, with one exportable key pair shared by all user accounts kept in the app's local storage.
+explanation: Mobile SDK 14.0 enables DPoP by default and stores a separate non-exportable key per account in platform key storage, deleted at logout. Shared, exportable keys would undermine sender-constraining.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/demonstrating-proof-of-possession.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 00df55ea56262ae2c9bce905ef8457e99b21811b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:demonstrating-proof-of-possession
+- kt:mobile-sdk
+difficulty: 2
+created: '2026-12-07'
+status: active

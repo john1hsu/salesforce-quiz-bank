@@ -1,0 +1,19 @@
+id: sf-002688
+product_area: identity
+true_statement: In DPoP, the access token is bound to the client's public key through a jkt thumbprint in its cnf claim, so a stolen token is useless without the private key.
+false_statement: In DPoP, the access token is bound to the client's TLS certificate through an x5t thumbprint in its cnf claim, so a stolen token is useless without the certificate.
+explanation: 'DPoP is an application-level proof: the client signs a proof JWT per request, and the token carries a jkt key thumbprint. Binding to a TLS client certificate is how mutual TLS sender-constraining works instead.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/bearer-token-security.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 0dc0c30bce90dce95ce8c521ee561b1d28b198fb
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:bearer-token-security
+- kt:demonstrating-proof-of-possession
+- kt:mutual-tls-authentication
+difficulty: 3
+created: '2026-12-07'
+status: active

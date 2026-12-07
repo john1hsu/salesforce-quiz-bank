@@ -1,0 +1,18 @@
+id: sf-002616
+product_area: identity
+true_statement: An auth provider's single sign-on initialization URL is generated only once a registration handler has been set on the provider.
+false_statement: An auth provider's single sign-on initialization URL is generated as soon as the provider is saved, before any registration handler is set.
+explanation: Salesforce requires a registration handler, the Apex class that creates or updates users, before it produces the SSO initialization URL. Saving the provider alone isn't enough.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/social-sign-on.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 386ecbbbb48bf2a61636d9b3a738ee4830d1e19b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:social-sign-on
+- kt:registration-handler
+difficulty: 2
+created: '2026-12-07'
+status: active

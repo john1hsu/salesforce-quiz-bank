@@ -1,0 +1,18 @@
+id: sf-002685
+product_area: devops-and-alm
+true_statement: Git is a distributed version control system, so every collaborator holds a complete copy of the repository, including all branches and commits.
+false_statement: Git is a centralized version control system, so the full history lives on one server and collaborators hold only the files they check out.
+explanation: In Git each clone carries the whole history, which differs from central systems where history is kept on a single server. Hosts such as GitHub add collaboration on top.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/version-control-for-salesforce.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 7a650240052eec8551ea3a4f15b430dfca15e27e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:version-control-for-salesforce
+- kt:salesforce-dx
+difficulty: 1
+created: '2026-12-07'
+status: active

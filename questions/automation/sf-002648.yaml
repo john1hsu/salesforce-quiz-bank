@@ -1,0 +1,18 @@
+id: sf-002648
+product_area: automation
+true_statement: By default the File Upload screen component accepts up to 10 files at once, and an admin can set that org value anywhere from 1 to 25.
+false_statement: By default the File Upload screen component accepts up to 25 files at once, and an admin can set that org value anywhere from 1 to 100.
+explanation: Ten files per upload is the default, adjustable by an admin within a 1 to 25 range. The false version inflates both the default and the ceiling.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/file-upload-screen-component.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 1445d594b01334c018b8cd2d29cb5aac0600afd6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:file-upload-screen-component
+- kt:lightning-web-components
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002639
+product_area: security-and-sharing
+true_statement: Salesforce evaluates email domain filters in ascending priority order and stops at the first filter that matches the message.
+false_statement: Salesforce evaluates email domain filters in descending priority order and applies every filter that matches the message.
+explanation: Each filter has a unique priority number; the lowest is checked first and evaluation ends at the first match. Filters saved without a priority get the next number and run last.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/email-relay.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 41775c9403c92cf4e6cec712f376a5375aefc1b0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:email-relay
+- kt:soap-api
+difficulty: 2
+created: '2026-12-07'
+status: active

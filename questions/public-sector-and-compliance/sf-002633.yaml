@@ -1,0 +1,18 @@
+id: sf-002633
+product_area: public-sector-and-compliance
+true_statement: A2LA accredits FedRAMP 3PAOs against ISO/IEC 17020, the conformity-assessment standard for inspection bodies, plus FedRAMP-specific requirements.
+false_statement: A2LA accredits FedRAMP 3PAOs against ISO/IEC 27001, the information security management standard, plus FedRAMP-specific requirements.
+explanation: 3PAOs are treated as inspection bodies, so their accreditation rests on ISO/IEC 17020 together with A2LA's R311 FedRAMP requirements. ISO/IEC 27001 certifies a security management system, not an assessor.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/third-party-assessment-organization.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: ebb2821cecaceb7e8017624e345b8a3afe1692b7
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:third-party-assessment-organization
+- kt:iso-iec-17020
+difficulty: 2
+created: '2026-12-07'
+status: active

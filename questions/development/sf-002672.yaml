@@ -1,0 +1,18 @@
+id: sf-002672
+product_area: development
+true_statement: In an LWR site, a dynamic import must be statically analyzable, so building the module specifier from a variable doesn't work.
+false_statement: In an LWR site, a dynamic import can build its module specifier from a variable at runtime, because modules are resolved only when the page loads.
+explanation: LWR freezes code at publish time, so imports like import("c/analyzable") are fine but computed specifiers can't be resolved. Runtime-built names are not supported.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lightning-web-runtime.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 25b71f1d47a22c83371b6b0dcaebe14ea58632a0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-web-runtime
+- kt:lightning-web-components
+difficulty: 3
+created: '2026-12-07'
+status: active

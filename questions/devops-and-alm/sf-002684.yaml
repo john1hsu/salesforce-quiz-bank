@@ -1,0 +1,18 @@
+id: sf-002684
+product_area: devops-and-alm
+true_statement: Several DevOps Center projects can reference the same SourceCodeRepository record.
+false_statement: Each DevOps Center project needs its own SourceCodeRepository record, which can't be shared with another project.
+explanation: A SourceCodeRepository record stores a repository's name, owner and primary branch, and more than one project may point to it. One repository per project is not required.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/version-control-for-salesforce.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 7a650240052eec8551ea3a4f15b430dfca15e27e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:version-control-for-salesforce
+- kt:devops-center
+difficulty: 2
+created: '2026-12-07'
+status: active

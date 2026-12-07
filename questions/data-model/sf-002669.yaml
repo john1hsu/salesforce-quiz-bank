@@ -1,0 +1,18 @@
+id: sf-002669
+product_area: data-model
+true_statement: Custom fields aren't synced between quotes and opportunities, so carrying them across needs automation or a managed tool.
+false_statement: Custom fields with matching API names are synced automatically between quotes and opportunities, along with the standard fields.
+explanation: Quote sync covers a fixed set of standard fields such as Amount, price book and line quantities and prices. Custom fields are left out regardless of their names.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/quotes-and-quote-line-items.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: f7e470f8485c401275141ad651cf1d12fbfe2718
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:quotes-and-quote-line-items
+- kt:sales-cloud
+difficulty: 2
+created: '2026-12-07'
+status: active

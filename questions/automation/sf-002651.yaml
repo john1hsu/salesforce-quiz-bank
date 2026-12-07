@@ -1,0 +1,19 @@
+id: sf-002651
+product_area: automation
+true_statement: Lightning Record Picker uses SOQL-style text matching with wildcards, while the lookup behind lightning-input-field uses SOSL-like fuzzy matching.
+false_statement: Lightning Record Picker uses SOSL-like fuzzy matching, while the lookup behind lightning-input-field uses SOQL-style text matching with wildcards.
+explanation: Built on the GraphQL adapter, the picker filters like SOQL, with % and _ wildcards. The relationship lookup in lightning-input-field is the one with fuzzy, search-style matching.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/lightning-record-picker.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 840631a9d13e0bdcd37c9ca607f14800fa9c3fc7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-record-picker
+- kt:graphql-api
+- kt:soql
+difficulty: 3
+created: '2026-12-07'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002683
+product_area: devops-and-alm
+true_statement: In DevOps Center's object model, a SourceCodeRepository record's provider picklist offers GITHUB, the default, and BITBUCKET.
+false_statement: In DevOps Center's object model, a SourceCodeRepository record's provider picklist offers GITHUB, GITLAB and AZURE_DEVOPS, with GITLAB as the default.
+explanation: The repository provider values are only GITHUB and BITBUCKET, with GitHub as the default. GitLab and Azure DevOps aren't offered, so teams should confirm their host before adopting the tool.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/version-control-for-salesforce.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 7a650240052eec8551ea3a4f15b430dfca15e27e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:version-control-for-salesforce
+- kt:devops-center
+difficulty: 2
+created: '2026-12-07'
+status: active

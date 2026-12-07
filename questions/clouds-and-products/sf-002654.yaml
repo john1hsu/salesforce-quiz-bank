@@ -1,0 +1,18 @@
+id: sf-002654
+product_area: clouds-and-products
+true_statement: On a PendingServiceRouting record, the RoutingPriority field orders work items only under skills-based routing; queue-based work takes priority from the routing configuration.
+false_statement: On a PendingServiceRouting record, the RoutingPriority field orders work items only under queue-based routing; skills-based work takes priority from the routing configuration.
+explanation: RoutingPriority on the routing request governs order for skills-based items, while queue-based items inherit priority from their routing configuration. The false version swaps the models.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/skills-based-routing.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: d38fabf885ff0d8faa7e306d8bb3249f703ea4c1
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:skills-based-routing
+- kt:omni-channel
+difficulty: 3
+created: '2026-12-07'
+status: active

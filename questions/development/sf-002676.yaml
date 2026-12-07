@@ -1,0 +1,19 @@
+id: sf-002676
+product_area: development
+true_statement: Since API 47.0, a Lightning component in one package can't call an Apex method in another package of the same namespace.
+false_statement: Since API 47.0, a Lightning component in one package can call any @NamespaceAccessible Apex method in another package of the same namespace.
+explanation: Aura and LWC components are limited to server methods in their own package. An @AuraEnabled method there can in turn call namespace-accessible code in a sibling package.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/namespaceaccessible-annotation.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: b8642db191048fbc5b2bafeee9edc5b550b5859f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:namespaceaccessible-annotation
+- kt:second-generation-managed-packages
+- kt:package-dependencies
+difficulty: 3
+created: '2026-12-07'
+status: active

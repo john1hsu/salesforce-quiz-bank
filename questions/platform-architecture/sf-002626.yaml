@@ -1,0 +1,18 @@
+id: sf-002626
+product_area: platform-architecture
+true_statement: Viewing the System Overview page in Setup requires the Customize Application permission, and the page is available in every edition except Personal Edition.
+false_statement: Viewing the System Overview page in Setup requires the Modify All Data permission, and the page is available only in Enterprise, Unlimited and Performance editions.
+explanation: Customize Application is the permission needed, and only Personal Edition lacks the page. The false version names the wrong permission and a narrower edition list.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/system-overview-page.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 4da79882e719b04c1842955f88aa1f8fcdbbbb3e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:system-overview-page
+- kt:salesforce-platform
+difficulty: 2
+created: '2026-12-07'
+status: active

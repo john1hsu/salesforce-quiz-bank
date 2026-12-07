@@ -1,0 +1,18 @@
+id: sf-002635
+product_area: security-and-sharing
+true_statement: ARC, defined in RFC 8617, is an Experimental RFC, and an ARC chain can hold up to 50 instances.
+false_statement: ARC, defined in RFC 8617, is a Standards Track RFC, and an ARC chain can hold up to 10 instances.
+explanation: RFC 8617 was published as Experimental, not Standards Track, and allows a chain of up to 50 ARC Sets. Both details are changed in the false version.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/email-authentication.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: d9dc37c09b0df38b0d641d5ef801f0b0d39cfe57
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:email-authentication
+- kt:authenticated-received-chain
+difficulty: 3
+created: '2026-12-07'
+status: active

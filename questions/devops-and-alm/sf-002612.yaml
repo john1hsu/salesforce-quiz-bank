@@ -1,0 +1,19 @@
+id: sf-002612
+product_area: devops-and-alm
+true_statement: When a feature flag's value must differ by user, profile or org level, a hierarchy custom setting fits, because custom metadata types don't support that layering.
+false_statement: When a feature flag's value must differ by user, profile or org level, a custom metadata type fits, because hierarchy custom settings don't support that layering.
+explanation: Custom metadata records are org-wide configuration that deploys with code, but only hierarchy custom settings resolve values per user, profile or org. The false version reverses which tool offers the hierarchy.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/feature-flags.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: dc76809c1c9ece9d0cec2a9449cd59bed94f1c27
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:feature-flags
+- kt:custom-settings
+- kt:custom-metadata-types
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002617
+product_area: integration
+true_statement: With the Automatic API preference, Amazon AppFlow reading from Salesforce uses REST API below 1,000,000 records and switches to Bulk API 2.0 at or above that.
+false_statement: With the Automatic API preference, Amazon AppFlow reading from Salesforce uses REST API below 10,000 records and switches to Bulk API 2.0 at or above that.
+explanation: As a source, AppFlow's Automatic setting crosses over to Bulk API 2.0 at one million records. The 10,000 figure is invented; the lower 1,000-record threshold applies only when Salesforce is the destination.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/amazon-appflow.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: f2155e88cc9f3d4ea7998ad8f4565a7370014357
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:amazon-appflow
+- kt:bulk-api-2
+difficulty: 2
+created: '2026-12-07'
+status: active

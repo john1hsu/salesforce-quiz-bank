@@ -1,0 +1,18 @@
+id: sf-002640
+product_area: security-and-sharing
+true_statement: Turning on SMTP authentication for a Salesforce email relay forces its TLS setting to Required Verify.
+false_statement: Turning on SMTP authentication for a Salesforce email relay forces its TLS setting to Preferred.
+explanation: Authenticated relays must use TLS with certificate verification, so the setting is locked to Required Verify. Preferred is merely the default for relays without authentication.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/email-relay.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 41775c9403c92cf4e6cec712f376a5375aefc1b0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:email-relay
+- kt:transport-layer-security
+difficulty: 2
+created: '2026-12-07'
+status: active

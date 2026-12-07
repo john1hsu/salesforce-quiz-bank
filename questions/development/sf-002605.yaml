@@ -1,0 +1,18 @@
+id: sf-002605
+product_area: development
+true_statement: In apex-mockery, a MethodSpy returns null when called until it is configured, for example with returns() or throwsException().
+false_statement: In apex-mockery, a MethodSpy throws a ConfigurationException when called until it is configured, for example with returns() or throwsException().
+explanation: An unconfigured spy simply records the call and hands back null. A ConfigurationException arises only when a spy has been set up for other arguments and is called with ones it doesn't match.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-mockery.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 0a33aac2eaa2d8600689f0cdeab6e7306e82bc56
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-mockery
+- kt:apex-stub-api
+difficulty: 2
+created: '2026-12-07'
+status: active

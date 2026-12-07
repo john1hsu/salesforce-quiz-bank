@@ -1,0 +1,18 @@
+id: sf-002668
+product_area: data-model
+true_statement: An opportunity can have many quotes, but only one is synced at a time; starting sync on another quote ends sync on the previous one.
+false_statement: An opportunity can have many quotes, and several can be synced at once, with the most recently edited one setting the opportunity's Amount.
+explanation: 'Quote sync is exclusive: syncing a new quote automatically stops the old one. Only that single synced quote updates the opportunity and its products.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/quotes-and-quote-line-items.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: f7e470f8485c401275141ad651cf1d12fbfe2718
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:quotes-and-quote-line-items
+- kt:opportunity-products
+difficulty: 1
+created: '2026-12-07'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002638
+product_area: security-and-sharing
+true_statement: A Salesforce email relay takes effect only when an active email domain filter points at it; saving the relay record alone routes no mail.
+false_statement: A Salesforce email relay takes effect for all outbound mail as soon as the relay record is saved; email domain filters only exclude domains from it.
+explanation: Relays are activated through EmailDomainFilter records, which reference a relay and can scope it by sender and recipient domains. Without an active filter, the relay is unused.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/email-relay.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 41775c9403c92cf4e6cec712f376a5375aefc1b0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:email-relay
+- kt:email-administration
+difficulty: 2
+created: '2026-12-07'
+status: active

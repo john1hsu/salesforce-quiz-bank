@@ -1,0 +1,18 @@
+id: sf-002629
+product_area: public-sector-and-compliance
+true_statement: EN 301 549 version 3.2.1 bases its web, document and software requirements on WCAG 2.1, while version 4.1.1 moves that baseline to WCAG 2.2 Level AA.
+false_statement: EN 301 549 version 3.2.1 bases its web, document and software requirements on WCAG 2.0, while version 4.1.1 moves that baseline to WCAG 2.1 Level AA.
+explanation: The 2021 version 3.2.1 references WCAG 2.1, and version 4.1.1's headline change is adopting WCAG 2.2 AA. The false version lags each by one WCAG release.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/en-301-549.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 01da0c4e68505d96f407d9558749e3f93ceefc5a
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:en-301-549
+- kt:wcag
+difficulty: 2
+created: '2026-12-07'
+status: active

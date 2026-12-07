@@ -1,0 +1,18 @@
+id: sf-002634
+product_area: public-sector-and-compliance
+true_statement: FedRAMP doesn't allow a 3PAO assessment team that mixes R311-qualified and unqualified staff, and deliverables from unqualified personnel must be redone.
+false_statement: FedRAMP allows a 3PAO assessment team to include unqualified staff as long as the senior assessor is R311-qualified and signs the deliverables.
+explanation: Every person on the assessment must meet the R311 role qualifications; FedRAMP treats deliverables by unqualified staff as invalid. A qualified lead signing off doesn't fix that.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/third-party-assessment-organization.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: ebb2821cecaceb7e8017624e345b8a3afe1692b7
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:third-party-assessment-organization
+- kt:security-assessment-report
+difficulty: 2
+created: '2026-12-07'
+status: active

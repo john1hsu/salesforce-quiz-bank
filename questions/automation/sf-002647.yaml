@@ -1,0 +1,18 @@
+id: sf-002647
+product_area: automation
+true_statement: The File Upload screen component saves files the moment they are uploaded, so a user who abandons the flow can leave saved files linked to nothing.
+false_statement: The File Upload screen component saves files only when the flow finishes, so a user who abandons the flow leaves no saved files behind.
+explanation: Uploads are committed immediately rather than at flow completion. Abandoned or faulted flows can therefore leave orphaned files that need cleanup.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/file-upload-screen-component.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 1445d594b01334c018b8cd2d29cb5aac0600afd6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:file-upload-screen-component
+- kt:screen-flow
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002686
+product_area: identity
+true_statement: RFC 9700 says clients must not pass OAuth access tokens in a URI query parameter at all, closing a method RFC 6750 had documented.
+false_statement: RFC 9700 says clients may pass OAuth access tokens in a URI query parameter as long as the request uses TLS, as RFC 6750 allowed.
+explanation: RFC 6750 listed the query parameter only because it was in use and warned that such URLs get logged; RFC 9700 forbids it outright. TLS does not stop tokens leaking through logs and history.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/bearer-token-security.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 0dc0c30bce90dce95ce8c521ee561b1d28b198fb
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:bearer-token-security
+- kt:oauth-2-0
+difficulty: 2
+created: '2026-12-07'
+status: active

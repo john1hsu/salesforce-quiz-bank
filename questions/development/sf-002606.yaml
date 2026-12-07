@@ -1,0 +1,17 @@
+id: sf-002606
+product_area: development
+true_statement: In apex-mockery, behaviour configured with whenCalledWith(args) is checked before a spy's default returns() or throwsException() behaviour.
+false_statement: In apex-mockery, a spy's default returns() or throwsException() behaviour is checked before behaviour configured with whenCalledWith(args).
+explanation: The library evaluates argument-specific configurations ahead of the global defaults, so a matching whenCalledWith rule wins. The false version reverses that order.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-mockery.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 0a33aac2eaa2d8600689f0cdeab6e7306e82bc56
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-mockery
+difficulty: 2
+created: '2026-12-07'
+status: active

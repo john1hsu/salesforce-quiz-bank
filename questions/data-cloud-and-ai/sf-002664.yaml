@@ -1,0 +1,18 @@
+id: sf-002664
+product_area: data-cloud-and-ai
+true_statement: In the Salesforce Interactions SDK, the sitemap is initialized after init() through initSitemap(), with a required global section and a list of pageTypes.
+false_statement: In the Salesforce Interactions SDK, the sitemap is initialized before init() through loadSitemap(), with an optional global section and a single pageType.
+explanation: The sitemap layer is started with initSitemap() once init() has run; it needs a global section and pageTypes, each with a name and an isMatch test. The method name, order and structure in the false version are wrong.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/salesforce-interactions-sdk.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: fe585fa48d633874e4707753f141cb954b2436b2
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-interactions-sdk
+- kt:salesforce-personalization
+difficulty: 3
+created: '2026-12-07'
+status: active

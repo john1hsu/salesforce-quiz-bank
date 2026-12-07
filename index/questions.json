@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 2592,
- "active": 2592,
+ "count": 2679,
+ "active": 2679,
  "questions": [
   {
    "id": "sf-000001",
@@ -44382,6 +44382,1490 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/mass-transfer-records.md"
+  },
+  {
+   "id": "sf-002605",
+   "area": "development",
+   "t": "In apex-mockery, a MethodSpy returns null when called until it is configured, for example with returns() or throwsException().",
+   "f": "In apex-mockery, a MethodSpy throws a ConfigurationException when called until it is configured, for example with returns() or throwsException().",
+   "x": "An unconfigured spy simply records the call and hands back null. A ConfigurationException arises only when a spy has been set up for other arguments and is called with ones it doesn't match.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-mockery",
+    "kt:apex-stub-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-mockery.md"
+  },
+  {
+   "id": "sf-002606",
+   "area": "development",
+   "t": "In apex-mockery, behaviour configured with whenCalledWith(args) is checked before a spy's default returns() or throwsException() behaviour.",
+   "f": "In apex-mockery, a spy's default returns() or throwsException() behaviour is checked before behaviour configured with whenCalledWith(args).",
+   "x": "The library evaluates argument-specific configurations ahead of the global defaults, so a matching whenCalledWith rule wins. The false version reverses that order.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-mockery"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-mockery.md"
+  },
+  {
+   "id": "sf-002607",
+   "area": "development",
+   "t": "apex-mockery's unlocked package has no namespace, so it can't be installed in a namespaced org; namespaced projects install the library from source instead.",
+   "f": "apex-mockery's unlocked package has no namespace, so namespaced ISV projects are advised to install it and make their 2GP package depend on it.",
+   "x": "A no-namespace unlocked package won't install into a namespaced org, and the README advises against a 2GP package depending on it. Namespaced teams deploy the classes from source or build their own namespaced package.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-mockery",
+    "kt:unlocked-packages"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-mockery.md"
+  },
+  {
+   "id": "sf-002608",
+   "area": "development",
+   "t": "Unlike Java, Apex allows static methods and static variables only in top-level classes, so an inner class can't declare static members.",
+   "f": "As in Java, Apex allows static methods and static variables in inner classes as well as in top-level classes.",
+   "x": "Apex restricts static members to outer classes; inner classes may hold instance variables only. The false version wrongly carries Java's rule over to Apex.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-static-and-instance-members",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-static-and-instance-members.md"
+  },
+  {
+   "id": "sf-002609",
+   "area": "development",
+   "t": "An Apex instance initialization block runs every time an object of the class is created, before the class's constructor runs.",
+   "f": "An Apex instance initialization block runs every time an object of the class is created, after the class's constructor has finished.",
+   "x": "Instance initializer blocks execute on each instantiation ahead of the constructor, while a static block runs just once when the class is first used. Running after the constructor is the wrong order.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-static-and-instance-members"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-static-and-instance-members.md"
+  },
+  {
+   "id": "sf-002610",
+   "area": "development",
+   "t": "To share a static value between before insert and after insert, declare it in an Apex class, because a static declared in the trigger itself isn't kept.",
+   "f": "To share a static value between before insert and after insert, declare it in the trigger itself, because statics in helper classes reset between trigger contexts.",
+   "x": "Statics declared in the trigger body are not preserved across trigger contexts, so state shared between them, such as a recursion flag, must be declared in a helper class.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-static-and-instance-members",
+    "kt:apex-triggers"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-static-and-instance-members.md"
+  },
+  {
+   "id": "sf-002611",
+   "area": "devops-and-alm",
+   "t": "In Pete Hodgson's feature toggle taxonomy, release toggles should normally be removed within a week or two, while permissioning toggles can last for years.",
+   "f": "In Pete Hodgson's feature toggle taxonomy, permissioning toggles should normally be removed within a week or two, while release toggles can last for years.",
+   "x": "Release toggles only hide unfinished work until it ships, so they are short-lived; permissioning toggles gate features for particular users and can persist for years. The false version swaps the two lifespans.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:feature-flags",
+    "kt:release-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/feature-flags.md"
+  },
+  {
+   "id": "sf-002612",
+   "area": "devops-and-alm",
+   "t": "When a feature flag's value must differ by user, profile or org level, a hierarchy custom setting fits, because custom metadata types don't support that layering.",
+   "f": "When a feature flag's value must differ by user, profile or org level, a custom metadata type fits, because hierarchy custom settings don't support that layering.",
+   "x": "Custom metadata records are org-wide configuration that deploys with code, but only hierarchy custom settings resolve values per user, profile or org. The false version reverses which tool offers the hierarchy.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:feature-flags",
+    "kt:custom-settings",
+    "kt:custom-metadata-types"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/feature-flags.md"
+  },
+  {
+   "id": "sf-002613",
+   "area": "devops-and-alm",
+   "t": "FeatureManagement set methods perform DML on setup objects, so mixed-DML rules apply when a test method calls them.",
+   "f": "FeatureManagement set methods only write to the platform cache, so mixed-DML rules don't apply when a test method calls them.",
+   "x": "Setting feature values through FeatureManagement changes setup objects, which means tests that also do ordinary DML must respect mixed-DML restrictions. They are not cache-only writes.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:feature-flags",
+    "kt:feature-management-app"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/feature-flags.md"
+  },
+  {
+   "id": "sf-002614",
+   "area": "identity",
+   "t": "With a Salesforce-managed auth provider, Salesforce supplies the consumer key and secret, so the admin doesn't create an app at the social provider.",
+   "f": "With a Salesforce-managed auth provider, the admin still creates an app at the social provider and enters its key, while Salesforce only manages the callback URL.",
+   "x": "Salesforce-managed providers remove the first two setup steps, creating the provider app and entering its key and secret, because Salesforce provides those values. Predefined providers are the ones that need your own app.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:social-sign-on",
+    "kt:salesforce-identity"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/social-sign-on.md"
+  },
+  {
+   "id": "sf-002615",
+   "area": "identity",
+   "t": "An auth provider's Icon URL field changes the login button on Experience Cloud login pages only, not on the org's own login page.",
+   "f": "An auth provider's Icon URL field changes the login button on the org's own login page only, not on Experience Cloud login pages.",
+   "x": "The icon setting is honoured only on Experience Cloud site login pages. The org's standard login page doesn't use it, which is the reverse of the false statement.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:social-sign-on",
+    "kt:experience-cloud-identity"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/social-sign-on.md"
+  },
+  {
+   "id": "sf-002616",
+   "area": "identity",
+   "t": "An auth provider's single sign-on initialization URL is generated only once a registration handler has been set on the provider.",
+   "f": "An auth provider's single sign-on initialization URL is generated as soon as the provider is saved, before any registration handler is set.",
+   "x": "Salesforce requires a registration handler, the Apex class that creates or updates users, before it produces the SSO initialization URL. Saving the provider alone isn't enough.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:social-sign-on",
+    "kt:registration-handler"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/social-sign-on.md"
+  },
+  {
+   "id": "sf-002617",
+   "area": "integration",
+   "t": "With the Automatic API preference, Amazon AppFlow reading from Salesforce uses REST API below 1,000,000 records and switches to Bulk API 2.0 at or above that.",
+   "f": "With the Automatic API preference, Amazon AppFlow reading from Salesforce uses REST API below 10,000 records and switches to Bulk API 2.0 at or above that.",
+   "x": "As a source, AppFlow's Automatic setting crosses over to Bulk API 2.0 at one million records. The 10,000 figure is invented; the lower 1,000-record threshold applies only when Salesforce is the destination.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:amazon-appflow",
+    "kt:bulk-api-2"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/amazon-appflow.md"
+  },
+  {
+   "id": "sf-002618",
+   "area": "integration",
+   "t": "A single Amazon AppFlow run with Salesforce as the source imports at most 15 GB, which AWS estimates at about 7.5 million records.",
+   "f": "A single Amazon AppFlow run with Salesforce as the source imports at most 1 GB, which AWS estimates at about 500,000 records.",
+   "x": "The per-run cap for a Salesforce source is 15 GB, roughly 7.5 million records, so larger loads should be split into filtered flows. The smaller figures understate the limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:amazon-appflow",
+    "kt:batch-data-synchronization"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/amazon-appflow.md"
+  },
+  {
+   "id": "sf-002619",
+   "area": "integration",
+   "t": "To update Salesforce records by an external ID field, an Amazon AppFlow flow must use the upsert record preference, because plain update accepts only record IDs.",
+   "f": "To update Salesforce records by an external ID field, an Amazon AppFlow flow must use the update record preference, because upsert accepts only record IDs.",
+   "x": "AppFlow's update option matches on the Salesforce record ID, so matching on an external ID requires upsert. The false version swaps the two preferences.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:amazon-appflow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/amazon-appflow.md"
+  },
+  {
+   "id": "sf-002620",
+   "area": "integration",
+   "t": "Gateway endpoints for Amazon S3 and DynamoDB are a separate mechanism that doesn't use AWS PrivateLink, unlike interface endpoints.",
+   "f": "Gateway endpoints for Amazon S3 and DynamoDB are built on AWS PrivateLink, just like interface endpoints.",
+   "x": "AWS documents S3 and DynamoDB gateway endpoints as a distinct, route-table based mechanism outside PrivateLink. Interface endpoints are the PrivateLink type that sends traffic to an endpoint service through DNS.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:aws-privatelink",
+    "kt:cloud-computing"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/aws-privatelink.md"
+  },
+  {
+   "id": "sf-002621",
+   "area": "integration",
+   "t": "An AWS PrivateLink endpoint policy defaults to allowing every action by every principal, so it should be tightened deliberately.",
+   "f": "An AWS PrivateLink endpoint policy defaults to denying every action by every principal, so access must be granted deliberately.",
+   "x": "The default endpoint policy is fully permissive, which is why AWS expects you to narrow it. It also never overrides IAM or service-specific policies such as S3 bucket policies.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:aws-privatelink",
+    "kt:integration-security"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/aws-privatelink.md"
+  },
+  {
+   "id": "sf-002622",
+   "area": "integration",
+   "t": "For Salesforce Private Connect's outbound path, Salesforce creates the PrivateLink endpoints in its transit VPC and the customer allowlists a Salesforce-provided IAM role on its endpoint service.",
+   "f": "For Salesforce Private Connect's outbound path, the customer creates the PrivateLink endpoints in its own VPC and hands Salesforce the endpoint ID to register in Setup.",
+   "x": "Outbound connections are provisioned by Salesforce in its outbound transit VPC, with the customer allowing its IAM role. Creating an endpoint and passing its ID to Salesforce describes the inbound path instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:aws-privatelink",
+    "kt:salesforce-private-connect"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/aws-privatelink.md"
+  },
+  {
+   "id": "sf-002623",
+   "area": "integration",
+   "t": "A Salesforce Private Connect outbound connection can carry traffic only once its status is Ready, and admins use Sync to refresh the displayed status.",
+   "f": "A Salesforce Private Connect outbound connection can carry traffic once its status is PendingAcceptance, and the displayed status refreshes itself in real time.",
+   "x": "Outbound traffic flows only at Ready; PendingAcceptance means the AWS side hasn't accepted yet. The status shown is the last polled value, so Sync is needed to update it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-private-connect",
+    "kt:aws-privatelink"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/salesforce-private-connect.md"
+  },
+  {
+   "id": "sf-002624",
+   "area": "integration",
+   "t": "Only provisioned Salesforce Private Connect connections count toward the license; unprovisioned ones are free, unlimited and can be packaged.",
+   "f": "Every Salesforce Private Connect connection, provisioned or not, counts toward the license, so unprovisioned ones should be deleted.",
+   "x": "License consumption starts at provisioning, so teams can keep any number of unprovisioned connections and even include them in packages. The false version counts all of them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-private-connect"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/salesforce-private-connect.md"
+  },
+  {
+   "id": "sf-002625",
+   "area": "integration",
+   "t": "To send Apex callouts over Salesforce Private Connect, the named credential they reference sets its Outbound Network Connection to the private connection.",
+   "f": "To send Apex callouts over Salesforce Private Connect, the org turns on a Setup option that routes every Apex callout through the private connection.",
+   "x": "Routing is chosen per named credential through its Outbound Network Connection field, so only callouts using that credential take the private path. There is no org-wide switch for all callouts.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-private-connect",
+    "kt:named-credentials",
+    "kt:apex-callouts"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/salesforce-private-connect.md"
+  },
+  {
+   "id": "sf-002626",
+   "area": "platform-architecture",
+   "t": "Viewing the System Overview page in Setup requires the Customize Application permission, and the page is available in every edition except Personal Edition.",
+   "f": "Viewing the System Overview page in Setup requires the Modify All Data permission, and the page is available only in Enterprise, Unlimited and Performance editions.",
+   "x": "Customize Application is the permission needed, and only Personal Edition lacks the page. The false version names the wrong permission and a narrower edition list.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:system-overview-page",
+    "kt:salesforce-platform"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/system-overview-page.md"
+  },
+  {
+   "id": "sf-002627",
+   "area": "platform-architecture",
+   "t": "The System Overview page truncates object-limit percentages rather than rounding them, so 95.55% usage is displayed as 95%.",
+   "f": "The System Overview page rounds object-limit percentages to the nearest whole number, so 95.55% usage is displayed as 96%.",
+   "x": "Percentages on the page are truncated, which means usage can be slightly higher than shown. Rounding up to 96% is not how the page behaves.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:system-overview-page",
+    "kt:object-limits-and-allocations"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/system-overview-page.md"
+  },
+  {
+   "id": "sf-002628",
+   "area": "platform-architecture",
+   "t": "An org's default allocation is 50,000 portal roles across customer portal, partner portal and community roles, and reaching 100,000 or more requires the account representative.",
+   "f": "An org's default allocation is 5,000 portal roles across customer portal, partner portal and community roles, and reaching 10,000 or more requires the account representative.",
+   "x": "The combined default is 50,000 portal roles, with 100,000 or more arranged through the account rep. The figures in the false version are ten times too small.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:system-overview-page",
+    "kt:governor-limits"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/system-overview-page.md"
+  },
+  {
+   "id": "sf-002629",
+   "area": "public-sector-and-compliance",
+   "t": "EN 301 549 version 3.2.1 bases its web, document and software requirements on WCAG 2.1, while version 4.1.1 moves that baseline to WCAG 2.2 Level AA.",
+   "f": "EN 301 549 version 3.2.1 bases its web, document and software requirements on WCAG 2.0, while version 4.1.1 moves that baseline to WCAG 2.1 Level AA.",
+   "x": "The 2021 version 3.2.1 references WCAG 2.1, and version 4.1.1's headline change is adopting WCAG 2.2 AA. The false version lags each by one WCAG release.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:en-301-549",
+    "kt:wcag"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/en-301-549.md"
+  },
+  {
+   "id": "sf-002630",
+   "area": "public-sector-and-compliance",
+   "t": "Version 4.1.1 is the first EN 301 549 version written with the European Accessibility Act in mind, adding an annex that maps its clauses to the Act's requirements.",
+   "f": "Version 3.2.1 is the first EN 301 549 version written with the European Accessibility Act in mind, adding an annex that maps its clauses to the Act's requirements.",
+   "x": "Version 3.2.1 supports the Web Accessibility Directive; the mapping to the European Accessibility Act's essential requirements arrives only with version 4.1.1.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:en-301-549",
+    "kt:european-accessibility-act"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/en-301-549.md"
+  },
+  {
+   "id": "sf-002631",
+   "area": "public-sector-and-compliance",
+   "t": "Salesforce's Accessibility Conformance Reports use the International edition of the VPAT, which reports against WCAG, Section 508 and EN 301 549 together.",
+   "f": "Salesforce's Accessibility Conformance Reports use the Section 508 edition of the VPAT, which reports only against the US federal requirements.",
+   "x": "The International VPAT edition lets one report cover WCAG, Section 508 and EN 301 549, which is why European buyers can use Salesforce's ACRs. A 508-only edition would omit EN 301 549.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:en-301-549",
+    "kt:section-508-accessibility"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/en-301-549.md"
+  },
+  {
+   "id": "sf-002632",
+   "area": "public-sector-and-compliance",
+   "t": "To keep FedRAMP 3PAO recognition, a firm needs a favorable annual review and a full on-site A2LA reassessment every two years.",
+   "f": "To keep FedRAMP 3PAO recognition, a firm needs a favorable annual review and a full on-site A2LA reassessment every five years.",
+   "x": "A2LA's cycle for recognized 3PAOs pairs a yearly review with a complete on-site reassessment every second year. Five years is not the interval.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:third-party-assessment-organization",
+    "kt:fedramp"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/third-party-assessment-organization.md"
+  },
+  {
+   "id": "sf-002633",
+   "area": "public-sector-and-compliance",
+   "t": "A2LA accredits FedRAMP 3PAOs against ISO/IEC 17020, the conformity-assessment standard for inspection bodies, plus FedRAMP-specific requirements.",
+   "f": "A2LA accredits FedRAMP 3PAOs against ISO/IEC 27001, the information security management standard, plus FedRAMP-specific requirements.",
+   "x": "3PAOs are treated as inspection bodies, so their accreditation rests on ISO/IEC 17020 together with A2LA's R311 FedRAMP requirements. ISO/IEC 27001 certifies a security management system, not an assessor.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:third-party-assessment-organization",
+    "kt:iso-iec-17020"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/third-party-assessment-organization.md"
+  },
+  {
+   "id": "sf-002634",
+   "area": "public-sector-and-compliance",
+   "t": "FedRAMP doesn't allow a 3PAO assessment team that mixes R311-qualified and unqualified staff, and deliverables from unqualified personnel must be redone.",
+   "f": "FedRAMP allows a 3PAO assessment team to include unqualified staff as long as the senior assessor is R311-qualified and signs the deliverables.",
+   "x": "Every person on the assessment must meet the R311 role qualifications; FedRAMP treats deliverables by unqualified staff as invalid. A qualified lead signing off doesn't fix that.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:third-party-assessment-organization",
+    "kt:security-assessment-report"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/third-party-assessment-organization.md"
+  },
+  {
+   "id": "sf-002635",
+   "area": "security-and-sharing",
+   "t": "ARC, defined in RFC 8617, is an Experimental RFC, and an ARC chain can hold up to 50 instances.",
+   "f": "ARC, defined in RFC 8617, is a Standards Track RFC, and an ARC chain can hold up to 10 instances.",
+   "x": "RFC 8617 was published as Experimental, not Standards Track, and allows a chain of up to 50 ARC Sets. Both details are changed in the false version.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:email-authentication",
+    "kt:authenticated-received-chain"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-authentication.md"
+  },
+  {
+   "id": "sf-002636",
+   "area": "security-and-sharing",
+   "t": "An ARC receiver may use a valid chain in its local policy but isn't obliged to trust the intermediaries that sealed it.",
+   "f": "An ARC receiver that finds a valid chain must deliver the message, because ARC obliges it to trust the intermediaries that sealed it.",
+   "x": "ARC records a chain of custody for forwarded mail, but whether to honour it is the receiver's local decision. A valid chain creates no obligation to trust the sealers.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:email-authentication",
+    "kt:authenticated-received-chain"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-authentication.md"
+  },
+  {
+   "id": "sf-002637",
+   "area": "security-and-sharing",
+   "t": "In Marketing Cloud Next, a branded tracking domain can be set up only after the sending domain is fully authenticated under Authenticated Domains.",
+   "f": "In Marketing Cloud Next, a branded tracking domain must be set up before the sending domain can be authenticated under Authenticated Domains.",
+   "x": "Sending-domain authentication, with its CNAME, DKIM and DMARC records published, is the prerequisite for branded tracking domains. The false version reverses that order.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:email-authentication",
+    "kt:marketing-cloud-next"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-authentication.md"
+  },
+  {
+   "id": "sf-002638",
+   "area": "security-and-sharing",
+   "t": "A Salesforce email relay takes effect only when an active email domain filter points at it; saving the relay record alone routes no mail.",
+   "f": "A Salesforce email relay takes effect for all outbound mail as soon as the relay record is saved; email domain filters only exclude domains from it.",
+   "x": "Relays are activated through EmailDomainFilter records, which reference a relay and can scope it by sender and recipient domains. Without an active filter, the relay is unused.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-relay",
+    "kt:email-administration"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-relay.md"
+  },
+  {
+   "id": "sf-002639",
+   "area": "security-and-sharing",
+   "t": "Salesforce evaluates email domain filters in ascending priority order and stops at the first filter that matches the message.",
+   "f": "Salesforce evaluates email domain filters in descending priority order and applies every filter that matches the message.",
+   "x": "Each filter has a unique priority number; the lowest is checked first and evaluation ends at the first match. Filters saved without a priority get the next number and run last.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-relay",
+    "kt:soap-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-relay.md"
+  },
+  {
+   "id": "sf-002640",
+   "area": "security-and-sharing",
+   "t": "Turning on SMTP authentication for a Salesforce email relay forces its TLS setting to Required Verify.",
+   "f": "Turning on SMTP authentication for a Salesforce email relay forces its TLS setting to Preferred.",
+   "x": "Authenticated relays must use TLS with certificate verification, so the setting is locked to Required Verify. Preferred is merely the default for relays without authentication.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-relay",
+    "kt:transport-layer-security"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-relay.md"
+  },
+  {
+   "id": "sf-002641",
+   "area": "architecture-practice",
+   "t": "Universal Process Notation guidance keeps each process diagram to no more than 8 to 10 activity boxes, pushing extra detail into drill-down diagrams.",
+   "f": "Universal Process Notation guidance keeps each process diagram to no more than 25 to 30 activity boxes, pushing extra detail into drill-down diagrams.",
+   "x": "UPN's first principle caps a diagram at roughly 8 to 10 activity boxes so it stays readable; deeper detail goes into linked lower-level diagrams. The larger range is invented.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:business-process-mapping"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-process-mapping.md"
+  },
+  {
+   "id": "sf-002642",
+   "area": "architecture-practice",
+   "t": "BPMN is the Object Management Group's process notation standard, and its current formal version, 2.0.2, was published in January 2014.",
+   "f": "BPMN is the Object Management Group's process notation standard, and its current formal version, 3.0, was published in January 2022.",
+   "x": "OMG's latest formal BPMN release is 2.0.2 from January 2014, following versions 1.0 to 1.2. There is no BPMN 3.0 formal version.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:business-process-mapping"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-process-mapping.md"
+  },
+  {
+   "id": "sf-002643",
+   "area": "architecture-practice",
+   "t": "A SIPOC chart is used before detailed process mapping to identify a process's suppliers, inputs, outputs and customers and set its scope.",
+   "f": "A SIPOC chart is used after detailed process mapping to measure flow time and waste for every step from request to customer.",
+   "x": "SIPOC is a scoping tool drawn ahead of detailed mapping. Measuring flow and waste end to end is the job of a value stream map.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:business-process-mapping",
+    "kt:value-stream-mapping"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-process-mapping.md"
+  },
+  {
+   "id": "sf-002644",
+   "area": "architecture-practice",
+   "t": "Under the Scrum Guide, only the Product Owner may cancel a sprint, and only when the sprint goal becomes obsolete.",
+   "f": "Under the Scrum Guide, only the Scrum Master may cancel a sprint, and only when the team cannot finish the forecast work.",
+   "x": "Cancelling a sprint is the Product Owner's call, reserved for a sprint goal that no longer makes sense. The Scrum Master keeps events running but has no cancellation authority, and falling behind isn't a cancellation trigger.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:scrum",
+    "kt:agile-delivery"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/scrum.md"
+  },
+  {
+   "id": "sf-002645",
+   "area": "architecture-practice",
+   "t": "For a one-month sprint, the Scrum Guide caps the Sprint Review at 4 hours and the Sprint Retrospective at 3 hours.",
+   "f": "For a one-month sprint, the Scrum Guide caps the Sprint Review at 2 hours and the Sprint Retrospective at 1 hour.",
+   "x": "The timeboxes for a month-long sprint are 4 hours for the review and 3 for the retrospective; shorter sprints usually use less. The false figures are too small.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:scrum",
+    "kt:lessons-learned-retrospective"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/scrum.md"
+  },
+  {
+   "id": "sf-002646",
+   "area": "architecture-practice",
+   "t": "The 2020 Scrum Guide defines one Scrum Team with no sub-teams or hierarchy, typically 10 or fewer people.",
+   "f": "The 2020 Scrum Guide defines a Scrum Team as a separate development team plus a product team, typically 15 or more people.",
+   "x": "The 2020 revision replaced the separate development team with a single team holding three accountabilities, kept small at around 10 or fewer people.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:scrum"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/scrum.md"
+  },
+  {
+   "id": "sf-002647",
+   "area": "automation",
+   "t": "The File Upload screen component saves files the moment they are uploaded, so a user who abandons the flow can leave saved files linked to nothing.",
+   "f": "The File Upload screen component saves files only when the flow finishes, so a user who abandons the flow leaves no saved files behind.",
+   "x": "Uploads are committed immediately rather than at flow completion. Abandoned or faulted flows can therefore leave orphaned files that need cleanup.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:file-upload-screen-component",
+    "kt:screen-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/file-upload-screen-component.md"
+  },
+  {
+   "id": "sf-002648",
+   "area": "automation",
+   "t": "By default the File Upload screen component accepts up to 10 files at once, and an admin can set that org value anywhere from 1 to 25.",
+   "f": "By default the File Upload screen component accepts up to 25 files at once, and an admin can set that org value anywhere from 1 to 100.",
+   "x": "Ten files per upload is the default, adjustable by an admin within a 1 to 25 range. The false version inflates both the default and the ceiling.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:file-upload-screen-component",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/file-upload-screen-component.md"
+  },
+  {
+   "id": "sf-002649",
+   "area": "automation",
+   "t": "If a user uploads files in several rounds on one File Upload screen, every file is saved but the output ID collections hold only the last batch.",
+   "f": "If a user uploads files in several rounds on one File Upload screen, only the last batch is saved, though the output ID collections list every round.",
+   "x": "All batches are stored as files, but the Content Document and Content Version ID outputs are overwritten by each round, so linking logic downstream misses the earlier files.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:file-upload-screen-component",
+    "kt:content-document-model"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/file-upload-screen-component.md"
+  },
+  {
+   "id": "sf-002650",
+   "area": "automation",
+   "t": "Lightning Record Picker matches search terms in contains mode by default, and its reference suggests startsWith for better performance on large datasets.",
+   "f": "Lightning Record Picker matches search terms in startsWith mode by default, and its reference suggests contains for better performance on large datasets.",
+   "x": "The default matchingInfo mode is contains; switching to startsWith is the recommended tweak for big tables. The false version swaps default and recommendation.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-record-picker",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/lightning-record-picker.md"
+  },
+  {
+   "id": "sf-002651",
+   "area": "automation",
+   "t": "Lightning Record Picker uses SOQL-style text matching with wildcards, while the lookup behind lightning-input-field uses SOSL-like fuzzy matching.",
+   "f": "Lightning Record Picker uses SOSL-like fuzzy matching, while the lookup behind lightning-input-field uses SOQL-style text matching with wildcards.",
+   "x": "Built on the GraphQL adapter, the picker filters like SOQL, with % and _ wildcards. The relationship lookup in lightning-input-field is the one with fuzzy, search-style matching.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-record-picker",
+    "kt:graphql-api",
+    "kt:soql"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/lightning-record-picker.md"
+  },
+  {
+   "id": "sf-002652",
+   "area": "automation",
+   "t": "Admin lookup filters don't apply to Lightning Record Picker; restrictions are set in the component's own filter object instead.",
+   "f": "Lightning Record Picker automatically applies the admin lookup filters defined on the object, so it has no filter attribute of its own.",
+   "x": "Only lightning-input-field lookups honour admin lookup filters. The record picker isn't tied to a relationship field, so developers express restrictions in its filter criteria and filterLogic.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-record-picker",
+    "kt:lookup-filters"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/lightning-record-picker.md"
+  },
+  {
+   "id": "sf-002653",
+   "area": "clouds-and-products",
+   "t": "For Omni-Channel skills-based routing, each rep needs an active service resource of type Agent, and skills are assigned in its Service Resource Skills list.",
+   "f": "For Omni-Channel skills-based routing, skills are assigned directly on each rep's user record, so no service resource is needed.",
+   "x": "Reps hold skills through Agent-type service resources linked to their users; without an active one they can't receive skills-based work. Skills aren't stored on the user record itself.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:skills-based-routing",
+    "kt:omni-channel",
+    "kt:field-service"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/skills-based-routing.md"
+  },
+  {
+   "id": "sf-002654",
+   "area": "clouds-and-products",
+   "t": "On a PendingServiceRouting record, the RoutingPriority field orders work items only under skills-based routing; queue-based work takes priority from the routing configuration.",
+   "f": "On a PendingServiceRouting record, the RoutingPriority field orders work items only under queue-based routing; skills-based work takes priority from the routing configuration.",
+   "x": "RoutingPriority on the routing request governs order for skills-based items, while queue-based items inherit priority from their routing configuration. The false version swaps the models.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:skills-based-routing",
+    "kt:omni-channel"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/skills-based-routing.md"
+  },
+  {
+   "id": "sf-002655",
+   "area": "clouds-and-products",
+   "t": "In skills-based routing, DropAdditionalSkillsTimeout sets how long Omni-Channel waits before dropping additional skills and routing to the best-matched rep.",
+   "f": "In skills-based routing, DropAdditionalSkillsTimeout sets how long Omni-Channel waits before dropping required skills and routing to any available rep.",
+   "x": "Only skills marked as additional can be dropped after the timeout so the item reaches the closest match. Required skills are never dropped by this setting.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:skills-based-routing",
+    "kt:omni-channel-flow"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/skills-based-routing.md"
+  },
+  {
+   "id": "sf-002656",
+   "area": "clouds-and-products",
+   "t": "The Trailhead Ranger rank requires 100 badges and 50,000 points, and it was the top rank for the platform's first eight years.",
+   "f": "The Trailhead Ranger rank requires 50 badges and 35,000 points, and it was the top rank for the platform's first eight years.",
+   "x": "Ranger sits at 100 badges and 50,000 points. The 50-badge, 35,000-point threshold belongs to the highest intermediate rank below Ranger.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:trailhead"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/trailhead.md"
+  },
+  {
+   "id": "sf-002657",
+   "area": "clouds-and-products",
+   "t": "A Trailhead Playground can't create sandboxes, because sandboxes can only be spun off from a production org.",
+   "f": "A Trailhead Playground can create one Developer sandbox, because playgrounds are licensed like a small production org.",
+   "x": "Playgrounds are Developer Edition-style learning orgs, and sandboxes come only from production orgs, so a playground has no sandbox option. Team development belongs in sandboxes or scratch orgs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:trailhead",
+    "kt:trailhead-playground",
+    "kt:developer-edition"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/trailhead.md"
+  },
+  {
+   "id": "sf-002658",
+   "area": "clouds-and-products",
+   "t": "Trail Tracker, a free AgentExchange app, tracks employees' Trailhead progress in the company's own org and can assign badges and trailmixes.",
+   "f": "Trail Tracker, a paid Trailhead Academy add-on, tracks employees' Trailhead progress only on trailhead.com and can't assign badges or trailmixes.",
+   "x": "Trail Tracker is installed free from AgentExchange, brings progress data into the company org with a dashboard and sObject API, and supports assigning content. It is not a Trailhead Academy product.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:trailhead",
+    "kt:agentexchange",
+    "kt:change-management-and-adoption"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/trailhead.md"
+  },
+  {
+   "id": "sf-002659",
+   "area": "data-cloud-and-ai",
+   "t": "Segments that Data 360 activates to a Marketing Cloud Engagement business unit land as data extensions in a Data Cloud Segments folder inside Shared Data Extensions.",
+   "f": "Segments that Data 360 activates to a Marketing Cloud Engagement business unit land as lists in the business unit's All Subscribers list.",
+   "x": "Activation writes each segment to a shared data extension under a Data Cloud Segments folder, where Journey Builder can pick it as an entry audience. They don't become subscriber lists.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-marketing-cloud-engagement-connector",
+    "kt:data-cloud-activation",
+    "kt:journey-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-marketing-cloud-engagement-connector.md"
+  },
+  {
+   "id": "sf-002660",
+   "area": "data-cloud-and-ai",
+   "t": "In the Data 360 Marketing Cloud Engagement bundle, SFMC Subscriber leaves out inactive subscribers, while SFMC Contact Point Email keeps every subscriber status.",
+   "f": "In the Data 360 Marketing Cloud Engagement bundle, SFMC Contact Point Email leaves out inactive subscribers, while SFMC Subscriber keeps every subscriber status.",
+   "x": "SFMC Subscriber is drawn from All Contacts and filters out non-active subscribers, whereas the email contact-point stream comes from All Subscribers with all statuses. The false version swaps the two streams.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-marketing-cloud-engagement-connector",
+    "kt:data-streams",
+    "kt:data-model-objects"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-marketing-cloud-engagement-connector.md"
+  },
+  {
+   "id": "sf-002661",
+   "area": "data-cloud-and-ai",
+   "t": "The Data 360 Marketing Cloud Engagement connector creates automations in Automation Studio to move data, and these shouldn't be edited because the integration depends on them.",
+   "f": "The Data 360 Marketing Cloud Engagement connector moves data without Automation Studio, so admins must build their own automations to schedule each transfer.",
+   "x": "The connector provisions its own Automation Studio automations and activities in the MCE account. Changing them can break the integration, and no hand-built schedule is required.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-marketing-cloud-engagement-connector",
+    "kt:automation-studio"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-marketing-cloud-engagement-connector.md"
+  },
+  {
+   "id": "sf-002662",
+   "area": "data-cloud-and-ai",
+   "t": "The Salesforce Interactions SDK silently drops events that don't match the uploaded schema, and event field names must be lowerCamelCase without underscores.",
+   "f": "The Salesforce Interactions SDK stores events that don't match the uploaded schema in an error stream, and event field names must be snake_case with underscores.",
+   "x": "Non-conforming events simply vanish rather than landing anywhere for review, and the naming rule is lowerCamelCase with no underscores. Both details are reversed in the false version.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-interactions-sdk",
+    "kt:data-streams"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/salesforce-interactions-sdk.md"
+  },
+  {
+   "id": "sf-002663",
+   "area": "data-cloud-and-ai",
+   "t": "The Salesforce Interactions SDK's anonymous deviceId persists in only one browser, so party identification is needed to link it to a known person.",
+   "f": "The Salesforce Interactions SDK's anonymous deviceId is shared across a visitor's browsers and domains, so party identification isn't needed to link them.",
+   "x": "The deviceId lives in a first-party cookie for one browser. Sending a party identification such as a CRM ID is what lets identity resolution tie that browser to a known person.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-interactions-sdk",
+    "kt:identity-resolution"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/salesforce-interactions-sdk.md"
+  },
+  {
+   "id": "sf-002664",
+   "area": "data-cloud-and-ai",
+   "t": "In the Salesforce Interactions SDK, the sitemap is initialized after init() through initSitemap(), with a required global section and a list of pageTypes.",
+   "f": "In the Salesforce Interactions SDK, the sitemap is initialized before init() through loadSitemap(), with an optional global section and a single pageType.",
+   "x": "The sitemap layer is started with initSitemap() once init() has run; it needs a global section and pageTypes, each with a name and an isMatch test. The method name, order and structure in the false version are wrong.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-interactions-sdk",
+    "kt:salesforce-personalization"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/salesforce-interactions-sdk.md"
+  },
+  {
+   "id": "sf-002665",
+   "area": "data-model",
+   "t": "Case contact roles have no Primary option; a case's primary contact is the one in its Contact Name field.",
+   "f": "Case contact roles have a Primary checkbox, and checking it on a role overwrites the case's Contact Name field.",
+   "x": "Unlike opportunity contact roles, case contact roles carry no primary flag. The Contact Name field on the case itself identifies its primary contact.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:contact-roles",
+    "kt:standard-objects"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/contact-roles.md"
+  },
+  {
+   "id": "sf-002666",
+   "area": "data-model",
+   "t": "Creating an opportunity from a contact's page makes that contact the primary contact role but doesn't assign it a role value.",
+   "f": "Creating an opportunity from a contact's page adds that contact as a Decision Maker role but doesn't mark it as primary.",
+   "x": "Starting an opportunity from a contact sets that contact as primary with an empty Role, so users still need to pick the role. Neither a role value is assigned nor is the primary flag withheld.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:contact-roles",
+    "kt:sales-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/contact-roles.md"
+  },
+  {
+   "id": "sf-002667",
+   "area": "data-model",
+   "t": "The API checks access to the opportunity, not the contact, for OpportunityContactRole, so a query can return contact IDs the user can't see.",
+   "f": "The API checks access to both the opportunity and the contact for OpportunityContactRole, so a query never returns contact IDs the user can't see.",
+   "x": "OpportunityContactRole visibility follows the parent opportunity only. Results can therefore include IDs of contacts the user lacks access to, or that have been deleted.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:contact-roles",
+    "kt:salesforce-sharing-model"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/contact-roles.md"
+  },
+  {
+   "id": "sf-002668",
+   "area": "data-model",
+   "t": "An opportunity can have many quotes, but only one is synced at a time; starting sync on another quote ends sync on the previous one.",
+   "f": "An opportunity can have many quotes, and several can be synced at once, with the most recently edited one setting the opportunity's Amount.",
+   "x": "Quote sync is exclusive: syncing a new quote automatically stops the old one. Only that single synced quote updates the opportunity and its products.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:quotes-and-quote-line-items",
+    "kt:opportunity-products"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/quotes-and-quote-line-items.md"
+  },
+  {
+   "id": "sf-002669",
+   "area": "data-model",
+   "t": "Custom fields aren't synced between quotes and opportunities, so carrying them across needs automation or a managed tool.",
+   "f": "Custom fields with matching API names are synced automatically between quotes and opportunities, along with the standard fields.",
+   "x": "Quote sync covers a fixed set of standard fields such as Amount, price book and line quantities and prices. Custom fields are left out regardless of their names.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:quotes-and-quote-line-items",
+    "kt:sales-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/quotes-and-quote-line-items.md"
+  },
+  {
+   "id": "sf-002670",
+   "area": "data-model",
+   "t": "A quote's GrandTotal field can't be referenced in a custom formula field, so Salesforce suggests calculating from the line items instead.",
+   "f": "A quote's GrandTotal field can be referenced in custom formula fields, but it can't be used in a roll-up summary on the line items.",
+   "x": "GrandTotal is blocked from custom formulas; Salesforce points to a roll-up or calculation over QuoteLineItem instead. The false version inverts where the restriction lies.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:quotes-and-quote-line-items",
+    "kt:roll-up-summary-field"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/quotes-and-quote-line-items.md"
+  },
+  {
+   "id": "sf-002671",
+   "area": "development",
+   "t": "An LWR Experience Cloud site can have up to 500 routes, and Salesforce advises staying under 250 for performance.",
+   "f": "An LWR Experience Cloud site can have up to 100 routes, and Salesforce advises staying under 50 for performance.",
+   "x": "The documented ceiling is 500 unique URLs per LWR site, with 250 as the recommended practical limit. The smaller numbers understate both.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-web-runtime",
+    "kt:experience-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-web-runtime.md"
+  },
+  {
+   "id": "sf-002672",
+   "area": "development",
+   "t": "In an LWR site, a dynamic import must be statically analyzable, so building the module specifier from a variable doesn't work.",
+   "f": "In an LWR site, a dynamic import can build its module specifier from a variable at runtime, because modules are resolved only when the page loads.",
+   "x": "LWR freezes code at publish time, so imports like import(\"c/analyzable\") are fine but computed specifiers can't be resolved. Runtime-built names are not supported.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-web-runtime",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-web-runtime.md"
+  },
+  {
+   "id": "sf-002673",
+   "area": "development",
+   "t": "LWR sites support custom URL paths without the /s segment, such as a page at the root of a custom domain.",
+   "f": "LWR sites require every page URL to include the /s segment, while Aura sites can serve pages at the root of a custom domain.",
+   "x": "Dropping the /s path segment is one of LWR's differences from Aura sites, letting pages sit directly at a custom domain's root. The false version reverses which template allows it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-web-runtime",
+    "kt:aura-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-web-runtime.md"
+  },
+  {
+   "id": "sf-002674",
+   "area": "development",
+   "t": "The @NamespaceAccessible annotation can't be placed on @AuraEnabled or @InvocableMethod methods.",
+   "f": "The @NamespaceAccessible annotation is required on @AuraEnabled and @InvocableMethod methods that sibling packages call.",
+   "x": "Apex disallows combining @NamespaceAccessible with Lightning or Flow entry-point annotations. Those methods follow their own visibility rules instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:namespaceaccessible-annotation",
+    "kt:invocable-apex-actions"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/namespaceaccessible-annotation.md"
+  },
+  {
+   "id": "sf-002675",
+   "area": "development",
+   "t": "On a public Apex interface, @NamespaceAccessible applies to every member, and individual interface members can't be annotated on their own.",
+   "f": "On a public Apex interface, @NamespaceAccessible must be added to each member separately, and annotating the interface itself has no effect.",
+   "x": "The annotation works all-or-nothing at the interface level, exposing every member to sibling packages. Per-member annotation on interfaces isn't allowed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:namespaceaccessible-annotation",
+    "kt:apex-interfaces"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/namespaceaccessible-annotation.md"
+  },
+  {
+   "id": "sf-002676",
+   "area": "development",
+   "t": "Since API 47.0, a Lightning component in one package can't call an Apex method in another package of the same namespace.",
+   "f": "Since API 47.0, a Lightning component in one package can call any @NamespaceAccessible Apex method in another package of the same namespace.",
+   "x": "Aura and LWC components are limited to server methods in their own package. An @AuraEnabled method there can in turn call namespace-accessible code in a sibling package.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:namespaceaccessible-annotation",
+    "kt:second-generation-managed-packages",
+    "kt:package-dependencies"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/namespaceaccessible-annotation.md"
+  },
+  {
+   "id": "sf-002677",
+   "area": "devops-and-alm",
+   "t": "In the Tooling API, a class is added to an Apex test suite by inserting a TestSuiteMembership record, and neither object can be changed through Apex DML.",
+   "f": "In the Tooling API, a class is added to an Apex test suite by updating the suite's TestClassNames field, which Apex DML can also change.",
+   "x": "Suite membership lives in separate TestSuiteMembership records that are inserted or deleted through the API. ApexTestSuite and TestSuiteMembership are both off-limits to Apex DML.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-test-suites",
+    "kt:tooling-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-test-suites.md"
+  },
+  {
+   "id": "sf-002678",
+   "area": "devops-and-alm",
+   "t": "The Salesforce CLI's --suite-names flag for sf apex run test can't be combined with --class-names or --tests in the same run.",
+   "f": "The Salesforce CLI's --suite-names flag for sf apex run test can be combined with --class-names to add extra classes to the suite run.",
+   "x": "The CLI treats suite, class and test selection as mutually exclusive options, so one run picks tests one way only. Repeating --suite-names is how several suites run together.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-test-suites",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-test-suites.md"
+  },
+  {
+   "id": "sf-002679",
+   "area": "devops-and-alm",
+   "t": "An org can run at most the greater of 500 or 10 times its number of test classes per 24 hours, with a 20 times multiplier in sandboxes and Developer Edition.",
+   "f": "An org can run at most the greater of 1,000 or 5 times its number of test classes per 24 hours, with a 10 times multiplier in sandboxes and Developer Edition.",
+   "x": "The daily async test quota is the larger of 500 or 10 × the org's test classes, doubled to 20 × in sandboxes and Developer Edition orgs. The false figures change both the floor and the multipliers.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-test-suites",
+    "kt:apex-testing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-test-suites.md"
+  },
+  {
+   "id": "sf-002680",
+   "area": "devops-and-alm",
+   "t": "A Developer Edition org starts empty, with no production metadata or data, unlike a sandbox, which is copied from a production org.",
+   "f": "A Developer Edition org starts with a copy of a production org's metadata but no data, much like a Developer sandbox.",
+   "x": "Developer Edition is a standalone org created from scratch, which makes it suited to learning and proofs of concept. Copying metadata from production is what sandboxes do.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:developer-edition",
+    "kt:sandbox-types"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/developer-edition.md"
+  },
+  {
+   "id": "sf-002681",
+   "area": "devops-and-alm",
+   "t": "When Salesforce relaunched Developer Edition in March 2025, it included Agentforce and Data Cloud so developers could build agents without a paid org.",
+   "f": "When Salesforce relaunched Developer Edition in March 2025, it included Tableau and Marketing Cloud so developers could build dashboards without a paid org.",
+   "x": "The 2025 relaunch added Agentforce and Data Cloud, now Data 360, to free Developer Edition orgs for building and grounding AI agents. Tableau and Marketing Cloud were not part of it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:developer-edition",
+    "kt:agentforce",
+    "kt:data-cloud"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/developer-edition.md"
+  },
+  {
+   "id": "sf-002682",
+   "area": "devops-and-alm",
+   "t": "At TDX in April 2026, Salesforce added Agentforce Vibes IDE and Salesforce Hosted MCP Servers to every Developer Edition org at no cost.",
+   "f": "At TDX in April 2026, Salesforce added Agentforce Vibes IDE and Salesforce Hosted MCP Servers to Developer Edition orgs as a paid add-on.",
+   "x": "The April 2026 announcement made the browser IDE and hosted MCP servers free in all Developer Edition orgs, rolling out gradually to existing ones. No purchase is needed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:developer-edition",
+    "kt:agentforce-vibes-ide",
+    "kt:salesforce-hosted-mcp-servers"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/developer-edition.md"
+  },
+  {
+   "id": "sf-002683",
+   "area": "devops-and-alm",
+   "t": "In DevOps Center's object model, a SourceCodeRepository record's provider picklist offers GITHUB, the default, and BITBUCKET.",
+   "f": "In DevOps Center's object model, a SourceCodeRepository record's provider picklist offers GITHUB, GITLAB and AZURE_DEVOPS, with GITLAB as the default.",
+   "x": "The repository provider values are only GITHUB and BITBUCKET, with GitHub as the default. GitLab and Azure DevOps aren't offered, so teams should confirm their host before adopting the tool.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:version-control-for-salesforce",
+    "kt:devops-center"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/version-control-for-salesforce.md"
+  },
+  {
+   "id": "sf-002684",
+   "area": "devops-and-alm",
+   "t": "Several DevOps Center projects can reference the same SourceCodeRepository record.",
+   "f": "Each DevOps Center project needs its own SourceCodeRepository record, which can't be shared with another project.",
+   "x": "A SourceCodeRepository record stores a repository's name, owner and primary branch, and more than one project may point to it. One repository per project is not required.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:version-control-for-salesforce",
+    "kt:devops-center"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/version-control-for-salesforce.md"
+  },
+  {
+   "id": "sf-002685",
+   "area": "devops-and-alm",
+   "t": "Git is a distributed version control system, so every collaborator holds a complete copy of the repository, including all branches and commits.",
+   "f": "Git is a centralized version control system, so the full history lives on one server and collaborators hold only the files they check out.",
+   "x": "In Git each clone carries the whole history, which differs from central systems where history is kept on a single server. Hosts such as GitHub add collaboration on top.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:version-control-for-salesforce",
+    "kt:salesforce-dx"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/version-control-for-salesforce.md"
+  },
+  {
+   "id": "sf-002686",
+   "area": "identity",
+   "t": "RFC 9700 says clients must not pass OAuth access tokens in a URI query parameter at all, closing a method RFC 6750 had documented.",
+   "f": "RFC 9700 says clients may pass OAuth access tokens in a URI query parameter as long as the request uses TLS, as RFC 6750 allowed.",
+   "x": "RFC 6750 listed the query parameter only because it was in use and warned that such URLs get logged; RFC 9700 forbids it outright. TLS does not stop tokens leaking through logs and history.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:bearer-token-security",
+    "kt:oauth-2-0"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/bearer-token-security.md"
+  },
+  {
+   "id": "sf-002687",
+   "area": "identity",
+   "t": "Under RFC 6750, a resource server answers an expired, revoked or malformed bearer token with the invalid_token error and HTTP 401.",
+   "f": "Under RFC 6750, a resource server answers an expired, revoked or malformed bearer token with the insufficient_scope error and HTTP 403.",
+   "x": "invalid_token with 401 covers bad or expired tokens; insufficient_scope with 403 is for a valid token that lacks the needed privileges.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:bearer-token-security",
+    "kt:oauth-2-0"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/bearer-token-security.md"
+  },
+  {
+   "id": "sf-002688",
+   "area": "identity",
+   "t": "In DPoP, the access token is bound to the client's public key through a jkt thumbprint in its cnf claim, so a stolen token is useless without the private key.",
+   "f": "In DPoP, the access token is bound to the client's TLS certificate through an x5t thumbprint in its cnf claim, so a stolen token is useless without the certificate.",
+   "x": "DPoP is an application-level proof: the client signs a proof JWT per request, and the token carries a jkt key thumbprint. Binding to a TLS client certificate is how mutual TLS sender-constraining works instead.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:bearer-token-security",
+    "kt:demonstrating-proof-of-possession",
+    "kt:mutual-tls-authentication"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/bearer-token-security.md"
+  },
+  {
+   "id": "sf-002689",
+   "area": "identity",
+   "t": "From Mobile SDK 14.0, DPoP is on by default, with one non-exportable key pair per user account kept in the Android Keystore or iOS Keychain.",
+   "f": "From Mobile SDK 14.0, DPoP is off by default, with one exportable key pair shared by all user accounts kept in the app's local storage.",
+   "x": "Mobile SDK 14.0 enables DPoP by default and stores a separate non-exportable key per account in platform key storage, deleted at logout. Shared, exportable keys would undermine sender-constraining.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:demonstrating-proof-of-possession",
+    "kt:mobile-sdk"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/demonstrating-proof-of-possession.md"
+  },
+  {
+   "id": "sf-002690",
+   "area": "identity",
+   "t": "When a Salesforce app only allows DPoP, it issues DPoP-bound tokens but still accepts Bearer tokens; switching it to required logs out users on Bearer sessions.",
+   "f": "When a Salesforce app only allows DPoP, it rejects Bearer tokens; switching it to required only stops new logins while Bearer sessions keep working.",
+   "x": "The allowed posture validates proofs yet still accepts Bearer tokens, easing migration. Required accepts only bound tokens, so remaining Bearer sessions are logged out.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:demonstrating-proof-of-possession",
+    "kt:external-client-apps",
+    "kt:connected-apps"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/demonstrating-proof-of-possession.md"
+  },
+  {
+   "id": "sf-002691",
+   "area": "identity",
+   "t": "Under RFC 9449, a DPoP server can demand a nonce by rejecting the first request with the use_dpop_nonce error and a DPoP-Nonce header.",
+   "f": "Under RFC 9449, a DPoP server can demand a nonce by rejecting the first request with the invalid_token error and a WWW-Authenticate nonce parameter.",
+   "x": "The nonce handshake uses the dedicated use_dpop_nonce error plus a DPoP-Nonce header; the client then signs a new proof that includes it. Nonces also stop attackers from pre-generating proofs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:demonstrating-proof-of-possession",
+    "kt:oauth-2-0"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/demonstrating-proof-of-possession.md"
   }
  ]
 }

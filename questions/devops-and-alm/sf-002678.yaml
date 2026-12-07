@@ -1,0 +1,18 @@
+id: sf-002678
+product_area: devops-and-alm
+true_statement: The Salesforce CLI's --suite-names flag for sf apex run test can't be combined with --class-names or --tests in the same run.
+false_statement: The Salesforce CLI's --suite-names flag for sf apex run test can be combined with --class-names to add extra classes to the suite run.
+explanation: The CLI treats suite, class and test selection as mutually exclusive options, so one run picks tests one way only. Repeating --suite-names is how several suites run together.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/apex-test-suites.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 682b6ac55bdfce3942565fb1d56aa4a54c83960a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-test-suites
+- kt:salesforce-cli
+difficulty: 2
+created: '2026-12-07'
+status: active

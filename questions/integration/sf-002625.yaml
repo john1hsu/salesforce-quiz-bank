@@ -1,0 +1,19 @@
+id: sf-002625
+product_area: integration
+true_statement: To send Apex callouts over Salesforce Private Connect, the named credential they reference sets its Outbound Network Connection to the private connection.
+false_statement: To send Apex callouts over Salesforce Private Connect, the org turns on a Setup option that routes every Apex callout through the private connection.
+explanation: Routing is chosen per named credential through its Outbound Network Connection field, so only callouts using that credential take the private path. There is no org-wide switch for all callouts.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/salesforce-private-connect.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: d6b56e6abcda8b4ba44e17a4875342f6453a3c24
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-private-connect
+- kt:named-credentials
+- kt:apex-callouts
+difficulty: 2
+created: '2026-12-07'
+status: active

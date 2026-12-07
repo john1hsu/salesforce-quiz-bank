@@ -1,0 +1,18 @@
+id: sf-002622
+product_area: integration
+true_statement: For Salesforce Private Connect's outbound path, Salesforce creates the PrivateLink endpoints in its transit VPC and the customer allowlists a Salesforce-provided IAM role on its endpoint service.
+false_statement: For Salesforce Private Connect's outbound path, the customer creates the PrivateLink endpoints in its own VPC and hands Salesforce the endpoint ID to register in Setup.
+explanation: Outbound connections are provisioned by Salesforce in its outbound transit VPC, with the customer allowing its IAM role. Creating an endpoint and passing its ID to Salesforce describes the inbound path instead.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/aws-privatelink.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 52b2f0a2a794357e62e75c713f41ef54042b93a4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:aws-privatelink
+- kt:salesforce-private-connect
+difficulty: 3
+created: '2026-12-07'
+status: active

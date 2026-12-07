@@ -1,0 +1,17 @@
+id: sf-002609
+product_area: development
+true_statement: An Apex instance initialization block runs every time an object of the class is created, before the class's constructor runs.
+false_statement: An Apex instance initialization block runs every time an object of the class is created, after the class's constructor has finished.
+explanation: Instance initializer blocks execute on each instantiation ahead of the constructor, while a static block runs just once when the class is first used. Running after the constructor is the wrong order.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-static-and-instance-members.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: d2a2ac4843537168662b1b4044bd23bb36256496
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-static-and-instance-members
+difficulty: 2
+created: '2026-12-07'
+status: active

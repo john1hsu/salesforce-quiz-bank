@@ -1,0 +1,19 @@
+id: sf-002653
+product_area: clouds-and-products
+true_statement: For Omni-Channel skills-based routing, each rep needs an active service resource of type Agent, and skills are assigned in its Service Resource Skills list.
+false_statement: For Omni-Channel skills-based routing, skills are assigned directly on each rep's user record, so no service resource is needed.
+explanation: Reps hold skills through Agent-type service resources linked to their users; without an active one they can't receive skills-based work. Skills aren't stored on the user record itself.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/skills-based-routing.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: d38fabf885ff0d8faa7e306d8bb3249f703ea4c1
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:skills-based-routing
+- kt:omni-channel
+- kt:field-service
+difficulty: 2
+created: '2026-12-07'
+status: active

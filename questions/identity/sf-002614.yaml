@@ -1,0 +1,18 @@
+id: sf-002614
+product_area: identity
+true_statement: With a Salesforce-managed auth provider, Salesforce supplies the consumer key and secret, so the admin doesn't create an app at the social provider.
+false_statement: With a Salesforce-managed auth provider, the admin still creates an app at the social provider and enters its key, while Salesforce only manages the callback URL.
+explanation: Salesforce-managed providers remove the first two setup steps, creating the provider app and entering its key and secret, because Salesforce provides those values. Predefined providers are the ones that need your own app.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/social-sign-on.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 386ecbbbb48bf2a61636d9b3a738ee4830d1e19b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:social-sign-on
+- kt:salesforce-identity
+difficulty: 2
+created: '2026-12-07'
+status: active

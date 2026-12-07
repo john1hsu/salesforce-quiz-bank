@@ -1,0 +1,18 @@
+id: sf-002649
+product_area: automation
+true_statement: If a user uploads files in several rounds on one File Upload screen, every file is saved but the output ID collections hold only the last batch.
+false_statement: If a user uploads files in several rounds on one File Upload screen, only the last batch is saved, though the output ID collections list every round.
+explanation: All batches are stored as files, but the Content Document and Content Version ID outputs are overwritten by each round, so linking logic downstream misses the earlier files.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/file-upload-screen-component.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 1445d594b01334c018b8cd2d29cb5aac0600afd6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:file-upload-screen-component
+- kt:content-document-model
+difficulty: 3
+created: '2026-12-07'
+status: active

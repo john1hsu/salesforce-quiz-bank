@@ -1,0 +1,18 @@
+id: sf-002663
+product_area: data-cloud-and-ai
+true_statement: The Salesforce Interactions SDK's anonymous deviceId persists in only one browser, so party identification is needed to link it to a known person.
+false_statement: The Salesforce Interactions SDK's anonymous deviceId is shared across a visitor's browsers and domains, so party identification isn't needed to link them.
+explanation: The deviceId lives in a first-party cookie for one browser. Sending a party identification such as a CRM ID is what lets identity resolution tie that browser to a known person.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/salesforce-interactions-sdk.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: fe585fa48d633874e4707753f141cb954b2436b2
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-interactions-sdk
+- kt:identity-resolution
+difficulty: 2
+created: '2026-12-07'
+status: active

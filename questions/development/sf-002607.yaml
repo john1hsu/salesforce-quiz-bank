@@ -1,0 +1,18 @@
+id: sf-002607
+product_area: development
+true_statement: apex-mockery's unlocked package has no namespace, so it can't be installed in a namespaced org; namespaced projects install the library from source instead.
+false_statement: apex-mockery's unlocked package has no namespace, so namespaced ISV projects are advised to install it and make their 2GP package depend on it.
+explanation: A no-namespace unlocked package won't install into a namespaced org, and the README advises against a 2GP package depending on it. Namespaced teams deploy the classes from source or build their own namespaced package.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-mockery.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 0a33aac2eaa2d8600689f0cdeab6e7306e82bc56
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-mockery
+- kt:unlocked-packages
+difficulty: 3
+created: '2026-12-07'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002620
+product_area: integration
+true_statement: Gateway endpoints for Amazon S3 and DynamoDB are a separate mechanism that doesn't use AWS PrivateLink, unlike interface endpoints.
+false_statement: Gateway endpoints for Amazon S3 and DynamoDB are built on AWS PrivateLink, just like interface endpoints.
+explanation: AWS documents S3 and DynamoDB gateway endpoints as a distinct, route-table based mechanism outside PrivateLink. Interface endpoints are the PrivateLink type that sends traffic to an endpoint service through DNS.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/aws-privatelink.md
+  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
+  blob: 52b2f0a2a794357e62e75c713f41ef54042b93a4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:aws-privatelink
+- kt:cloud-computing
+difficulty: 3
+created: '2026-12-07'
+status: active
