@@ -1,0 +1,19 @@
+id: sf-002708
+product_area: security-and-sharing
+true_statement: A lookalike domain that publishes its own valid SPF, DKIM and DMARC records passes DMARC checks, since DMARC covers only exact-domain spoofing.
+false_statement: A lookalike domain that publishes its own valid SPF, DKIM and DMARC records fails DMARC checks, since DMARC also flags visually similar domains.
+explanation: RFC 9989 says DMARC does not address visually similar domain names. The attacker genuinely owns the lookalike, so its mail authenticates and aligns like any legitimate domain.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/lookalike-domains.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: a65ede6a05a64197de54c231aef05dacb445162f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:lookalike-domains
+- kt:dmarc
+- kt:email-spoofing
+difficulty: 2
+created: '2026-12-08'
+status: active

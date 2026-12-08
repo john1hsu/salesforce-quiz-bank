@@ -1,0 +1,19 @@
+id: sf-002704
+product_area: public-sector-and-compliance
+true_statement: A FedRAMP Security Assessment Plan is signed by both the cloud service provider and the 3PAO to show they agree with it and its rules of engagement.
+false_statement: A FedRAMP Security Assessment Plan is signed by the 3PAO and the authorizing official to show they agree with it and its rules of engagement.
+explanation: The SAP's two signatories are the provider and the 3PAO that wrote it, confirming they accept the plan and its rules of engagement. The authorizing official is not a signatory of the plan itself.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/security-assessment-plan.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: fc91c261a5e879364d804b6a787fe61f5e6895ab
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:security-assessment-plan
+- kt:third-party-assessment-organization
+- kt:fedramp
+difficulty: 2
+created: '2026-12-08'
+status: active

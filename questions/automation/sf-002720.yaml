@@ -1,0 +1,18 @@
+id: sf-002720
+product_area: automation
+true_statement: A Free-Form flow that still uses the legacy Step element can't switch to Auto-Layout until each Step is replaced with Screens and Decisions.
+false_statement: A Free-Form flow that still uses the legacy Step element can't switch to Auto-Layout until each Step is replaced with Assignments and Loops.
+explanation: Step is a leftover from the retired Cloud Flow Designer that Auto-Layout doesn't support; Salesforce Help says to replace it with Screen and Decision elements. Assignments and Loops are not the stated replacement.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-builder-free-form-canvas.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 915847eaafc8f7904fcda4213dfcb662cc0d36ad
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-builder-free-form-canvas
+- kt:flow-decision-element
+difficulty: 2
+created: '2026-12-08'
+status: active

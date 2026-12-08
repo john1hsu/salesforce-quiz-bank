@@ -1,0 +1,21 @@
+id: sf-002779
+product_area: architecture-practice
+true_statement: Changing a Salesforce user's user license removes the permission sets and permission set licenses assigned to that user.
+false_statement: Changing a Salesforce user's user license removes the profile assigned to that user but keeps their permission sets and permission set licenses.
+explanation: A user license change strips the user's permission sets and permission set licenses, which is why the initial license choice matters. The assignments don't carry over to the new license.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/licensing-strategy.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 5ea9b4eed26c99a8b3cbe64bf076ded73462ec40
+verified_release: Winter '27
+feature_status: concept
+certs:
+- kt:experience-cloud-consultant-certification
+concepts:
+- kt:licensing-strategy
+- kt:user-licenses
+- kt:permission-set-licenses
+difficulty: 2
+created: '2026-12-08'
+status: active

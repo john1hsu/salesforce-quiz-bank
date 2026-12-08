@@ -1,0 +1,19 @@
+id: sf-002778
+product_area: security-and-sharing
+true_statement: Salesforce's Admins blog advises that privileged users register two phishing-resistant MFA methods and that admins keep a break-glass plan.
+false_statement: Salesforce's Admins blog advises that privileged users register only one phishing-resistant MFA method so admins can avoid a break-glass plan.
+explanation: Registering two phishing-resistant methods gives a fallback if one key is lost, and a break-glass plan guards against admin lockout. One method with no fallback is the risk the post warns about.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/phishing.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 23ca002386d884ca0a5e97aac52034081a3d7d15
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:phishing
+- kt:multi-factor-authentication
+- kt:security-keys
+difficulty: 2
+created: '2026-12-08'
+status: active

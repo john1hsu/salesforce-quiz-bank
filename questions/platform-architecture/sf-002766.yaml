@@ -1,0 +1,18 @@
+id: sf-002766
+product_area: platform-architecture
+true_statement: Heroku's Fir generation offers both x86 and ARM dynos, while the Cedar generation is x86-only.
+false_statement: Heroku's Cedar generation offers both x86 and ARM dynos, while the Fir generation is x86-only.
+explanation: Fir, Heroku's next platform generation, adds ARM dynos alongside x86. The older Cedar generation runs only on x86.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/application-containers.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 0aa231e3431070509e754b5d5296581bff07f9d8
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:application-containers
+- kt:heroku
+difficulty: 2
+created: '2026-12-08'
+status: active

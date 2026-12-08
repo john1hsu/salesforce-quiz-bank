@@ -1,0 +1,18 @@
+id: sf-002725
+product_area: clouds-and-products
+true_statement: If an Omni-Channel presence configuration's interruptible capacity is left blank, it defaults to the same value as the primary capacity.
+false_statement: If an Omni-Channel presence configuration's interruptible capacity is left blank, it defaults to zero, so no interruptible work is routed.
+explanation: A blank interruptible capacity simply mirrors the primary capacity. It does not shut off interruptible work, and the field only shows when the Interruptible Capacity feature is enabled.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/presence-configuration.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 97fdf62cb92a370c8cacefed7fa78e31677c412c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:presence-configuration
+- kt:omni-channel
+difficulty: 2
+created: '2026-12-08'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002717
+product_area: architecture-practice
+true_statement: DevOps Center tracks changes per work item and records each commit as a Change Submission.
+false_statement: DevOps Center tracks changes per work item and records each commit as a Promotion.
+explanation: A commit on a work item becomes a Change Submission, which an RTM can cite as its change record. Promotion is the later step that moves work items through pipeline stages.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/requirements-traceability-matrix.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 9f9b26661bbecf832a6d5d64455f11992910bf27
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:requirements-traceability-matrix
+- kt:devops-center
+difficulty: 2
+created: '2026-12-08'
+status: active

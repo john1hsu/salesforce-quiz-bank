@@ -1,0 +1,17 @@
+id: sf-002693
+product_area: integration
+true_statement: Results of an asynchronous report run through the Reports and Dashboards REST API are kept for a rolling 24 hours.
+false_statement: Results of an asynchronous report run through the Reports and Dashboards REST API are kept for a rolling 7 days.
+explanation: Async report instances hold their results for 24 hours, which is one reason Salesforce favours the async path. They are not retained for a week, so clients must read them within that window.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/reports-and-dashboards-rest-api.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 092609c2ca4ed4a9d59c771cbdacfa9288a033e2
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:reports-and-dashboards-rest-api
+difficulty: 2
+created: '2026-12-08'
+status: active

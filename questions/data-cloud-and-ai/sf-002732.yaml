@@ -1,0 +1,18 @@
+id: sf-002732
+product_area: data-cloud-and-ai
+true_statement: The Data 360 real-time layer processes only streaming Ingestion API data; bulk Ingestion API loads go through the standard pipeline.
+false_statement: The Data 360 real-time layer processes only bulk Ingestion API loads; streaming Ingestion API data goes through the standard pipeline.
+explanation: Real-time ingestion supports streaming sources such as the Web and Mobile SDK and streaming Ingestion API calls. Bulk loads are not handled in real time.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-real-time-layer.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: b17c9b510f548efa6c394982d71a0ff74165d734
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-real-time-layer
+- kt:ingestion-api
+difficulty: 2
+created: '2026-12-08'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002727
+product_area: clouds-and-products
+true_statement: In an Omni-Channel presence configuration, auto-accepting work and allowing reps to decline work are mutually exclusive options.
+false_statement: In an Omni-Channel presence configuration, auto-accepting work and allowing reps to decline work can be combined, so reps can decline auto-accepted items.
+explanation: Work either opens automatically for the rep or the rep may decline it; the configuration can't enable both. Decline reasons and status-on-decline settings apply only when declining is allowed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/presence-configuration.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 97fdf62cb92a370c8cacefed7fa78e31677c412c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:presence-configuration
+- kt:service-presence-statuses
+difficulty: 2
+created: '2026-12-08'
+status: active

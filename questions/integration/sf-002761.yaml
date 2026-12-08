@@ -1,0 +1,18 @@
+id: sf-002761
+product_area: integration
+true_statement: A Records request to the Einstein Discovery predict endpoint accepts up to 200 record IDs; bigger volumes belong in bulk scoring jobs.
+false_statement: A Records request to the Einstein Discovery predict endpoint accepts up to 2,000 record IDs; bigger volumes belong in bulk scoring jobs.
+explanation: The predict call is capped at 200 record IDs per request, so large scoring runs should use the prediction job resources. 2,000 is ten times the documented cap.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/einstein-discovery-rest-api.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 5fd38ab8d5181a3127e07dbc722bc5cb21df100a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-discovery-rest-api
+- kt:einstein-discovery
+difficulty: 2
+created: '2026-12-08'
+status: active

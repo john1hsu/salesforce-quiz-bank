@@ -1,0 +1,20 @@
+id: sf-002780
+product_area: architecture-practice
+true_statement: A Lightning Platform license covers custom apps, custom objects, reports and workflows, but not CRM objects such as opportunities and cases.
+false_statement: A Lightning Platform license covers custom apps, custom objects, reports and opportunities, but not service objects such as cases.
+explanation: Platform licenses exclude CRM objects, both sales ones like opportunities and service ones like cases. They suit users who work only in custom apps.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/licensing-strategy.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 5ea9b4eed26c99a8b3cbe64bf076ded73462ec40
+verified_release: Winter '27
+feature_status: concept
+certs:
+- kt:experience-cloud-consultant-certification
+concepts:
+- kt:licensing-strategy
+- kt:user-licenses
+difficulty: 2
+created: '2026-12-08'
+status: active

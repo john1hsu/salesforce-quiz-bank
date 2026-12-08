@@ -1,0 +1,17 @@
+id: sf-002726
+product_area: clouds-and-products
+true_statement: A user can belong to only one Omni-Channel presence configuration, and adding them to another silently removes them from the first.
+false_statement: A user can belong to several Omni-Channel presence configurations, and the one with the highest capacity applies to them.
+explanation: Presence configuration membership is exclusive, so assigning a rep elsewhere quietly drops the old assignment. There is no merging or highest-capacity rule across configurations.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/presence-configuration.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 97fdf62cb92a370c8cacefed7fa78e31677c412c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:presence-configuration
+difficulty: 2
+created: '2026-12-08'
+status: active

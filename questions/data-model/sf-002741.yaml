@@ -1,0 +1,18 @@
+id: sf-002741
+product_area: data-model
+true_statement: The primary object of a Salesforce custom report type can't be changed once the report type has been created.
+false_statement: The primary object of a Salesforce custom report type can be changed at any time until the report type is marked deployed.
+explanation: The base object is fixed at creation, deployed or not, so it must be chosen carefully before users build reports. Deployment status only controls whether ordinary users can see the type.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/report-types.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: e5d332da9d64935bd8cf8bd033febcdf088115ff
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:report-types
+- kt:metadata-api
+difficulty: 2
+created: '2026-12-08'
+status: active

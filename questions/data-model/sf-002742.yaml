@@ -1,0 +1,18 @@
+id: sf-002742
+product_area: data-model
+true_statement: In a custom report type with more than two objects, an inner join can't come after an earlier outer join in the chain.
+false_statement: In a custom report type with more than two objects, an outer join can't come after an earlier inner join in the chain.
+explanation: Once a link in the chain is 'with or without' (outer), later links can't require related records (inner). Following an inner join with an outer join is allowed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/report-types.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: e5d332da9d64935bd8cf8bd033febcdf088115ff
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:report-types
+- kt:object-relationships
+difficulty: 3
+created: '2026-12-08'
+status: active

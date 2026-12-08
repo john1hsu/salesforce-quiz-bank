@@ -1,0 +1,18 @@
+id: sf-002749
+product_area: identity
+true_statement: To block logins for a whole day in a profile's login hours, set both that day's start time and end time to 12 AM.
+false_statement: To block logins for a whole day in a profile's login hours, leave that day's start time and end time blank.
+explanation: Setting start and end to 12 AM is the documented way to allow no time that day. Blank times are what Clear all times produces, which removes restrictions instead of blocking access.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/login-hours.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: a0c0c564faa6c66eecd4dbd977d60002c03714f0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:login-hours
+- kt:profiles
+difficulty: 2
+created: '2026-12-08'
+status: active

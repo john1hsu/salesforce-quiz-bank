@@ -1,0 +1,18 @@
+id: sf-002755
+product_area: integration
+true_statement: VPCs associated with a Route 53 private hosted zone must have both enableDnsHostnames and enableDnsSupport set to true.
+false_statement: VPCs associated with a Route 53 private hosted zone need only enableDnsSupport set to true; enableDnsHostnames can stay off.
+explanation: AWS requires both VPC DNS attributes for private hosted zones to resolve. Leaving enableDnsHostnames off breaks the setup, including the record that maps a Salesforce My Domain to a Private Connect endpoint.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/amazon-route-53.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 0a8cde37c549f2eec7a73b873756b251030c5065
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:amazon-route-53
+- kt:salesforce-private-connect
+difficulty: 2
+created: '2026-12-08'
+status: active

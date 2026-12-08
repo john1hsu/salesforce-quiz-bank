@@ -1,0 +1,19 @@
+id: sf-002773
+product_area: public-sector-and-compliance
+true_statement: FedRAMP requires the initial penetration test to take place no more than 6 months before the Security Assessment Report is submitted.
+false_statement: FedRAMP requires the initial penetration test to take place no more than 12 months before the Security Assessment Report is submitted.
+explanation: The Penetration Test Guidance caps the gap between the initial test and SAR submission at 6 months. Twelve months is the interval for the recurring tests that follow.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/penetration-testing.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 186e961d894d4c0b10142860777ed54a9784a8cc
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:penetration-testing
+- kt:fedramp
+- kt:security-assessment-report
+difficulty: 2
+created: '2026-12-08'
+status: active

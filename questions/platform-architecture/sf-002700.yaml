@@ -1,0 +1,19 @@
+id: sf-002700
+product_area: platform-architecture
+true_statement: In the AWS pattern where AppFlow feeds Salesforce events to EventBridge and Lambda, events over 256 KB arrive as an S3 object URL.
+false_statement: In the AWS pattern where AppFlow feeds Salesforce events to EventBridge and Lambda, events over 1 MB arrive as an S3 object URL.
+explanation: 'The documented threshold is 256 KB: above it, the Lambda function receives a pointer to an S3 object instead of the payload inline. 1 MB is not the cut-off in this design.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/serverless-computing.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 351ac97fa3ff2700d948ce5de0d64f315533790c
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:serverless-computing
+- kt:aws-lambda
+- kt:event-driven-architecture
+difficulty: 3
+created: '2026-12-08'
+status: active

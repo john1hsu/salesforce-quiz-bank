@@ -1,0 +1,18 @@
+id: sf-002767
+product_area: platform-architecture
+true_statement: An org can hold up to 200,000 pending Omni-Channel routing requests on standard Omni-Channel and 300,000 on Enhanced Omni-Channel.
+false_statement: An org can hold up to 300,000 pending Omni-Channel routing requests on standard Omni-Channel and 200,000 on Enhanced Omni-Channel.
+explanation: Enhanced Omni-Channel has the higher ceiling, 300,000 pending requests, versus 200,000 on standard Omni-Channel. Moving to Enhanced raises headroom, not lowers it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/omni-channel-limits.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 598d6f9e11e1d144389325e3f97eab0f72a4b65f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omni-channel-limits
+- kt:omni-channel
+difficulty: 2
+created: '2026-12-08'
+status: active

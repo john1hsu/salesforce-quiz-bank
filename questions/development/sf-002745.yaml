@@ -1,0 +1,18 @@
+id: sf-002745
+product_area: development
+true_statement: Apex accepts the safe navigation operator on instance method calls but rejects it on static method calls such as String.format().
+false_statement: Apex accepts the safe navigation operator on static method calls such as String.format() but rejects it on instance method calls.
+explanation: Static method calls, static variables and type names can't take ?., because there is no instance that could be null. Instance method chains are the operator's main use.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-safe-navigation-operator.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: ffa0db72f88b6af59073394d3e31d9b88e991918
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-safe-navigation-operator
+- kt:apex
+difficulty: 2
+created: '2026-12-08'
+status: active

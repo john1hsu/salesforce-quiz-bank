@@ -1,0 +1,18 @@
+id: sf-002746
+product_area: devops-and-alm
+true_statement: UTAM page objects are written declaratively in JSON and compiled into page objects for JavaScript or Java.
+false_statement: UTAM page objects are written declaratively in JSON and compiled into page objects for JavaScript or Python.
+explanation: The UTAM compiler targets JavaScript and Java, so one JSON definition serves tests in both languages. Python is not one of its documented targets.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/ui-test-automation-model.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: b8bb2206ffd110edba69e6e5c17f420baceb522b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:ui-test-automation-model
+- kt:page-object-pattern
+difficulty: 1
+created: '2026-12-08'
+status: active

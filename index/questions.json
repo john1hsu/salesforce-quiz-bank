@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 2679,
- "active": 2679,
+ "count": 2770,
+ "active": 2770,
  "questions": [
   {
    "id": "sf-000001",
@@ -45866,6 +45866,1557 @@
    "difficulty": 3,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/demonstrating-proof-of-possession.md"
+  },
+  {
+   "id": "sf-002692",
+   "area": "integration",
+   "t": "Through the Reports and Dashboards REST API, an org can run 500 synchronous reports per hour, with at most 20 running at once.",
+   "f": "Through the Reports and Dashboards REST API, an org can run 2,000 synchronous reports per hour, with at most 20 running at once.",
+   "x": "The hourly cap on synchronous report runs is 500 per org, alongside a 20-run concurrency limit. 2,000 is the row cap on a run's results, not the hourly run allowance.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:reports-and-dashboards-rest-api",
+    "kt:api-request-limits"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/reports-and-dashboards-rest-api.md"
+  },
+  {
+   "id": "sf-002693",
+   "area": "integration",
+   "t": "Results of an asynchronous report run through the Reports and Dashboards REST API are kept for a rolling 24 hours.",
+   "f": "Results of an asynchronous report run through the Reports and Dashboards REST API are kept for a rolling 7 days.",
+   "x": "Async report instances hold their results for 24 hours, which is one reason Salesforce favours the async path. They are not retained for a week, so clients must read them within that window.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:reports-and-dashboards-rest-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/reports-and-dashboards-rest-api.md"
+  },
+  {
+   "id": "sf-002694",
+   "area": "integration",
+   "t": "The Reports and Dashboards REST API allows each org 200 dashboard refreshes per hour.",
+   "f": "The Reports and Dashboards REST API allows each org 5,000 dashboard refreshes per hour.",
+   "x": "Dashboard refreshes are capped at 200 per hour per org. The 5,000 figure is the hourly limit on reading dashboard results, not on refreshing them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:reports-and-dashboards-rest-api",
+    "kt:reports-and-dashboards"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/reports-and-dashboards-rest-api.md"
+  },
+  {
+   "id": "sf-002695",
+   "area": "platform-architecture",
+   "t": "In the ISO/IEC 25019 quality-in-use model, usability is a subcharacteristic of beneficialness rather than a top-level characteristic.",
+   "f": "In the ISO/IEC 25019 quality-in-use model, usability is a subcharacteristic of acceptability rather than a top-level characteristic.",
+   "x": "25019 places usability, with accessibility and suitability, under beneficialness, the benefit people gain from use. Acceptability instead groups experience, trustworthiness and compliance.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:iso-iec-25019"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/iso-iec-25019.md"
+  },
+  {
+   "id": "sf-002696",
+   "area": "platform-architecture",
+   "t": "ISO/IEC 25019 treats trustworthiness and compliance as subcharacteristics of acceptability.",
+   "f": "ISO/IEC 25019 treats trustworthiness and compliance as subcharacteristics of freedom from risk.",
+   "x": "Acceptability covers how favourably people respond to adopting a product, through experience, trustworthiness and compliance. Freedom from risk is about mitigating economic, environmental and societal, health and human life risks.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:iso-iec-25019"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/iso-iec-25019.md"
+  },
+  {
+   "id": "sf-002697",
+   "area": "platform-architecture",
+   "t": "ISO/IEC 25019 divides freedom from risk into four parts: economic, environmental and societal, health, and human life risk.",
+   "f": "ISO/IEC 25019 divides freedom from risk into two parts: economic risk and human life risk.",
+   "x": "The standard breaks freedom from risk into four subcharacteristics, with environmental and societal risk and health risk alongside economic and human life risk. Listing only two drops half the model.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:iso-iec-25019"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/iso-iec-25019.md"
+  },
+  {
+   "id": "sf-002698",
+   "area": "platform-architecture",
+   "t": "The last day to buy a new Salesforce Functions subscription was October 31, 2023, ahead of the product's retirement.",
+   "f": "The last day to buy a new Salesforce Functions subscription was January 31, 2024, ahead of the product's retirement.",
+   "x": "New Functions subscriptions ended on October 31, 2023. January 31, 2024 was the later cut-off for renewing an existing subscription, not for buying a new one.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:serverless-computing",
+    "kt:salesforce-functions"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/serverless-computing.md"
+  },
+  {
+   "id": "sf-002699",
+   "area": "platform-architecture",
+   "t": "Heroku points customers leaving the retired Salesforce Functions to Heroku AppLink, which adds multi-org connectivity and enforces user permissions.",
+   "f": "Heroku points customers leaving the retired Salesforce Functions to Event Relay, which adds multi-org connectivity and enforces user permissions.",
+   "x": "Heroku AppLink is the named migration path from Functions and brings multi-org connections plus Salesforce permission enforcement. Event Relay streams platform and change events to Amazon EventBridge and is not a compute replacement.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:serverless-computing",
+    "kt:heroku-applink",
+    "kt:salesforce-functions"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/serverless-computing.md"
+  },
+  {
+   "id": "sf-002700",
+   "area": "platform-architecture",
+   "t": "In the AWS pattern where AppFlow feeds Salesforce events to EventBridge and Lambda, events over 256 KB arrive as an S3 object URL.",
+   "f": "In the AWS pattern where AppFlow feeds Salesforce events to EventBridge and Lambda, events over 1 MB arrive as an S3 object URL.",
+   "x": "The documented threshold is 256 KB: above it, the Lambda function receives a pointer to an S3 object instead of the payload inline. 1 MB is not the cut-off in this design.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:serverless-computing",
+    "kt:aws-lambda",
+    "kt:event-driven-architecture"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/serverless-computing.md"
+  },
+  {
+   "id": "sf-002701",
+   "area": "public-sector-and-compliance",
+   "t": "OMB M-03-22 requires a PIA before an agency starts a new electronic collection of identifiable information from ten or more persons.",
+   "f": "OMB M-03-22 requires a PIA before an agency starts a new electronic collection of identifiable information from fifty or more persons.",
+   "x": "The memo's threshold for a new electronic collection is ten or more persons, not counting federal agencies and employees. Fifty is not the trigger it sets.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:privacy-impact-assessment",
+    "kt:e-government-act"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/privacy-impact-assessment.md"
+  },
+  {
+   "id": "sf-002702",
+   "area": "public-sector-and-compliance",
+   "t": "Under OMB M-03-22, a PIA is approved by a reviewing official, typically the CIO or a designee who neither procured the system nor wrote the PIA.",
+   "f": "Under OMB M-03-22, a PIA is approved by a reviewing official, typically the system owner who procured the system and wrote the PIA.",
+   "x": "The reviewing official is meant to be independent of the work, usually the CIO or someone they designate. Having the procuring owner and author sign off would remove that independent check.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:privacy-impact-assessment"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/privacy-impact-assessment.md"
+  },
+  {
+   "id": "sf-002703",
+   "area": "public-sector-and-compliance",
+   "t": "In the CFPB's model, a platform-level PIA covers the Salesforce org while each application on it gets its own separate PIA.",
+   "f": "In the CFPB's model, a platform-level PIA covers the Salesforce org and every application on it, so the apps need no separate PIA.",
+   "x": "The CFPB platform PIA deliberately does not analyze each use case; every Salesforce application gets its own PIA alongside its system of records notice and records schedule.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:privacy-impact-assessment",
+    "kt:government-cloud-plus"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/privacy-impact-assessment.md"
+  },
+  {
+   "id": "sf-002704",
+   "area": "public-sector-and-compliance",
+   "t": "A FedRAMP Security Assessment Plan is signed by both the cloud service provider and the 3PAO to show they agree with it and its rules of engagement.",
+   "f": "A FedRAMP Security Assessment Plan is signed by the 3PAO and the authorizing official to show they agree with it and its rules of engagement.",
+   "x": "The SAP's two signatories are the provider and the 3PAO that wrote it, confirming they accept the plan and its rules of engagement. The authorizing official is not a signatory of the plan itself.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:security-assessment-plan",
+    "kt:third-party-assessment-organization",
+    "kt:fedramp"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/security-assessment-plan.md"
+  },
+  {
+   "id": "sf-002705",
+   "area": "public-sector-and-compliance",
+   "t": "In a FedRAMP SAP package, Appendix C holds the penetration testing plan and methodology.",
+   "f": "In a FedRAMP SAP package, Appendix B holds the penetration testing plan and methodology.",
+   "x": "Appendix C is the penetration testing plan. Appendix B is the sampling methodology, used when the assessor samples instead of testing everything.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:security-assessment-plan",
+    "kt:penetration-testing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/security-assessment-plan.md"
+  },
+  {
+   "id": "sf-002706",
+   "area": "public-sector-and-compliance",
+   "t": "FedRAMP's SAP training says the test plan must list at least three points of contact, one of them reachable 24x7 through a NOC or SOC.",
+   "f": "FedRAMP's SAP training says the test plan must list at least two points of contact, one of them reachable 24x7 through a NOC or SOC.",
+   "x": "The course requires a minimum of three contacts, with one available around the clock via a network or security operations center. Two contacts falls short of that minimum.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:security-assessment-plan",
+    "kt:fedramp"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/security-assessment-plan.md"
+  },
+  {
+   "id": "sf-002707",
+   "area": "security-and-sharing",
+   "t": "The ShamFinder study found 351 homoglyphs for Latin letters, compared with 141 in Unicode's own confusables list.",
+   "f": "The ShamFinder study found 141 homoglyphs for Latin letters, compared with 351 in Unicode's own confusables list.",
+   "x": "ShamFinder's image-based database found far more lookalike characters (351) than the Unicode confusables list (141). That gap is why detection relying only on the Unicode list misses homograph domains.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:lookalike-domains",
+    "kt:phishing"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/lookalike-domains.md"
+  },
+  {
+   "id": "sf-002708",
+   "area": "security-and-sharing",
+   "t": "A lookalike domain that publishes its own valid SPF, DKIM and DMARC records passes DMARC checks, since DMARC covers only exact-domain spoofing.",
+   "f": "A lookalike domain that publishes its own valid SPF, DKIM and DMARC records fails DMARC checks, since DMARC also flags visually similar domains.",
+   "x": "RFC 9989 says DMARC does not address visually similar domain names. The attacker genuinely owns the lookalike, so its mail authenticates and aligns like any legitimate domain.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:lookalike-domains",
+    "kt:dmarc",
+    "kt:email-spoofing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/lookalike-domains.md"
+  },
+  {
+   "id": "sf-002709",
+   "area": "security-and-sharing",
+   "t": "M3AAWG brand-protection guidance suggests buying a limited set of the most suspect lookalike variants and monitoring the rest.",
+   "f": "M3AAWG brand-protection guidance suggests buying every possible lookalike permutation of the brand so none can be registered.",
+   "x": "M3AAWG favours a balance: register a few high-risk or useful variants defensively and watch new registrations for the others, then pursue takedowns. Registering every permutation is not its recommendation.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:lookalike-domains"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/lookalike-domains.md"
+  },
+  {
+   "id": "sf-002710",
+   "area": "security-and-sharing",
+   "t": "RFC 8996 moved TLS 1.0 and TLS 1.1 to Historic status and says implementations must not negotiate them.",
+   "f": "RFC 8996 moved TLS 1.0, TLS 1.1 and TLS 1.2 to Historic status and says implementations must not negotiate them.",
+   "x": "RFC 8996, published in March 2021 as part of BCP 195, retired only TLS 1.0 and 1.1. TLS 1.2 remains in use and is still supported by Salesforce and required by NIST guidance.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:transport-layer-security",
+    "kt:cryptography"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/transport-layer-security.md"
+  },
+  {
+   "id": "sf-002711",
+   "area": "security-and-sharing",
+   "t": "A Salesforce Email Relay uses the Preferred TLS mode by default, upgrading to TLS when the receiving server supports it.",
+   "f": "A Salesforce Email Relay uses the Required TLS mode by default, refusing delivery when the receiving server lacks TLS.",
+   "x": "Preferred is the default mode and falls back to clear text when TLS isn't available. Required, which blocks delivery without TLS, has to be chosen explicitly.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:transport-layer-security",
+    "kt:email-relay"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/transport-layer-security.md"
+  },
+  {
+   "id": "sf-002712",
+   "area": "security-and-sharing",
+   "t": "To find clients still using RSA key exchange, Salesforce suggests checking Login History for TLSv1.2 logins whose cipher suite lacks ECDHE.",
+   "f": "To find clients still using RSA key exchange, Salesforce suggests checking Login History for TLSv1.2 logins whose cipher suite lacks GCM.",
+   "x": "ECDHE in the suite name marks forward-secret key exchange, so a TLS 1.2 suite without it is using RSA key exchange. GCM describes the cipher mode, not how keys are exchanged.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:transport-layer-security",
+    "kt:login-history"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/transport-layer-security.md"
+  },
+  {
+   "id": "sf-002713",
+   "area": "architecture-practice",
+   "t": "In the TOGAF Architecture Development Method, business architecture is Phase B, which follows the Architecture Vision in Phase A.",
+   "f": "In the TOGAF Architecture Development Method, business architecture is Phase C, which follows the Architecture Vision in Phase A.",
+   "x": "TOGAF places business architecture in Phase B, treating it as the first architecture activity because data, application and technology work depend on it. Phase C comes after it.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:business-architecture",
+    "kt:togaf"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-architecture.md"
+  },
+  {
+   "id": "sf-002714",
+   "area": "architecture-practice",
+   "t": "TOGAF says a business capability is enabled by four kinds of element: people, processes, information and resources.",
+   "f": "TOGAF says a business capability is enabled by three kinds of element: people, processes and technology.",
+   "x": "The TOGAF capabilities guide lists four enablers, including information and resources alongside people and processes. The familiar people-process-technology triad is not its model.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:business-architecture",
+    "kt:capability-maps"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-architecture.md"
+  },
+  {
+   "id": "sf-002715",
+   "area": "architecture-practice",
+   "t": "TOGAF names a value stream with an active verb-noun phrase, such as Recruit Employee, and judges its value from the stakeholder's view.",
+   "f": "TOGAF names a value stream with a noun-verb phrase, such as Employee Recruitment, and judges its value from the enterprise's view.",
+   "x": "Value streams use active verb-noun names and always measure value from the customer or stakeholder perspective. Noun-verb naming is the convention for capabilities, not value streams.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:business-architecture",
+    "kt:value-streams"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-architecture.md"
+  },
+  {
+   "id": "sf-002716",
+   "area": "architecture-practice",
+   "t": "Reading a requirements traceability matrix backward, from design and code to requirements, exposes orphaned work and gold-plating.",
+   "f": "Reading a requirements traceability matrix forward, from requirements to design and code, exposes orphaned work and gold-plating.",
+   "x": "Backward tracing checks that every design element or piece of code has a parent requirement, so untraced work stands out. Forward tracing shows coverage: that each requirement is addressed by design, build and tests.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:requirements-traceability-matrix",
+    "kt:requirements-engineering"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/requirements-traceability-matrix.md"
+  },
+  {
+   "id": "sf-002717",
+   "area": "architecture-practice",
+   "t": "DevOps Center tracks changes per work item and records each commit as a Change Submission.",
+   "f": "DevOps Center tracks changes per work item and records each commit as a Promotion.",
+   "x": "A commit on a work item becomes a Change Submission, which an RTM can cite as its change record. Promotion is the later step that moves work items through pipeline stages.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:requirements-traceability-matrix",
+    "kt:devops-center"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/requirements-traceability-matrix.md"
+  },
+  {
+   "id": "sf-002718",
+   "area": "architecture-practice",
+   "t": "In DevOps Center, remote changes belong to the environment, so work items sharing one sandbox all see the same pending changes.",
+   "f": "In DevOps Center, remote changes belong to the work item, so work items sharing one sandbox each see only their own pending changes.",
+   "x": "Pending org changes are tracked per environment, not per work item. Developers sharing a sandbox must pick carefully what to commit to each work item to keep traceability clean.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:requirements-traceability-matrix",
+    "kt:devops-center",
+    "kt:source-tracking"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/requirements-traceability-matrix.md"
+  },
+  {
+   "id": "sf-002719",
+   "area": "automation",
+   "t": "Flow Builder's Auto-Layout canvas mode first appeared as a beta in the Winter '21 release, when Free-Form was the only canvas.",
+   "f": "Flow Builder's Auto-Layout canvas mode first appeared as a beta in the Spring '23 release, when Free-Form was the only canvas.",
+   "x": "Auto-Layout debuted as a beta in Winter '21, and Summer '21 already added debug path highlighting to it. It did not arrive as late as Spring '23.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-builder-free-form-canvas",
+    "kt:flow-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-builder-free-form-canvas.md"
+  },
+  {
+   "id": "sf-002720",
+   "area": "automation",
+   "t": "A Free-Form flow that still uses the legacy Step element can't switch to Auto-Layout until each Step is replaced with Screens and Decisions.",
+   "f": "A Free-Form flow that still uses the legacy Step element can't switch to Auto-Layout until each Step is replaced with Assignments and Loops.",
+   "x": "Step is a leftover from the retired Cloud Flow Designer that Auto-Layout doesn't support; Salesforce Help says to replace it with Screen and Decision elements. Assignments and Loops are not the stated replacement.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-builder-free-form-canvas",
+    "kt:flow-decision-element"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-builder-free-form-canvas.md"
+  },
+  {
+   "id": "sf-002721",
+   "area": "automation",
+   "t": "Flow Builder does not stop an infinite loop built from Go To connectors, so Trailhead advises a Loop element for real iteration.",
+   "f": "Flow Builder blocks saving a flow whose Go To connectors form an infinite loop, so Go To connectors are safe for real iteration.",
+   "x": "Go To connectors can jump back to earlier elements, and the builder won't catch an endless cycle. Trailhead limits them to short, simple repetition and recommends the Loop element otherwise.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-builder-free-form-canvas",
+    "kt:flow-loop-element"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-builder-free-form-canvas.md"
+  },
+  {
+   "id": "sf-002722",
+   "area": "automation",
+   "t": "The screen-flow Roll Back Records element was introduced in the Winter '22 release, then called the Rollback element.",
+   "f": "The screen-flow Roll Back Records element was introduced in the Winter '24 release, then called the Rollback element.",
+   "x": "Rollback arrived for screen flows in Winter '22 as a way to cancel pending record changes after a failure. Winter '24 is when the record-triggered Custom Error element arrived.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-roll-back-records",
+    "kt:screen-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-roll-back-records.md"
+  },
+  {
+   "id": "sf-002723",
+   "area": "automation",
+   "t": "In a screen flow, Roll Back Records should run before the error screen, because a user who closes the window never reaches later elements.",
+   "f": "In a screen flow, Roll Back Records should run after the error screen, because the flow must show the message before pending changes can be undone.",
+   "x": "A screen pauses the flow and ends the transaction, and a user may simply close the window there. Placing the rollback first guarantees pending changes are cancelled before the screen commits anything.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-roll-back-records",
+    "kt:flow-fault-handling",
+    "kt:flow-transaction-boundaries"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-roll-back-records.md"
+  },
+  {
+   "id": "sf-002724",
+   "area": "automation",
+   "t": "From API version 62.0, a Create Records element can save only its successful records, but rolling back the whole transaction stays the default.",
+   "f": "From API version 62.0, a Create Records element saves only its successful records by default, instead of rolling back the whole transaction.",
+   "x": "Partial-success saving became an option in API 62.0, not the new default. Unless the builder opts in, one failing record still rolls back the transaction.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-roll-back-records",
+    "kt:flow-data-elements"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-roll-back-records.md"
+  },
+  {
+   "id": "sf-002725",
+   "area": "clouds-and-products",
+   "t": "If an Omni-Channel presence configuration's interruptible capacity is left blank, it defaults to the same value as the primary capacity.",
+   "f": "If an Omni-Channel presence configuration's interruptible capacity is left blank, it defaults to zero, so no interruptible work is routed.",
+   "x": "A blank interruptible capacity simply mirrors the primary capacity. It does not shut off interruptible work, and the field only shows when the Interruptible Capacity feature is enabled.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:presence-configuration",
+    "kt:omni-channel"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/presence-configuration.md"
+  },
+  {
+   "id": "sf-002726",
+   "area": "clouds-and-products",
+   "t": "A user can belong to only one Omni-Channel presence configuration, and adding them to another silently removes them from the first.",
+   "f": "A user can belong to several Omni-Channel presence configurations, and the one with the highest capacity applies to them.",
+   "x": "Presence configuration membership is exclusive, so assigning a rep elsewhere quietly drops the old assignment. There is no merging or highest-capacity rule across configurations.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:presence-configuration"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/presence-configuration.md"
+  },
+  {
+   "id": "sf-002727",
+   "area": "clouds-and-products",
+   "t": "In an Omni-Channel presence configuration, auto-accepting work and allowing reps to decline work are mutually exclusive options.",
+   "f": "In an Omni-Channel presence configuration, auto-accepting work and allowing reps to decline work can be combined, so reps can decline auto-accepted items.",
+   "x": "Work either opens automatically for the rep or the rep may decline it; the configuration can't enable both. Decline reasons and status-on-decline settings apply only when declining is allowed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:presence-configuration",
+    "kt:service-presence-statuses"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/presence-configuration.md"
+  },
+  {
+   "id": "sf-002728",
+   "area": "clouds-and-products",
+   "t": "Salesforce's partner overview says consulting partners lead 70% of Salesforce customer implementations.",
+   "f": "Salesforce's partner overview says consulting partners lead 30% of Salesforce customer implementations.",
+   "x": "Salesforce credits system integrators with leading about 70% of implementations, which is why most projects involve a partner. A 30% share would understate their role.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-ecosystem"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-ecosystem.md"
+  },
+  {
+   "id": "sf-002729",
+   "area": "clouds-and-products",
+   "t": "Trailhead's prep unit says the Salesforce ecosystem section makes up 32% of the Platform Foundations exam.",
+   "f": "Trailhead's prep unit says the Salesforce ecosystem section makes up 12% of the Platform Foundations exam.",
+   "x": "The ecosystem topic carries 32% of the Platform Foundations exam, so it is treated as foundational knowledge. 12% would make it a minor section.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-ecosystem",
+    "kt:salesforce-certification-program"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-ecosystem.md"
+  },
+  {
+   "id": "sf-002730",
+   "area": "clouds-and-products",
+   "t": "Salesforce reported in 2025 that 91% of its customers use at least one app from its marketplace.",
+   "f": "Salesforce reported in 2025 that 41% of its customers use at least one app from its marketplace.",
+   "x": "The 2025 figure is 91%, showing how much of the ecosystem reaches customers through marketplace apps. 41% understates that reach.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-ecosystem",
+    "kt:agentexchange"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-ecosystem.md"
+  },
+  {
+   "id": "sf-002731",
+   "area": "data-cloud-and-ai",
+   "t": "Under Sub-Second Real-Time, Salesforce says 95% of Data 360 events complete ingestion through real-time activation in roughly 500 milliseconds.",
+   "f": "Under Sub-Second Real-Time, Salesforce says 95% of Data 360 events complete ingestion through real-time activation in roughly 5 seconds.",
+   "x": "The stated end-to-end figure is about 500 milliseconds for 95% of events, with results varying by source, network and volume. Five seconds would not be sub-second.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-real-time-layer",
+    "kt:ingestion-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-real-time-layer.md"
+  },
+  {
+   "id": "sf-002732",
+   "area": "data-cloud-and-ai",
+   "t": "The Data 360 real-time layer processes only streaming Ingestion API data; bulk Ingestion API loads go through the standard pipeline.",
+   "f": "The Data 360 real-time layer processes only bulk Ingestion API loads; streaming Ingestion API data goes through the standard pipeline.",
+   "x": "Real-time ingestion supports streaming sources such as the Web and Mobile SDK and streaming Ingestion API calls. Bulk loads are not handled in real time.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-real-time-layer",
+    "kt:ingestion-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-real-time-layer.md"
+  },
+  {
+   "id": "sf-002733",
+   "area": "data-cloud-and-ai",
+   "t": "In the Data 360 real-time layer, data can only be appended or updated; deletes are handled by the standard pipeline.",
+   "f": "In the Data 360 real-time layer, data can only be appended or deleted; updates are handled by the standard pipeline.",
+   "x": "Real-time processing supports inserts and updates, while deletes, and old records replaced on upsert, fall back to the standard pipeline. Updates are not the excluded operation.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-real-time-layer",
+    "kt:data-graphs"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-real-time-layer.md"
+  },
+  {
+   "id": "sf-002734",
+   "area": "data-cloud-and-ai",
+   "t": "A Salesforce Personalization objective-based recommender can train only once the profile data graph holds at least three recorded engagement activities.",
+   "f": "A Salesforce Personalization objective-based recommender can train only once the profile data graph holds at least ten recorded engagement activities.",
+   "x": "The documented minimum for training an objective-based model is three engagement activities on a real-time profile data graph. Rule-based recommenders need no training at all.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-personalization",
+    "kt:data-graphs"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/salesforce-personalization.md"
+  },
+  {
+   "id": "sf-002735",
+   "area": "data-cloud-and-ai",
+   "t": "The Get Personalization Decisions invocable action, callable from Flow, is available from API version 63.0 in orgs with the Personalization license.",
+   "f": "The Get Personalization Decisions invocable action, callable from Flow, is available from API version 58.0 in orgs with the Personalization license.",
+   "x": "The action returns recommendations for a personalization point and individual, and it does not exist below API version 63.0. It also needs the Personalization license and its user permissions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-personalization",
+    "kt:flow-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/salesforce-personalization.md"
+  },
+  {
+   "id": "sf-002736",
+   "area": "data-cloud-and-ai",
+   "t": "A Salesforce Personalization point needs either an experiment or one or more decisions to determine who gets its response.",
+   "f": "A Salesforce Personalization point needs both an experiment and one or more decisions to determine who gets its response.",
+   "x": "Either an experiment or decisions can govern eligibility for a personalization point; one of the two is enough. Requiring both overstates the setup.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-personalization"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/salesforce-personalization.md"
+  },
+  {
+   "id": "sf-002737",
+   "area": "data-model",
+   "t": "In a Salesforce asset hierarchy, the root asset has an Asset Level of 1 and its direct children have level 2.",
+   "f": "In a Salesforce asset hierarchy, the root asset has an Asset Level of 0 and its direct children have level 1.",
+   "x": "AssetLevel starts counting at 1 for the top-level asset and adds one per generation. Zero is not used for the root; -1 only appears on older assets whose level hasn't been calculated yet.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:asset-hierarchy",
+    "kt:self-relationships"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/asset-hierarchy.md"
+  },
+  {
+   "id": "sf-002738",
+   "area": "data-model",
+   "t": "When loading an asset hierarchy, set only Parent Asset (ParentId), since Root Asset and Asset Level are read-only and maintained by Salesforce.",
+   "f": "When loading an asset hierarchy, set both Parent Asset and Root Asset, since only Asset Level is read-only and maintained by Salesforce.",
+   "x": "ParentId is the one writable hierarchy field. RootAssetId and AssetLevel are both system-derived, so a data load can't and shouldn't set the root directly.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:asset-hierarchy",
+    "kt:standard-objects"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/asset-hierarchy.md"
+  },
+  {
+   "id": "sf-002739",
+   "area": "data-model",
+   "t": "Replacing one asset with another, such as an upgrade, is tracked in the Primary Assets and Related Assets lists, not by changing the parent asset.",
+   "f": "Replacing one asset with another, such as an upgrade, is tracked by changing the Parent Asset field, not in the Primary Assets and Related Assets lists.",
+   "x": "Asset relationships record replacements and upgrades between assets without nesting them. The Parent Asset field is for building the component tree, not for recording a swap.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:asset-hierarchy",
+    "kt:field-service"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/asset-hierarchy.md"
+  },
+  {
+   "id": "sf-002740",
+   "area": "data-model",
+   "t": "A Salesforce custom report type can join at most four objects: a primary object plus up to three related objects.",
+   "f": "A Salesforce custom report type can join at most six objects: a primary object plus up to five related objects.",
+   "x": "The Metadata API documents a ceiling of four joined objects in total for a custom report type. Six objects exceeds that limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:report-types",
+    "kt:object-relationships"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/report-types.md"
+  },
+  {
+   "id": "sf-002741",
+   "area": "data-model",
+   "t": "The primary object of a Salesforce custom report type can't be changed once the report type has been created.",
+   "f": "The primary object of a Salesforce custom report type can be changed at any time until the report type is marked deployed.",
+   "x": "The base object is fixed at creation, deployed or not, so it must be chosen carefully before users build reports. Deployment status only controls whether ordinary users can see the type.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:report-types",
+    "kt:metadata-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/report-types.md"
+  },
+  {
+   "id": "sf-002742",
+   "area": "data-model",
+   "t": "In a custom report type with more than two objects, an inner join can't come after an earlier outer join in the chain.",
+   "f": "In a custom report type with more than two objects, an outer join can't come after an earlier inner join in the chain.",
+   "x": "Once a link in the chain is 'with or without' (outer), later links can't require related records (inner). Following an inner join with an outer join is allowed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:report-types",
+    "kt:object-relationships"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/report-types.md"
+  },
+  {
+   "id": "sf-002743",
+   "area": "development",
+   "t": "Using ?. on a single-row inline SOQL query returns null when no row matches, but a query that returns two or more rows still throws.",
+   "f": "Using ?. on a single-row inline SOQL query returns null when no row matches, and also returns null when the query returns two or more rows.",
+   "x": "The safe navigation operator only covers the zero-row case of a single-row query. Multiple rows assigned to a single sObject still raise a QueryException.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-safe-navigation-operator",
+    "kt:soql",
+    "kt:static-soql"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-safe-navigation-operator.md"
+  },
+  {
+   "id": "sf-002744",
+   "area": "development",
+   "t": "The Apex safe navigation operator arrived in the Winter '21 release, at API version 50.0.",
+   "f": "The Apex safe navigation operator arrived in the Winter '23 release, at API version 56.0.",
+   "x": "The ?. operator shipped in Winter '21 and the API 50.0 Apex Developer Guide already documents it. It was one of the IdeaExchange-driven features of that release, not a later addition.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-safe-navigation-operator",
+    "kt:apex"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-safe-navigation-operator.md"
+  },
+  {
+   "id": "sf-002745",
+   "area": "development",
+   "t": "Apex accepts the safe navigation operator on instance method calls but rejects it on static method calls such as String.format().",
+   "f": "Apex accepts the safe navigation operator on static method calls such as String.format() but rejects it on instance method calls.",
+   "x": "Static method calls, static variables and type names can't take ?., because there is no instance that could be null. Instance method chains are the operator's main use.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-safe-navigation-operator",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-safe-navigation-operator.md"
+  },
+  {
+   "id": "sf-002746",
+   "area": "devops-and-alm",
+   "t": "UTAM page objects are written declaratively in JSON and compiled into page objects for JavaScript or Java.",
+   "f": "UTAM page objects are written declaratively in JSON and compiled into page objects for JavaScript or Python.",
+   "x": "The UTAM compiler targets JavaScript and Java, so one JSON definition serves tests in both languages. Python is not one of its documented targets.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:ui-test-automation-model",
+    "kt:page-object-pattern"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/ui-test-automation-model.md"
+  },
+  {
+   "id": "sf-002747",
+   "area": "devops-and-alm",
+   "t": "A UTAM page object locates its elements with CSS selectors rather than XPath.",
+   "f": "A UTAM page object locates its elements with XPath expressions rather than CSS selectors.",
+   "x": "UTAM's grammar uses CSS selectors for element locators, paired with a shadow object to cross shadow DOM boundaries. XPath is not its locator format.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:ui-test-automation-model",
+    "kt:shadow-dom"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/ui-test-automation-model.md"
+  },
+  {
+   "id": "sf-002748",
+   "area": "devops-and-alm",
+   "t": "UTAM imperative extensions must be written once per target language, so Salesforce treats them as a last resort.",
+   "f": "UTAM imperative extensions are written once and compiled for every target language, so Salesforce recommends them for complex logic.",
+   "x": "Custom code inside a page object breaks UTAM's declarative model and has to be duplicated for JavaScript and Java. That cost is why the guidance discourages it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:ui-test-automation-model"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/ui-test-automation-model.md"
+  },
+  {
+   "id": "sf-002749",
+   "area": "identity",
+   "t": "To block logins for a whole day in a profile's login hours, set both that day's start time and end time to 12 AM.",
+   "f": "To block logins for a whole day in a profile's login hours, leave that day's start time and end time blank.",
+   "x": "Setting start and end to 12 AM is the documented way to allow no time that day. Blank times are what Clear all times produces, which removes restrictions instead of blocking access.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:login-hours",
+    "kt:profiles"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/login-hours.md"
+  },
+  {
+   "id": "sf-002750",
+   "area": "identity",
+   "t": "Deploying a Profile without its loginHours field leaves existing login hours in place; an empty loginHours element is needed to remove them.",
+   "f": "Deploying a Profile without its loginHours field removes existing login hours; an empty loginHours element is needed to keep them.",
+   "x": "An absent loginHours field means the deployment says nothing about hours, so the org keeps what it had. Clearing them takes an explicit empty element with no start or end times.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:login-hours",
+    "kt:metadata-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/login-hours.md"
+  },
+  {
+   "id": "sf-002751",
+   "area": "identity",
+   "t": "If a user is logged in when their profile's login hours end, they can keep viewing the current page but can't take any further action.",
+   "f": "If a user is logged in when their profile's login hours end, they can keep working until their session times out, then can't log back in.",
+   "x": "Login hours act on open sessions too: once the window closes the user can only see the page already on screen. They don't get to finish work until the session timeout.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:login-hours",
+    "kt:session-settings"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/login-hours.md"
+  },
+  {
+   "id": "sf-002752",
+   "area": "identity",
+   "t": "After an admin removes a session in Session Management, token revocation for some services can take up to 30 minutes.",
+   "f": "After an admin removes a session in Session Management, token revocation for some services can take up to 24 hours.",
+   "x": "Most tokens are revoked at once, but Salesforce warns that a few services can lag by as much as 30 minutes. A 24-hour delay is not the documented worst case.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:session-management",
+    "kt:account-takeover"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/session-management.md"
+  },
+  {
+   "id": "sf-002753",
+   "area": "identity",
+   "t": "The AuthSession object supports query, retrieve, describe and delete calls, but its records can't be updated.",
+   "f": "The AuthSession object supports query, retrieve, describe and update calls, but its records can't be deleted.",
+   "x": "Deleting an AuthSession record ends that session, which is how session removal can be scripted. Updates aren't supported; raising a session's level uses step-up authentication or setSessionLevel instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:session-management",
+    "kt:standard-objects",
+    "kt:soql"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/session-management.md"
+  },
+  {
+   "id": "sf-002754",
+   "area": "identity",
+   "t": "Calling Auth.SessionManagement.getCurrentSession() from an Apex test method fails because no current session exists.",
+   "f": "Calling Auth.SessionManagement.getCurrentSession() from an Apex test method returns the session of the user who started the test run.",
+   "x": "Test context has no live session, so the call fails and code relying on it needs a test-time branch. It doesn't borrow the session of whoever launched the tests.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:session-management"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/session-management.md"
+  },
+  {
+   "id": "sf-002755",
+   "area": "integration",
+   "t": "VPCs associated with a Route 53 private hosted zone must have both enableDnsHostnames and enableDnsSupport set to true.",
+   "f": "VPCs associated with a Route 53 private hosted zone need only enableDnsSupport set to true; enableDnsHostnames can stay off.",
+   "x": "AWS requires both VPC DNS attributes for private hosted zones to resolve. Leaving enableDnsHostnames off breaks the setup, including the record that maps a Salesforce My Domain to a Private Connect endpoint.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:amazon-route-53",
+    "kt:salesforce-private-connect"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/amazon-route-53.md"
+  },
+  {
+   "id": "sf-002756",
+   "area": "integration",
+   "t": "Route 53 private hosted zones support most routing policies, but not IP-based routing.",
+   "f": "Route 53 private hosted zones support most routing policies, but not geolocation routing.",
+   "x": "IP-based routing is the policy private hosted zones lack. Geolocation and the other listed policies remain available in private zones.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:amazon-route-53"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/amazon-route-53.md"
+  },
+  {
+   "id": "sf-002757",
+   "area": "integration",
+   "t": "When a Route 53 Resolver forwarding rule and a private hosted zone cover the same domain, the forwarding rule wins and queries leave the VPC.",
+   "f": "When a Route 53 Resolver forwarding rule and a private hosted zone cover the same domain, the private hosted zone wins and queries stay in the VPC.",
+   "x": "Resolver gives precedence to the forwarding rule, so a conflicting rule can quietly send queries for a Private Connect hostname off to another DNS server. The private zone does not override it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:amazon-route-53",
+    "kt:aws-direct-connect"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/amazon-route-53.md"
+  },
+  {
+   "id": "sf-002758",
+   "area": "integration",
+   "t": "AWS Direct Connect hosted connections range from 50 Mbps to 10 Gbps, while dedicated connections run at 1, 10 or 100 Gbps.",
+   "f": "AWS Direct Connect dedicated connections range from 50 Mbps to 10 Gbps, while hosted connections run at 1, 10 or 100 Gbps.",
+   "x": "Hosted connections, provisioned by a Direct Connect Partner, come in smaller increments from 50 Mbps up to 10 Gbps. Dedicated single-customer ports come only in 1, 10 or 100 Gbps.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:aws-direct-connect"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/aws-direct-connect.md"
+  },
+  {
+   "id": "sf-002759",
+   "area": "integration",
+   "t": "AWS Direct Connect offers MACsec encryption on dedicated 10 and 100 Gbps connections; links of 1 Gbps or less need a VPN instead.",
+   "f": "AWS Direct Connect offers MACsec encryption on dedicated 1 and 10 Gbps connections; 100 Gbps links need a VPN instead.",
+   "x": "Direct Connect isn't encrypted by default, and MACsec is available only at the 10 and 100 Gbps dedicated speeds. Slower links rely on a VPN over the circuit for encryption.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:aws-direct-connect",
+    "kt:integration-security"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/aws-direct-connect.md"
+  },
+  {
+   "id": "sf-002760",
+   "area": "integration",
+   "t": "An AWS Direct Connect link aggregation group can bundle up to four 1 or 10 Gbps connections, or up to two 100 Gbps connections.",
+   "f": "An AWS Direct Connect link aggregation group can bundle up to two 1 or 10 Gbps connections, or up to four 100 Gbps connections.",
+   "x": "The aggregation limit is four ports at 1 or 10 Gbps but only two at 100 Gbps. The false version reverses those counts.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:aws-direct-connect"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/aws-direct-connect.md"
+  },
+  {
+   "id": "sf-002761",
+   "area": "integration",
+   "t": "A Records request to the Einstein Discovery predict endpoint accepts up to 200 record IDs; bigger volumes belong in bulk scoring jobs.",
+   "f": "A Records request to the Einstein Discovery predict endpoint accepts up to 2,000 record IDs; bigger volumes belong in bulk scoring jobs.",
+   "x": "The predict call is capped at 200 record IDs per request, so large scoring runs should use the prediction job resources. 2,000 is ten times the documented cap.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-discovery-rest-api",
+    "kt:einstein-discovery"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/einstein-discovery-rest-api.md"
+  },
+  {
+   "id": "sf-002762",
+   "area": "integration",
+   "t": "In an Einstein Discovery predict request, the maxMiddleValues setting returns between 1 and 3 top predictors for each prediction.",
+   "f": "In an Einstein Discovery predict request, the maxMiddleValues setting returns between 1 and 10 top predictors for each prediction.",
+   "x": "maxMiddleValues is limited to 1 to 3 top factors, matching the 1-to-3 range for maxPrescriptions improvements. It can't return ten predictors.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-discovery-rest-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/einstein-discovery-rest-api.md"
+  },
+  {
+   "id": "sf-002763",
+   "area": "integration",
+   "t": "To get predictions from the Einstein Discovery REST API, the calling user needs the View Einstein Discovery Recommendations permission.",
+   "f": "To get predictions from the Einstein Discovery REST API, the calling user needs the Manage Einstein Discovery Models permission.",
+   "x": "Trailhead's setup grants View Einstein Discovery Recommendations to the caller, along with OAuth scopes through a connected app. A model-management permission is not what reading predictions requires.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-discovery-rest-api",
+    "kt:connected-apps",
+    "kt:oauth-2-0"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/einstein-discovery-rest-api.md"
+  },
+  {
+   "id": "sf-002764",
+   "area": "platform-architecture",
+   "t": "The Open Container Initiative was launched in June 2015 as an open-governance project under the Linux Foundation to standardize container formats and runtimes.",
+   "f": "The Open Container Initiative was launched in June 2015 as an open-governance project under the Apache Software Foundation to standardize container formats and runtimes.",
+   "x": "The OCI is a Linux Foundation project, started by Docker, CoreOS and other vendors. It is not hosted by the Apache Software Foundation.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:application-containers",
+    "kt:cloud-computing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/application-containers.md"
+  },
+  {
+   "id": "sf-002765",
+   "area": "platform-architecture",
+   "t": "Docker seeded the Open Container Initiative by donating its container format and its runC runtime, which the OCI now hosts.",
+   "f": "CoreOS seeded the Open Container Initiative by donating its container format and its rkt runtime, which the OCI now hosts.",
+   "x": "The donated runtime was Docker's runC, now an OCI project. CoreOS helped launch the initiative but its runtime was not the seed contribution.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:application-containers"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/application-containers.md"
+  },
+  {
+   "id": "sf-002766",
+   "area": "platform-architecture",
+   "t": "Heroku's Fir generation offers both x86 and ARM dynos, while the Cedar generation is x86-only.",
+   "f": "Heroku's Cedar generation offers both x86 and ARM dynos, while the Fir generation is x86-only.",
+   "x": "Fir, Heroku's next platform generation, adds ARM dynos alongside x86. The older Cedar generation runs only on x86.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:application-containers",
+    "kt:heroku"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/application-containers.md"
+  },
+  {
+   "id": "sf-002767",
+   "area": "platform-architecture",
+   "t": "An org can hold up to 200,000 pending Omni-Channel routing requests on standard Omni-Channel and 300,000 on Enhanced Omni-Channel.",
+   "f": "An org can hold up to 300,000 pending Omni-Channel routing requests on standard Omni-Channel and 200,000 on Enhanced Omni-Channel.",
+   "x": "Enhanced Omni-Channel has the higher ceiling, 300,000 pending requests, versus 200,000 on standard Omni-Channel. Moving to Enhanced raises headroom, not lowers it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omni-channel-limits",
+    "kt:omni-channel"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/omni-channel-limits.md"
+  },
+  {
+   "id": "sf-002768",
+   "area": "platform-architecture",
+   "t": "Omni-Channel lets an org queue at most 45,000 work items per hour, counted across all Omni-Channel-enabled queues.",
+   "f": "Omni-Channel lets an org queue at most 45,000 work items per hour in each Omni-Channel-enabled queue.",
+   "x": "The 45,000-per-hour rate is an org-wide allocation shared by every routed queue. That is why one noisy channel or a bulk reassignment can starve the other queues.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omni-channel-limits",
+    "kt:queues"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/omni-channel-limits.md"
+  },
+  {
+   "id": "sf-002769",
+   "area": "platform-architecture",
+   "t": "Omni-Channel Supervisor can slow down once queues pass 10,000 pending routing requests, well below the hard pending limit.",
+   "f": "Omni-Channel Supervisor can slow down once queues pass 100,000 pending routing requests, just below the hard pending limit.",
+   "x": "Salesforce's allocation tables note Supervisor performance degrading past 10,000 pending requests. Monitoring becomes unreliable long before the 200,000 or 300,000 ceilings.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omni-channel-limits"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/omni-channel-limits.md"
+  },
+  {
+   "id": "sf-002770",
+   "area": "public-sector-and-compliance",
+   "t": "ISO/IEC 17020:2026 replaces the three inspection-body types A, B and C with two: Type A and Type non-A.",
+   "f": "ISO/IEC 17020:2026 replaces the three inspection-body types A, B and C with two: Type A and Type B.",
+   "x": "ISO calls the new independence classification the biggest change of the 2026 edition: bodies are now either Type A or Type non-A. Type B is not one of the two remaining categories.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:iso-iec-17020",
+    "kt:security-compliance-frameworks"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/iso-iec-17020.md"
+  },
+  {
+   "id": "sf-002771",
+   "area": "public-sector-and-compliance",
+   "t": "Under FedRAMP's Consolidated Rules for 2026, a recognized assessor must complete at least two Class B, C or D assessments every two years.",
+   "f": "Under FedRAMP's Consolidated Rules for 2026, a recognized assessor must complete at least five Class B, C or D assessments every two years.",
+   "x": "The 2026 rules set a minimum of two such assessments per two-year period to keep recognition, alongside maintaining A2LA accreditation. Five is not the stated minimum.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:iso-iec-17020",
+    "kt:fedramp",
+    "kt:third-party-assessment-organization"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/iso-iec-17020.md"
+  },
+  {
+   "id": "sf-002772",
+   "area": "public-sector-and-compliance",
+   "t": "A2LA's 2018 program announcement said a firm seeking FedRAMP 3PAO status must hold its inspection-body accreditation for at least a year first.",
+   "f": "A2LA's 2018 program announcement said a firm seeking FedRAMP 3PAO status must hold its inspection-body accreditation for at least three years first.",
+   "x": "The release required at least one year of Cybersecurity Inspection Body accreditation plus FedRAMP-specific R311 requirements. Three years was not the stated waiting period.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:iso-iec-17020",
+    "kt:third-party-assessment-organization"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/iso-iec-17020.md"
+  },
+  {
+   "id": "sf-002773",
+   "area": "public-sector-and-compliance",
+   "t": "FedRAMP requires the initial penetration test to take place no more than 6 months before the Security Assessment Report is submitted.",
+   "f": "FedRAMP requires the initial penetration test to take place no more than 12 months before the Security Assessment Report is submitted.",
+   "x": "The Penetration Test Guidance caps the gap between the initial test and SAR submission at 6 months. Twelve months is the interval for the recurring tests that follow.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:penetration-testing",
+    "kt:fedramp",
+    "kt:security-assessment-report"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/penetration-testing.md"
+  },
+  {
+   "id": "sf-002774",
+   "area": "public-sector-and-compliance",
+   "t": "FedRAMP's Penetration Test Guidance makes six attack vectors mandatory, including tenant-to-tenant and tenant to CSP management system.",
+   "f": "FedRAMP's Penetration Test Guidance makes four attack vectors mandatory, including tenant-to-tenant and tenant to CSP management system.",
+   "x": "Version 3 of the guidance lists six required vectors, adding external, mobile app and client-side app paths to the two tenant vectors. Four undercounts them.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:penetration-testing",
+    "kt:fedramp",
+    "kt:multitenancy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/penetration-testing.md"
+  },
+  {
+   "id": "sf-002775",
+   "area": "public-sector-and-compliance",
+   "t": "NIST SP 800-115 describes penetration testing in four phases: planning, discovery, attack and reporting.",
+   "f": "NIST SP 800-115 describes penetration testing in five phases: planning, discovery, attack, remediation and reporting.",
+   "x": "SP 800-115's method has four phases, with reporting running alongside the others and ending in mitigation recommendations. Remediation is not a separate phase of the test.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:penetration-testing",
+    "kt:security-compliance-frameworks"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/penetration-testing.md"
+  },
+  {
+   "id": "sf-002776",
+   "area": "security-and-sharing",
+   "t": "Whaling is spear phishing aimed at C-suite executives, and attackers may also target their assistants, family and friends.",
+   "f": "Vishing is spear phishing aimed at C-suite executives, and attackers may also target their assistants, family and friends.",
+   "x": "Whaling names phishing by its target, senior executives. Vishing names it by channel, meaning phishing over phone calls, whoever the target is.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:phishing",
+    "kt:social-engineering"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/phishing.md"
+  },
+  {
+   "id": "sf-002777",
+   "area": "security-and-sharing",
+   "t": "The 2023 CISA, NSA, FBI and MS-ISAC phishing guide recommends a DMARC reject policy on sent mail and DMARC checks on received mail.",
+   "f": "The 2023 CISA, NSA, FBI and MS-ISAC phishing guide recommends a DMARC quarantine policy on sent mail and DMARC checks on received mail.",
+   "x": "The joint guide asks organisations to publish a reject policy for their outgoing mail, the strictest DMARC setting, with SPF and DKIM underneath. Quarantine is a weaker policy than it recommends.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:phishing",
+    "kt:dmarc",
+    "kt:email-spoofing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/phishing.md"
+  },
+  {
+   "id": "sf-002778",
+   "area": "security-and-sharing",
+   "t": "Salesforce's Admins blog advises that privileged users register two phishing-resistant MFA methods and that admins keep a break-glass plan.",
+   "f": "Salesforce's Admins blog advises that privileged users register only one phishing-resistant MFA method so admins can avoid a break-glass plan.",
+   "x": "Registering two phishing-resistant methods gives a fallback if one key is lost, and a break-glass plan guards against admin lockout. One method with no fallback is the risk the post warns about.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:phishing",
+    "kt:multi-factor-authentication",
+    "kt:security-keys"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/phishing.md"
+  },
+  {
+   "id": "sf-002779",
+   "area": "architecture-practice",
+   "t": "Changing a Salesforce user's user license removes the permission sets and permission set licenses assigned to that user.",
+   "f": "Changing a Salesforce user's user license removes the profile assigned to that user but keeps their permission sets and permission set licenses.",
+   "x": "A user license change strips the user's permission sets and permission set licenses, which is why the initial license choice matters. The assignments don't carry over to the new license.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [
+    "kt:experience-cloud-consultant-certification"
+   ],
+   "concepts": [
+    "kt:licensing-strategy",
+    "kt:user-licenses",
+    "kt:permission-set-licenses"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/licensing-strategy.md"
+  },
+  {
+   "id": "sf-002780",
+   "area": "architecture-practice",
+   "t": "A Lightning Platform license covers custom apps, custom objects, reports and workflows, but not CRM objects such as opportunities and cases.",
+   "f": "A Lightning Platform license covers custom apps, custom objects, reports and opportunities, but not service objects such as cases.",
+   "x": "Platform licenses exclude CRM objects, both sales ones like opportunities and service ones like cases. They suit users who work only in custom apps.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [
+    "kt:experience-cloud-consultant-certification"
+   ],
+   "concepts": [
+    "kt:licensing-strategy",
+    "kt:user-licenses"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/licensing-strategy.md"
+  },
+  {
+   "id": "sf-002781",
+   "area": "architecture-practice",
+   "t": "Unauthenticated guest users of an Experience Cloud site don't consume any external licenses.",
+   "f": "Unauthenticated guest users of an Experience Cloud site each consume a login from the org's login-based external license pool.",
+   "x": "Guest access needs no external license at all, so it doesn't draw on seats or monthly logins. Only authenticated external users consume member or login-based licenses.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [
+    "kt:experience-cloud-consultant-certification"
+   ],
+   "concepts": [
+    "kt:licensing-strategy",
+    "kt:customer-community-licenses"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/licensing-strategy.md"
+  },
+  {
+   "id": "sf-002782",
+   "area": "identity",
+   "t": "Lightning Login is supported only for internal Salesforce users, so Experience Cloud customers and partners need other login methods.",
+   "f": "Lightning Login is supported for internal Salesforce users and Experience Cloud customers and partners alike.",
+   "x": "Salesforce Help states Lightning Login isn't available to external users. Experience Cloud members must rely on other authentication methods.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-login",
+    "kt:salesforce-identity"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/lightning-login.md"
   }
  ]
 }

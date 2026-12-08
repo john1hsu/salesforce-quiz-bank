@@ -1,0 +1,18 @@
+id: sf-002734
+product_area: data-cloud-and-ai
+true_statement: A Salesforce Personalization objective-based recommender can train only once the profile data graph holds at least three recorded engagement activities.
+false_statement: A Salesforce Personalization objective-based recommender can train only once the profile data graph holds at least ten recorded engagement activities.
+explanation: The documented minimum for training an objective-based model is three engagement activities on a real-time profile data graph. Rule-based recommenders need no training at all.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/salesforce-personalization.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 6ec869dc245c2897b4570662f5f372935b5bf0b4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-personalization
+- kt:data-graphs
+difficulty: 2
+created: '2026-12-08'
+status: active

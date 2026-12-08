@@ -1,0 +1,17 @@
+id: sf-002760
+product_area: integration
+true_statement: An AWS Direct Connect link aggregation group can bundle up to four 1 or 10 Gbps connections, or up to two 100 Gbps connections.
+false_statement: An AWS Direct Connect link aggregation group can bundle up to two 1 or 10 Gbps connections, or up to four 100 Gbps connections.
+explanation: The aggregation limit is four ports at 1 or 10 Gbps but only two at 100 Gbps. The false version reverses those counts.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/aws-direct-connect.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 04badb239688c89832061ff0a06c6dc30bcc164e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:aws-direct-connect
+difficulty: 3
+created: '2026-12-08'
+status: active

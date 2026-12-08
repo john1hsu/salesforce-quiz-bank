@@ -1,0 +1,18 @@
+id: sf-002757
+product_area: integration
+true_statement: When a Route 53 Resolver forwarding rule and a private hosted zone cover the same domain, the forwarding rule wins and queries leave the VPC.
+false_statement: When a Route 53 Resolver forwarding rule and a private hosted zone cover the same domain, the private hosted zone wins and queries stay in the VPC.
+explanation: Resolver gives precedence to the forwarding rule, so a conflicting rule can quietly send queries for a Private Connect hostname off to another DNS server. The private zone does not override it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/amazon-route-53.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 0a8cde37c549f2eec7a73b873756b251030c5065
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:amazon-route-53
+- kt:aws-direct-connect
+difficulty: 3
+created: '2026-12-08'
+status: active

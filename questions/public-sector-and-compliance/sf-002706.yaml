@@ -1,0 +1,18 @@
+id: sf-002706
+product_area: public-sector-and-compliance
+true_statement: FedRAMP's SAP training says the test plan must list at least three points of contact, one of them reachable 24x7 through a NOC or SOC.
+false_statement: FedRAMP's SAP training says the test plan must list at least two points of contact, one of them reachable 24x7 through a NOC or SOC.
+explanation: The course requires a minimum of three contacts, with one available around the clock via a network or security operations center. Two contacts falls short of that minimum.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/security-assessment-plan.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: fc91c261a5e879364d804b6a787fe61f5e6895ab
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:security-assessment-plan
+- kt:fedramp
+difficulty: 3
+created: '2026-12-08'
+status: active

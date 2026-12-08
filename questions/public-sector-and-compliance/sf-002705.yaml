@@ -1,0 +1,18 @@
+id: sf-002705
+product_area: public-sector-and-compliance
+true_statement: In a FedRAMP SAP package, Appendix C holds the penetration testing plan and methodology.
+false_statement: In a FedRAMP SAP package, Appendix B holds the penetration testing plan and methodology.
+explanation: Appendix C is the penetration testing plan. Appendix B is the sampling methodology, used when the assessor samples instead of testing everything.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/security-assessment-plan.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: fc91c261a5e879364d804b6a787fe61f5e6895ab
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:security-assessment-plan
+- kt:penetration-testing
+difficulty: 2
+created: '2026-12-08'
+status: active

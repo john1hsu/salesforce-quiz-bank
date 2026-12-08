@@ -1,0 +1,18 @@
+id: sf-002716
+product_area: architecture-practice
+true_statement: Reading a requirements traceability matrix backward, from design and code to requirements, exposes orphaned work and gold-plating.
+false_statement: Reading a requirements traceability matrix forward, from requirements to design and code, exposes orphaned work and gold-plating.
+explanation: 'Backward tracing checks that every design element or piece of code has a parent requirement, so untraced work stands out. Forward tracing shows coverage: that each requirement is addressed by design, build and tests.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/requirements-traceability-matrix.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 9f9b26661bbecf832a6d5d64455f11992910bf27
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:requirements-traceability-matrix
+- kt:requirements-engineering
+difficulty: 2
+created: '2026-12-08'
+status: active

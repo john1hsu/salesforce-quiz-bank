@@ -1,0 +1,18 @@
+id: sf-002724
+product_area: automation
+true_statement: From API version 62.0, a Create Records element can save only its successful records, but rolling back the whole transaction stays the default.
+false_statement: From API version 62.0, a Create Records element saves only its successful records by default, instead of rolling back the whole transaction.
+explanation: Partial-success saving became an option in API 62.0, not the new default. Unless the builder opts in, one failing record still rolls back the transaction.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-roll-back-records.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: c8c833c1d8dcb9e9493884f6d87b3b85e89a6e47
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-roll-back-records
+- kt:flow-data-elements
+difficulty: 3
+created: '2026-12-08'
+status: active

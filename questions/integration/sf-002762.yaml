@@ -1,0 +1,17 @@
+id: sf-002762
+product_area: integration
+true_statement: In an Einstein Discovery predict request, the maxMiddleValues setting returns between 1 and 3 top predictors for each prediction.
+false_statement: In an Einstein Discovery predict request, the maxMiddleValues setting returns between 1 and 10 top predictors for each prediction.
+explanation: maxMiddleValues is limited to 1 to 3 top factors, matching the 1-to-3 range for maxPrescriptions improvements. It can't return ten predictors.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/einstein-discovery-rest-api.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 5fd38ab8d5181a3127e07dbc722bc5cb21df100a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-discovery-rest-api
+difficulty: 3
+created: '2026-12-08'
+status: active

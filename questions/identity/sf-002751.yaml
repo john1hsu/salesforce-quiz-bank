@@ -1,0 +1,18 @@
+id: sf-002751
+product_area: identity
+true_statement: If a user is logged in when their profile's login hours end, they can keep viewing the current page but can't take any further action.
+false_statement: If a user is logged in when their profile's login hours end, they can keep working until their session times out, then can't log back in.
+explanation: 'Login hours act on open sessions too: once the window closes the user can only see the page already on screen. They don''t get to finish work until the session timeout.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/login-hours.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: a0c0c564faa6c66eecd4dbd977d60002c03714f0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:login-hours
+- kt:session-settings
+difficulty: 2
+created: '2026-12-08'
+status: active

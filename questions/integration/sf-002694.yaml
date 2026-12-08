@@ -1,0 +1,18 @@
+id: sf-002694
+product_area: integration
+true_statement: The Reports and Dashboards REST API allows each org 200 dashboard refreshes per hour.
+false_statement: The Reports and Dashboards REST API allows each org 5,000 dashboard refreshes per hour.
+explanation: Dashboard refreshes are capped at 200 per hour per org. The 5,000 figure is the hourly limit on reading dashboard results, not on refreshing them.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/reports-and-dashboards-rest-api.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 092609c2ca4ed4a9d59c771cbdacfa9288a033e2
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:reports-and-dashboards-rest-api
+- kt:reports-and-dashboards
+difficulty: 2
+created: '2026-12-08'
+status: active

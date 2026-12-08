@@ -1,0 +1,18 @@
+id: sf-002735
+product_area: data-cloud-and-ai
+true_statement: The Get Personalization Decisions invocable action, callable from Flow, is available from API version 63.0 in orgs with the Personalization license.
+false_statement: The Get Personalization Decisions invocable action, callable from Flow, is available from API version 58.0 in orgs with the Personalization license.
+explanation: The action returns recommendations for a personalization point and individual, and it does not exist below API version 63.0. It also needs the Personalization license and its user permissions.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/salesforce-personalization.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 6ec869dc245c2897b4570662f5f372935b5bf0b4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-personalization
+- kt:flow-builder
+difficulty: 2
+created: '2026-12-08'
+status: active

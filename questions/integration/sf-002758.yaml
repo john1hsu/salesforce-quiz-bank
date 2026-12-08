@@ -1,0 +1,17 @@
+id: sf-002758
+product_area: integration
+true_statement: AWS Direct Connect hosted connections range from 50 Mbps to 10 Gbps, while dedicated connections run at 1, 10 or 100 Gbps.
+false_statement: AWS Direct Connect dedicated connections range from 50 Mbps to 10 Gbps, while hosted connections run at 1, 10 or 100 Gbps.
+explanation: Hosted connections, provisioned by a Direct Connect Partner, come in smaller increments from 50 Mbps up to 10 Gbps. Dedicated single-customer ports come only in 1, 10 or 100 Gbps.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/aws-direct-connect.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 04badb239688c89832061ff0a06c6dc30bcc164e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:aws-direct-connect
+difficulty: 2
+created: '2026-12-08'
+status: active

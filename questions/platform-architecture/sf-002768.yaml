@@ -1,0 +1,18 @@
+id: sf-002768
+product_area: platform-architecture
+true_statement: Omni-Channel lets an org queue at most 45,000 work items per hour, counted across all Omni-Channel-enabled queues.
+false_statement: Omni-Channel lets an org queue at most 45,000 work items per hour in each Omni-Channel-enabled queue.
+explanation: The 45,000-per-hour rate is an org-wide allocation shared by every routed queue. That is why one noisy channel or a bulk reassignment can starve the other queues.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/omni-channel-limits.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 598d6f9e11e1d144389325e3f97eab0f72a4b65f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omni-channel-limits
+- kt:queues
+difficulty: 2
+created: '2026-12-08'
+status: active

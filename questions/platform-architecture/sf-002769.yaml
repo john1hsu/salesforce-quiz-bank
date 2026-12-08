@@ -1,0 +1,17 @@
+id: sf-002769
+product_area: platform-architecture
+true_statement: Omni-Channel Supervisor can slow down once queues pass 10,000 pending routing requests, well below the hard pending limit.
+false_statement: Omni-Channel Supervisor can slow down once queues pass 100,000 pending routing requests, just below the hard pending limit.
+explanation: Salesforce's allocation tables note Supervisor performance degrading past 10,000 pending requests. Monitoring becomes unreliable long before the 200,000 or 300,000 ceilings.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/omni-channel-limits.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 598d6f9e11e1d144389325e3f97eab0f72a4b65f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omni-channel-limits
+difficulty: 3
+created: '2026-12-08'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002738
+product_area: data-model
+true_statement: When loading an asset hierarchy, set only Parent Asset (ParentId), since Root Asset and Asset Level are read-only and maintained by Salesforce.
+false_statement: When loading an asset hierarchy, set both Parent Asset and Root Asset, since only Asset Level is read-only and maintained by Salesforce.
+explanation: ParentId is the one writable hierarchy field. RootAssetId and AssetLevel are both system-derived, so a data load can't and shouldn't set the root directly.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/asset-hierarchy.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: e553927dae3a6858996ae42785dd0514f6888948
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:asset-hierarchy
+- kt:standard-objects
+difficulty: 2
+created: '2026-12-08'
+status: active

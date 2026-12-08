@@ -1,0 +1,17 @@
+id: sf-002756
+product_area: integration
+true_statement: Route 53 private hosted zones support most routing policies, but not IP-based routing.
+false_statement: Route 53 private hosted zones support most routing policies, but not geolocation routing.
+explanation: IP-based routing is the policy private hosted zones lack. Geolocation and the other listed policies remain available in private zones.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/amazon-route-53.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: 0a8cde37c549f2eec7a73b873756b251030c5065
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:amazon-route-53
+difficulty: 3
+created: '2026-12-08'
+status: active

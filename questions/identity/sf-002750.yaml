@@ -1,0 +1,18 @@
+id: sf-002750
+product_area: identity
+true_statement: Deploying a Profile without its loginHours field leaves existing login hours in place; an empty loginHours element is needed to remove them.
+false_statement: Deploying a Profile without its loginHours field removes existing login hours; an empty loginHours element is needed to keep them.
+explanation: An absent loginHours field means the deployment says nothing about hours, so the org keeps what it had. Clearing them takes an explicit empty element with no start or end times.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/login-hours.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: a0c0c564faa6c66eecd4dbd977d60002c03714f0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:login-hours
+- kt:metadata-api
+difficulty: 3
+created: '2026-12-08'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002740
+product_area: data-model
+true_statement: 'A Salesforce custom report type can join at most four objects: a primary object plus up to three related objects.'
+false_statement: 'A Salesforce custom report type can join at most six objects: a primary object plus up to five related objects.'
+explanation: The Metadata API documents a ceiling of four joined objects in total for a custom report type. Six objects exceeds that limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/report-types.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: e5d332da9d64935bd8cf8bd033febcdf088115ff
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:report-types
+- kt:object-relationships
+difficulty: 2
+created: '2026-12-08'
+status: active

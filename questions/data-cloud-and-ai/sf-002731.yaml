@@ -1,0 +1,18 @@
+id: sf-002731
+product_area: data-cloud-and-ai
+true_statement: Under Sub-Second Real-Time, Salesforce says 95% of Data 360 events complete ingestion through real-time activation in roughly 500 milliseconds.
+false_statement: Under Sub-Second Real-Time, Salesforce says 95% of Data 360 events complete ingestion through real-time activation in roughly 5 seconds.
+explanation: The stated end-to-end figure is about 500 milliseconds for 95% of events, with results varying by source, network and volume. Five seconds would not be sub-second.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-real-time-layer.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: b17c9b510f548efa6c394982d71a0ff74165d734
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-real-time-layer
+- kt:ingestion-api
+difficulty: 2
+created: '2026-12-08'
+status: active

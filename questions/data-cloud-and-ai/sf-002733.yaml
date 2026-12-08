@@ -1,0 +1,18 @@
+id: sf-002733
+product_area: data-cloud-and-ai
+true_statement: In the Data 360 real-time layer, data can only be appended or updated; deletes are handled by the standard pipeline.
+false_statement: In the Data 360 real-time layer, data can only be appended or deleted; updates are handled by the standard pipeline.
+explanation: Real-time processing supports inserts and updates, while deletes, and old records replaced on upsert, fall back to the standard pipeline. Updates are not the excluded operation.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-real-time-layer.md
+  commit: 44126a1cb3ce00f3d367e4d1133e21b1ac0e0551
+  blob: b17c9b510f548efa6c394982d71a0ff74165d734
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-real-time-layer
+- kt:data-graphs
+difficulty: 3
+created: '2026-12-08'
+status: active
