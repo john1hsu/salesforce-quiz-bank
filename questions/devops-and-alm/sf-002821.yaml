@@ -1,0 +1,19 @@
+id: sf-002821
+product_area: devops-and-alm
+true_statement: If Web Console's Run Query option is missing, the user most likely lacks the Use Any API Client permission.
+false_statement: If Web Console's Run Query option is missing, the user most likely lacks the Modify All Data permission.
+explanation: Running queries depends on API access, so in orgs using API access control the Use Any API Client permission is the usual culprit. Modify All Data governs record access, not this option.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/web-console.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 8466ea6f56c41c1e6ce97ab860cbacfb4eadfad9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:web-console
+- kt:api-access-control
+- kt:soql
+difficulty: 2
+created: '2026-12-09'
+status: active

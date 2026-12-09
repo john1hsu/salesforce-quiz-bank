@@ -1,0 +1,18 @@
+id: sf-002846
+product_area: security-and-sharing
+true_statement: CISA's BOD 18-01 required US federal agencies to move every second-level domain to a DMARC policy of reject within one year.
+false_statement: CISA's BOD 18-01 required US federal agencies to move every second-level domain to a DMARC policy of quarantine within one year.
+explanation: The directive started agencies at p=none for monitoring and set reject as the one-year end state. Quarantine was not the required final policy.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/email-security.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 233a8f44ef248407f98e0b4ab9e5bfd6197d0ac4
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:email-security
+- kt:email-authentication
+difficulty: 2
+created: '2026-12-09'
+status: active

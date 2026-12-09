@@ -1,0 +1,17 @@
+id: sf-002844
+product_area: security-and-sharing
+true_statement: The first ARC Set on a message records a chain-validation value of cv=none, because no earlier chain exists to validate.
+false_statement: The first ARC Set on a message records a chain-validation value of cv=pass, because no earlier chain exists to fail.
+explanation: With instance i=1 there is nothing before it to check, so RFC 8617 has the first seal state cv=none. Pass and fail are reserved for later hops that actually validate a prior chain.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/authenticated-received-chain.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 8571b7447b823d1946f80b24a628d7dff79e484f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:authenticated-received-chain
+difficulty: 3
+created: '2026-12-09'
+status: active

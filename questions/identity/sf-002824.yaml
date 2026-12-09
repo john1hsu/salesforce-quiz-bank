@@ -1,0 +1,18 @@
+id: sf-002824
+product_area: identity
+true_statement: Sign in with Apple ID for a Mobile Publisher app stays off until Salesforce Support enables it through a support case.
+false_statement: Sign in with Apple ID for a Mobile Publisher app stays off until an admin enables Advanced Authentication on the Auth. Provider.
+explanation: Advanced Authentication is one step admins do themselves, but the Apple ID sign-in feature itself must be switched on by Salesforce Support, so release plans need case lead time.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/apple-authentication-provider.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: f6ff285dafc301e7581f0b75288cc3465ab351e7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apple-authentication-provider
+- kt:mobile-publisher
+difficulty: 2
+created: '2026-12-09'
+status: active

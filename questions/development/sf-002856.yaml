@@ -1,0 +1,18 @@
+id: sf-002856
+product_area: development
+true_statement: Non-standard state keys in a PageReference must carry a namespace prefix such as c__, and their values are strings.
+false_statement: Non-standard state keys in a PageReference need no namespace prefix, and their values can be objects or arrays.
+explanation: Custom state keys are namespaced, for example c__, and serialized into URL query parameters as strings. Unprefixed keys and structured values don't fit that model.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lightning-navigation-service.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: a9735732af9fec7a0b3fb484468c2449552382d3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-navigation-service
+- kt:wire-service
+difficulty: 2
+created: '2026-12-09'
+status: active

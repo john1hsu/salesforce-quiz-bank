@@ -1,0 +1,18 @@
+id: sf-002836
+product_area: platform-architecture
+true_statement: Partners embedding Salesforce under an OEM agreement can provision only Enterprise Edition orgs for net-new customers.
+false_statement: Partners embedding Salesforce under an OEM agreement can provision only Unlimited Edition orgs for net-new customers.
+explanation: OEM provisioning for new customers is limited to Enterprise Edition. Unlimited is not the edition OEM partners provision.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/salesforce-editions.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 19b37a752afe01edec0403eeba6f2f9143c4276e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-editions
+- kt:licensing-strategy
+difficulty: 2
+created: '2026-12-09'
+status: active

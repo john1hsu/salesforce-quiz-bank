@@ -1,0 +1,17 @@
+id: sf-002830
+product_area: integration
+true_statement: Heroku Postgres Standard plans offer up to 4 days of rollback, while Premium, Private and Shield plans offer 7 days.
+false_statement: Heroku Postgres Standard plans offer up to 7 days of rollback, while Premium, Private and Shield plans offer 14 days.
+explanation: 'Rollback windows grow with tier: Standard reaches back up to 4 days and the HA tiers 7 days. No tier offers a 14-day window.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/heroku-postgres.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 37997e3eb7ab43c9f742f5bc349307bae12207a9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:heroku-postgres
+difficulty: 2
+created: '2026-12-09'
+status: active

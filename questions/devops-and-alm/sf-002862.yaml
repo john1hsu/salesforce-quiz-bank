@@ -1,0 +1,18 @@
+id: sf-002862
+product_area: devops-and-alm
+true_statement: sf data export bulk rejects queries that use GROUP BY, LIMIT or aggregates such as count(), because Bulk API 2.0 does.
+false_statement: sf data export bulk accepts queries that use GROUP BY, LIMIT or aggregates such as count(), unlike Bulk API 2.0.
+explanation: The bulk export command runs on Bulk API 2.0 and inherits its query restrictions, including one object per query. Aggregate or limited queries belong to sf data query instead.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/salesforce-cli-data-commands.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: dd5ff347c13bcf963cc9e471bb7e803c9ab4ce60
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-cli-data-commands
+- kt:bulk-api-2
+difficulty: 2
+created: '2026-12-09'
+status: active

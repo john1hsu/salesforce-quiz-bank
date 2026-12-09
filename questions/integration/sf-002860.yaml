@@ -1,0 +1,18 @@
+id: sf-002860
+product_area: integration
+true_statement: The MuleSoft A2A bridge keeps task state in gateway memory, so in-flight task state is lost if the gateway restarts.
+false_statement: The MuleSoft A2A bridge keeps task state in a persistent store, so in-flight task state survives a gateway restart.
+explanation: The bridge holds task state only in memory on the gateway, which is a documented limitation. Designs that need durable task tracking must allow for restarts.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/agent-to-agent-protocol.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 6499c72823e4aaf221cbbb913a649034bae6c95f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:agent-to-agent-protocol
+- kt:mulesoft-anypoint-platform
+difficulty: 3
+created: '2026-12-09'
+status: active

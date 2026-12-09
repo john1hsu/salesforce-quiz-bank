@@ -1,0 +1,17 @@
+id: sf-002809
+product_area: data-model
+true_statement: Deleting an opportunity product through the API bypasses the Recycle Bin, so the line can't be undeleted.
+false_statement: Deleting an opportunity product through the API sends it to the Recycle Bin, so the line can be undeleted for 15 days.
+explanation: API deletes of OpportunityLineItem records skip the Recycle Bin and are permanent. Integrations that remove lines need their own backup if recovery matters.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/opportunity-products.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 88e4158a77f64d37a819593de91b969eef1d84f8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:opportunity-products
+difficulty: 2
+created: '2026-12-09'
+status: active

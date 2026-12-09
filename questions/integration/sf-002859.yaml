@@ -1,0 +1,19 @@
+id: sf-002859
+product_area: integration
+true_statement: MuleSoft Agent Fabric's A2A bridge puts an A2A facade in front of an Agentforce agent and translates calls into the Agentforce Agent API.
+false_statement: MuleSoft Agent Fabric's A2A bridge puts an A2A facade in front of an Agentforce agent and translates calls into MCP tool invocations.
+explanation: Agentforce agents aren't natively A2A-compliant, so the bridge's gateway policies convert A2A requests into Agent API calls without changing the agent. MCP is a different protocol for reaching tools and data.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/agent-to-agent-protocol.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 6499c72823e4aaf221cbbb913a649034bae6c95f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:agent-to-agent-protocol
+- kt:agent-api
+- kt:mulesoft-anypoint-platform
+difficulty: 2
+created: '2026-12-09'
+status: active

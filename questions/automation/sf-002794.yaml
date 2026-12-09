@@ -1,0 +1,18 @@
+id: sf-002794
+product_area: automation
+true_statement: In flow metadata, a screen Section is stored as a screen field of type RegionContainer, and each of its columns as a nested field of type Region.
+false_statement: In flow metadata, a screen Section is stored as a screen field of type Region, and each of its columns as a nested field of type RegionContainer.
+explanation: The section is the container, so it is the RegionContainer field, and each column is a Region nested inside it with the column's components inside that. The false statement swaps the two types.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-screen-sections-and-columns.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: f2440b391f7d2c7d14c5d4ad5237ec057af6e412
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-screen-sections-and-columns
+- kt:metadata-api
+difficulty: 3
+created: '2026-12-09'
+status: active

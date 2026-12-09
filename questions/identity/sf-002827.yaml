@@ -1,0 +1,18 @@
+id: sf-002827
+product_area: identity
+true_statement: Auth.AuthToken.revokeAccess() expects a lowercase provider name such as facebook, while the getAccessToken() methods take the mixed-case name.
+false_statement: Auth.AuthToken.revokeAccess() expects the mixed-case provider name such as Facebook, while the getAccessToken() methods take a lowercase name.
+explanation: 'The two AuthToken methods disagree on case: revocation wants lowercase names like facebook or open id connect, while token retrieval uses the mixed-case provider name.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/third-party-account-links.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 0e92319802bad68afaa3e8b4e4ab52e41ed78038
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:third-party-account-links
+- kt:auth-token-class
+difficulty: 3
+created: '2026-12-09'
+status: active

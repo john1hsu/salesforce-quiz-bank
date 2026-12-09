@@ -1,0 +1,18 @@
+id: sf-002818
+product_area: devops-and-alm
+true_statement: When upgrading an unlocked package with sf package install, --upgrade-type defaults to Mixed, deleting some removed components and deprecating the rest.
+false_statement: When upgrading an unlocked package with sf package install, --upgrade-type defaults to DeprecateOnly, leaving every removed component in place as deprecated.
+explanation: Mixed is the default upgrade type; DeprecateOnly is an explicit choice that keeps all removed components. Either way, data in custom objects and fields is deprecated rather than deleted.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/package-installation.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: a4fd672da4bd249c3dccc36f42532e3d2524d2a0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:package-installation
+- kt:unlocked-packages
+difficulty: 3
+created: '2026-12-09'
+status: active

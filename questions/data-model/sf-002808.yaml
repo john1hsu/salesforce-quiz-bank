@@ -1,0 +1,17 @@
+id: sf-002808
+product_area: data-model
+true_statement: An OpportunityLineItem create or update can set UnitPrice or TotalPrice, but not both in the same call.
+false_statement: An OpportunityLineItem create or update must set both UnitPrice and TotalPrice in the same call.
+explanation: Sales price and total price are derived from each other through quantity, so only one may be supplied per call. Requiring both would be contradictory.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/opportunity-products.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 88e4158a77f64d37a819593de91b969eef1d84f8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:opportunity-products
+difficulty: 2
+created: '2026-12-09'
+status: active

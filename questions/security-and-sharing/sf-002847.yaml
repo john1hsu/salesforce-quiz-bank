@@ -1,0 +1,19 @@
+id: sf-002847
+product_area: security-and-sharing
+true_statement: MTA-STS publishes a receiving domain's TLS policy over HTTPS, avoiding DANE's dependence on DNSSEC-signed records.
+false_statement: DANE publishes a receiving domain's TLS policy over HTTPS, avoiding MTA-STS's dependence on DNSSEC-signed records.
+explanation: DANE is the mechanism that puts certificate data in DNSSEC-signed records; MTA-STS serves its policy from an HTTPS host instead. The trade-off is that MTA-STS is somewhat more exposed to malicious downgrades.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/email-security.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 233a8f44ef248407f98e0b4ab9e5bfd6197d0ac4
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:email-security
+- kt:mta-sts
+- kt:transport-layer-security
+difficulty: 2
+created: '2026-12-09'
+status: active

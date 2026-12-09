@@ -1,0 +1,17 @@
+id: sf-002816
+product_area: devops-and-alm
+true_statement: Installing a package for all users grants access to every internal custom profile, while standard profiles receive no access.
+false_statement: Installing a package for all users grants access to every internal custom and standard profile, including portal profiles.
+explanation: The Install for All Users option covers internal custom profiles only. Standard profiles and portal or partner profiles get no access under any of the wizard's security options.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/package-installation.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: a4fd672da4bd249c3dccc36f42532e3d2524d2a0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:package-installation
+difficulty: 2
+created: '2026-12-09'
+status: active

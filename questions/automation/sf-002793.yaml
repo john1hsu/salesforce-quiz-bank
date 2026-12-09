@@ -1,0 +1,18 @@
+id: sf-002793
+product_area: automation
+true_statement: Column widths in a flow screen Section are set as relative shares of a 12-unit grid, such as 6 of 12 for half width.
+false_statement: Column widths in a flow screen Section are set as fixed pixel values, such as 600 pixels for half width.
+explanation: Widths are expressed in twelfths, so a section stretches or shrinks with whatever container runs the flow. Fixed pixel widths aren't how the component sizes columns.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-screen-sections-and-columns.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: f2440b391f7d2c7d14c5d4ad5237ec057af6e412
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-screen-sections-and-columns
+- kt:flow-builder
+difficulty: 2
+created: '2026-12-09'
+status: active

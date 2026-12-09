@@ -1,0 +1,17 @@
+id: sf-002799
+product_area: clouds-and-products
+true_statement: The Trailblazer Community forum leaderboard awarded 1 point per upvote and 5 points per accepted answer over the past 30 days.
+false_statement: The Trailblazer Community forum leaderboard awarded 5 points per upvote and 1 point per accepted answer over the past 30 days.
+explanation: Accepted answers were weighted more heavily than upvotes, at 5 points against 1, across a rolling 30-day window. The false statement reverses the weights.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/trailblazer-community.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: c09f5f52cf7d116d77c9f06d56e868996c7697a7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:trailblazer-community
+difficulty: 2
+created: '2026-12-09'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002806
+product_area: data-cloud-and-ai
+true_statement: Sandboxes created before August 1, 2024 must be refreshed before Data Cloud can be provisioned in them.
+false_statement: Sandboxes created before January 1, 2025 must be refreshed before Data Cloud can be provisioned in them.
+explanation: 'Salesforce''s GA announcement sets the cut-off at August 1, 2024: older sandboxes need a refresh first. January 2025 is when GA was announced, not the cut-off date.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-sandboxes.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: b0f670fc0a8f8100e51677996b09ab2ac0b3b409
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-sandboxes
+- kt:sandbox-types
+difficulty: 2
+created: '2026-12-09'
+status: active

@@ -1,0 +1,17 @@
+id: sf-002822
+product_area: identity
+true_statement: In the Metadata API, an Apple Auth. Provider requires a 10-character team ID from the Apple developer account plus an Apple-generated private key.
+false_statement: In the Metadata API, an Apple Auth. Provider requires a 15-character team ID from the Apple developer account plus an Apple-generated private key.
+explanation: The two Apple-only fields, added in API 48.0, are a 10-character team ID and Apple's private key, and both are required. Fifteen characters is the length of a Salesforce ID, not an Apple team ID.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/apple-authentication-provider.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: f6ff285dafc301e7581f0b75288cc3465ab351e7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apple-authentication-provider
+difficulty: 2
+created: '2026-12-09'
+status: active

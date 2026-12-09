@@ -1,0 +1,18 @@
+id: sf-002857
+product_area: development
+true_statement: A component class that extends LightningModal can't use NavigationMixin, so the modal dispatches an event that the opener handles by navigating.
+false_statement: A component class that extends LightningModal can use NavigationMixin directly, so the modal navigates without involving the opening component.
+explanation: NavigationMixin isn't available to LightningModal subclasses. The documented pattern is for the modal content to fire an event and let the component that opened it do the navigation.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lightning-navigation-service.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: a9735732af9fec7a0b3fb484468c2449552382d3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-navigation-service
+- kt:lightning-web-components
+difficulty: 3
+created: '2026-12-09'
+status: active

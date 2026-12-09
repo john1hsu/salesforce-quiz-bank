@@ -1,0 +1,18 @@
+id: sf-002872
+product_area: data-model
+true_statement: The rule that a new owner must have Read access, which applies to the list-view Change Owner action, does not apply to Mass Transfer Records.
+false_statement: The rule that a new owner must have Read access applies to Mass Transfer Records but not to the list-view Change Owner action.
+explanation: Salesforce documents the new-owner Read requirement for list-view Change Owner and exempts the Mass Transfer tool from it. The false statement reverses which path enforces it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/mass-transfer-records.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 32ced2b7107d44576d77ecaca4d8d1db14ea196c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mass-transfer-records
+- kt:record-ownership
+difficulty: 3
+created: '2026-12-09'
+status: active

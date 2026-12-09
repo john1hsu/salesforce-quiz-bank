@@ -1,0 +1,18 @@
+id: sf-002854
+product_area: clouds-and-products
+true_statement: In the Field Service mobile app, global quick actions don't receive the current record's ID, even when launched from a record page.
+false_statement: In the Field Service mobile app, global quick actions receive the current record's ID whenever they are launched from a record page.
+explanation: Only object-specific actions get record context; a global action stays record-agnostic wherever it is opened. Use an object-specific quick action when the record ID is needed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/field-service-mobile-app.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: d0c3cdb6015ca97c039737ee498bb469d3024d54
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:field-service-mobile-app
+- kt:lightning-web-components
+difficulty: 2
+created: '2026-12-09'
+status: active

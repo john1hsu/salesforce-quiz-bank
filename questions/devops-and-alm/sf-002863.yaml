@@ -1,0 +1,18 @@
+id: sf-002863
+product_area: devops-and-alm
+true_statement: sf data create file always creates a new ContentDocument, so uploading the same file name twice produces duplicate files.
+false_statement: sf data create file adds a new version to an existing ContentDocument with the same file name, so re-uploading avoids duplicates.
+explanation: The command doesn't look for an existing file to version; each run makes a fresh document. Scripts that may rerun need their own duplicate check.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/salesforce-cli-data-commands.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: dd5ff347c13bcf963cc9e471bb7e803c9ab4ce60
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-cli-data-commands
+- kt:salesforce-cli
+difficulty: 2
+created: '2026-12-09'
+status: active

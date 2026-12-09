@@ -1,0 +1,18 @@
+id: sf-002831
+product_area: platform-architecture
+true_statement: 'NIST SP 800-204 analyses two frameworks for implementing microservice security features: the API gateway and the service mesh.'
+false_statement: 'NIST SP 800-204 analyses two frameworks for implementing microservice security features: the enterprise service bus and the service mesh.'
+explanation: The NIST guide pairs the API gateway with the service mesh as the frameworks that deliver features like authentication and resiliency. An ESB is the centralised style microservices move away from.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/microservices-architecture.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 3557e3e6f91c7d9b42ea55c894c332280b6073ea
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:microservices-architecture
+- kt:enterprise-service-bus
+difficulty: 2
+created: '2026-12-09'
+status: active

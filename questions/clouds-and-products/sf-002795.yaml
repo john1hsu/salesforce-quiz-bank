@@ -1,0 +1,18 @@
+id: sf-002795
+product_area: clouds-and-products
+true_statement: Revenue Intelligence setup starts with CRM Analytics, because CRM Analytics recipes build the datasets that Revenue Insights dashboards read.
+false_statement: Revenue Intelligence setup starts with Data 360, because Data 360 data streams build the datasets that Revenue Insights dashboards read.
+explanation: Revenue Insights dashboards run on CRM Analytics datasets produced by its recipes, so CRM Analytics must be set up before anything else. Data 360 streams aren't the documented prerequisite.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/revenue-intelligence.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 3b1f7e2de40866588ec2cbbc9265bd65bbbe9f6f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:revenue-intelligence
+- kt:crm-analytics
+difficulty: 2
+created: '2026-12-09'
+status: active

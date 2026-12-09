@@ -1,0 +1,18 @@
+id: sf-002840
+product_area: public-sector-and-compliance
+true_statement: Under FedRAMP's legacy Rev5 process, both adaptive and transformative changes need review and approval by the agency authorizing official.
+false_statement: Under FedRAMP's legacy Rev5 process, only transformative changes need approval by the agency authorizing official, while adaptive changes are just reported.
+explanation: The Rev5 playbook requires AO review for adaptive and transformative changes alike; only routine recurring changes skip it. Notification-only handling of adaptive changes comes from the newer SCN model.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/fedramp-significant-change-request.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 16d70c2857c1e7e8d0b8646dcca1fb8e638bac23
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:fedramp-significant-change-request
+- kt:authority-to-operate
+difficulty: 2
+created: '2026-12-09'
+status: active

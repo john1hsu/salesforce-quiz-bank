@@ -1,0 +1,18 @@
+id: sf-002861
+product_area: devops-and-alm
+true_statement: In an sf data import tree plan file, parent object files must be listed before child files, and the CLI splits files over 200 records.
+false_statement: In an sf data import tree plan file, child object files must be listed before parent files, and the CLI rejects files over 200 records.
+explanation: Parents load first so child reference IDs can resolve, and the CLI batches large files to fit the sObject Tree API's 200-record limit rather than failing them.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/salesforce-cli-data-commands.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: dd5ff347c13bcf963cc9e471bb7e803c9ab4ce60
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-cli-data-commands
+- kt:composite-api
+difficulty: 2
+created: '2026-12-09'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002815
+product_area: development
+true_statement: Since API version 50.0, a user can call an @AuraEnabled method only if a profile or permission set grants access to its Apex class.
+false_statement: Since API version 50.0, any authenticated user can call an @AuraEnabled method, and Apex class access is checked only for guest users.
+explanation: From API 50.0 admins must grant class access for classes with @AuraEnabled methods, and this applies to every user, guests included. Authenticated users get no automatic exemption.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/auraenabled-annotation.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 12d353b1f0d454e736b26b8d6d0504674350ca4b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:auraenabled-annotation
+- kt:permission-sets
+difficulty: 2
+created: '2026-12-09'
+status: active

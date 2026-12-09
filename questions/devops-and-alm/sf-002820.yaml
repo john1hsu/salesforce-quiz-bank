@@ -1,0 +1,19 @@
+id: sf-002820
+product_area: devops-and-alm
+true_statement: In a production org, Web Console can still run queries, debugging and Apex tests, but inline Apex edits can be saved only in non-production orgs.
+false_statement: In a production org, Web Console can save inline Apex edits, but running Apex tests from its Testing panel is limited to sandboxes.
+explanation: Production is read-only for Apex in Web Console, so code fixes belong in sandboxes. Querying, debugging and test runs remain available in production.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/web-console.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 8466ea6f56c41c1e6ce97ab860cbacfb4eadfad9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:web-console
+- kt:sandbox-types
+- kt:apex-testing
+difficulty: 2
+created: '2026-12-09'
+status: active

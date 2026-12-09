@@ -1,0 +1,19 @@
+id: sf-002865
+product_area: public-sector-and-compliance
+true_statement: STAR Level 2 can rest on an ISO/IEC 27001 certification, a SOC 2 attestation or C-STAR, each paired with a CAIQ.
+false_statement: STAR Level 2 can rest only on a SOC 2 attestation paired with a CAIQ; ISO/IEC 27001 certification doesn't qualify.
+explanation: CSA accepts several third-party audit routes for Level 2, and ISO/IEC 27001 is one of them alongside SOC 2 and C-STAR. Limiting it to SOC 2 ignores the other paths.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/csa-star-and-cloud-controls-matrix.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 860f90323a2e45248e26be16bdf4ae50541e7c57
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:csa-star-and-cloud-controls-matrix
+- kt:iso-iec-27001
+- kt:soc-2
+difficulty: 2
+created: '2026-12-09'
+status: active

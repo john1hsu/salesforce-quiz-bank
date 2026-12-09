@@ -1,0 +1,18 @@
+id: sf-002852
+product_area: clouds-and-products
+true_statement: With Automatic Offline Mode defaults, the Field Service mobile app goes offline after 3 failed connection checks, each timing out after 5 seconds.
+false_statement: With Automatic Offline Mode defaults, the Field Service mobile app goes offline after 10 failed connection checks, each timing out after 30 seconds.
+explanation: The default thresholds are three failed checks to go offline, three successes to come back, and a 5-second timeout per check. Admins can tune them through custom attributes on the iOS or Android connected app.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/field-service-mobile-app.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: d0c3cdb6015ca97c039737ee498bb469d3024d54
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:field-service-mobile-app
+- kt:connected-apps
+difficulty: 3
+created: '2026-12-09'
+status: active

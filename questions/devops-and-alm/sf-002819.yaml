@@ -1,0 +1,18 @@
+id: sf-002819
+product_area: devops-and-alm
+true_statement: Since Web Console became generally available in September 2026, it is enabled by default for users with admin permissions.
+false_statement: Since Web Console became generally available in September 2026, it stays off until an admin enables it on the Web Console Setup page.
+explanation: Being off until switched on in Setup was the beta behaviour from April 2026. The GA release turned it on by default for admin users.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/web-console.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 8466ea6f56c41c1e6ce97ab860cbacfb4eadfad9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:web-console
+- kt:developer-console
+difficulty: 1
+created: '2026-12-09'
+status: active

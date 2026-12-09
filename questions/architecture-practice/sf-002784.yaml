@@ -1,0 +1,18 @@
+id: sf-002784
+product_area: architecture-practice
+true_statement: NIST's guidance has the change control board review unscheduled changes as soon as practical after they are made.
+false_statement: NIST's guidance has the change control board approve unscheduled changes before they are made, exactly as for scheduled changes.
+explanation: Unscheduled or emergency changes can't wait for a normal board meeting, so NIST expects the board to review them after the fact, as soon as practical. Requiring prior approval would defeat the purpose of an emergency path.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/change-control-board.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 939ed68a68aaa67eb6b461bcf0b8d98215cf3fb4
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:change-control-board
+- kt:security-impact-analysis
+difficulty: 2
+created: '2026-12-09'
+status: active

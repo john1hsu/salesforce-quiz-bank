@@ -1,0 +1,18 @@
+id: sf-002833
+product_area: platform-architecture
+true_statement: Under the microservices principle of smart endpoints and dumb pipes, business logic lives in the services rather than in the messaging layer.
+false_statement: Under the microservices principle of smart endpoints and dumb pipes, business logic lives in the messaging layer rather than in the services.
+explanation: Smart endpoints means the services hold the logic and the pipes just carry messages. Putting logic in a central messaging layer describes the ESB style the principle rejects.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/microservices-architecture.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 3557e3e6f91c7d9b42ea55c894c332280b6073ea
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:microservices-architecture
+- kt:service-oriented-architecture
+difficulty: 1
+created: '2026-12-09'
+status: active

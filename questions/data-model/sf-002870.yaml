@@ -1,0 +1,20 @@
+id: sf-002870
+product_area: data-model
+true_statement: In the SOAP API OwnerChangeOptions header, KeepAccountTeam and KeepSalesTeam default to false, so account and opportunity teams are dropped unless kept.
+false_statement: In the SOAP API OwnerChangeOptions header, KeepAccountTeam and KeepSalesTeam default to true, so account and opportunity teams are kept unless dropped.
+explanation: Both options are off by default, so an ownership change removes the teams unless the integration explicitly asks to keep them.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/mass-transfer-records.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 32ced2b7107d44576d77ecaca4d8d1db14ea196c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mass-transfer-records
+- kt:soap-api
+- kt:account-teams
+- kt:opportunity-teams
+difficulty: 3
+created: '2026-12-09'
+status: active

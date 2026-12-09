@@ -1,0 +1,18 @@
+id: sf-002789
+product_area: automation
+true_statement: In classic approvals, a delegated approver can act on a pending request, but the record doesn't show in the delegate's Items to Approve list.
+false_statement: In classic approvals, a delegated approver can act on a pending request, and the record shows in the delegate's Items to Approve list alongside direct assignments.
+explanation: Only directly assigned approvers see pending records in Items to Approve; Salesforce calls the delegate's missing view expected behaviour. Admins work around it with email preferences or a custom checkbox list view.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/delegated-approvers.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 5b82aa5335509388788ca1844f2a2a037d661973
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:delegated-approvers
+- kt:approval-processes
+difficulty: 2
+created: '2026-12-09'
+status: active

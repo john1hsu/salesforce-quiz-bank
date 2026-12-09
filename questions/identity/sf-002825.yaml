@@ -1,0 +1,18 @@
+id: sf-002825
+product_area: identity
+true_statement: From API 34.0, a query on ThirdPartyAccountLink returns at most 500 rows, and queryMore returns at most 2,500 in total.
+false_statement: From API 34.0, a query on ThirdPartyAccountLink returns at most 2,000 rows, and queryMore returns at most 50,000 in total.
+explanation: ThirdPartyAccountLink has unusually small result caps of 500 per query and 2,500 overall, so larger sets must be split by a filter such as UserId or paged with OFFSET.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/third-party-account-links.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 0e92319802bad68afaa3e8b4e4ab52e41ed78038
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:third-party-account-links
+- kt:soql
+difficulty: 3
+created: '2026-12-09'
+status: active

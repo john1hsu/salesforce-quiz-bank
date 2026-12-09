@@ -1,0 +1,18 @@
+id: sf-002871
+product_area: data-model
+true_statement: Mass Division Transfer, which moves records between divisions without changing owners, needs Modify All Data and queues requests of 5,000 or more records.
+false_statement: Mass Division Transfer, which moves records between divisions without changing owners, needs Transfer Record and queues requests of 50,000 or more records.
+explanation: The division tool is gated by Modify All Data, and a request of 5,000 records or more runs in the background. Transfer Record is the permission for ownership transfers, not division moves.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/mass-transfer-records.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 32ced2b7107d44576d77ecaca4d8d1db14ea196c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mass-transfer-records
+- kt:divisions
+difficulty: 3
+created: '2026-12-09'
+status: active

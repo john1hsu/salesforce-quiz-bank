@@ -1,0 +1,18 @@
+id: sf-002817
+product_area: devops-and-alm
+true_statement: The sf package install command's --security-type flag defaults to AdminsOnly, and it has no value for setting access per profile.
+false_statement: The sf package install command's --security-type flag defaults to AllUsers, and it has no value for setting access per profile.
+explanation: The CLI accepts AdminsOnly or AllUsers and uses AdminsOnly when the flag is omitted. Per-profile access is only available in the browser wizard.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/package-installation.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: a4fd672da4bd249c3dccc36f42532e3d2524d2a0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:package-installation
+- kt:salesforce-cli
+difficulty: 2
+created: '2026-12-09'
+status: active

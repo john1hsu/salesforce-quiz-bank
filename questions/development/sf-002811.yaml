@@ -1,0 +1,18 @@
+id: sf-002811
+product_area: development
+true_statement: After a managed package version is released, you can add an overload of a global Apex method but can't change its parameters.
+false_statement: After a managed package version is released, you can change a global Apex method's parameters but can't add an overload of it.
+explanation: Released global signatures are a contract subscribers compile against, so parameters and return types are frozen, while new overloads are allowed. The false statement reverses what is permitted.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-access-modifiers.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 69ebc876a4094823190ea159bf31f7bcf8085568
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-access-modifiers
+- kt:second-generation-managed-packages
+difficulty: 3
+created: '2026-12-09'
+status: active

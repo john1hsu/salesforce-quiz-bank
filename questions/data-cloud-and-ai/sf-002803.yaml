@@ -1,0 +1,18 @@
+id: sf-002803
+product_area: data-cloud-and-ai
+true_statement: The Data 360 MCP Server gives agents search, payload-example and execute meta-tools that find the right Connect API resource at runtime.
+false_statement: The Data 360 MCP Server gives agents one separate tool for every Connect API endpoint, all loaded when the client connects.
+explanation: Rather than loading the whole Connect API as individual tools, the hosted server offers a few meta-tools that look up and call the right resource as needed. One tool per endpoint is the approach it avoids.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-connect-rest-api.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 735b536e995d04241d78c955c03c0d68f962e8a9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-connect-rest-api
+- kt:salesforce-hosted-mcp-servers
+difficulty: 3
+created: '2026-12-09'
+status: active

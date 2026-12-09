@@ -1,0 +1,18 @@
+id: sf-002845
+product_area: security-and-sharing
+true_statement: In Microsoft 365, running Set-ArcConfig with -ArcTrustedSealers replaces the whole trusted-sealer list, so existing entries must be repeated.
+false_statement: In Microsoft 365, running Set-ArcConfig with -ArcTrustedSealers appends to the trusted-sealer list, so existing entries are kept automatically.
+explanation: The parameter overwrites the list rather than adding to it, so an admin who passes only the new sealer silently drops the others. Re-list every required sealer each time.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/authenticated-received-chain.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 8571b7447b823d1946f80b24a628d7dff79e484f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:authenticated-received-chain
+- kt:dmarc
+difficulty: 3
+created: '2026-12-09'
+status: active

@@ -1,0 +1,17 @@
+id: sf-002829
+product_area: integration
+true_statement: Classic Heroku Postgres high availability fails over only after confirming two minutes of unavailability from several locations.
+false_statement: Classic Heroku Postgres high availability fails over after confirming 30 seconds of unavailability from several locations.
+explanation: On classic Premium, Private and Shield plans Heroku waits for two minutes of confirmed downtime before failing over. Sub-30-second failover describes the Advanced tier, not the trigger on classic tiers.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/heroku-postgres.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 37997e3eb7ab43c9f742f5bc349307bae12207a9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:heroku-postgres
+difficulty: 3
+created: '2026-12-09'
+status: active

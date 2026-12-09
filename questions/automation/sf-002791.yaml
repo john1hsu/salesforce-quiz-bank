@@ -1,0 +1,17 @@
+id: sf-002791
+product_area: automation
+true_statement: Leaving an ApprovalDelegation record's end date empty keeps the delegation active indefinitely.
+false_statement: Leaving an ApprovalDelegation record's end date empty makes the delegation expire at the end of its start day.
+explanation: The end datetime is optional, and when it's blank the delegation simply stays in force with no expiry. It doesn't default to a one-day window.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/delegated-approvers.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 5b82aa5335509388788ca1844f2a2a037d661973
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:delegated-approvers
+difficulty: 2
+created: '2026-12-09'
+status: active

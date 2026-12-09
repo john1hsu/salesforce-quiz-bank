@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 2770,
- "active": 2770,
+ "count": 2860,
+ "active": 2860,
  "questions": [
   {
    "id": "sf-000001",
@@ -47417,6 +47417,1527 @@
    "difficulty": 1,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/lightning-login.md"
+  },
+  {
+   "id": "sf-002783",
+   "area": "architecture-practice",
+   "t": "NIST SP 800-128 says a high-impact or complex system needs a change control board of at least three members, including the system owner or security officer.",
+   "f": "NIST SP 800-128 says a high-impact or complex system needs a change control board of at least five members, including the system owner or security officer.",
+   "x": "NIST scales the board to the system: as few as two members can serve a low-impact system, while high-impact or complex systems need at least three. Five is not the documented minimum.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:change-control-board"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/change-control-board.md"
+  },
+  {
+   "id": "sf-002784",
+   "area": "architecture-practice",
+   "t": "NIST's guidance has the change control board review unscheduled changes as soon as practical after they are made.",
+   "f": "NIST's guidance has the change control board approve unscheduled changes before they are made, exactly as for scheduled changes.",
+   "x": "Unscheduled or emergency changes can't wait for a normal board meeting, so NIST expects the board to review them after the fact, as soon as practical. Requiring prior approval would defeat the purpose of an emergency path.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:change-control-board",
+    "kt:security-impact-analysis"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/change-control-board.md"
+  },
+  {
+   "id": "sf-002785",
+   "area": "architecture-practice",
+   "t": "In Agentforce IT Service change management, standard changes are preapproved and low risk, while normal changes need formal assessment and approval.",
+   "f": "In Agentforce IT Service change management, normal changes are preapproved and low risk, while standard changes need formal assessment and approval.",
+   "x": "Trailhead describes standard changes as the preapproved, low-risk category and normal changes as the ones that go through formal assessment and approval. The false statement swaps the two types.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:change-control-board",
+    "kt:release-management"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/change-control-board.md"
+  },
+  {
+   "id": "sf-002786",
+   "area": "architecture-practice",
+   "t": "GAO's Enterprise Architecture Management Maturity Framework has seven stages, running from Stage 0 to Stage 6.",
+   "f": "GAO's Enterprise Architecture Management Maturity Framework has five stages, running from Stage 1 to Stage 5.",
+   "x": "GAO's framework starts at Stage 0, creating EA awareness, and ends at Stage 6, continuous improvement toward corporate optimization, giving seven cumulative stages. A five-stage, 1-to-5 scale describes other maturity models, not this one.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:enterprise-architecture",
+    "kt:it-governance"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/enterprise-architecture.md"
+  },
+  {
+   "id": "sf-002787",
+   "area": "architecture-practice",
+   "t": "US federal guidance quoted by NIST says an enterprise architecture includes a baseline architecture, a target architecture and a sequencing plan.",
+   "f": "US federal guidance quoted by NIST says an enterprise architecture includes a baseline architecture, a target architecture and a cost-benefit analysis.",
+   "x": "The federal definition pairs the as-is and to-be architectures with a sequencing plan for moving between them. A cost-benefit analysis isn't one of the three named parts.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:enterprise-architecture",
+    "kt:architecture-roadmaps"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/enterprise-architecture.md"
+  },
+  {
+   "id": "sf-002788",
+   "area": "architecture-practice",
+   "t": "TOGAF takes its definition of architecture from ISO/IEC/IEEE 42010: a system's fundamental concepts or properties, embodied in its elements, relationships and design principles.",
+   "f": "TOGAF takes its definition of architecture from ISO/IEC 27001: a system's fundamental concepts or properties, embodied in its elements, relationships and design principles.",
+   "x": "TOGAF borrows the architecture definition from the ISO/IEC/IEEE 42010 architecture-description standard. ISO/IEC 27001 is an information security management standard, not the source of that definition.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:enterprise-architecture"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/enterprise-architecture.md"
+  },
+  {
+   "id": "sf-002789",
+   "area": "automation",
+   "t": "In classic approvals, a delegated approver can act on a pending request, but the record doesn't show in the delegate's Items to Approve list.",
+   "f": "In classic approvals, a delegated approver can act on a pending request, and the record shows in the delegate's Items to Approve list alongside direct assignments.",
+   "x": "Only directly assigned approvers see pending records in Items to Approve; Salesforce calls the delegate's missing view expected behaviour. Admins work around it with email preferences or a custom checkbox list view.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:delegated-approvers",
+    "kt:approval-processes"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/delegated-approvers.md"
+  },
+  {
+   "id": "sf-002790",
+   "area": "automation",
+   "t": "An ApprovalDelegation record can hand a user's approval responsibilities to another user, a group or a queue for a set date range.",
+   "f": "An ApprovalDelegation record can hand a user's approval responsibilities only to another individual user for a set date range.",
+   "x": "The DelegatedTo field on ApprovalDelegation is polymorphic, so the target can be a user, group or queue. That makes it suited to temporary team cover, not just a single deputy.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:delegated-approvers",
+    "kt:public-groups",
+    "kt:queues"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/delegated-approvers.md"
+  },
+  {
+   "id": "sf-002791",
+   "area": "automation",
+   "t": "Leaving an ApprovalDelegation record's end date empty keeps the delegation active indefinitely.",
+   "f": "Leaving an ApprovalDelegation record's end date empty makes the delegation expire at the end of its start day.",
+   "x": "The end datetime is optional, and when it's blank the delegation simply stays in force with no expiry. It doesn't default to a one-day window.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:delegated-approvers"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/delegated-approvers.md"
+  },
+  {
+   "id": "sf-002792",
+   "area": "automation",
+   "t": "A Section component on a flow screen holds between one and four columns.",
+   "f": "A Section component on a flow screen holds between one and six columns.",
+   "x": "Admins add columns to a flow Section with +Add Column, up to a maximum of four. Six exceeds what a section supports.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-screen-sections-and-columns",
+    "kt:screen-flow"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-screen-sections-and-columns.md"
+  },
+  {
+   "id": "sf-002793",
+   "area": "automation",
+   "t": "Column widths in a flow screen Section are set as relative shares of a 12-unit grid, such as 6 of 12 for half width.",
+   "f": "Column widths in a flow screen Section are set as fixed pixel values, such as 600 pixels for half width.",
+   "x": "Widths are expressed in twelfths, so a section stretches or shrinks with whatever container runs the flow. Fixed pixel widths aren't how the component sizes columns.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-screen-sections-and-columns",
+    "kt:flow-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-screen-sections-and-columns.md"
+  },
+  {
+   "id": "sf-002794",
+   "area": "automation",
+   "t": "In flow metadata, a screen Section is stored as a screen field of type RegionContainer, and each of its columns as a nested field of type Region.",
+   "f": "In flow metadata, a screen Section is stored as a screen field of type Region, and each of its columns as a nested field of type RegionContainer.",
+   "x": "The section is the container, so it is the RegionContainer field, and each column is a Region nested inside it with the column's components inside that. The false statement swaps the two types.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-screen-sections-and-columns",
+    "kt:metadata-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-screen-sections-and-columns.md"
+  },
+  {
+   "id": "sf-002795",
+   "area": "clouds-and-products",
+   "t": "Revenue Intelligence setup starts with CRM Analytics, because CRM Analytics recipes build the datasets that Revenue Insights dashboards read.",
+   "f": "Revenue Intelligence setup starts with Data 360, because Data 360 data streams build the datasets that Revenue Insights dashboards read.",
+   "x": "Revenue Insights dashboards run on CRM Analytics datasets produced by its recipes, so CRM Analytics must be set up before anything else. Data 360 streams aren't the documented prerequisite.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:revenue-intelligence",
+    "kt:crm-analytics"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/revenue-intelligence.md"
+  },
+  {
+   "id": "sf-002796",
+   "area": "clouds-and-products",
+   "t": "Pipeline Inspection is included for all Enterprise Edition and higher customers, so using it doesn't require the Revenue Intelligence add-on.",
+   "f": "Pipeline Inspection is available only to orgs that buy the Revenue Intelligence add-on, even on Enterprise Edition and higher.",
+   "x": "Although it ships inside the Revenue Intelligence package, Pipeline Inspection is also included for every Enterprise Edition and above customer. The add-on mainly adds the CRM Analytics dashboards, account management app and predictive features.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:revenue-intelligence",
+    "kt:pipeline-inspection"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/revenue-intelligence.md"
+  },
+  {
+   "id": "sf-002797",
+   "area": "clouds-and-products",
+   "t": "Salesforce's pricing page says Revenue Intelligence is included in Max Edition and that no trial licenses are offered.",
+   "f": "Salesforce's pricing page says Revenue Intelligence is included in Enterprise Edition and that 30-day trial licenses are offered.",
+   "x": "Revenue Intelligence is a paid add-on for most editions, bundled only in Max Edition, and the pricing page states there are no trials. Enterprise Edition doesn't include it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:revenue-intelligence",
+    "kt:sales-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/revenue-intelligence.md"
+  },
+  {
+   "id": "sf-002798",
+   "area": "clouds-and-products",
+   "t": "In November 2026 the Trailblazer Community's online forums moved to a Slack workspace, leaving past web questions in a read-only archive.",
+   "f": "In November 2026 the Trailblazer Community's online forums moved to an Experience Cloud site, leaving past web questions in a read-only archive.",
+   "x": "Salesforce moved the online community to Slack, with real-time channels, Slackbot and an Answers Agent, after the web forums went read-only. Experience Cloud wasn't the destination.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:trailblazer-community",
+    "kt:slack-platform"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/trailblazer-community.md"
+  },
+  {
+   "id": "sf-002799",
+   "area": "clouds-and-products",
+   "t": "The Trailblazer Community forum leaderboard awarded 1 point per upvote and 5 points per accepted answer over the past 30 days.",
+   "f": "The Trailblazer Community forum leaderboard awarded 5 points per upvote and 1 point per accepted answer over the past 30 days.",
+   "x": "Accepted answers were weighted more heavily than upvotes, at 5 points against 1, across a rolling 30-day window. The false statement reverses the weights.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:trailblazer-community"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/trailblazer-community.md"
+  },
+  {
+   "id": "sf-002800",
+   "area": "clouds-and-products",
+   "t": "Salesforce MVPs are re-evaluated every year and enter the Hall of Fame after five or more years of impact.",
+   "f": "Salesforce MVPs are re-evaluated every year and enter the Hall of Fame after ten or more years of impact.",
+   "x": "MVP status is reviewed annually, and five or more years of sustained impact earns Hall of Fame recognition. Ten years overstates the threshold.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:trailblazer-community",
+    "kt:salesforce-mvp-program"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/trailblazer-community.md"
+  },
+  {
+   "id": "sf-002801",
+   "area": "data-cloud-and-ai",
+   "t": "The direct Data 360 API doesn't expose segments or identity resolution rulesets, so that work must go through the Data 360 Connect REST API.",
+   "f": "The Data 360 Connect REST API doesn't expose segments or identity resolution rulesets, so that work must go through the direct Data 360 API.",
+   "x": "The tenant-level direct API is built for fast reads but lacks segment and ruleset resources, which the Connect REST API provides. The false statement reverses which API has the gap.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-connect-rest-api",
+    "kt:data-cloud-segmentation",
+    "kt:identity-resolution"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-connect-rest-api.md"
+  },
+  {
+   "id": "sf-002802",
+   "area": "data-cloud-and-ai",
+   "t": "The Data 360 Connect REST API resource that runs a calculated insight has been available since API version 57.0.",
+   "f": "The Data 360 Connect REST API resource that runs a calculated insight has been available since API version 62.0.",
+   "x": "The POST to the calculated insight's actions/run endpoint first appeared in API version 57.0, so callers should pin at least that version. Version 62.0 is too late.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-connect-rest-api",
+    "kt:calculated-insights"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-connect-rest-api.md"
+  },
+  {
+   "id": "sf-002803",
+   "area": "data-cloud-and-ai",
+   "t": "The Data 360 MCP Server gives agents search, payload-example and execute meta-tools that find the right Connect API resource at runtime.",
+   "f": "The Data 360 MCP Server gives agents one separate tool for every Connect API endpoint, all loaded when the client connects.",
+   "x": "Rather than loading the whole Connect API as individual tools, the hosted server offers a few meta-tools that look up and call the right resource as needed. One tool per endpoint is the approach it avoids.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-connect-rest-api",
+    "kt:salesforce-hosted-mcp-servers"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-connect-rest-api.md"
+  },
+  {
+   "id": "sf-002804",
+   "area": "data-cloud-and-ai",
+   "t": "A Data 360 sandbox copies identity resolution rules from production, but not unified profiles, which must be rebuilt by running identity resolution.",
+   "f": "A Data 360 sandbox copies both identity resolution rules and the resulting unified profiles from production, so no rerun is needed.",
+   "x": "Sandboxes receive Data 360 configuration only, never data, so unified profiles have to be rebuilt in the sandbox. The false statement wrongly claims profile data is copied.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-sandboxes",
+    "kt:identity-resolution"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-sandboxes.md"
+  },
+  {
+   "id": "sf-002805",
+   "area": "data-cloud-and-ai",
+   "t": "Data 360 usage in a sandbox consumes credits from the production org.",
+   "f": "Data 360 usage in a sandbox draws on a separate free sandbox credit allowance, not production credits.",
+   "x": "Sandbox ingestion and processing are billed against the production org's credits, so realistic test volumes cost money. There's no free sandbox allowance.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-sandboxes",
+    "kt:digital-wallet"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-sandboxes.md"
+  },
+  {
+   "id": "sf-002806",
+   "area": "data-cloud-and-ai",
+   "t": "Sandboxes created before August 1, 2024 must be refreshed before Data Cloud can be provisioned in them.",
+   "f": "Sandboxes created before January 1, 2025 must be refreshed before Data Cloud can be provisioned in them.",
+   "x": "Salesforce's GA announcement sets the cut-off at August 1, 2024: older sandboxes need a refresh first. January 2025 is when GA was announced, not the cut-off date.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-sandboxes",
+    "kt:sandbox-types"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-sandboxes.md"
+  },
+  {
+   "id": "sf-002807",
+   "area": "data-model",
+   "t": "An OpportunityLineItem picks its product through PricebookEntryId on create, because its Product2Id field is read-only.",
+   "f": "An OpportunityLineItem picks its product through Product2Id on create, because its PricebookEntryId field is read-only.",
+   "x": "Creating a line item requires OpportunityId and PricebookEntryId; Product2Id is read-only and follows from the chosen price book entry. The false statement swaps which field is writable.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:opportunity-products",
+    "kt:price-books"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/opportunity-products.md"
+  },
+  {
+   "id": "sf-002808",
+   "area": "data-model",
+   "t": "An OpportunityLineItem create or update can set UnitPrice or TotalPrice, but not both in the same call.",
+   "f": "An OpportunityLineItem create or update must set both UnitPrice and TotalPrice in the same call.",
+   "x": "Sales price and total price are derived from each other through quantity, so only one may be supplied per call. Requiring both would be contradictory.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:opportunity-products"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/opportunity-products.md"
+  },
+  {
+   "id": "sf-002809",
+   "area": "data-model",
+   "t": "Deleting an opportunity product through the API bypasses the Recycle Bin, so the line can't be undeleted.",
+   "f": "Deleting an opportunity product through the API sends it to the Recycle Bin, so the line can be undeleted for 15 days.",
+   "x": "API deletes of OpportunityLineItem records skip the Recycle Bin and are permanent. Integrations that remove lines need their own backup if recovery matters.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:opportunity-products"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/opportunity-products.md"
+  },
+  {
+   "id": "sf-002810",
+   "area": "development",
+   "t": "An Apex protected member is visible to inner classes of the defining class and to classes that extend it.",
+   "f": "An Apex protected member is visible to inner classes of the defining class and to every class in the same namespace.",
+   "x": "Protected access reaches inner classes and subclasses only. Namespace-wide visibility is what public gives in Apex.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-access-modifiers",
+    "kt:apex-inheritance-and-virtual-classes"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-access-modifiers.md"
+  },
+  {
+   "id": "sf-002811",
+   "area": "development",
+   "t": "After a managed package version is released, you can add an overload of a global Apex method but can't change its parameters.",
+   "f": "After a managed package version is released, you can change a global Apex method's parameters but can't add an overload of it.",
+   "x": "Released global signatures are a contract subscribers compile against, so parameters and return types are frozen, while new overloads are allowed. The false statement reverses what is permitted.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-access-modifiers",
+    "kt:second-generation-managed-packages"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-access-modifiers.md"
+  },
+  {
+   "id": "sf-002812",
+   "area": "development",
+   "t": "Any Apex class that contains a webservice method must be declared global.",
+   "f": "Any Apex class that contains a webservice method can be declared public, as long as the method itself is global.",
+   "x": "Because a webservice method is exposed to outside SOAP callers, its enclosing class must be global too. A public class can't contain one.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-access-modifiers",
+    "kt:apex-soap-web-services"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-access-modifiers.md"
+  },
+  {
+   "id": "sf-002813",
+   "area": "development",
+   "t": "Overloaded @AuraEnabled methods are disallowed starting with API version 55.0.",
+   "f": "Overloaded @AuraEnabled methods are disallowed starting with API version 44.0.",
+   "x": "The ban on overloading @AuraEnabled methods arrived at API 55.0, the same version that added scope='global'. API 44.0 is when cacheable=true was introduced, not the overload restriction.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:auraenabled-annotation",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/auraenabled-annotation.md"
+  },
+  {
+   "id": "sf-002814",
+   "area": "development",
+   "t": "An @AuraEnabled method called from a Lightning web component can't accept a Map as a parameter.",
+   "f": "An @AuraEnabled method called from a Lightning web component can't accept a List as a parameter.",
+   "x": "The LWC guidance lists Maps as an unsupported parameter type for Apex methods called from components. Lists are not singled out by that restriction.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:auraenabled-annotation",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/auraenabled-annotation.md"
+  },
+  {
+   "id": "sf-002815",
+   "area": "development",
+   "t": "Since API version 50.0, a user can call an @AuraEnabled method only if a profile or permission set grants access to its Apex class.",
+   "f": "Since API version 50.0, any authenticated user can call an @AuraEnabled method, and Apex class access is checked only for guest users.",
+   "x": "From API 50.0 admins must grant class access for classes with @AuraEnabled methods, and this applies to every user, guests included. Authenticated users get no automatic exemption.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:auraenabled-annotation",
+    "kt:permission-sets"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/auraenabled-annotation.md"
+  },
+  {
+   "id": "sf-002816",
+   "area": "devops-and-alm",
+   "t": "Installing a package for all users grants access to every internal custom profile, while standard profiles receive no access.",
+   "f": "Installing a package for all users grants access to every internal custom and standard profile, including portal profiles.",
+   "x": "The Install for All Users option covers internal custom profiles only. Standard profiles and portal or partner profiles get no access under any of the wizard's security options.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:package-installation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/package-installation.md"
+  },
+  {
+   "id": "sf-002817",
+   "area": "devops-and-alm",
+   "t": "The sf package install command's --security-type flag defaults to AdminsOnly, and it has no value for setting access per profile.",
+   "f": "The sf package install command's --security-type flag defaults to AllUsers, and it has no value for setting access per profile.",
+   "x": "The CLI accepts AdminsOnly or AllUsers and uses AdminsOnly when the flag is omitted. Per-profile access is only available in the browser wizard.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:package-installation",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/package-installation.md"
+  },
+  {
+   "id": "sf-002818",
+   "area": "devops-and-alm",
+   "t": "When upgrading an unlocked package with sf package install, --upgrade-type defaults to Mixed, deleting some removed components and deprecating the rest.",
+   "f": "When upgrading an unlocked package with sf package install, --upgrade-type defaults to DeprecateOnly, leaving every removed component in place as deprecated.",
+   "x": "Mixed is the default upgrade type; DeprecateOnly is an explicit choice that keeps all removed components. Either way, data in custom objects and fields is deprecated rather than deleted.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:package-installation",
+    "kt:unlocked-packages"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/package-installation.md"
+  },
+  {
+   "id": "sf-002819",
+   "area": "devops-and-alm",
+   "t": "Since Web Console became generally available in September 2026, it is enabled by default for users with admin permissions.",
+   "f": "Since Web Console became generally available in September 2026, it stays off until an admin enables it on the Web Console Setup page.",
+   "x": "Being off until switched on in Setup was the beta behaviour from April 2026. The GA release turned it on by default for admin users.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:web-console",
+    "kt:developer-console"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/web-console.md"
+  },
+  {
+   "id": "sf-002820",
+   "area": "devops-and-alm",
+   "t": "In a production org, Web Console can still run queries, debugging and Apex tests, but inline Apex edits can be saved only in non-production orgs.",
+   "f": "In a production org, Web Console can save inline Apex edits, but running Apex tests from its Testing panel is limited to sandboxes.",
+   "x": "Production is read-only for Apex in Web Console, so code fixes belong in sandboxes. Querying, debugging and test runs remain available in production.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:web-console",
+    "kt:sandbox-types",
+    "kt:apex-testing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/web-console.md"
+  },
+  {
+   "id": "sf-002821",
+   "area": "devops-and-alm",
+   "t": "If Web Console's Run Query option is missing, the user most likely lacks the Use Any API Client permission.",
+   "f": "If Web Console's Run Query option is missing, the user most likely lacks the Modify All Data permission.",
+   "x": "Running queries depends on API access, so in orgs using API access control the Use Any API Client permission is the usual culprit. Modify All Data governs record access, not this option.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:web-console",
+    "kt:api-access-control",
+    "kt:soql"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/web-console.md"
+  },
+  {
+   "id": "sf-002822",
+   "area": "identity",
+   "t": "In the Metadata API, an Apple Auth. Provider requires a 10-character team ID from the Apple developer account plus an Apple-generated private key.",
+   "f": "In the Metadata API, an Apple Auth. Provider requires a 15-character team ID from the Apple developer account plus an Apple-generated private key.",
+   "x": "The two Apple-only fields, added in API 48.0, are a 10-character team ID and Apple's private key, and both are required. Fifteen characters is the length of a Salesforce ID, not an Apple team ID.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apple-authentication-provider"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/apple-authentication-provider.md"
+  },
+  {
+   "id": "sf-002823",
+   "area": "identity",
+   "t": "A Mobile Publisher app that offers Google or Facebook login must also offer Sign in with Apple, or Apple can reject it under App Review Guideline 4.8.",
+   "f": "A Mobile Publisher app that offers Google or Facebook login must also offer Sign in with Apple, or Apple can reject it under App Review Guideline 5.1.",
+   "x": "Salesforce cites section 4.8, Login Services, of Apple's App Review Guidelines as the rule that requires Sign in with Apple when other social logins appear. That is why Mobile Publisher teams add the Apple provider.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apple-authentication-provider",
+    "kt:mobile-publisher"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/apple-authentication-provider.md"
+  },
+  {
+   "id": "sf-002824",
+   "area": "identity",
+   "t": "Sign in with Apple ID for a Mobile Publisher app stays off until Salesforce Support enables it through a support case.",
+   "f": "Sign in with Apple ID for a Mobile Publisher app stays off until an admin enables Advanced Authentication on the Auth. Provider.",
+   "x": "Advanced Authentication is one step admins do themselves, but the Apple ID sign-in feature itself must be switched on by Salesforce Support, so release plans need case lead time.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apple-authentication-provider",
+    "kt:mobile-publisher"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/apple-authentication-provider.md"
+  },
+  {
+   "id": "sf-002825",
+   "area": "identity",
+   "t": "From API 34.0, a query on ThirdPartyAccountLink returns at most 500 rows, and queryMore returns at most 2,500 in total.",
+   "f": "From API 34.0, a query on ThirdPartyAccountLink returns at most 2,000 rows, and queryMore returns at most 50,000 in total.",
+   "x": "ThirdPartyAccountLink has unusually small result caps of 500 per query and 2,500 overall, so larger sets must be split by a filter such as UserId or paged with OFFSET.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:third-party-account-links",
+    "kt:soql"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/third-party-account-links.md"
+  },
+  {
+   "id": "sf-002826",
+   "area": "identity",
+   "t": "Users with the Manage Users permission can query every user's ThirdPartyAccountLink records, while other users see only their own links.",
+   "f": "Users with the View Setup and Configuration permission can query every user's ThirdPartyAccountLink records, while other users see only their own links.",
+   "x": "Org-wide visibility of account links is tied to Manage Users. Without it, a query returns only the running user's own links.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:third-party-account-links",
+    "kt:user-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/third-party-account-links.md"
+  },
+  {
+   "id": "sf-002827",
+   "area": "identity",
+   "t": "Auth.AuthToken.revokeAccess() expects a lowercase provider name such as facebook, while the getAccessToken() methods take the mixed-case name.",
+   "f": "Auth.AuthToken.revokeAccess() expects the mixed-case provider name such as Facebook, while the getAccessToken() methods take a lowercase name.",
+   "x": "The two AuthToken methods disagree on case: revocation wants lowercase names like facebook or open id connect, while token retrieval uses the mixed-case provider name.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:third-party-account-links",
+    "kt:auth-token-class"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/third-party-account-links.md"
+  },
+  {
+   "id": "sf-002828",
+   "area": "integration",
+   "t": "A Heroku Postgres follower can't be chained from another follower and can be at most four plans smaller than its leader.",
+   "f": "A Heroku Postgres follower can't be chained from another follower and can be at most two plans smaller than its leader.",
+   "x": "Followers stream directly from the leader and may be up to four plans below it. Two plans understates how far a follower can be downsized.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:heroku-postgres"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/heroku-postgres.md"
+  },
+  {
+   "id": "sf-002829",
+   "area": "integration",
+   "t": "Classic Heroku Postgres high availability fails over only after confirming two minutes of unavailability from several locations.",
+   "f": "Classic Heroku Postgres high availability fails over after confirming 30 seconds of unavailability from several locations.",
+   "x": "On classic Premium, Private and Shield plans Heroku waits for two minutes of confirmed downtime before failing over. Sub-30-second failover describes the Advanced tier, not the trigger on classic tiers.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:heroku-postgres"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/heroku-postgres.md"
+  },
+  {
+   "id": "sf-002830",
+   "area": "integration",
+   "t": "Heroku Postgres Standard plans offer up to 4 days of rollback, while Premium, Private and Shield plans offer 7 days.",
+   "f": "Heroku Postgres Standard plans offer up to 7 days of rollback, while Premium, Private and Shield plans offer 14 days.",
+   "x": "Rollback windows grow with tier: Standard reaches back up to 4 days and the HA tiers 7 days. No tier offers a 14-day window.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:heroku-postgres"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/heroku-postgres.md"
+  },
+  {
+   "id": "sf-002831",
+   "area": "platform-architecture",
+   "t": "NIST SP 800-204 analyses two frameworks for implementing microservice security features: the API gateway and the service mesh.",
+   "f": "NIST SP 800-204 analyses two frameworks for implementing microservice security features: the enterprise service bus and the service mesh.",
+   "x": "The NIST guide pairs the API gateway with the service mesh as the frameworks that deliver features like authentication and resiliency. An ESB is the centralised style microservices move away from.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:microservices-architecture",
+    "kt:enterprise-service-bus"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/microservices-architecture.md"
+  },
+  {
+   "id": "sf-002832",
+   "area": "platform-architecture",
+   "t": "MuleSoft's Anypoint Service Mesh, announced in October 2019, is built on the open-source Istio framework.",
+   "f": "MuleSoft's Anypoint Service Mesh, announced in October 2019, is built on the open-source Linkerd framework.",
+   "x": "Anypoint Service Mesh extends Istio to discover, manage and secure microservices, adding mutual TLS and traffic control. Linkerd is a different service mesh project.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:microservices-architecture",
+    "kt:mulesoft-anypoint-platform"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/microservices-architecture.md"
+  },
+  {
+   "id": "sf-002833",
+   "area": "platform-architecture",
+   "t": "Under the microservices principle of smart endpoints and dumb pipes, business logic lives in the services rather than in the messaging layer.",
+   "f": "Under the microservices principle of smart endpoints and dumb pipes, business logic lives in the messaging layer rather than in the services.",
+   "x": "Smart endpoints means the services hold the logic and the pipes just carry messages. Putting logic in a central messaging layer describes the ESB style the principle rejects.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:microservices-architecture",
+    "kt:service-oriented-architecture"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/microservices-architecture.md"
+  },
+  {
+   "id": "sf-002834",
+   "area": "platform-architecture",
+   "t": "Salesforce Starter caps an org at five user licenses, while Professional and higher editions allow unlimited user licenses.",
+   "f": "Salesforce Starter caps an org at ten user licenses, while Professional and higher editions allow unlimited user licenses.",
+   "x": "Starter targets businesses with five or fewer users and enforces a five-license cap. Moving to Professional removes the cap.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-editions",
+    "kt:user-licenses"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/salesforce-editions.md"
+  },
+  {
+   "id": "sf-002835",
+   "area": "platform-architecture",
+   "t": "Role hierarchy is unavailable in both Starter and Professional editions.",
+   "f": "Role hierarchy is unavailable in Starter but included in Professional Edition.",
+   "x": "Trailhead's ISV guidance lists role hierarchy as missing from both lower tiers, even though Professional adds features like campaigns and custom profiles over Starter.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-editions"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/salesforce-editions.md"
+  },
+  {
+   "id": "sf-002836",
+   "area": "platform-architecture",
+   "t": "Partners embedding Salesforce under an OEM agreement can provision only Enterprise Edition orgs for net-new customers.",
+   "f": "Partners embedding Salesforce under an OEM agreement can provision only Unlimited Edition orgs for net-new customers.",
+   "x": "OEM provisioning for new customers is limited to Enterprise Edition. Unlimited is not the edition OEM partners provision.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-editions",
+    "kt:licensing-strategy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/salesforce-editions.md"
+  },
+  {
+   "id": "sf-002837",
+   "area": "public-sector-and-compliance",
+   "t": "On the FedRAMP Marketplace's new class labels, Class D certifications are limited to agency-sponsored paths.",
+   "f": "On the FedRAMP Marketplace's new class labels, Class D certifications are limited to program-sponsored paths.",
+   "x": "FedRAMP's brand guidance restricts Class D, the High-equivalent class, to agency certification. Program certification is a path for the lower classes.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:fedramp-marketplace",
+    "kt:fedramp-high"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/fedramp-marketplace.md"
+  },
+  {
+   "id": "sf-002838",
+   "area": "public-sector-and-compliance",
+   "t": "Under FedRAMP's proposed RFC-0021, a Preparation listing must become Certified or Validated within 12 months or be removed for at least six months.",
+   "f": "Under FedRAMP's proposed RFC-0021, a Preparation listing must become Certified or Validated within 24 months or be removed for at least 12 months.",
+   "x": "The proposal gives a Preparation listing one year to reach Certified or Validated, with a six-month minimum removal otherwise. It remains a proposal until FedRAMP adopts it.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:fedramp-marketplace"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/fedramp-marketplace.md"
+  },
+  {
+   "id": "sf-002839",
+   "area": "public-sector-and-compliance",
+   "t": "FedRAMP's brand guidance labels Rev5 listings FedRAMP Certified and 20x listings FedRAMP Validated.",
+   "f": "FedRAMP's brand guidance labels Rev5 listings FedRAMP Validated and 20x listings FedRAMP Certified.",
+   "x": "Certified marks the point-in-time Rev5 assessment, while Validated marks 20x services that continuously validate their security posture. The false statement swaps the two.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:fedramp-marketplace",
+    "kt:fedramp-20x"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/fedramp-marketplace.md"
+  },
+  {
+   "id": "sf-002840",
+   "area": "public-sector-and-compliance",
+   "t": "Under FedRAMP's legacy Rev5 process, both adaptive and transformative changes need review and approval by the agency authorizing official.",
+   "f": "Under FedRAMP's legacy Rev5 process, only transformative changes need approval by the agency authorizing official, while adaptive changes are just reported.",
+   "x": "The Rev5 playbook requires AO review for adaptive and transformative changes alike; only routine recurring changes skip it. Notification-only handling of adaptive changes comes from the newer SCN model.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:fedramp-significant-change-request",
+    "kt:authority-to-operate"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/fedramp-significant-change-request.md"
+  },
+  {
+   "id": "sf-002841",
+   "area": "public-sector-and-compliance",
+   "t": "Under the initial FedRAMP 20x Significant Change Notification standard, adaptive changes are reported within 10 business days of completion.",
+   "f": "Under the initial FedRAMP 20x Significant Change Notification standard, adaptive changes are reported within 30 business days of completion.",
+   "x": "Release 25.06A gives 10 business days after completion for adaptive changes. Thirty business days is the advance notice for initial plans of transformative changes.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:fedramp-significant-change-request",
+    "kt:fedramp-20x"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/fedramp-significant-change-request.md"
+  },
+  {
+   "id": "sf-002842",
+   "area": "public-sector-and-compliance",
+   "t": "FedRAMP's Consolidated Rules for 2026 let providers adopt Significant Change Notifications from July 4, 2026 and require them for Rev5 from January 1, 2027.",
+   "f": "FedRAMP's Consolidated Rules for 2026 let providers adopt Significant Change Notifications from July 4, 2026 and require them for Rev5 from June 11, 2027.",
+   "x": "SCN becomes mandatory for Rev5 certifications on January 1, 2027. June 11, 2027 is a different date: after it, FedRAMP stops accepting new Rev5 certifications.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:fedramp-significant-change-request",
+    "kt:continuous-monitoring"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/fedramp-significant-change-request.md"
+  },
+  {
+   "id": "sf-002843",
+   "area": "security-and-sharing",
+   "t": "Each ARC Set a sealer adds contains exactly three header fields: ARC-Authentication-Results, ARC-Message-Signature and ARC-Seal.",
+   "f": "Each ARC Set a sealer adds contains exactly two header fields: ARC-Message-Signature and ARC-Seal.",
+   "x": "RFC 8617 requires every ARC Set to carry three fields, and the ARC-Authentication-Results field is the one that records the sealer's verdict on arrival. Leaving it out would drop the very results ARC exists to preserve.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:authenticated-received-chain",
+    "kt:email-authentication"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/authenticated-received-chain.md"
+  },
+  {
+   "id": "sf-002844",
+   "area": "security-and-sharing",
+   "t": "The first ARC Set on a message records a chain-validation value of cv=none, because no earlier chain exists to validate.",
+   "f": "The first ARC Set on a message records a chain-validation value of cv=pass, because no earlier chain exists to fail.",
+   "x": "With instance i=1 there is nothing before it to check, so RFC 8617 has the first seal state cv=none. Pass and fail are reserved for later hops that actually validate a prior chain.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:authenticated-received-chain"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/authenticated-received-chain.md"
+  },
+  {
+   "id": "sf-002845",
+   "area": "security-and-sharing",
+   "t": "In Microsoft 365, running Set-ArcConfig with -ArcTrustedSealers replaces the whole trusted-sealer list, so existing entries must be repeated.",
+   "f": "In Microsoft 365, running Set-ArcConfig with -ArcTrustedSealers appends to the trusted-sealer list, so existing entries are kept automatically.",
+   "x": "The parameter overwrites the list rather than adding to it, so an admin who passes only the new sealer silently drops the others. Re-list every required sealer each time.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:authenticated-received-chain",
+    "kt:dmarc"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/authenticated-received-chain.md"
+  },
+  {
+   "id": "sf-002846",
+   "area": "security-and-sharing",
+   "t": "CISA's BOD 18-01 required US federal agencies to move every second-level domain to a DMARC policy of reject within one year.",
+   "f": "CISA's BOD 18-01 required US federal agencies to move every second-level domain to a DMARC policy of quarantine within one year.",
+   "x": "The directive started agencies at p=none for monitoring and set reject as the one-year end state. Quarantine was not the required final policy.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:email-security",
+    "kt:email-authentication"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-security.md"
+  },
+  {
+   "id": "sf-002847",
+   "area": "security-and-sharing",
+   "t": "MTA-STS publishes a receiving domain's TLS policy over HTTPS, avoiding DANE's dependence on DNSSEC-signed records.",
+   "f": "DANE publishes a receiving domain's TLS policy over HTTPS, avoiding MTA-STS's dependence on DNSSEC-signed records.",
+   "x": "DANE is the mechanism that puts certificate data in DNSSEC-signed records; MTA-STS serves its policy from an HTTPS host instead. The trade-off is that MTA-STS is somewhat more exposed to malicious downgrades.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:email-security",
+    "kt:mta-sts",
+    "kt:transport-layer-security"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-security.md"
+  },
+  {
+   "id": "sf-002848",
+   "area": "security-and-sharing",
+   "t": "A Salesforce email relay that uses TLS verification needs an MX or A record for its hostname in public DNS; a CNAME record can't be used.",
+   "f": "A Salesforce email relay that uses TLS verification needs a CNAME or A record for its hostname in public DNS; an MX record can't be used.",
+   "x": "The relay documentation rules out CNAME records when TLS verification is on and accepts MX or A records. The false version swaps which record types are allowed.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:email-security",
+    "kt:email-relay"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-security.md"
+  },
+  {
+   "id": "sf-002849",
+   "area": "public-sector-and-compliance",
+   "t": "The 2025 edition of ISO/IEC 27018 is aligned with ISO/IEC 27002:2022 and adds a new Annex B of extended implementation guidance.",
+   "f": "The 2025 edition of ISO/IEC 27018 is aligned with ISO/IEC 27002:2013 and adds a new Annex B of extended implementation guidance.",
+   "x": "The third edition was updated to match the 2022 revision of the 27002 control catalog it builds on. The 2013 catalog is the superseded one.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:iso-iec-27018",
+    "kt:iso-iec-27002"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/iso-iec-27018.md"
+  },
+  {
+   "id": "sf-002850",
+   "area": "public-sector-and-compliance",
+   "t": "ISO/IEC 27018 implements the privacy principles of ISO/IEC 29100 for PII processed in public cloud services.",
+   "f": "ISO/IEC 27018 implements the privacy principles of ISO/IEC 27017 for PII processed in public cloud services.",
+   "x": "ISO/IEC 29100 is the privacy framework whose principles 27018 turns into cloud controls. ISO/IEC 27017 is a companion standard for general cloud security controls, not a set of privacy principles.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:iso-iec-27018",
+    "kt:iso-iec-29100",
+    "kt:iso-iec-27017"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/iso-iec-27018.md"
+  },
+  {
+   "id": "sf-002851",
+   "area": "public-sector-and-compliance",
+   "t": "Salesforce lists a separate ISO/IEC 27018 certificate for Slack and GovSlack on AWS, apart from its main certificate covering services like Heroku and MuleSoft.",
+   "f": "Salesforce lists Slack and GovSlack on its main ISO/IEC 27018 certificate, alongside services like Heroku and MuleSoft, with no separate certificate.",
+   "x": "The compliance site shows two 27018 certificates: a main one spanning first-party, AWS and Hyperforce services, and a Slack one for Slack and GovSlack. Checking which certificate covers a product matters when mapping scope.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:iso-iec-27018",
+    "kt:hyperforce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/iso-iec-27018.md"
+  },
+  {
+   "id": "sf-002852",
+   "area": "clouds-and-products",
+   "t": "With Automatic Offline Mode defaults, the Field Service mobile app goes offline after 3 failed connection checks, each timing out after 5 seconds.",
+   "f": "With Automatic Offline Mode defaults, the Field Service mobile app goes offline after 10 failed connection checks, each timing out after 30 seconds.",
+   "x": "The default thresholds are three failed checks to go offline, three successes to come back, and a 5-second timeout per check. Admins can tune them through custom attributes on the iOS or Android connected app.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:field-service-mobile-app",
+    "kt:connected-apps"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/field-service-mobile-app.md"
+  },
+  {
+   "id": "sf-002853",
+   "area": "clouds-and-products",
+   "t": "In the Field Service mobile app, Task records placed in an offline briefcase aren't primed and cause a priming error, while other objects still prime.",
+   "f": "In the Field Service mobile app, Task records placed in an offline briefcase are primed like other objects and sync every five minutes.",
+   "x": "Tasks are a documented exception to briefcase priming: they raise a priming error even though the remaining objects download normally. Admins shouldn't rely on briefcases to get tasks to the device offline.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:field-service-mobile-app",
+    "kt:briefcase-builder"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/field-service-mobile-app.md"
+  },
+  {
+   "id": "sf-002854",
+   "area": "clouds-and-products",
+   "t": "In the Field Service mobile app, global quick actions don't receive the current record's ID, even when launched from a record page.",
+   "f": "In the Field Service mobile app, global quick actions receive the current record's ID whenever they are launched from a record page.",
+   "x": "Only object-specific actions get record context; a global action stays record-agnostic wherever it is opened. Use an object-specific quick action when the record ID is needed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:field-service-mobile-app",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/field-service-mobile-app.md"
+  },
+  {
+   "id": "sf-002855",
+   "area": "development",
+   "t": "NavigationMixin.GenerateUrl returns a promise that resolves to a URL, suitable for an anchor's href or a window.open() call.",
+   "f": "NavigationMixin.GenerateUrl returns the URL as a string synchronously, suitable for an anchor's href or a window.open() call.",
+   "x": "GenerateUrl is asynchronous, so the component must wait for the promise before using the URL. Treating its return value as a plain string would set the href to a promise object.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-navigation-service",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-navigation-service.md"
+  },
+  {
+   "id": "sf-002856",
+   "area": "development",
+   "t": "Non-standard state keys in a PageReference must carry a namespace prefix such as c__, and their values are strings.",
+   "f": "Non-standard state keys in a PageReference need no namespace prefix, and their values can be objects or arrays.",
+   "x": "Custom state keys are namespaced, for example c__, and serialized into URL query parameters as strings. Unprefixed keys and structured values don't fit that model.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-navigation-service",
+    "kt:wire-service"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-navigation-service.md"
+  },
+  {
+   "id": "sf-002857",
+   "area": "development",
+   "t": "A component class that extends LightningModal can't use NavigationMixin, so the modal dispatches an event that the opener handles by navigating.",
+   "f": "A component class that extends LightningModal can use NavigationMixin directly, so the modal navigates without involving the opening component.",
+   "x": "NavigationMixin isn't available to LightningModal subclasses. The documented pattern is for the modal content to fire an event and let the component that opened it do the navigation.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-navigation-service",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-navigation-service.md"
+  },
+  {
+   "id": "sf-002858",
+   "area": "integration",
+   "t": "Google donated the Agent2Agent protocol to the Linux Foundation in June 2025, with Salesforce among the project's founding members.",
+   "f": "Microsoft donated the Agent2Agent protocol to the Linux Foundation in June 2025, with Salesforce among the project's founding members.",
+   "x": "A2A originated at Google, which handed it to the Linux Foundation; Microsoft was one of the founding members alongside AWS, Cisco, Salesforce, SAP and ServiceNow, not the donor.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:agent-to-agent-protocol"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/agent-to-agent-protocol.md"
+  },
+  {
+   "id": "sf-002859",
+   "area": "integration",
+   "t": "MuleSoft Agent Fabric's A2A bridge puts an A2A facade in front of an Agentforce agent and translates calls into the Agentforce Agent API.",
+   "f": "MuleSoft Agent Fabric's A2A bridge puts an A2A facade in front of an Agentforce agent and translates calls into MCP tool invocations.",
+   "x": "Agentforce agents aren't natively A2A-compliant, so the bridge's gateway policies convert A2A requests into Agent API calls without changing the agent. MCP is a different protocol for reaching tools and data.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:agent-to-agent-protocol",
+    "kt:agent-api",
+    "kt:mulesoft-anypoint-platform"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/agent-to-agent-protocol.md"
+  },
+  {
+   "id": "sf-002860",
+   "area": "integration",
+   "t": "The MuleSoft A2A bridge keeps task state in gateway memory, so in-flight task state is lost if the gateway restarts.",
+   "f": "The MuleSoft A2A bridge keeps task state in a persistent store, so in-flight task state survives a gateway restart.",
+   "x": "The bridge holds task state only in memory on the gateway, which is a documented limitation. Designs that need durable task tracking must allow for restarts.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:agent-to-agent-protocol",
+    "kt:mulesoft-anypoint-platform"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/agent-to-agent-protocol.md"
+  },
+  {
+   "id": "sf-002861",
+   "area": "devops-and-alm",
+   "t": "In an sf data import tree plan file, parent object files must be listed before child files, and the CLI splits files over 200 records.",
+   "f": "In an sf data import tree plan file, child object files must be listed before parent files, and the CLI rejects files over 200 records.",
+   "x": "Parents load first so child reference IDs can resolve, and the CLI batches large files to fit the sObject Tree API's 200-record limit rather than failing them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-cli-data-commands",
+    "kt:composite-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/salesforce-cli-data-commands.md"
+  },
+  {
+   "id": "sf-002862",
+   "area": "devops-and-alm",
+   "t": "sf data export bulk rejects queries that use GROUP BY, LIMIT or aggregates such as count(), because Bulk API 2.0 does.",
+   "f": "sf data export bulk accepts queries that use GROUP BY, LIMIT or aggregates such as count(), unlike Bulk API 2.0.",
+   "x": "The bulk export command runs on Bulk API 2.0 and inherits its query restrictions, including one object per query. Aggregate or limited queries belong to sf data query instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-cli-data-commands",
+    "kt:bulk-api-2"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/salesforce-cli-data-commands.md"
+  },
+  {
+   "id": "sf-002863",
+   "area": "devops-and-alm",
+   "t": "sf data create file always creates a new ContentDocument, so uploading the same file name twice produces duplicate files.",
+   "f": "sf data create file adds a new version to an existing ContentDocument with the same file name, so re-uploading avoids duplicates.",
+   "x": "The command doesn't look for an existing file to version; each run makes a fresh document. Scripts that may rerun need their own duplicate check.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-cli-data-commands",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/salesforce-cli-data-commands.md"
+  },
+  {
+   "id": "sf-002864",
+   "area": "public-sector-and-compliance",
+   "t": "CSA STAR Level 1 is a self-assessment in which the provider submits its own completed CAIQ to the registry.",
+   "f": "CSA STAR Level 1 requires a third-party audit, in which an auditor submits the provider's completed CAIQ to the registry.",
+   "x": "Level 1 is just the provider's own questionnaire answers. Independent evidence starts at Level 2, which pairs a CAIQ with ISO/IEC 27001 certification, a SOC 2 attestation or C-STAR.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:csa-star-and-cloud-controls-matrix"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/csa-star-and-cloud-controls-matrix.md"
+  },
+  {
+   "id": "sf-002865",
+   "area": "public-sector-and-compliance",
+   "t": "STAR Level 2 can rest on an ISO/IEC 27001 certification, a SOC 2 attestation or C-STAR, each paired with a CAIQ.",
+   "f": "STAR Level 2 can rest only on a SOC 2 attestation paired with a CAIQ; ISO/IEC 27001 certification doesn't qualify.",
+   "x": "CSA accepts several third-party audit routes for Level 2, and ISO/IEC 27001 is one of them alongside SOC 2 and C-STAR. Limiting it to SOC 2 ignores the other paths.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:csa-star-and-cloud-controls-matrix",
+    "kt:iso-iec-27001",
+    "kt:soc-2"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/csa-star-and-cloud-controls-matrix.md"
+  },
+  {
+   "id": "sf-002866",
+   "area": "public-sector-and-compliance",
+   "t": "CSA lets organizations use the Cloud Controls Matrix internally without a license, but customizing it or using it commercially needs one.",
+   "f": "CSA requires a license for any internal use of the Cloud Controls Matrix, while customizing it for commercial use is license-free.",
+   "x": "Internal use is free under CSA's terms; the license requirement applies to customizing the CCM or using it commercially. The false version reverses that.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:csa-star-and-cloud-controls-matrix"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/csa-star-and-cloud-controls-matrix.md"
+  },
+  {
+   "id": "sf-002867",
+   "area": "architecture-practice",
+   "t": "Trailhead recommends the MVP tier of a Marketing Cloud Personalization implementation for teams new to web personalization or with sites that change often.",
+   "f": "Trailhead recommends the Plan for Tomorrow tier of a Marketing Cloud Personalization implementation for teams new to web personalization or with sites that change often.",
+   "x": "The MVP tier is a small, single-use-case build where the customer learns from its partner, which suits newcomers and fast-changing sites. Plan for Tomorrow is a larger scope that configures much more up front.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:minimum-viable-product"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/minimum-viable-product.md"
+  },
+  {
+   "id": "sf-002868",
+   "area": "architecture-practice",
+   "t": "The minimum lovable product idea argues that a first release should be something customers love, rather than an MVP that is merely adequate.",
+   "f": "The minimum lovable product idea argues that a first release should be merely adequate, rather than an MVP that customers love.",
+   "x": "Brian de Haaff coined the MLP framing in 2013 as a reaction to MVPs shipped as barely enough. It pushes for delight in the first release, not just adequacy.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:minimum-viable-product"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/minimum-viable-product.md"
+  },
+  {
+   "id": "sf-002869",
+   "area": "architecture-practice",
+   "t": "An MVP tests whether users get value from an idea with a usable release, while a proof of concept tests technical feasibility in a disposable build.",
+   "f": "An MVP tests technical feasibility in a disposable build, while a proof of concept tests whether users get value from an idea with a usable release.",
+   "x": "The two answer different questions: an MVP is put in front of real users to validate value, and a proof of concept checks whether something can be built at all. The false version swaps their roles.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:minimum-viable-product",
+    "kt:proof-of-concept"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/minimum-viable-product.md"
+  },
+  {
+   "id": "sf-002870",
+   "area": "data-model",
+   "t": "In the SOAP API OwnerChangeOptions header, KeepAccountTeam and KeepSalesTeam default to false, so account and opportunity teams are dropped unless kept.",
+   "f": "In the SOAP API OwnerChangeOptions header, KeepAccountTeam and KeepSalesTeam default to true, so account and opportunity teams are kept unless dropped.",
+   "x": "Both options are off by default, so an ownership change removes the teams unless the integration explicitly asks to keep them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mass-transfer-records",
+    "kt:soap-api",
+    "kt:account-teams",
+    "kt:opportunity-teams"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/mass-transfer-records.md"
+  },
+  {
+   "id": "sf-002871",
+   "area": "data-model",
+   "t": "Mass Division Transfer, which moves records between divisions without changing owners, needs Modify All Data and queues requests of 5,000 or more records.",
+   "f": "Mass Division Transfer, which moves records between divisions without changing owners, needs Transfer Record and queues requests of 50,000 or more records.",
+   "x": "The division tool is gated by Modify All Data, and a request of 5,000 records or more runs in the background. Transfer Record is the permission for ownership transfers, not division moves.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mass-transfer-records",
+    "kt:divisions"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/mass-transfer-records.md"
+  },
+  {
+   "id": "sf-002872",
+   "area": "data-model",
+   "t": "The rule that a new owner must have Read access, which applies to the list-view Change Owner action, does not apply to Mass Transfer Records.",
+   "f": "The rule that a new owner must have Read access applies to Mass Transfer Records but not to the list-view Change Owner action.",
+   "x": "Salesforce documents the new-owner Read requirement for list-view Change Owner and exempts the Mass Transfer tool from it. The false statement reverses which path enforces it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:mass-transfer-records",
+    "kt:record-ownership"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/mass-transfer-records.md"
   }
  ]
 }

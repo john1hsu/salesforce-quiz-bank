@@ -1,0 +1,18 @@
+id: sf-002804
+product_area: data-cloud-and-ai
+true_statement: A Data 360 sandbox copies identity resolution rules from production, but not unified profiles, which must be rebuilt by running identity resolution.
+false_statement: A Data 360 sandbox copies both identity resolution rules and the resulting unified profiles from production, so no rerun is needed.
+explanation: Sandboxes receive Data 360 configuration only, never data, so unified profiles have to be rebuilt in the sandbox. The false statement wrongly claims profile data is copied.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-sandboxes.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: b0f670fc0a8f8100e51677996b09ab2ac0b3b409
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-sandboxes
+- kt:identity-resolution
+difficulty: 2
+created: '2026-12-09'
+status: active

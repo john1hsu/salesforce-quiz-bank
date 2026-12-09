@@ -1,0 +1,18 @@
+id: sf-002843
+product_area: security-and-sharing
+true_statement: 'Each ARC Set a sealer adds contains exactly three header fields: ARC-Authentication-Results, ARC-Message-Signature and ARC-Seal.'
+false_statement: 'Each ARC Set a sealer adds contains exactly two header fields: ARC-Message-Signature and ARC-Seal.'
+explanation: RFC 8617 requires every ARC Set to carry three fields, and the ARC-Authentication-Results field is the one that records the sealer's verdict on arrival. Leaving it out would drop the very results ARC exists to preserve.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/authenticated-received-chain.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 8571b7447b823d1946f80b24a628d7dff79e484f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:authenticated-received-chain
+- kt:email-authentication
+difficulty: 2
+created: '2026-12-09'
+status: active

@@ -1,0 +1,19 @@
+id: sf-002801
+product_area: data-cloud-and-ai
+true_statement: The direct Data 360 API doesn't expose segments or identity resolution rulesets, so that work must go through the Data 360 Connect REST API.
+false_statement: The Data 360 Connect REST API doesn't expose segments or identity resolution rulesets, so that work must go through the direct Data 360 API.
+explanation: The tenant-level direct API is built for fast reads but lacks segment and ruleset resources, which the Connect REST API provides. The false statement reverses which API has the gap.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-connect-rest-api.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 735b536e995d04241d78c955c03c0d68f962e8a9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-connect-rest-api
+- kt:data-cloud-segmentation
+- kt:identity-resolution
+difficulty: 2
+created: '2026-12-09'
+status: active

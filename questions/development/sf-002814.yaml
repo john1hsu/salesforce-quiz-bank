@@ -1,0 +1,18 @@
+id: sf-002814
+product_area: development
+true_statement: An @AuraEnabled method called from a Lightning web component can't accept a Map as a parameter.
+false_statement: An @AuraEnabled method called from a Lightning web component can't accept a List as a parameter.
+explanation: The LWC guidance lists Maps as an unsupported parameter type for Apex methods called from components. Lists are not singled out by that restriction.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/auraenabled-annotation.md
+  commit: b113b1a3113a96c71dbbdad00090b142be086632
+  blob: 12d353b1f0d454e736b26b8d6d0504674350ca4b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:auraenabled-annotation
+- kt:lightning-web-components
+difficulty: 2
+created: '2026-12-09'
+status: active
