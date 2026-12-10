@@ -1,0 +1,20 @@
+id: sf-002947
+product_area: security-and-sharing
+true_statement: Organization-wide defaults never grant more than a user's object permissions allow; they only narrow access to records the user doesn't own.
+false_statement: A Public Read/Write organization-wide default lets users edit records even when their object permissions grant only Read on that object.
+explanation: Object permissions decide whether a user can work with an object at all, and OWD then limits access to other people's records within it. A sharing default can't add edit rights the object permissions withhold.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/organization-wide-defaults.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: c541e89bc65841a6d8a91b168ba74e42aa540752
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:sharing-and-visibility-architect-certification
+concepts:
+- kt:organization-wide-defaults
+- kt:salesforce-sharing-model
+difficulty: 1
+created: '2026-12-10'
+status: active

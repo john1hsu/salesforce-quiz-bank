@@ -1,0 +1,18 @@
+id: sf-002916
+product_area: identity
+true_statement: By default the Federation ID field isn't on the standard User page layout and can't be added to it through the page layout editor.
+false_statement: By default the Federation ID field is on the standard User page layout, and admins can remove it through the page layout editor.
+explanation: Admins set the value in the Single Sign On Information section of the user edit page, not through a layout field. The page layout editor can't place it on the User layout.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/federation-id.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: ca7d3b4be2f352416c9a992cea2fa7248d40b4e3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:federation-id
+- kt:user-management
+difficulty: 2
+created: '2026-12-10'
+status: active

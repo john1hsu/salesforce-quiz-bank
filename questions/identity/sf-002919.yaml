@@ -1,0 +1,18 @@
+id: sf-002919
+product_area: identity
+true_statement: When validating a SAML login, Salesforce checks the response signature first and then the assertion's signature, against the uploaded IdP certificate.
+false_statement: When validating a SAML login, Salesforce checks the assertion's signature first and then the response signature, against its own signing certificate.
+explanation: The documented order is response signature, then assertion signature, and both are checked with the identity provider's certificate uploaded to the SSO setting. Salesforce's own certificate is not what verifies an IdP signature.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/saml-assertion-validator.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 4f8ea6333906a894cf1474ead1aa0493e26a49e0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:saml-assertion-validator
+- kt:certificate-and-key-management
+difficulty: 3
+created: '2026-12-10'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002879
+product_area: automation
+true_statement: In a Batch Management job definition, Flow-type jobs accept a batchSize of up to 2,000 records, while Loyalty Program Process jobs accept up to 250.
+false_statement: In a Batch Management job definition, Flow-type jobs accept a batchSize of up to 250 records, while Loyalty Program Process jobs accept up to 2,000.
+explanation: The BatchProcessJobDefinition reference caps Flow jobs at 2,000 records per batch and loyalty program process jobs at 250. The false statement swaps the two ceilings.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/batch-management.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 6edd2a5903203b97573296d0bdc30d62269cb58a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:batch-management
+- kt:loyalty-management
+difficulty: 2
+created: '2026-12-10'
+status: active

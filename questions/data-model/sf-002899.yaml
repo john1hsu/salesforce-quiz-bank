@@ -1,0 +1,19 @@
+id: sf-002899
+product_area: data-model
+true_statement: The spanning relationships limit counts unique relationships, so ten fields read through the same lookup use one relationship from the per-object pool.
+false_statement: The spanning relationships limit counts referenced fields, so ten fields read through the same lookup use ten relationships from the per-object pool.
+explanation: The cap is measured per distinct relationship, not per field referenced through it. Two different lookups to the same object, however, count as two.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/spanning-relationships-limit.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 1502933dd0cd265dfcab6324d0b674f3acfc6d50
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:spanning-relationships-limit
+- kt:formula-fields
+- kt:object-relationships
+difficulty: 1
+created: '2026-12-10'
+status: active

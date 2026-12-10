@@ -1,0 +1,18 @@
+id: sf-002950
+product_area: development
+true_statement: A SOQL query gets 2 minutes to execute and 30 minutes to process its results before the platform stops it.
+false_statement: A SOQL query gets 30 minutes to execute and 2 minutes to process its results before the platform stops it.
+explanation: The documented windows are 2 minutes for execution and 30 minutes for processing results. The false statement swaps the two durations.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/soql.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 59764358242a6fd5c67f04c7393bd4512cf8061c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:soql
+- kt:governor-limits
+difficulty: 3
+created: '2026-12-10'
+status: active

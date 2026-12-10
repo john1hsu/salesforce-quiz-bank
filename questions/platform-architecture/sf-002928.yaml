@@ -1,0 +1,18 @@
+id: sf-002928
+product_area: platform-architecture
+true_statement: Trailhead's headless example keeps the main site on SFRA while new touchpoints such as mobile and social go headless first.
+false_statement: Trailhead's headless example moves the main site off SFRA first, before any new touchpoints such as mobile and social go headless.
+explanation: 'The migration can be gradual: the existing SFRA site stays in place while new channels adopt a headless head, with full headless as a later goal. Replacing the main site first is the opposite order.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/headless-commerce.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 121026a7e5385bede8c704af36e6638fc5b245eb
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:headless-commerce
+- kt:storefront-reference-architecture
+difficulty: 2
+created: '2026-12-10'
+status: active

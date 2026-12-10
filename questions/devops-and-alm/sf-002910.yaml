@@ -1,0 +1,18 @@
+id: sf-002910
+product_area: devops-and-alm
+true_statement: Retrieving a report or email template folder in the Org Browser brings back only the folder's own metadata file, not the items inside it.
+false_statement: Retrieving a report or email template folder in the Org Browser brings back the folder's metadata file together with every item inside it.
+explanation: 'Folder retrieval is shallow: the reports or templates within the folder must each be retrieved separately. Expecting the contents to come along is a common mistake.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/org-browser.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 47a17706d3fc1224edad09705c1bd30bd8d7b75d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:org-browser
+- kt:metadata-api
+difficulty: 2
+created: '2026-12-10'
+status: active

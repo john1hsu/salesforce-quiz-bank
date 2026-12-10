@@ -1,0 +1,17 @@
+id: sf-002923
+product_area: integration
+true_statement: RFC 8259 requires JSON exchanged outside a closed ecosystem to be UTF-8, and senders must not add a byte order mark.
+false_statement: RFC 8259 allows JSON exchanged outside a closed ecosystem to be UTF-16, and senders should add a byte order mark to signal it.
+explanation: For open interchange the standard mandates UTF-8 and forbids senders from prefixing a BOM, although parsers may tolerate one. UTF-16 with a BOM is not the interoperable choice.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/json.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: e71b383a05b873d9ef4d986315cbfd079cf1eee8
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:json
+difficulty: 2
+created: '2026-12-10'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002931
+product_area: platform-architecture
+true_statement: To add a Managed Runtime proxy in production, configure it in the environment first and deploy the code second; to remove one, reverse that order.
+false_statement: To add a Managed Runtime proxy in production, deploy the code first and configure the environment second; to remove one, reverse that order.
+explanation: Code that calls a new proxy path must not ship before the proxy exists, so environment settings come first when adding and last when removing. The false statement inverts the safe ordering.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/managed-runtime.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 81d7d06e08ffda5e7a4a49e124a398df9133af0e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:managed-runtime
+- kt:managed-runtime-api
+difficulty: 3
+created: '2026-12-10'
+status: active

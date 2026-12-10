@@ -1,0 +1,18 @@
+id: sf-002948
+product_area: development
+true_statement: A SOQL statement can be up to 100,000 characters long by default, though complex queries can still fail with QUERY_TOO_COMPLICATED below that size.
+false_statement: A SOQL statement can be up to 20,000 characters long by default, though complex queries can still fail with QUERY_TOO_COMPLICATED below that size.
+explanation: The Developer Limits Quick Reference sets the default statement length at 100,000 characters. Queries with many formula or currency fields may hit QUERY_TOO_COMPLICATED well before that.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/soql.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 59764358242a6fd5c67f04c7393bd4512cf8061c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:soql
+- kt:governor-limits
+difficulty: 2
+created: '2026-12-10'
+status: active

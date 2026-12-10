@@ -1,0 +1,18 @@
+id: sf-002918
+product_area: identity
+true_statement: Salesforce requires a SAML assertion to arrive within five minutes of its timestamp, allowing three minutes of clock skew either way.
+false_statement: Salesforce requires a SAML assertion to arrive within fifteen minutes of its timestamp, allowing ten minutes of clock skew either way.
+explanation: The validator's timestamp check enforces a five-minute window plus three minutes of skew, keeping response lifetimes short. Fifteen minutes with ten minutes of skew is far looser than what Salesforce accepts.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/saml-assertion-validator.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 4f8ea6333906a894cf1474ead1aa0493e26a49e0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:saml-assertion-validator
+- kt:single-sign-on-saml
+difficulty: 2
+created: '2026-12-10'
+status: active

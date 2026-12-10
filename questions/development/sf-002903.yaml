@@ -1,0 +1,18 @@
+id: sf-002903
+product_area: development
+true_statement: A PWA Kit v3 project keeps its customizations in an overrides/ directory instead of forking the Retail React App template.
+false_statement: A PWA Kit v3 project keeps its customizations by forking the Retail React App template and editing its source files directly.
+explanation: Template extensibility in v3 means application changes live under overrides/app while the base template stays intact. Forking the template is the approach v3 moved away from.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/pwa-kit.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: e42792c95092dbf8f77ecfb780b8df21fb88efbc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:pwa-kit
+- kt:composable-storefront
+difficulty: 2
+created: '2026-12-10'
+status: active

@@ -1,0 +1,17 @@
+id: sf-002939
+product_area: security-and-sharing
+true_statement: In the statutory definition NIST quotes, integrity includes non-repudiation and authenticity as well as guarding against improper modification.
+false_statement: In the statutory definition NIST quotes, confidentiality includes non-repudiation and authenticity as well as restricting access and disclosure.
+explanation: Non-repudiation and authenticity are folded into integrity, which protects information from improper change or destruction. Confidentiality covers authorized restrictions on access and disclosure, including privacy.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/information-security.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: fadf5a0f777ce16692f43c0ef6ab4098eb61b3b9
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:information-security
+difficulty: 2
+created: '2026-12-10'
+status: active

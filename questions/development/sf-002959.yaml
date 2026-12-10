@@ -1,0 +1,18 @@
+id: sf-002959
+product_area: development
+true_statement: To find which integration is consuming API requests, use Event Monitoring's API Total Usage logs; OrgLimits only reports org-wide totals.
+false_statement: To find which integration is consuming API requests, use OrgLimits, whose DailyApiRequests entry breaks usage down by connected app.
+explanation: An OrgLimit carries just a name, a maximum and a current value for the whole org. Attribution to a specific client comes from Event Monitoring's API Total Usage logs and API usage notifications.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/orglimits-class.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 58d451d61d06b72b7c15a951bc99b60c2fca5411
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:orglimits-class
+- kt:event-monitoring
+difficulty: 2
+created: '2026-12-10'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002954
+product_area: clouds-and-products
+true_statement: In Financial Services Cloud, a person account can belong to several groups, such as households, but has only one primary group.
+false_statement: In Financial Services Cloud, a person account can belong to only one group, such as a household, which is therefore always its primary group.
+explanation: FSC lets an individual be a member of multiple groups while marking a single one as primary. Restricting a client to one group would not fit families and other overlapping relationships.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/financial-services-cloud.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 8d34ab3d51b6a44a8d9351a66b679d4bd3630768
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:financial-services-cloud
+- kt:person-accounts
+difficulty: 2
+created: '2026-12-10'
+status: active

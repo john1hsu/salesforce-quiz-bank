@@ -1,0 +1,19 @@
+id: sf-002962
+product_area: identity
+true_statement: The Lightning Login User permission can be granted through a permission set or a cloned or custom profile, but not a standard profile.
+false_statement: The Lightning Login User permission can be granted only through a standard profile, not through a permission set or a custom profile.
+explanation: Admins who restrict Lightning Login to selected users assign the permission with a permission set or a non-standard profile. Standard profiles can't be edited to add it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/lightning-login.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 08cfe13af64f04b51b41b7050b14ff769b9a2e8b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-login
+- kt:permission-sets
+- kt:profiles
+difficulty: 2
+created: '2026-12-10'
+status: active

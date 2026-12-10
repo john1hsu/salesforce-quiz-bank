@@ -1,0 +1,19 @@
+id: sf-002893
+product_area: data-cloud-and-ai
+true_statement: Marketing Intelligence setup deploys its Unified Marketing Intelligence semantic data model to a data space, allowing one semantic model per data space.
+false_statement: Marketing Intelligence setup deploys its Unified Marketing Intelligence semantic data model once per org, sharing one semantic model across every data space.
+explanation: The semantic model is deployed into a specific data space, and each data space can hold one. It is not a single org-wide model shared by all data spaces.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/segment-intelligence.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 0e500f13d34ef61bb204977b05ab209235b4a383
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:segment-intelligence
+- kt:marketing-intelligence
+- kt:tableau-next
+difficulty: 2
+created: '2026-12-10'
+status: active

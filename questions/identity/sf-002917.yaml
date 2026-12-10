@@ -1,0 +1,18 @@
+id: sf-002917
+product_area: identity
+true_statement: A Federation ID can still appear through a custom report type on the User object, where field-level security does not restrict it.
+false_statement: A Federation ID hidden by field-level security is also hidden in custom report types on the User object, so reports can't expose it.
+explanation: Field-level security does not protect this field in User report types, so it can leak through reports. Admins who treat the value as sensitive should review those report types.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/federation-id.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: ca7d3b4be2f352416c9a992cea2fa7248d40b4e3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:federation-id
+- kt:report-types
+difficulty: 3
+created: '2026-12-10'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002915
+product_area: identity
+true_statement: The Make Federation ID case-insensitive option is switched on by default the first time SAML is enabled, and Salesforce recommends leaving it on.
+false_statement: The Make Federation ID case-insensitive option is switched off by default when SAML is first enabled, and Salesforce recommends leaving it off.
+explanation: The option starts enabled and blocks users whose Federation IDs differ only by case, such as csmith and CSmith. Salesforce advises keeping it on to avoid such collisions.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/federation-id.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: ca7d3b4be2f352416c9a992cea2fa7248d40b4e3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:federation-id
+- kt:single-sign-on-saml
+difficulty: 2
+created: '2026-12-10'
+status: active

@@ -1,0 +1,17 @@
+id: sf-002874
+product_area: architecture-practice
+true_statement: GitLab's OKR feature makes OKRs public by default and rolls a parent objective's progress up as the average of its child objectives.
+false_statement: GitLab's OKR feature makes OKRs private by default and rolls a parent objective's progress up as the lowest of its child objectives.
+explanation: GitLab reflects the OKR emphasis on transparency by defaulting to public visibility, and a parent's progress is the mean of its children. It neither hides OKRs by default nor uses the weakest child as the parent score.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/objectives-and-key-results.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 20506e6b18823820150b3dbd2fdd1682461a8812
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:objectives-and-key-results
+difficulty: 2
+created: '2026-12-10'
+status: active

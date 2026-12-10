@@ -1,0 +1,18 @@
+id: sf-002894
+product_area: data-model
+true_statement: On the Contract object, EndDate is read-only because Salesforce derives it by adding ContractTerm, a number of months, to StartDate.
+false_statement: On the Contract object, ContractTerm is read-only because Salesforce derives it from the months between a user-entered StartDate and EndDate.
+explanation: Users enter the start date and the term in months, and the end date is calculated from them. To change the end date you edit StartDate or ContractTerm, not EndDate.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/contracts.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 456f4cf7d2b2dbbc391b142ea3737c8e8d8f7fe3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:contracts
+- kt:standard-objects
+difficulty: 1
+created: '2026-12-10'
+status: active

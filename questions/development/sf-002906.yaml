@@ -1,0 +1,19 @@
+id: sf-002906
+product_area: development
+true_statement: Storefront Next keeps shopper tokens in httpOnly cookies, whereas PWA Kit storefronts often store them in localStorage.
+false_statement: Storefront Next keeps shopper tokens in localStorage, whereas PWA Kit storefronts often store them in httpOnly cookies.
+explanation: Moving tokens into httpOnly cookies is one of the listed changes from PWA Kit to Storefront Next's server-first design. The false statement swaps the two storage locations.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/storefront-next.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 46ead1dd60864073438b3c1cf79e6b08c9216d66
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:storefront-next
+- kt:pwa-kit
+- kt:shopper-login-and-api-access-service
+difficulty: 2
+created: '2026-12-10'
+status: active

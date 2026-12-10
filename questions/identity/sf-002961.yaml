@@ -1,0 +1,19 @@
+id: sf-002961
+product_area: identity
+true_statement: Salesforce states that Lightning Login satisfies its contractual requirement to use MFA for direct logins.
+false_statement: Salesforce states that Lightning Login doesn't satisfy its contractual MFA requirement, so enrolled users still need a separate MFA step.
+explanation: The Salesforce Authenticator approval, backed by the device's own fingerprint or passcode, acts as the second factor. That makes Lightning Login a password-free way to meet the MFA requirement.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/lightning-login.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 08cfe13af64f04b51b41b7050b14ff769b9a2e8b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-login
+- kt:multi-factor-authentication
+- kt:salesforce-authenticator
+difficulty: 1
+created: '2026-12-10'
+status: active

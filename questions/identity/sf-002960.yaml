@@ -1,0 +1,18 @@
+id: sf-002960
+product_area: identity
+true_statement: A Lightning Login session gets the Standard session security level by default, and admins can raise it to High Assurance.
+false_statement: A Lightning Login session gets the High Assurance session security level by default, and admins can lower it to Standard.
+explanation: By default Lightning Login is treated like a password login at the Standard level; raising it to High Assurance is an admin choice. It doesn't start at High Assurance.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/lightning-login.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 08cfe13af64f04b51b41b7050b14ff769b9a2e8b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lightning-login
+- kt:session-security-levels
+difficulty: 2
+created: '2026-12-10'
+status: active

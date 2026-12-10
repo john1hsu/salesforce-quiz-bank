@@ -1,0 +1,18 @@
+id: sf-002955
+product_area: clouds-and-products
+true_statement: In the standard Financial Services Cloud model, a household is a business account tied to a party relationship group of type Household.
+false_statement: In the standard Financial Services Cloud model, a household is a person account tied to a party relationship group of type Household.
+explanation: Households are represented by business accounts linked to a Household-type party relationship group, with members joined through account-contact relationships. Person accounts are the household's members, not the household itself.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/financial-services-cloud.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 8d34ab3d51b6a44a8d9351a66b679d4bd3630768
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:financial-services-cloud
+- kt:actionable-relationship-center
+difficulty: 2
+created: '2026-12-10'
+status: active

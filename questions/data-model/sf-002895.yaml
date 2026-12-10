@@ -1,0 +1,17 @@
+id: sf-002895
+product_area: data-model
+true_statement: When an API update activates a Contract, Status must be the only field changed in that update, so other field edits have to happen first.
+false_statement: When an API update activates a Contract, other fields can be changed in that same update, as long as Status is set to an Activated value.
+explanation: Activation is a separate update in which only Status may change; edits to other fields must be saved beforehand. Bundling them into the activation update is not allowed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/contracts.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 456f4cf7d2b2dbbc391b142ea3737c8e8d8f7fe3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:contracts
+difficulty: 2
+created: '2026-12-10'
+status: active

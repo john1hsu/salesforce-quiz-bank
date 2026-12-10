@@ -1,0 +1,17 @@
+id: sf-002930
+product_area: platform-architecture
+true_statement: A Managed Runtime bundle is capped at 400 MB, and pushing a larger bundle fails with HTTP 413.
+false_statement: A Managed Runtime bundle is capped at 4 GB, and pushing a larger bundle fails with HTTP 413.
+explanation: The documented bundle ceiling is 400 MB, with server-side files further limited to 249 MB combined. Four gigabytes is ten times the real cap.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/managed-runtime.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 81d7d06e08ffda5e7a4a49e124a398df9133af0e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:managed-runtime
+difficulty: 2
+created: '2026-12-10'
+status: active

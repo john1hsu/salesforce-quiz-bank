@@ -1,0 +1,18 @@
+id: sf-002944
+product_area: security-and-sharing
+true_statement: In the March 2025 campaign against Salesforce customers, callers talked victims into authorizing attacker-controlled connected apps, abusing trust rather than a platform flaw.
+false_statement: In the March 2025 campaign against Salesforce customers, attackers exploited a vulnerability in the connected-app OAuth flow, with no need to deceive any user.
+explanation: Salesforce Security said the attackers impersonated IT support and guided users through connected-app setup, sometimes for a renamed Data Loader copy. It stressed that no platform vulnerability was involved.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/social-engineering.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 04ee7b2b2ee58dc42dab52e7d4952ed78aceff1e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:social-engineering
+- kt:connected-apps
+difficulty: 2
+created: '2026-12-10'
+status: active

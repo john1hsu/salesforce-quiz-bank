@@ -1,0 +1,17 @@
+id: sf-002949
+product_area: development
+true_statement: Each string value in a SOQL WHERE clause is capped at 4,000 characters.
+false_statement: Each string value in a SOQL WHERE clause is capped at 255 characters.
+explanation: Strings used in WHERE filters can run to 4,000 characters each. 255 characters is a common text-field length, not the WHERE string limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/soql.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 59764358242a6fd5c67f04c7393bd4512cf8061c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:soql
+difficulty: 2
+created: '2026-12-10'
+status: active

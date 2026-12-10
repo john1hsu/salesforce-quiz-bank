@@ -1,0 +1,18 @@
+id: sf-002958
+product_area: development
+true_statement: 'The daily API request limit reported by OrgLimits is soft: an org can exceed it until a protection limit blocks calls with HTTP 403 REQUEST_LIMIT_EXCEEDED.'
+false_statement: 'The daily API request limit reported by OrgLimits is hard: calls are blocked with HTTP 429 the moment usage reaches the reported maximum.'
+explanation: Salesforce tolerates usage above the daily allocation and only blocks once a separate protection limit is hit, returning 403 REQUEST_LIMIT_EXCEEDED. It is not a hard stop at 100% with a 429.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/orglimits-class.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 58d451d61d06b72b7c15a951bc99b60c2fca5411
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:orglimits-class
+- kt:api-request-limits
+difficulty: 2
+created: '2026-12-10'
+status: active

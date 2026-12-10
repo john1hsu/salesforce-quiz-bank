@@ -1,0 +1,19 @@
+id: sf-002927
+product_area: platform-architecture
+true_statement: A headless B2B Commerce storefront is built on the Commerce Connect REST APIs, while a headless B2C Commerce head calls the B2C Commerce API (SCAPI).
+false_statement: A headless B2B Commerce storefront is built on the B2C Commerce API (SCAPI), while a headless B2C Commerce head calls the Commerce Connect REST APIs.
+explanation: Commerce Connect REST APIs cover search, pricing, cart, checkout and orders for B2B heads, whereas SCAPI is the B2C toolset for headless storefronts. The false statement swaps the two products' APIs.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/headless-commerce.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 121026a7e5385bede8c704af36e6638fc5b245eb
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:headless-commerce
+- kt:b2b-commerce
+- kt:salesforce-commerce-api
+difficulty: 2
+created: '2026-12-10'
+status: active

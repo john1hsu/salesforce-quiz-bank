@@ -1,0 +1,20 @@
+id: sf-002945
+product_area: security-and-sharing
+true_statement: Campaigns can use the Public Full Access organization-wide default, which adds delete and transfer rights on top of read and edit.
+false_statement: Opportunities can use the Public Full Access organization-wide default, which adds delete and transfer rights on top of read and edit.
+explanation: Public Full Access is a campaign-specific level. Opportunities use the common Private, Public Read Only or Public Read/Write settings.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/organization-wide-defaults.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: c541e89bc65841a6d8a91b168ba74e42aa540752
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:sharing-and-visibility-architect-certification
+concepts:
+- kt:organization-wide-defaults
+- kt:salesforce-sharing-model
+difficulty: 2
+created: '2026-12-10'
+status: active

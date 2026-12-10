@@ -1,0 +1,18 @@
+id: sf-002884
+product_area: automation
+true_statement: Financial Services Cloud moved rollups to Data Processing Engine because Rollup by Lookup could handle only 2,000 records per batch.
+false_statement: Financial Services Cloud moved rollups to Data Processing Engine because Rollup by Lookup could handle only 200 records per batch.
+explanation: The batch ceiling that pushed FSC toward DPE was 2,000 records; DPE now also gives it multi-level rollups and segmentation. The figure of 200 is not the stated limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/data-processing-engine.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 2d42cc9239d8912360f86dbf50d9b2a726013c2e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-processing-engine
+- kt:financial-services-cloud
+difficulty: 3
+created: '2026-12-10'
+status: active

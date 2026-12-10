@@ -1,0 +1,18 @@
+id: sf-002935
+product_area: public-sector-and-compliance
+true_statement: When a company loads a customer's details into Sales Cloud, the company is the GDPR controller and Salesforce becomes a processor of that data.
+false_statement: When a company loads a customer's details into Sales Cloud, Salesforce is the GDPR controller and the company becomes a processor of that data.
+explanation: The company decides why and how the data is processed, which makes it the controller; Salesforce processes it on the company's instructions. The false statement swaps the roles.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/general-data-protection-regulation.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 7a2521ff44bb21ca45ff2cc7974f4c77a6b1ef50
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:general-data-protection-regulation
+- kt:shared-responsibility-model
+difficulty: 1
+created: '2026-12-10'
+status: active

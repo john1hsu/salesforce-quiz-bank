@@ -1,0 +1,18 @@
+id: sf-002957
+product_area: development
+true_statement: OrgLimits.getMap() returns a map of OrgLimit objects keyed by limit name, while OrgLimits.getAll() returns them as a list.
+false_statement: OrgLimits.getAll() returns a map of OrgLimit objects keyed by limit name, while OrgLimits.getMap() returns them as a list.
+explanation: getMap() lets code fetch a single limit such as DailyApiRequests by name, and getAll() returns the whole set as a List. The false statement swaps the two return types.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/orglimits-class.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 58d451d61d06b72b7c15a951bc99b60c2fca5411
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:orglimits-class
+- kt:apex
+difficulty: 2
+created: '2026-12-10'
+status: active

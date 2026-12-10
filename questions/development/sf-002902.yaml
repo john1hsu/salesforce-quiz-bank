@@ -1,0 +1,18 @@
+id: sf-002902
+product_area: development
+true_statement: An Apex class must be at API version 53.0 or later to call the DataWeave in Apex integration methods.
+false_statement: An Apex class must be at API version 63.0 or later to call the DataWeave in Apex integration methods.
+explanation: The minimum API version for calling DataWeave from Apex is 53.0. Version 63.0 is instead the point from which the resource uses DataWeave language 2.9.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/dataweave-in-apex.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 40738b3af52e2b07e484df825984ad1c9a2f02ac
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dataweave-in-apex
+- kt:apex
+difficulty: 2
+created: '2026-12-10'
+status: active

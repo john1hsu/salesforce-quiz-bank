@@ -1,0 +1,19 @@
+id: sf-002901
+product_area: development
+true_statement: DataWeave in Apex scripts execute on Salesforce application servers and count against the same heap and CPU limits as ordinary Apex.
+false_statement: DataWeave in Apex scripts execute on a Mule runtime outside Salesforce and don't count against the transaction's Apex heap and CPU limits.
+explanation: The scripts run inside the core platform, not on Mule, so they share the transaction's heap and CPU budgets. Large transformations therefore still need bulk-aware design.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/dataweave-in-apex.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 40738b3af52e2b07e484df825984ad1c9a2f02ac
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dataweave-in-apex
+- kt:apex-heap-size-limit
+- kt:apex-cpu-time-limit
+difficulty: 1
+created: '2026-12-10'
+status: active

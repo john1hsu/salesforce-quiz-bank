@@ -1,0 +1,19 @@
+id: sf-002911
+product_area: devops-and-alm
+true_statement: In Salesforce Extensions for VS Code, retrieving source for a directory refreshes only files already present, so it never pulls in new Apex classes.
+false_statement: In Salesforce Extensions for VS Code, retrieving source for a directory also pulls in any new Apex classes created in the org since the last retrieve.
+explanation: Directory retrieval updates existing local files only. To bring down new classes you list them in a package.xml manifest or pick them in the Org Browser.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/org-browser.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 47a17706d3fc1224edad09705c1bd30bd8d7b75d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:org-browser
+- kt:package-xml-manifest
+- kt:salesforce-extensions-for-vs-code
+difficulty: 2
+created: '2026-12-10'
+status: active

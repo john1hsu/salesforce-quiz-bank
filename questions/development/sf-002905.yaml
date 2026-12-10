@@ -1,0 +1,18 @@
+id: sf-002905
+product_area: development
+true_statement: In PWA Kit v3, data loading moved to withReactQuery and the TanStack Query–based commerce-sdk-react, replacing the older getProps method.
+false_statement: In PWA Kit v3, data loading moved to getProps and the CommerceAPI class, replacing the older withReactQuery method.
+explanation: Version 3 introduced @salesforce/commerce-sdk-react built on TanStack Query, with withReactQuery taking over from getProps. The false statement reverses which approach is old and which is new.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/pwa-kit.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: e42792c95092dbf8f77ecfb780b8df21fb88efbc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:pwa-kit
+- kt:salesforce-commerce-api
+difficulty: 2
+created: '2026-12-10'
+status: active

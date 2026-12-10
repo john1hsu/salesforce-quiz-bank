@@ -1,0 +1,17 @@
+id: sf-002904
+product_area: development
+true_statement: Salesforce provides PWA Kit security patches for at least 24 months after each major SDK version becomes generally available.
+false_statement: Salesforce provides PWA Kit security patches for at least 12 months after each major SDK version becomes generally available.
+explanation: The stated support window for security patches is a minimum of 24 months from a major version's GA. Twelve months understates that commitment.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/pwa-kit.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: e42792c95092dbf8f77ecfb780b8df21fb88efbc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:pwa-kit
+difficulty: 2
+created: '2026-12-10'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002921
+product_area: integration
+true_statement: RFC 8259 guarantees exact round-trips only for JSON integers between -(2^53)+1 and (2^53)-1, so large IDs are safer sent as strings.
+false_statement: RFC 8259 guarantees exact round-trips for JSON integers between -(2^63)+1 and (2^63)-1, so large IDs are safe to send as numbers.
+explanation: RFC 8259 treats IEEE 754 double precision as the common baseline, which represents integers exactly only up to 2^53. A 64-bit integer range is not guaranteed, so big identifiers should travel as strings.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/json.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: e71b383a05b873d9ef4d986315cbfd079cf1eee8
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:json
+- kt:data-integration
+difficulty: 3
+created: '2026-12-10'
+status: active

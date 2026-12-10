@@ -1,0 +1,18 @@
+id: sf-002941
+product_area: security-and-sharing
+true_statement: Trailhead's security fundamentals say credentials should never be stored in code or Git repositories, and static analysis tools can catch them.
+false_statement: Trailhead's security fundamentals say credentials may be stored in code if the Git repository is private, so static analysis need not check for them.
+explanation: 'The guidance is absolute: secrets don''t belong in code or version control, and static analysis helps find any that slip in. A private repository is not an exception.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/information-security.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: fadf5a0f777ce16692f43c0ef6ab4098eb61b3b9
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:information-security
+- kt:principle-of-least-privilege
+difficulty: 1
+created: '2026-12-10'
+status: active

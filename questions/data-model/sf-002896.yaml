@@ -1,0 +1,17 @@
+id: sf-002896
+product_area: data-model
+true_statement: Contract statuses in the Terminated and Expired categories exist but can't be set through the API, unlike Draft, InApproval and Activated.
+false_statement: Contract statuses in the Draft and InApproval categories exist but can't be set through the API, unlike Activated, Terminated and Expired.
+explanation: Through the API a contract can be placed in the Draft, InApproval or Activated category only. Terminated and Expired cannot be set that way, so the false statement swaps the settable and unsettable categories.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/contracts.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 456f4cf7d2b2dbbc391b142ea3737c8e8d8f7fe3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:contracts
+difficulty: 3
+created: '2026-12-10'
+status: active

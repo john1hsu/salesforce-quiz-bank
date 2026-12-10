@@ -1,0 +1,17 @@
+id: sf-002882
+product_area: automation
+true_statement: In a Data Processing Engine definition, a Composite Writeback node saves several Writeback Object nodes in one transaction, such as an account with its contacts.
+false_statement: In a Data Processing Engine definition, a Composite Writeback node saves each Writeback Object node in its own transaction, such as an account apart from its contacts.
+explanation: Composite Writeback exists to commit related writebacks together, so a parent and its children land in a single transaction. Saving them separately is what plain Writeback Object nodes do.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/data-processing-engine.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 2d42cc9239d8912360f86dbf50d9b2a726013c2e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-processing-engine
+difficulty: 2
+created: '2026-12-10'
+status: active

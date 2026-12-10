@@ -1,0 +1,18 @@
+id: sf-002908
+product_area: development
+true_statement: The passkey support added in Storefront Next 1.2.0 works only on headless storefronts and excludes hybrid SFRA storefronts.
+false_statement: The passkey support added in Storefront Next 1.2.0 works only on hybrid SFRA storefronts and excludes fully headless storefronts.
+explanation: Version 1.2.0 introduced passkeys for headless storefronts, with hybrid setups explicitly left out. The false statement reverses that scope.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/storefront-next.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 46ead1dd60864073438b3c1cf79e6b08c9216d66
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:storefront-next
+- kt:headless-commerce
+difficulty: 2
+created: '2026-12-10'
+status: active

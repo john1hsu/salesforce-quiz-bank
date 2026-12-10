@@ -1,0 +1,18 @@
+id: sf-002924
+product_area: integration
+true_statement: IBM notes that a service-oriented architecture can exist without an enterprise service bus, even though the two terms were sometimes treated as synonyms.
+false_statement: IBM notes that a service-oriented architecture cannot exist without an enterprise service bus, which is why the two terms are treated as synonyms.
+explanation: Many SOA programmes used an ESB, but IBM is clear that the bus is optional. The terms became intertwined in practice, not by definition.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/service-oriented-architecture.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: a513c4482927fef86cc6cc7d5c478aefff7eeeef
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:service-oriented-architecture
+- kt:enterprise-service-bus
+difficulty: 1
+created: '2026-12-10'
+status: active

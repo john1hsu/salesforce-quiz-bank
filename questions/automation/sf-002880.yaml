@@ -1,0 +1,18 @@
+id: sf-002880
+product_area: automation
+true_statement: A Batch Management job's retryCount setting accepts values from 1 to 3 automatic retries for failed batches.
+false_statement: A Batch Management job's retryCount setting accepts values from 1 to 10 automatic retries for failed batches.
+explanation: The metadata type limits automatic retries to between one and three. Ten retries exceeds the allowed range; the interval between retries is configured separately in milliseconds.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/batch-management.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 6edd2a5903203b97573296d0bdc30d62269cb58a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:batch-management
+- kt:metadata-api
+difficulty: 2
+created: '2026-12-10'
+status: active

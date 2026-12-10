@@ -1,0 +1,18 @@
+id: sf-002892
+product_area: data-cloud-and-ai
+true_statement: Segment Intelligence is an optional step under Advanced Settings in Marketing Intelligence setup, where an admin chooses a Salesforce org and clicks Install.
+false_statement: Segment Intelligence is switched on automatically when Marketing Intelligence is turned on, with no separate install step or org selection.
+explanation: After the core Marketing Intelligence setup, Segment Intelligence is installed separately from Advanced Settings against a chosen org. If no org is connected, the Salesforce CRM Connector comes first.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/segment-intelligence.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 0e500f13d34ef61bb204977b05ab209235b4a383
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:segment-intelligence
+- kt:salesforce-crm-connector
+difficulty: 2
+created: '2026-12-10'
+status: active

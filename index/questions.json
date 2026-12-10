@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 2860,
- "active": 2860,
+ "count": 2950,
+ "active": 2950,
  "questions": [
   {
    "id": "sf-000001",
@@ -48938,6 +48938,1537 @@
    "difficulty": 3,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/mass-transfer-records.md"
+  },
+  {
+   "id": "sf-002873",
+   "area": "architecture-practice",
+   "t": "Aspirational (stretch) OKRs are treated as a success when they reach about 60–70% of their target, unlike committed OKRs.",
+   "f": "Aspirational (stretch) OKRs are treated as a success only when they reach about 90–100% of their target, like committed OKRs.",
+   "x": "Committed OKRs are expected to land in full, while stretch OKRs are deliberately ambitious, so hitting roughly 60–70% counts as success. Requiring full delivery describes committed OKRs, not aspirational ones.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:objectives-and-key-results"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/objectives-and-key-results.md"
+  },
+  {
+   "id": "sf-002874",
+   "area": "architecture-practice",
+   "t": "GitLab's OKR feature makes OKRs public by default and rolls a parent objective's progress up as the average of its child objectives.",
+   "f": "GitLab's OKR feature makes OKRs private by default and rolls a parent objective's progress up as the lowest of its child objectives.",
+   "x": "GitLab reflects the OKR emphasis on transparency by defaulting to public visibility, and a parent's progress is the mean of its children. It neither hides OKRs by default nor uses the weakest child as the parent score.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:objectives-and-key-results"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/objectives-and-key-results.md"
+  },
+  {
+   "id": "sf-002875",
+   "area": "architecture-practice",
+   "t": "IBM advises keeping OKRs separate from performance reviews, because linking them to appraisals pushes people toward safe targets.",
+   "f": "IBM advises tying OKRs directly to performance reviews, because linking them to appraisals pushes people toward ambitious targets.",
+   "x": "IBM's guidance is to decouple OKRs from appraisal, since people protect their ratings by sandbagging. Linking the two encourages caution rather than ambition.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:objectives-and-key-results",
+    "kt:success-metrics-and-kpis"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/objectives-and-key-results.md"
+  },
+  {
+   "id": "sf-002876",
+   "area": "architecture-practice",
+   "t": "A project-management textbook notes charters can run 50–100 pages but recommends keeping a project charter under five pages.",
+   "f": "A project-management textbook notes charters can run 50–100 pages and recommends keeping a project charter under about forty pages.",
+   "x": "The guidance favours a short charter of fewer than five pages because it is written early on partial information. Forty pages would defeat that brevity and slow approval.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:project-charter"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-charter.md"
+  },
+  {
+   "id": "sf-002877",
+   "area": "architecture-practice",
+   "t": "Salesforce's project management training places the project charter in the Initiate phase, before the project management plan is built.",
+   "f": "Salesforce's project management training places the project charter in the Planning phase, after the project management plan is built.",
+   "x": "The charter is prepared and approved during initiation, and its approval is what leads into the detailed project management plan. Putting it after the plan reverses the sequence.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:project-charter",
+    "kt:project-management-plan"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-charter.md"
+  },
+  {
+   "id": "sf-002878",
+   "area": "architecture-practice",
+   "t": "PMI says a project charter should be revisited only when a major change affects scope, objectives, authority, funding or success criteria.",
+   "f": "PMI says a project charter should be revisited at every status review so that it tracks the detailed schedule and task list.",
+   "x": "The charter is a stable, high-level authorization, so PMI reopens it only for major changes. Schedules and task lists belong in the project management plan, not the charter.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:project-charter"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-charter.md"
+  },
+  {
+   "id": "sf-002879",
+   "area": "automation",
+   "t": "In a Batch Management job definition, Flow-type jobs accept a batchSize of up to 2,000 records, while Loyalty Program Process jobs accept up to 250.",
+   "f": "In a Batch Management job definition, Flow-type jobs accept a batchSize of up to 250 records, while Loyalty Program Process jobs accept up to 2,000.",
+   "x": "The BatchProcessJobDefinition reference caps Flow jobs at 2,000 records per batch and loyalty program process jobs at 250. The false statement swaps the two ceilings.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:batch-management",
+    "kt:loyalty-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/batch-management.md"
+  },
+  {
+   "id": "sf-002880",
+   "area": "automation",
+   "t": "A Batch Management job's retryCount setting accepts values from 1 to 3 automatic retries for failed batches.",
+   "f": "A Batch Management job's retryCount setting accepts values from 1 to 10 automatic retries for failed batches.",
+   "x": "The metadata type limits automatic retries to between one and three. Ten retries exceeds the allowed range; the interval between retries is configured separately in milliseconds.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:batch-management",
+    "kt:metadata-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/batch-management.md"
+  },
+  {
+   "id": "sf-002881",
+   "area": "automation",
+   "t": "The Submit Failed Records Batch Job action reruns only the chosen failed record IDs from a parent Batch Management job, not the whole job.",
+   "f": "The Submit Failed Records Batch Job action reruns the whole parent Batch Management job, including records that already processed successfully.",
+   "x": "The action exists to resubmit just the records that failed, identified by their IDs, from a parent job. Rerunning the entire job would reprocess successful records, which is what the action avoids.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:batch-management",
+    "kt:monitor-workflow-services"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/batch-management.md"
+  },
+  {
+   "id": "sf-002882",
+   "area": "automation",
+   "t": "In a Data Processing Engine definition, a Composite Writeback node saves several Writeback Object nodes in one transaction, such as an account with its contacts.",
+   "f": "In a Data Processing Engine definition, a Composite Writeback node saves each Writeback Object node in its own transaction, such as an account apart from its contacts.",
+   "x": "Composite Writeback exists to commit related writebacks together, so a parent and its children land in a single transaction. Saving them separately is what plain Writeback Object nodes do.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-processing-engine"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/data-processing-engine.md"
+  },
+  {
+   "id": "sf-002883",
+   "area": "automation",
+   "t": "A Data Processing Engine Slice node drops fields from the working dataset but leaves them untouched on the source object.",
+   "f": "A Data Processing Engine Slice node drops fields from the working dataset and also removes them from the source object.",
+   "x": "Slice only narrows the columns carried through the definition; the source data is not modified. Removing fields from the source would be a destructive schema change, which DPE nodes don't make.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-processing-engine"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/data-processing-engine.md"
+  },
+  {
+   "id": "sf-002884",
+   "area": "automation",
+   "t": "Financial Services Cloud moved rollups to Data Processing Engine because Rollup by Lookup could handle only 2,000 records per batch.",
+   "f": "Financial Services Cloud moved rollups to Data Processing Engine because Rollup by Lookup could handle only 200 records per batch.",
+   "x": "The batch ceiling that pushed FSC toward DPE was 2,000 records; DPE now also gives it multi-level rollups and segmentation. The figure of 200 is not the stated limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-processing-engine",
+    "kt:financial-services-cloud"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/data-processing-engine.md"
+  },
+  {
+   "id": "sf-002885",
+   "area": "clouds-and-products",
+   "t": "The Experience Cloud Consultant credential page lists Salesforce Certified Platform Administrator as the prerequisite to earn first.",
+   "f": "The Experience Cloud Consultant credential page lists Salesforce Certified Platform App Builder as the prerequisite to earn first.",
+   "x": "Platform Administrator is the stated prerequisite, the same one its sibling Service Cloud Consultant credential uses. Platform App Builder is not required.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:experience-cloud-consultant-certification",
+    "kt:platform-administrator-certification"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/experience-cloud-consultant-certification.md"
+  },
+  {
+   "id": "sf-002886",
+   "area": "clouds-and-products",
+   "t": "In an April 2025 guide to the Experience Cloud Consultant exam, Administration, Setup and Configuration is the largest section at 25%.",
+   "f": "In an April 2025 guide to the Experience Cloud Consultant exam, Sharing, Visibility and Licensing is the largest section at 25%.",
+   "x": "Administration, Setup and Configuration carries the top weight of 25%, while Sharing, Visibility and Licensing comes second at 17%. The false statement promotes the wrong section.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:experience-cloud-consultant-certification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/experience-cloud-consultant-certification.md"
+  },
+  {
+   "id": "sf-002887",
+   "area": "clouds-and-products",
+   "t": "The Experience Cloud Consultant certification kept its original name through Salesforce's July 2026 certification rename wave.",
+   "f": "The Experience Cloud Consultant certification was renamed with an Agentforce title in Salesforce's July 2026 certification rename wave.",
+   "x": "Its credential page still uses the original title, even though related consultant credentials such as the Sales and Service ones gained Agentforce names. Only those siblings were renamed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:experience-cloud-consultant-certification",
+    "kt:salesforce-certification-program"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/experience-cloud-consultant-certification.md"
+  },
+  {
+   "id": "sf-002888",
+   "area": "clouds-and-products",
+   "t": "Trailhead's career-planning module suggests about 6 to 8 years of experience for a technical architect role.",
+   "f": "Trailhead's career-planning module suggests about 2 to 3 years of experience for a technical architect role.",
+   "x": "The module puts technical architects at 6 to 8 years, showing architect is usually a later career step. Shorter ranges of 2 to 5 years are given for developers, admins and business analysts.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-ecosystem-roles",
+    "kt:salesforce-architect"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-ecosystem-roles.md"
+  },
+  {
+   "id": "sf-002889",
+   "area": "clouds-and-products",
+   "t": "Trailhead's career hub lists ten career paths, while the Salesforce credentials module groups certifications into nine role categories.",
+   "f": "Trailhead's career hub lists nine career paths, while the Salesforce credentials module groups certifications into ten role categories.",
+   "x": "The hub shows ten paths and the credentials module nine role categories, one sign that role names don't line up exactly across Salesforce pages. The false statement swaps the two counts.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-ecosystem-roles",
+    "kt:salesforce-certification-program",
+    "kt:trailhead"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-ecosystem-roles.md"
+  },
+  {
+   "id": "sf-002890",
+   "area": "clouds-and-products",
+   "t": "Salesforce's architect certification role page lists 14 certifications, running from domain architect exams to Technical Architect.",
+   "f": "Salesforce's architect certification role page lists 6 certifications, running from domain architect exams to Technical Architect.",
+   "x": "The architect role page is broad, with 14 credentials that even include Agentforce Specialist. Six would leave out most of the domain and associate-level exams it shows.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-ecosystem-roles",
+    "kt:salesforce-certification-program"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-ecosystem-roles.md"
+  },
+  {
+   "id": "sf-002891",
+   "area": "data-cloud-and-ai",
+   "t": "Segment Intelligence measures how Data 360 segments perform after activation; the segments themselves are still built in Data 360.",
+   "f": "Segment Intelligence replaces Data 360 segmentation, so marketers build their audiences in it before activating them to ad platforms.",
+   "x": "Segment Intelligence is a Marketing Intelligence reporting feature, not a segmentation tool. Audiences are built in Data 360, and Segment Intelligence reports on what happens to them downstream.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:segment-intelligence",
+    "kt:data-cloud-segmentation",
+    "kt:marketing-intelligence"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/segment-intelligence.md"
+  },
+  {
+   "id": "sf-002892",
+   "area": "data-cloud-and-ai",
+   "t": "Segment Intelligence is an optional step under Advanced Settings in Marketing Intelligence setup, where an admin chooses a Salesforce org and clicks Install.",
+   "f": "Segment Intelligence is switched on automatically when Marketing Intelligence is turned on, with no separate install step or org selection.",
+   "x": "After the core Marketing Intelligence setup, Segment Intelligence is installed separately from Advanced Settings against a chosen org. If no org is connected, the Salesforce CRM Connector comes first.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:segment-intelligence",
+    "kt:salesforce-crm-connector"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/segment-intelligence.md"
+  },
+  {
+   "id": "sf-002893",
+   "area": "data-cloud-and-ai",
+   "t": "Marketing Intelligence setup deploys its Unified Marketing Intelligence semantic data model to a data space, allowing one semantic model per data space.",
+   "f": "Marketing Intelligence setup deploys its Unified Marketing Intelligence semantic data model once per org, sharing one semantic model across every data space.",
+   "x": "The semantic model is deployed into a specific data space, and each data space can hold one. It is not a single org-wide model shared by all data spaces.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:segment-intelligence",
+    "kt:marketing-intelligence",
+    "kt:tableau-next"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/segment-intelligence.md"
+  },
+  {
+   "id": "sf-002894",
+   "area": "data-model",
+   "t": "On the Contract object, EndDate is read-only because Salesforce derives it by adding ContractTerm, a number of months, to StartDate.",
+   "f": "On the Contract object, ContractTerm is read-only because Salesforce derives it from the months between a user-entered StartDate and EndDate.",
+   "x": "Users enter the start date and the term in months, and the end date is calculated from them. To change the end date you edit StartDate or ContractTerm, not EndDate.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:contracts",
+    "kt:standard-objects"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/contracts.md"
+  },
+  {
+   "id": "sf-002895",
+   "area": "data-model",
+   "t": "When an API update activates a Contract, Status must be the only field changed in that update, so other field edits have to happen first.",
+   "f": "When an API update activates a Contract, other fields can be changed in that same update, as long as Status is set to an Activated value.",
+   "x": "Activation is a separate update in which only Status may change; edits to other fields must be saved beforehand. Bundling them into the activation update is not allowed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:contracts"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/contracts.md"
+  },
+  {
+   "id": "sf-002896",
+   "area": "data-model",
+   "t": "Contract statuses in the Terminated and Expired categories exist but can't be set through the API, unlike Draft, InApproval and Activated.",
+   "f": "Contract statuses in the Draft and InApproval categories exist but can't be set through the API, unlike Activated, Terminated and Expired.",
+   "x": "Through the API a contract can be placed in the Draft, InApproval or Activated category only. Terminated and Expired cannot be set that way, so the false statement swaps the settable and unsettable categories.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:contracts"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/contracts.md"
+  },
+  {
+   "id": "sf-002897",
+   "area": "data-model",
+   "t": "Salesforce Support can raise the spanning relationships limit from its default of 15 per object to a hard maximum of 20.",
+   "f": "Salesforce Support can raise the spanning relationships limit from its default of 15 per object to a hard maximum of 35.",
+   "x": "With a case giving the org ID, the reason and acceptance of the performance impact, Support can lift the cap to 20, which cannot go higher. There is no route to 35.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:spanning-relationships-limit",
+    "kt:object-limits-and-allocations"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/spanning-relationships-limit.md"
+  },
+  {
+   "id": "sf-002898",
+   "area": "data-model",
+   "t": "For the spanning relationships limit, workflow rules and field updates count even when inactive, while validation rules count only while active.",
+   "f": "For the spanning relationships limit, validation rules count even when inactive, while workflow rules and field updates count only while active.",
+   "x": "Deactivating a workflow rule frees nothing toward the cap; only deleting it does. Validation rules stop counting when deactivated, so the false statement reverses the two behaviours.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:spanning-relationships-limit",
+    "kt:workflow-rules",
+    "kt:validation-rules"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/spanning-relationships-limit.md"
+  },
+  {
+   "id": "sf-002899",
+   "area": "data-model",
+   "t": "The spanning relationships limit counts unique relationships, so ten fields read through the same lookup use one relationship from the per-object pool.",
+   "f": "The spanning relationships limit counts referenced fields, so ten fields read through the same lookup use ten relationships from the per-object pool.",
+   "x": "The cap is measured per distinct relationship, not per field referenced through it. Two different lookups to the same object, however, count as two.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:spanning-relationships-limit",
+    "kt:formula-fields",
+    "kt:object-relationships"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/spanning-relationships-limit.md"
+  },
+  {
+   "id": "sf-002900",
+   "area": "development",
+   "t": "A Salesforce org can hold at most 50 DataWeave in Apex scripts, so the feature is best kept for genuinely complex transformations.",
+   "f": "A Salesforce org can hold at most 5,000 DataWeave in Apex scripts, so the feature suits even simple JSON round-trips.",
+   "x": "The Apex Developer Guide caps an org at 50 DataWeave scripts, which is why simple conversions are better left to the built-in JSON class. A limit in the thousands is not documented.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dataweave-in-apex",
+    "kt:apex-json-serialization"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/dataweave-in-apex.md"
+  },
+  {
+   "id": "sf-002901",
+   "area": "development",
+   "t": "DataWeave in Apex scripts execute on Salesforce application servers and count against the same heap and CPU limits as ordinary Apex.",
+   "f": "DataWeave in Apex scripts execute on a Mule runtime outside Salesforce and don't count against the transaction's Apex heap and CPU limits.",
+   "x": "The scripts run inside the core platform, not on Mule, so they share the transaction's heap and CPU budgets. Large transformations therefore still need bulk-aware design.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dataweave-in-apex",
+    "kt:apex-heap-size-limit",
+    "kt:apex-cpu-time-limit"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/dataweave-in-apex.md"
+  },
+  {
+   "id": "sf-002902",
+   "area": "development",
+   "t": "An Apex class must be at API version 53.0 or later to call the DataWeave in Apex integration methods.",
+   "f": "An Apex class must be at API version 63.0 or later to call the DataWeave in Apex integration methods.",
+   "x": "The minimum API version for calling DataWeave from Apex is 53.0. Version 63.0 is instead the point from which the resource uses DataWeave language 2.9.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dataweave-in-apex",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/dataweave-in-apex.md"
+  },
+  {
+   "id": "sf-002903",
+   "area": "development",
+   "t": "A PWA Kit v3 project keeps its customizations in an overrides/ directory instead of forking the Retail React App template.",
+   "f": "A PWA Kit v3 project keeps its customizations by forking the Retail React App template and editing its source files directly.",
+   "x": "Template extensibility in v3 means application changes live under overrides/app while the base template stays intact. Forking the template is the approach v3 moved away from.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:pwa-kit",
+    "kt:composable-storefront"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/pwa-kit.md"
+  },
+  {
+   "id": "sf-002904",
+   "area": "development",
+   "t": "Salesforce provides PWA Kit security patches for at least 24 months after each major SDK version becomes generally available.",
+   "f": "Salesforce provides PWA Kit security patches for at least 12 months after each major SDK version becomes generally available.",
+   "x": "The stated support window for security patches is a minimum of 24 months from a major version's GA. Twelve months understates that commitment.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:pwa-kit"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/pwa-kit.md"
+  },
+  {
+   "id": "sf-002905",
+   "area": "development",
+   "t": "In PWA Kit v3, data loading moved to withReactQuery and the TanStack Query–based commerce-sdk-react, replacing the older getProps method.",
+   "f": "In PWA Kit v3, data loading moved to getProps and the CommerceAPI class, replacing the older withReactQuery method.",
+   "x": "Version 3 introduced @salesforce/commerce-sdk-react built on TanStack Query, with withReactQuery taking over from getProps. The false statement reverses which approach is old and which is new.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:pwa-kit",
+    "kt:salesforce-commerce-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/pwa-kit.md"
+  },
+  {
+   "id": "sf-002906",
+   "area": "development",
+   "t": "Storefront Next keeps shopper tokens in httpOnly cookies, whereas PWA Kit storefronts often store them in localStorage.",
+   "f": "Storefront Next keeps shopper tokens in localStorage, whereas PWA Kit storefronts often store them in httpOnly cookies.",
+   "x": "Moving tokens into httpOnly cookies is one of the listed changes from PWA Kit to Storefront Next's server-first design. The false statement swaps the two storage locations.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:storefront-next",
+    "kt:pwa-kit",
+    "kt:shopper-login-and-api-access-service"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/storefront-next.md"
+  },
+  {
+   "id": "sf-002907",
+   "area": "development",
+   "t": "Running Storefront Next alongside SFRA requires Hybrid Auth, which keeps the SFRA dwsid session and the SLAS JWT in sync.",
+   "f": "Running Storefront Next alongside SFRA requires Page Designer, which keeps the SFRA dwsid session and the SLAS JWT in sync.",
+   "x": "Hybrid Auth, supported from B2C Commerce 25.6, is what bridges the two session types in a hybrid storefront. Page Designer is the merchant page-building tool and has no role in session sync.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:storefront-next",
+    "kt:storefront-reference-architecture",
+    "kt:shopper-login-and-api-access-service"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/storefront-next.md"
+  },
+  {
+   "id": "sf-002908",
+   "area": "development",
+   "t": "The passkey support added in Storefront Next 1.2.0 works only on headless storefronts and excludes hybrid SFRA storefronts.",
+   "f": "The passkey support added in Storefront Next 1.2.0 works only on hybrid SFRA storefronts and excludes fully headless storefronts.",
+   "x": "Version 1.2.0 introduced passkeys for headless storefronts, with hybrid setups explicitly left out. The false statement reverses that scope.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:storefront-next",
+    "kt:headless-commerce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/storefront-next.md"
+  },
+  {
+   "id": "sf-002909",
+   "area": "devops-and-alm",
+   "t": "The Org Browser caches the default org's metadata list locally, so newly created components don't appear until you refresh it.",
+   "f": "The Org Browser queries the default org live each time it opens, so newly created components appear without any refresh.",
+   "x": "To cut calls to the org, the list is cached the first time the panel opens, in the project's .sfdx directory for desktop VS Code. New components only show after a refresh of the org, type or folder.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:org-browser",
+    "kt:salesforce-extensions-for-vs-code"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/org-browser.md"
+  },
+  {
+   "id": "sf-002910",
+   "area": "devops-and-alm",
+   "t": "Retrieving a report or email template folder in the Org Browser brings back only the folder's own metadata file, not the items inside it.",
+   "f": "Retrieving a report or email template folder in the Org Browser brings back the folder's metadata file together with every item inside it.",
+   "x": "Folder retrieval is shallow: the reports or templates within the folder must each be retrieved separately. Expecting the contents to come along is a common mistake.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:org-browser",
+    "kt:metadata-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/org-browser.md"
+  },
+  {
+   "id": "sf-002911",
+   "area": "devops-and-alm",
+   "t": "In Salesforce Extensions for VS Code, retrieving source for a directory refreshes only files already present, so it never pulls in new Apex classes.",
+   "f": "In Salesforce Extensions for VS Code, retrieving source for a directory also pulls in any new Apex classes created in the org since the last retrieve.",
+   "x": "Directory retrieval updates existing local files only. To bring down new classes you list them in a package.xml manifest or pick them in the Org Browser.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:org-browser",
+    "kt:package-xml-manifest",
+    "kt:salesforce-extensions-for-vs-code"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/org-browser.md"
+  },
+  {
+   "id": "sf-002912",
+   "area": "devops-and-alm",
+   "t": "To log in to a Trailhead Playground outside Trailhead, you reset its password from the Playground Starter app's Get Your Login Credentials tab.",
+   "f": "To log in to a Trailhead Playground outside Trailhead, you copy the password Trailhead shows on your profile's Connected Orgs page.",
+   "x": "Trailhead never displays a playground password; you get the username and set a new password through the Playground Starter app, or from Setup > Users if the app is missing.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:trailhead-playground",
+    "kt:trailhead"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/trailhead-playground.md"
+  },
+  {
+   "id": "sf-002913",
+   "area": "devops-and-alm",
+   "t": "Trailhead accepts only Trailhead Playgrounds or Developer Edition orgs as hands-on orgs; connecting another org type returns an error.",
+   "f": "Trailhead accepts Trailhead Playgrounds, Developer Edition orgs or Developer sandboxes as hands-on orgs for challenges.",
+   "x": "Hands-on challenges can be checked only in a playground or a connected DE org. Other org types, sandboxes included, are rejected with an error.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:trailhead-playground",
+    "kt:developer-edition"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/trailhead-playground.md"
+  },
+  {
+   "id": "sf-002914",
+   "area": "devops-and-alm",
+   "t": "A Trailhead Playground ships with a pre-installed managed package that checks challenges, which a connected Developer Edition org lacks.",
+   "f": "A connected Developer Edition org automatically receives the same challenge-checking managed package that a Trailhead Playground ships with.",
+   "x": "The verification package and its automatic updates come with playgrounds only. A DE org can be connected for challenges but doesn't get that Trailhead-specific package.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:trailhead-playground",
+    "kt:developer-edition"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/trailhead-playground.md"
+  },
+  {
+   "id": "sf-002915",
+   "area": "identity",
+   "t": "The Make Federation ID case-insensitive option is switched on by default the first time SAML is enabled, and Salesforce recommends leaving it on.",
+   "f": "The Make Federation ID case-insensitive option is switched off by default when SAML is first enabled, and Salesforce recommends leaving it off.",
+   "x": "The option starts enabled and blocks users whose Federation IDs differ only by case, such as csmith and CSmith. Salesforce advises keeping it on to avoid such collisions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:federation-id",
+    "kt:single-sign-on-saml"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/federation-id.md"
+  },
+  {
+   "id": "sf-002916",
+   "area": "identity",
+   "t": "By default the Federation ID field isn't on the standard User page layout and can't be added to it through the page layout editor.",
+   "f": "By default the Federation ID field is on the standard User page layout, and admins can remove it through the page layout editor.",
+   "x": "Admins set the value in the Single Sign On Information section of the user edit page, not through a layout field. The page layout editor can't place it on the User layout.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:federation-id",
+    "kt:user-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/federation-id.md"
+  },
+  {
+   "id": "sf-002917",
+   "area": "identity",
+   "t": "A Federation ID can still appear through a custom report type on the User object, where field-level security does not restrict it.",
+   "f": "A Federation ID hidden by field-level security is also hidden in custom report types on the User object, so reports can't expose it.",
+   "x": "Field-level security does not protect this field in User report types, so it can leak through reports. Admins who treat the value as sensitive should review those report types.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:federation-id",
+    "kt:report-types"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/federation-id.md"
+  },
+  {
+   "id": "sf-002918",
+   "area": "identity",
+   "t": "Salesforce requires a SAML assertion to arrive within five minutes of its timestamp, allowing three minutes of clock skew either way.",
+   "f": "Salesforce requires a SAML assertion to arrive within fifteen minutes of its timestamp, allowing ten minutes of clock skew either way.",
+   "x": "The validator's timestamp check enforces a five-minute window plus three minutes of skew, keeping response lifetimes short. Fifteen minutes with ten minutes of skew is far looser than what Salesforce accepts.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:saml-assertion-validator",
+    "kt:single-sign-on-saml"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/saml-assertion-validator.md"
+  },
+  {
+   "id": "sf-002919",
+   "area": "identity",
+   "t": "When validating a SAML login, Salesforce checks the response signature first and then the assertion's signature, against the uploaded IdP certificate.",
+   "f": "When validating a SAML login, Salesforce checks the assertion's signature first and then the response signature, against its own signing certificate.",
+   "x": "The documented order is response signature, then assertion signature, and both are checked with the identity provider's certificate uploaded to the SSO setting. Salesforce's own certificate is not what verifies an IdP signature.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:saml-assertion-validator",
+    "kt:certificate-and-key-management"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/saml-assertion-validator.md"
+  },
+  {
+   "id": "sf-002920",
+   "area": "identity",
+   "t": "A Replay Detected error in Salesforce Login History means a SAML assertion ID was reused.",
+   "f": "A Replay Detected error in Salesforce Login History means a SAML assertion arrived after its NotOnOrAfter time.",
+   "x": "Replay Detected flags an assertion whose ID has already been used, a guard against replayed messages. An expired NotOnOrAfter is a timestamp failure, reported differently.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:saml-assertion-validator",
+    "kt:login-history"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/saml-assertion-validator.md"
+  },
+  {
+   "id": "sf-002921",
+   "area": "integration",
+   "t": "RFC 8259 guarantees exact round-trips only for JSON integers between -(2^53)+1 and (2^53)-1, so large IDs are safer sent as strings.",
+   "f": "RFC 8259 guarantees exact round-trips for JSON integers between -(2^63)+1 and (2^63)-1, so large IDs are safe to send as numbers.",
+   "x": "RFC 8259 treats IEEE 754 double precision as the common baseline, which represents integers exactly only up to 2^53. A 64-bit integer range is not guaranteed, so big identifiers should travel as strings.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:json",
+    "kt:data-integration"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/json.md"
+  },
+  {
+   "id": "sf-002922",
+   "area": "integration",
+   "t": "From REST API version 58.0, appending .json or .xml to a resource URI is no longer supported, so clients must pick the format with headers.",
+   "f": "From REST API version 58.0, the Accept and Content-Type headers are ignored, so clients must pick the format by appending .json or .xml to the URI.",
+   "x": "The URI suffix worked up to version 57.0 and was dropped in 58.0, leaving Accept and Content-Type as the way to choose JSON or XML. The false statement reverses which mechanism survived.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:json",
+    "kt:rest-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/json.md"
+  },
+  {
+   "id": "sf-002923",
+   "area": "integration",
+   "t": "RFC 8259 requires JSON exchanged outside a closed ecosystem to be UTF-8, and senders must not add a byte order mark.",
+   "f": "RFC 8259 allows JSON exchanged outside a closed ecosystem to be UTF-16, and senders should add a byte order mark to signal it.",
+   "x": "For open interchange the standard mandates UTF-8 and forbids senders from prefixing a BOM, although parsers may tolerate one. UTF-16 with a BOM is not the interoperable choice.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:json"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/json.md"
+  },
+  {
+   "id": "sf-002924",
+   "area": "integration",
+   "t": "IBM notes that a service-oriented architecture can exist without an enterprise service bus, even though the two terms were sometimes treated as synonyms.",
+   "f": "IBM notes that a service-oriented architecture cannot exist without an enterprise service bus, which is why the two terms are treated as synonyms.",
+   "x": "Many SOA programmes used an ESB, but IBM is clear that the bus is optional. The terms became intertwined in practice, not by definition.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:service-oriented-architecture",
+    "kt:enterprise-service-bus"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/service-oriented-architecture.md"
+  },
+  {
+   "id": "sf-002925",
+   "area": "integration",
+   "t": "IBM describes SOA as an enterprise-wide integration style, while microservices are an application-scoped style for building one application.",
+   "f": "IBM describes microservices as an enterprise-wide integration style, while SOA is an application-scoped style for building one application.",
+   "x": "The two differ in scope: SOA organizes integration across the enterprise, whereas microservices decompose a single application into independently deployable services. The false statement swaps those scopes.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:service-oriented-architecture",
+    "kt:microservices-architecture"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/service-oriented-architecture.md"
+  },
+  {
+   "id": "sf-002926",
+   "area": "integration",
+   "t": "IBM dates service-oriented architecture to the late 1990s, as a response to complex point-to-point integration between applications.",
+   "f": "IBM dates service-oriented architecture to the early 2010s, as a response to sprawling microservices deployments between applications.",
+   "x": "SOA emerged in the late 1990s to replace tangled point-to-point wiring with reusable services. Microservices came later and are a separate, application-scoped style.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:service-oriented-architecture",
+    "kt:point-to-point-integration"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/service-oriented-architecture.md"
+  },
+  {
+   "id": "sf-002927",
+   "area": "platform-architecture",
+   "t": "A headless B2B Commerce storefront is built on the Commerce Connect REST APIs, while a headless B2C Commerce head calls the B2C Commerce API (SCAPI).",
+   "f": "A headless B2B Commerce storefront is built on the B2C Commerce API (SCAPI), while a headless B2C Commerce head calls the Commerce Connect REST APIs.",
+   "x": "Commerce Connect REST APIs cover search, pricing, cart, checkout and orders for B2B heads, whereas SCAPI is the B2C toolset for headless storefronts. The false statement swaps the two products' APIs.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:headless-commerce",
+    "kt:b2b-commerce",
+    "kt:salesforce-commerce-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/headless-commerce.md"
+  },
+  {
+   "id": "sf-002928",
+   "area": "platform-architecture",
+   "t": "Trailhead's headless example keeps the main site on SFRA while new touchpoints such as mobile and social go headless first.",
+   "f": "Trailhead's headless example moves the main site off SFRA first, before any new touchpoints such as mobile and social go headless.",
+   "x": "The migration can be gradual: the existing SFRA site stays in place while new channels adopt a headless head, with full headless as a later goal. Replacing the main site first is the opposite order.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:headless-commerce",
+    "kt:storefront-reference-architecture"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/headless-commerce.md"
+  },
+  {
+   "id": "sf-002929",
+   "area": "platform-architecture",
+   "t": "Salesforce says headless commerce is usually the best fit for organizations with large, digitally mature development teams.",
+   "f": "Salesforce says headless commerce is usually the best fit for small teams that want Salesforce to manage hosting and scaling.",
+   "x": "Headless shifts hosting, pipelines and integration layers to the merchant, which suits large, capable teams. Small teams that value managed hosting are better served by SFRA or Experience Builder.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:headless-commerce",
+    "kt:experience-builder"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/headless-commerce.md"
+  },
+  {
+   "id": "sf-002930",
+   "area": "platform-architecture",
+   "t": "A Managed Runtime bundle is capped at 400 MB, and pushing a larger bundle fails with HTTP 413.",
+   "f": "A Managed Runtime bundle is capped at 4 GB, and pushing a larger bundle fails with HTTP 413.",
+   "x": "The documented bundle ceiling is 400 MB, with server-side files further limited to 249 MB combined. Four gigabytes is ten times the real cap.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:managed-runtime"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/managed-runtime.md"
+  },
+  {
+   "id": "sf-002931",
+   "area": "platform-architecture",
+   "t": "To add a Managed Runtime proxy in production, configure it in the environment first and deploy the code second; to remove one, reverse that order.",
+   "f": "To add a Managed Runtime proxy in production, deploy the code first and configure the environment second; to remove one, reverse that order.",
+   "x": "Code that calls a new proxy path must not ship before the proxy exists, so environment settings come first when adding and last when removing. The false statement inverts the safe ordering.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:managed-runtime",
+    "kt:managed-runtime-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/managed-runtime.md"
+  },
+  {
+   "id": "sf-002932",
+   "area": "platform-architecture",
+   "t": "The Managed Runtime /mobify/caching/ proxy caches only GET, HEAD and OPTIONS requests and drops cookies, so it shouldn't be used for the B2C Commerce API.",
+   "f": "The Managed Runtime /mobify/caching/ proxy caches GET and POST requests and keeps cookies, so it is the recommended path for the B2C Commerce API.",
+   "x": "The caching variant is limited to safe methods and strips cookies, which is why Salesforce warns against routing Commerce API calls through it. The default /mobify/proxy/ path is uncached.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:managed-runtime",
+    "kt:content-delivery-network",
+    "kt:salesforce-commerce-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/managed-runtime.md"
+  },
+  {
+   "id": "sf-002933",
+   "area": "public-sector-and-compliance",
+   "t": "Under the GDPR, a personal data breach must generally be reported to the supervisory authority within 72 hours.",
+   "f": "Under the GDPR, a personal data breach must generally be reported to the supervisory authority within 30 days.",
+   "x": "The GDPR sets a 72-hour window for notifying the supervisory authority of a breach. Thirty days is far longer than the regulation allows.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:general-data-protection-regulation"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/general-data-protection-regulation.md"
+  },
+  {
+   "id": "sf-002934",
+   "area": "public-sector-and-compliance",
+   "t": "The most serious GDPR infringements can draw fines of up to €20 million or 4% of worldwide annual turnover, whichever is greater.",
+   "f": "The most serious GDPR infringements can draw fines of up to €20 million or 4% of worldwide annual turnover, whichever is lower.",
+   "x": "The cap is whichever of the two figures is higher, so large companies face turnover-based fines above €20 million. Taking the lower figure would shrink penalties for the biggest firms.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:general-data-protection-regulation"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/general-data-protection-regulation.md"
+  },
+  {
+   "id": "sf-002935",
+   "area": "public-sector-and-compliance",
+   "t": "When a company loads a customer's details into Sales Cloud, the company is the GDPR controller and Salesforce becomes a processor of that data.",
+   "f": "When a company loads a customer's details into Sales Cloud, Salesforce is the GDPR controller and the company becomes a processor of that data.",
+   "x": "The company decides why and how the data is processed, which makes it the controller; Salesforce processes it on the company's instructions. The false statement swaps the roles.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:general-data-protection-regulation",
+    "kt:shared-responsibility-model"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/general-data-protection-regulation.md"
+  },
+  {
+   "id": "sf-002936",
+   "area": "public-sector-and-compliance",
+   "t": "When the Public Sector Solutions AP credential became a certification, registration rose from USD 150 to USD 200 and the retake fee fell to USD 100.",
+   "f": "When the Public Sector Solutions AP credential became a certification, registration fell from USD 200 to USD 150 and the retake fee rose to USD 200.",
+   "x": "The October 2026 switch raised the exam price to USD 200 while cutting retakes from USD 150 to USD 100. The false statement reverses both changes.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:public-sector-solutions-consultant-certification",
+    "kt:salesforce-certification-program"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/public-sector-solutions-consultant-certification.md"
+  },
+  {
+   "id": "sf-002937",
+   "area": "public-sector-and-compliance",
+   "t": "Holders of the Public Sector Solutions AP credential were migrated to the new certification automatically, with no retest and their original earn date kept.",
+   "f": "Holders of the Public Sector Solutions AP credential had to pass the new certification exam to migrate, receiving a new earn date on passing.",
+   "x": "Salesforce moved existing holders across automatically and preserved their earn dates; only pending AP exam registrations were cancelled. No retest was required.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:public-sector-solutions-consultant-certification"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/public-sector-solutions-consultant-certification.md"
+  },
+  {
+   "id": "sf-002938",
+   "area": "public-sector-and-compliance",
+   "t": "In October 2025, Accredited Professional exams moved from Partner Learning Camp onto Salesforce's Webassessor certification platform.",
+   "f": "In October 2025, Accredited Professional exams moved from Salesforce's Webassessor certification platform onto Partner Learning Camp.",
+   "x": "AP exams were originally delivered through Partner Learning Camp and moved to the certification platform in 2025, after which AP maintenance followed the certification process. PLC remains a training resource, not the exam venue.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:public-sector-solutions-consultant-certification",
+    "kt:salesforce-certification-program"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/public-sector-solutions-consultant-certification.md"
+  },
+  {
+   "id": "sf-002939",
+   "area": "security-and-sharing",
+   "t": "In the statutory definition NIST quotes, integrity includes non-repudiation and authenticity as well as guarding against improper modification.",
+   "f": "In the statutory definition NIST quotes, confidentiality includes non-repudiation and authenticity as well as restricting access and disclosure.",
+   "x": "Non-repudiation and authenticity are folded into integrity, which protects information from improper change or destruction. Confidentiality covers authorized restrictions on access and disclosure, including privacy.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:information-security"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/information-security.md"
+  },
+  {
+   "id": "sf-002940",
+   "area": "security-and-sharing",
+   "t": "Trailhead maps disaster recovery planning and defences against denial-of-service attacks to the availability pillar of the CIA triad.",
+   "f": "Trailhead maps disaster recovery planning and defences against denial-of-service attacks to the confidentiality pillar of the CIA triad.",
+   "x": "Availability is about timely, reliable access to systems, so recovery plans, prompt upgrades and DoS defences sit there. Confidentiality controls are things like role-based access and MFA.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:information-security"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/information-security.md"
+  },
+  {
+   "id": "sf-002941",
+   "area": "security-and-sharing",
+   "t": "Trailhead's security fundamentals say credentials should never be stored in code or Git repositories, and static analysis tools can catch them.",
+   "f": "Trailhead's security fundamentals say credentials may be stored in code if the Git repository is private, so static analysis need not check for them.",
+   "x": "The guidance is absolute: secrets don't belong in code or version control, and static analysis helps find any that slip in. A private repository is not an exception.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:information-security",
+    "kt:principle-of-least-privilege"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/information-security.md"
+  },
+  {
+   "id": "sf-002942",
+   "area": "security-and-sharing",
+   "t": "Salesforce's security-awareness training names six emotions social engineers exploit: fear, trust, morality, reward, conformity and curiosity.",
+   "f": "Salesforce's security-awareness training names three emotions social engineers exploit: fear, greed and curiosity.",
+   "x": "The training lists six levers and pairs each with a sample lure, such as an urgent account-closure threat or an unexpected prize. Trust, morality and conformity are part of the set, not just fear, greed and curiosity.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:social-engineering"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/social-engineering.md"
+  },
+  {
+   "id": "sf-002943",
+   "area": "security-and-sharing",
+   "t": "Quid pro quo social engineering offers something of value in exchange for information or access, while pretexting relies on an invented story.",
+   "f": "Pretexting offers something of value in exchange for information or access, while quid pro quo social engineering relies on an invented story.",
+   "x": "Pretexting builds a false scenario, often posing as an authority or colleague, whereas quid pro quo trades a benefit for access. The false statement swaps the two techniques.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:social-engineering"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/social-engineering.md"
+  },
+  {
+   "id": "sf-002944",
+   "area": "security-and-sharing",
+   "t": "In the March 2025 campaign against Salesforce customers, callers talked victims into authorizing attacker-controlled connected apps, abusing trust rather than a platform flaw.",
+   "f": "In the March 2025 campaign against Salesforce customers, attackers exploited a vulnerability in the connected-app OAuth flow, with no need to deceive any user.",
+   "x": "Salesforce Security said the attackers impersonated IT support and guided users through connected-app setup, sometimes for a renamed Data Loader copy. It stressed that no platform vulnerability was involved.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:social-engineering",
+    "kt:connected-apps"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/social-engineering.md"
+  },
+  {
+   "id": "sf-002945",
+   "area": "security-and-sharing",
+   "t": "Campaigns can use the Public Full Access organization-wide default, which adds delete and transfer rights on top of read and edit.",
+   "f": "Opportunities can use the Public Full Access organization-wide default, which adds delete and transfer rights on top of read and edit.",
+   "x": "Public Full Access is a campaign-specific level. Opportunities use the common Private, Public Read Only or Public Read/Write settings.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:sharing-and-visibility-architect-certification"
+   ],
+   "concepts": [
+    "kt:organization-wide-defaults",
+    "kt:salesforce-sharing-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/organization-wide-defaults.md"
+  },
+  {
+   "id": "sf-002946",
+   "area": "security-and-sharing",
+   "t": "An object's reports and dashboards can be exposed to external users only when that object's Default External Access is Private.",
+   "f": "An object's reports and dashboards can be exposed to external users only when that object's Default External Access is Public Read Only.",
+   "x": "Salesforce recommends Private external defaults, and making an object's reports and dashboards available to external users requires it. A Public Read Only external default does not unlock that.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:sharing-and-visibility-architect-certification"
+   ],
+   "concepts": [
+    "kt:organization-wide-defaults",
+    "kt:experience-cloud"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/organization-wide-defaults.md"
+  },
+  {
+   "id": "sf-002947",
+   "area": "security-and-sharing",
+   "t": "Organization-wide defaults never grant more than a user's object permissions allow; they only narrow access to records the user doesn't own.",
+   "f": "A Public Read/Write organization-wide default lets users edit records even when their object permissions grant only Read on that object.",
+   "x": "Object permissions decide whether a user can work with an object at all, and OWD then limits access to other people's records within it. A sharing default can't add edit rights the object permissions withhold.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:sharing-and-visibility-architect-certification"
+   ],
+   "concepts": [
+    "kt:organization-wide-defaults",
+    "kt:salesforce-sharing-model"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/organization-wide-defaults.md"
+  },
+  {
+   "id": "sf-002948",
+   "area": "development",
+   "t": "A SOQL statement can be up to 100,000 characters long by default, though complex queries can still fail with QUERY_TOO_COMPLICATED below that size.",
+   "f": "A SOQL statement can be up to 20,000 characters long by default, though complex queries can still fail with QUERY_TOO_COMPLICATED below that size.",
+   "x": "The Developer Limits Quick Reference sets the default statement length at 100,000 characters. Queries with many formula or currency fields may hit QUERY_TOO_COMPLICATED well before that.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:soql",
+    "kt:governor-limits"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/soql.md"
+  },
+  {
+   "id": "sf-002949",
+   "area": "development",
+   "t": "Each string value in a SOQL WHERE clause is capped at 4,000 characters.",
+   "f": "Each string value in a SOQL WHERE clause is capped at 255 characters.",
+   "x": "Strings used in WHERE filters can run to 4,000 characters each. 255 characters is a common text-field length, not the WHERE string limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:soql"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/soql.md"
+  },
+  {
+   "id": "sf-002950",
+   "area": "development",
+   "t": "A SOQL query gets 2 minutes to execute and 30 minutes to process its results before the platform stops it.",
+   "f": "A SOQL query gets 30 minutes to execute and 2 minutes to process its results before the platform stops it.",
+   "x": "The documented windows are 2 minutes for execution and 30 minutes for processing results. The false statement swaps the two durations.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:soql",
+    "kt:governor-limits"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/soql.md"
+  },
+  {
+   "id": "sf-002951",
+   "area": "security-and-sharing",
+   "t": "The Certified Technical Architect credential lists Application Architect and System Architect as its two prerequisites.",
+   "f": "The Certified Technical Architect credential lists Application Architect and Platform Developer II as its two prerequisites.",
+   "x": "CTA candidates must first hold both roll-up designations, Application Architect and System Architect. That is why every CTA candidate passes the Sharing and Visibility Architect exam along the way.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:sharing-and-visibility-architect-certification",
+    "kt:salesforce-architect",
+    "kt:application-architect-certification"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/sharing-and-visibility-architect-certification.md"
+  },
+  {
+   "id": "sf-002952",
+   "area": "security-and-sharing",
+   "t": "Salesforce's sharing-model architecture guidance says public groups should be nested no more than five levels deep.",
+   "f": "Salesforce's sharing-model architecture guidance says public groups should be nested no more than fifteen levels deep.",
+   "x": "The guidance gives five levels as the nesting ceiling for public groups, one of the scale numbers architects reason about. Fifteen levels is not the stated figure.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:sharing-and-visibility-architect-certification",
+    "kt:salesforce-sharing-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/sharing-and-visibility-architect-certification.md"
+  },
+  {
+   "id": "sf-002953",
+   "area": "security-and-sharing",
+   "t": "A guest user sharing rule exposes the matching records to unauthenticated site visitors as soon as it takes effect.",
+   "f": "A guest user sharing rule exposes the matching records only to authenticated site users, never to unauthenticated visitors.",
+   "x": "Guest user sharing rules exist precisely to open records to unauthenticated guests, so a broad rule makes data public immediately. Authenticated external users get access through other mechanisms.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:sharing-and-visibility-architect-certification",
+    "kt:sharing-rules"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/sharing-and-visibility-architect-certification.md"
+  },
+  {
+   "id": "sf-002954",
+   "area": "clouds-and-products",
+   "t": "In Financial Services Cloud, a person account can belong to several groups, such as households, but has only one primary group.",
+   "f": "In Financial Services Cloud, a person account can belong to only one group, such as a household, which is therefore always its primary group.",
+   "x": "FSC lets an individual be a member of multiple groups while marking a single one as primary. Restricting a client to one group would not fit families and other overlapping relationships.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:financial-services-cloud",
+    "kt:person-accounts"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/financial-services-cloud.md"
+  },
+  {
+   "id": "sf-002955",
+   "area": "clouds-and-products",
+   "t": "In the standard Financial Services Cloud model, a household is a business account tied to a party relationship group of type Household.",
+   "f": "In the standard Financial Services Cloud model, a household is a person account tied to a party relationship group of type Household.",
+   "x": "Households are represented by business accounts linked to a Household-type party relationship group, with members joined through account-contact relationships. Person accounts are the household's members, not the household itself.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:financial-services-cloud",
+    "kt:actionable-relationship-center"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/financial-services-cloud.md"
+  },
+  {
+   "id": "sf-002956",
+   "area": "clouds-and-products",
+   "t": "Financial Services Cloud's Service Process Studio extends the Case object with prebuilt processes such as fee reversal and transaction disputes.",
+   "f": "Financial Services Cloud's Service Process Studio extends the Opportunity object with prebuilt processes such as fee reversal and transaction disputes.",
+   "x": "Service Process Studio builds on cases, since fee reversals and disputes are service requests. Opportunities track sales deals, not service processes.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:financial-services-cloud",
+    "kt:service-cloud",
+    "kt:omnistudio"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/financial-services-cloud.md"
+  },
+  {
+   "id": "sf-002957",
+   "area": "development",
+   "t": "OrgLimits.getMap() returns a map of OrgLimit objects keyed by limit name, while OrgLimits.getAll() returns them as a list.",
+   "f": "OrgLimits.getAll() returns a map of OrgLimit objects keyed by limit name, while OrgLimits.getMap() returns them as a list.",
+   "x": "getMap() lets code fetch a single limit such as DailyApiRequests by name, and getAll() returns the whole set as a List. The false statement swaps the two return types.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:orglimits-class",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/orglimits-class.md"
+  },
+  {
+   "id": "sf-002958",
+   "area": "development",
+   "t": "The daily API request limit reported by OrgLimits is soft: an org can exceed it until a protection limit blocks calls with HTTP 403 REQUEST_LIMIT_EXCEEDED.",
+   "f": "The daily API request limit reported by OrgLimits is hard: calls are blocked with HTTP 429 the moment usage reaches the reported maximum.",
+   "x": "Salesforce tolerates usage above the daily allocation and only blocks once a separate protection limit is hit, returning 403 REQUEST_LIMIT_EXCEEDED. It is not a hard stop at 100% with a 429.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:orglimits-class",
+    "kt:api-request-limits"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/orglimits-class.md"
+  },
+  {
+   "id": "sf-002959",
+   "area": "development",
+   "t": "To find which integration is consuming API requests, use Event Monitoring's API Total Usage logs; OrgLimits only reports org-wide totals.",
+   "f": "To find which integration is consuming API requests, use OrgLimits, whose DailyApiRequests entry breaks usage down by connected app.",
+   "x": "An OrgLimit carries just a name, a maximum and a current value for the whole org. Attribution to a specific client comes from Event Monitoring's API Total Usage logs and API usage notifications.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:orglimits-class",
+    "kt:event-monitoring"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/orglimits-class.md"
+  },
+  {
+   "id": "sf-002960",
+   "area": "identity",
+   "t": "A Lightning Login session gets the Standard session security level by default, and admins can raise it to High Assurance.",
+   "f": "A Lightning Login session gets the High Assurance session security level by default, and admins can lower it to Standard.",
+   "x": "By default Lightning Login is treated like a password login at the Standard level; raising it to High Assurance is an admin choice. It doesn't start at High Assurance.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-login",
+    "kt:session-security-levels"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/lightning-login.md"
+  },
+  {
+   "id": "sf-002961",
+   "area": "identity",
+   "t": "Salesforce states that Lightning Login satisfies its contractual requirement to use MFA for direct logins.",
+   "f": "Salesforce states that Lightning Login doesn't satisfy its contractual MFA requirement, so enrolled users still need a separate MFA step.",
+   "x": "The Salesforce Authenticator approval, backed by the device's own fingerprint or passcode, acts as the second factor. That makes Lightning Login a password-free way to meet the MFA requirement.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-login",
+    "kt:multi-factor-authentication",
+    "kt:salesforce-authenticator"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/lightning-login.md"
+  },
+  {
+   "id": "sf-002962",
+   "area": "identity",
+   "t": "The Lightning Login User permission can be granted through a permission set or a cloned or custom profile, but not a standard profile.",
+   "f": "The Lightning Login User permission can be granted only through a standard profile, not through a permission set or a custom profile.",
+   "x": "Admins who restrict Lightning Login to selected users assign the permission with a permission set or a non-standard profile. Standard profiles can't be edited to add it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-login",
+    "kt:permission-sets",
+    "kt:profiles"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/lightning-login.md"
   }
  ]
 }

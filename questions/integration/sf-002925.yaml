@@ -1,0 +1,18 @@
+id: sf-002925
+product_area: integration
+true_statement: IBM describes SOA as an enterprise-wide integration style, while microservices are an application-scoped style for building one application.
+false_statement: IBM describes microservices as an enterprise-wide integration style, while SOA is an application-scoped style for building one application.
+explanation: 'The two differ in scope: SOA organizes integration across the enterprise, whereas microservices decompose a single application into independently deployable services. The false statement swaps those scopes.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/service-oriented-architecture.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: a513c4482927fef86cc6cc7d5c478aefff7eeeef
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:service-oriented-architecture
+- kt:microservices-architecture
+difficulty: 2
+created: '2026-12-10'
+status: active

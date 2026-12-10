@@ -1,0 +1,18 @@
+id: sf-002900
+product_area: development
+true_statement: A Salesforce org can hold at most 50 DataWeave in Apex scripts, so the feature is best kept for genuinely complex transformations.
+false_statement: A Salesforce org can hold at most 5,000 DataWeave in Apex scripts, so the feature suits even simple JSON round-trips.
+explanation: The Apex Developer Guide caps an org at 50 DataWeave scripts, which is why simple conversions are better left to the built-in JSON class. A limit in the thousands is not documented.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/dataweave-in-apex.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 40738b3af52e2b07e484df825984ad1c9a2f02ac
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dataweave-in-apex
+- kt:apex-json-serialization
+difficulty: 2
+created: '2026-12-10'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002920
+product_area: identity
+true_statement: A Replay Detected error in Salesforce Login History means a SAML assertion ID was reused.
+false_statement: A Replay Detected error in Salesforce Login History means a SAML assertion arrived after its NotOnOrAfter time.
+explanation: Replay Detected flags an assertion whose ID has already been used, a guard against replayed messages. An expired NotOnOrAfter is a timestamp failure, reported differently.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/saml-assertion-validator.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 4f8ea6333906a894cf1474ead1aa0493e26a49e0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:saml-assertion-validator
+- kt:login-history
+difficulty: 2
+created: '2026-12-10'
+status: active

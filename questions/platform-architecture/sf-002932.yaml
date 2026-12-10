@@ -1,0 +1,19 @@
+id: sf-002932
+product_area: platform-architecture
+true_statement: The Managed Runtime /mobify/caching/ proxy caches only GET, HEAD and OPTIONS requests and drops cookies, so it shouldn't be used for the B2C Commerce API.
+false_statement: The Managed Runtime /mobify/caching/ proxy caches GET and POST requests and keeps cookies, so it is the recommended path for the B2C Commerce API.
+explanation: The caching variant is limited to safe methods and strips cookies, which is why Salesforce warns against routing Commerce API calls through it. The default /mobify/proxy/ path is uncached.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/managed-runtime.md
+  commit: c840f16a2d2c86c35b205b178413e1a1b80361a8
+  blob: 81d7d06e08ffda5e7a4a49e124a398df9133af0e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:managed-runtime
+- kt:content-delivery-network
+- kt:salesforce-commerce-api
+difficulty: 3
+created: '2026-12-10'
+status: active
