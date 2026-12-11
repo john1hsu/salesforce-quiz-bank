@@ -1,0 +1,18 @@
+id: sf-003012
+product_area: identity
+true_statement: In Account Engagement user sync, a custom profile cloned from Identity User maps to the Marketing role by default.
+false_statement: In Account Engagement user sync, a custom profile cloned from Identity User maps to the Administrator role by default.
+explanation: Custom profiles default to the Account Engagement Marketing role, so any other role must be mapped explicitly in the connector's user sync settings.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/identity-only-license.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 9481fe22b851256c86b09e1fc80b98813a1dfb0a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:identity-only-license
+- kt:marketing-cloud-account-engagement
+difficulty: 3
+created: '2026-12-11'
+status: active

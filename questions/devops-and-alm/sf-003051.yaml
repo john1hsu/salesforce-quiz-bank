@@ -1,0 +1,19 @@
+id: sf-003051
+product_area: devops-and-alm
+true_statement: Lifecycle Center's DX Inspector can track changes even in environments that lack native source tracking.
+false_statement: Lifecycle Center's DX Inspector can track changes only in environments that already have native source tracking enabled.
+explanation: DX Inspector exists to fill the gap where source tracking isn't available, such as some sandbox types. It doesn't depend on native tracking being present.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/application-lifecycle-management.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 2a48e1af828a9b147034e9b12c8bc6b6500671b7
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:application-lifecycle-management
+- kt:devops-center
+- kt:source-tracking
+difficulty: 3
+created: '2026-12-11'
+status: active

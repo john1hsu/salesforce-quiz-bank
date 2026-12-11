@@ -1,0 +1,17 @@
+id: sf-002993
+product_area: data-model
+true_statement: An Order can be deleted only while its Status Category is Draft; once it is activated it can't be deleted.
+false_statement: An Order can be deleted while its Status Category is Draft or Activated, as long as it has no reduction orders.
+explanation: 'Deletion is allowed only for Draft orders. The reduction-order condition governs a different action: moving an activated order back to Draft.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/orders.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: f5ff74acf6d0e9492d4d0e8e20b1fdf810aee3b4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:orders
+difficulty: 2
+created: '2026-12-11'
+status: active

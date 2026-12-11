@@ -1,0 +1,18 @@
+id: sf-003031
+product_area: security-and-sharing
+true_statement: For Apex callouts, Salesforce's Secure Coding Guide recommends Named Credentials and falls back to Remote Site Settings only when a named credential doesn't apply.
+false_statement: For Apex callouts, Salesforce's Secure Coding Guide recommends Remote Site Settings and falls back to Named Credentials only when a remote site doesn't apply.
+explanation: Named Credentials centralize the endpoint and authentication over HTTPS, so the guide prefers them. Remote Site Settings are the fallback, not the first choice.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/man-in-the-middle-attack.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 3c80a5ee6be6616c34c241d106f976aa7d2e30eb
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:man-in-the-middle-attack
+- kt:named-credentials
+difficulty: 2
+created: '2026-12-11'
+status: active

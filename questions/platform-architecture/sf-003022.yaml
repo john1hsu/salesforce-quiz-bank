@@ -1,0 +1,17 @@
+id: sf-003022
+product_area: platform-architecture
+true_statement: In the Managed Runtime API, environments are called targets, so they are created and patched under /api/projects/{id}/target/.
+false_statement: In the Managed Runtime API, environments are called stages, so they are created and patched under /api/projects/{id}/stage/.
+explanation: The API's resource name for an MRT environment is target, and settings such as proxy configs or the production flag are changed by patching that target. There is no stage resource.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/managed-runtime-api.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 0e277262f74b4a69d75b8b2b87cafc9e6338aed6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:managed-runtime-api
+difficulty: 2
+created: '2026-12-11'
+status: active

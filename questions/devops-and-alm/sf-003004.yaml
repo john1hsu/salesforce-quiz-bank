@@ -1,0 +1,18 @@
+id: sf-003004
+product_area: devops-and-alm
+true_statement: For full SOQL detail in Apex Log Analyzer, Certinia recommends capturing the debug log with the DB category at FINEST.
+false_statement: For full SOQL detail in Apex Log Analyzer, Certinia recommends capturing the debug log with the DB category at INFO.
+explanation: The analyzer can only show what the log recorded, and complete query detail requires DB at FINEST. A lower DB level leaves out detail the Database view needs.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/apex-log-analyzer.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 25021d0100d95c765c2f0cca630baf7ef5e2ceff
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-log-analyzer
+- kt:soql
+difficulty: 2
+created: '2026-12-11'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003017
+product_area: integration
+true_statement: Lightning Sync stopped being offered to new Salesforce customers starting in Winter '21, and its extended retirement date is January 28, 2028.
+false_statement: Lightning Sync stopped being offered to new Salesforce customers starting in Winter '24, and its extended retirement date is January 28, 2026.
+explanation: Salesforce closed Lightning Sync to new customers in Winter '21 and lists an extended retire date of January 28, 2028. Existing users should plan their move to Einstein Activity Capture.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/lightning-sync.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 1cbb6b055c1cb1debbe48feeabedb332cbba6f46
+verified_release: Winter '27
+feature_status: deprecated
+concepts:
+- kt:lightning-sync
+- kt:einstein-activity-capture
+difficulty: 2
+created: '2026-12-11'
+status: active

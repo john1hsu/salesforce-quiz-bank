@@ -1,0 +1,17 @@
+id: sf-003000
+product_area: development
+true_statement: 'Apex switch statements have no fall-through: the first matching when block runs and the statement exits, so no break is needed.'
+false_statement: 'Apex switch statements fall through like Java''s: each matching when block runs into the next one unless a break statement ends it.'
+explanation: In Apex only the matching block executes, after which control leaves the switch. Values that share logic go in one comma-separated when clause instead of relying on fall-through.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-switch-statement.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 39092b682251fe628acadac6b9de88f7fc4ce455
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-switch-statement
+difficulty: 1
+created: '2026-12-11'
+status: active

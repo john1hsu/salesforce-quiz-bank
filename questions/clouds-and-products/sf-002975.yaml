@@ -1,0 +1,18 @@
+id: sf-002975
+product_area: clouds-and-products
+true_statement: A Page Designer page type defined at experience/pages/promotions/promopage.json gets the type ID promotions.promopage.
+false_statement: A Page Designer page type defined at experience/pages/promotions/promopage.json gets the type ID promopage, taken from the file name alone.
+explanation: Page Designer builds a type's ID from its path below the pages or components folder, joining the segments with dots. The file name alone would not be unique across subfolders, so it isn't used as the ID.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/page-designer.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 37ca32825b00350a046bced4c1af1a85281489c6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:page-designer
+- kt:b2c-commerce
+difficulty: 2
+created: '2026-12-11'
+status: active

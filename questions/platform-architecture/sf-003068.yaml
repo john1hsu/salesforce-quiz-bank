@@ -1,0 +1,17 @@
+id: sf-003068
+product_area: platform-architecture
+true_statement: The Winter '27 Apex guide caps the maximum execution time of a single Apex transaction at 10 minutes.
+false_statement: The Winter '27 Apex guide caps the maximum execution time of a single Apex transaction at 60 minutes.
+explanation: Apart from CPU time, a whole transaction may run for at most 10 minutes of wall-clock time. An hour is far beyond what the governor allows.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/governor-limits.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: e782f2c498b1136ea90f5baed2344672e4e57cea
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:governor-limits
+difficulty: 2
+created: '2026-12-11'
+status: active

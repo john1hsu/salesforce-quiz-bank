@@ -1,0 +1,18 @@
+id: sf-003058
+product_area: architecture-practice
+true_statement: A sandbox that reaches its storage limit stops accepting new data without sending any email notification.
+false_statement: A sandbox that reaches its storage limit emails the admin and keeps accepting new data for a grace period.
+explanation: Sandboxes give no warning email at their storage cap; they simply refuse further data. Teams need to watch sandbox storage themselves.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/environment-strategy.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: f948cd269fdbff8fd8cf94b77aacc21f612d0300
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:environment-strategy
+- kt:sandbox-types
+difficulty: 2
+created: '2026-12-11'
+status: active

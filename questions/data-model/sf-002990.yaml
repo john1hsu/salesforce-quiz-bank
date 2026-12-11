@@ -1,0 +1,19 @@
+id: sf-002990
+product_area: data-model
+true_statement: A lookup field's default deleteConstraint is SetNull, which deletes the parent and clears the child's lookup value.
+false_statement: A lookup field's default deleteConstraint is Restrict, which blocks deleting the parent while child records still point to it.
+explanation: Clearing the value (SetNull) is the default deletion option for lookups. Restrict is an available choice, but an admin must select it on the field.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/cascade-delete-behavior.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 4e9aaaf7dfb8d1aee23ebf246ad0207470e3003a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:cascade-delete-behavior
+- kt:object-relationships
+- kt:metadata-api
+difficulty: 2
+created: '2026-12-11'
+status: active

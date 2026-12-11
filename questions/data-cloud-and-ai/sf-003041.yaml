@@ -1,0 +1,18 @@
+id: sf-003041
+product_area: data-cloud-and-ai
+true_statement: Because agents are non-deterministic, the Agent Development Lifecycle judges an agent by whether it reliably achieves its goal, not by an exact answer.
+false_statement: Because agents are non-deterministic, the Agent Development Lifecycle judges an agent by whether it reproduces one exact expected answer each time.
+explanation: The same input can produce different outputs from an agent, so the ADLC measures goal achievement rather than exact-match responses. Demanding one fixed answer suits deterministic software, not agents.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agent-development-lifecycle.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 8958a9628b7291db48db5c3761b1d9222cc10983
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agent-development-lifecycle
+- kt:agentforce
+difficulty: 1
+created: '2026-12-11'
+status: active

@@ -1,0 +1,17 @@
+id: sf-002998
+product_area: data-model
+true_statement: Integrations on API version 23.0 or earlier can't query, update or delete tasks that are related to more than one contact.
+false_statement: Integrations on API version 36.0 or earlier can't query, update or delete tasks that are related to more than one contact.
+explanation: The cut-off for multi-contact task support is API 23.0; later versions handle such tasks. Version 36.0 is when the ActivitiesSettings field became read-only, a different change.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/shared-activities.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 028061532e482ebc6b3e0c9ff90bb5c2586fd719
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:shared-activities
+difficulty: 3
+created: '2026-12-11'
+status: active

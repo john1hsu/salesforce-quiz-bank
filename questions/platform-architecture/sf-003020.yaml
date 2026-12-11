@@ -1,0 +1,18 @@
+id: sf-003020
+product_area: platform-architecture
+true_statement: In the Managed Runtime API, project and environment writes, builds and deploys share a per-user limit of 10 requests per minute and 100 per hour.
+false_statement: In the Managed Runtime API, project and environment writes, builds and deploys share a per-user limit of 100 requests per minute and 1,000 per hour.
+explanation: Those write-type operations sit in one strict bucket of 10 per minute and 100 per hour, which can't be raised. The 1,000-per-minute figure belongs to the other GET endpoints.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/managed-runtime-api.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 0e277262f74b4a69d75b8b2b87cafc9e6338aed6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:managed-runtime-api
+- kt:managed-runtime
+difficulty: 2
+created: '2026-12-11'
+status: active

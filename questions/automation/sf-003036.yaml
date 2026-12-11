@@ -1,0 +1,18 @@
+id: sf-003036
+product_area: automation
+true_statement: Flow can't share state across trigger invocations in a transaction the way Apex static variables or Platform Cache can.
+false_statement: Flow can share state across trigger invocations in a transaction through global variables, the way Apex static variables do.
+explanation: The Architects decision guide lists cross-invocation state as an Apex capability that Flow lacks. Flow global variables don't persist values between separate trigger invocations.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-builder.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 8dae100959873fdc07424265f85367629e05485e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-builder
+- kt:apex-triggers
+difficulty: 3
+created: '2026-12-11'
+status: active

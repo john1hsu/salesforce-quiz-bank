@@ -1,0 +1,18 @@
+id: sf-002989
+product_area: data-cloud-and-ai
+true_statement: Enterprise Knowledge keeps an indexed copy of external content in Data 360, while Unified Knowledge imports it as Knowledge articles.
+false_statement: Enterprise Knowledge imports external content as Knowledge articles, while Unified Knowledge keeps an indexed copy of it in Data 360.
+explanation: Unified Knowledge's output is Lightning Knowledge records; Enterprise Knowledge chunks and vector-indexes content in Data 360 for Agentforce retrieval and shows it in a separate related list. The false version reverses them.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/unified-knowledge.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 4fed5f74d54fd95ab01dac03ff18e4febfeb19e8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:unified-knowledge
+- kt:enterprise-knowledge
+difficulty: 3
+created: '2026-12-11'
+status: active

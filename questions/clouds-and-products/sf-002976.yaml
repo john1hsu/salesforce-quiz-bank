@@ -1,0 +1,17 @@
+id: sf-002976
+product_area: clouds-and-products
+true_statement: Salesforce recommends keeping Page Designer component nesting to five levels or fewer for performance.
+false_statement: Salesforce recommends keeping Page Designer component nesting to ten levels or fewer for performance.
+explanation: Because layout components can hold regions with further components, pages can nest deeply, and Salesforce's guidance caps it at five levels. Ten levels is double the recommended depth.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/page-designer.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 37ca32825b00350a046bced4c1af1a85281489c6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:page-designer
+difficulty: 2
+created: '2026-12-11'
+status: active

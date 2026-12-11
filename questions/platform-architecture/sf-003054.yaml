@@ -1,0 +1,18 @@
+id: sf-003054
+product_area: platform-architecture
+true_statement: Apex limits the trigger recursion stack depth to 16 within a transaction.
+false_statement: Apex limits the trigger recursion stack depth to 200 within a transaction.
+explanation: Triggers that fire other triggers can nest at most 16 levels deep. Two hundred is the trigger batch size, not the recursion depth.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/governor-limits.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: e782f2c498b1136ea90f5baed2344672e4e57cea
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:governor-limits
+- kt:apex-triggers
+difficulty: 2
+created: '2026-12-11'
+status: active

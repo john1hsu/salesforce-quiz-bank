@@ -1,0 +1,18 @@
+id: sf-003044
+product_area: data-model
+true_statement: A multilevel master-detail chain supports up to 3 custom detail levels, and an object can appear only once in the chain.
+false_statement: A multilevel master-detail chain supports up to 5 custom detail levels, and an object can appear only once in the chain.
+explanation: Salesforce caps multilevel master-detail at three custom detail levels below the master. Five levels exceeds what the platform allows.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/lookup-vs-master-detail.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: a4c58ed6d5cd847270520ae8008b7a81993ceb90
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lookup-vs-master-detail
+- kt:object-relationships
+difficulty: 2
+created: '2026-12-11'
+status: active

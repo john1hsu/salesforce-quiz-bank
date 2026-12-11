@@ -1,0 +1,18 @@
+id: sf-003016
+product_area: integration
+true_statement: To show a canvas app on a Lightning record page, a common pattern wraps it in an Aura component using force:canvasApp and places that in Lightning App Builder.
+false_statement: To show a canvas app on a Lightning record page, a common pattern wraps it in a Visualforce page using apex:canvasApp and places that in Lightning App Builder.
+explanation: With the canvas location set to Lightning Component, the app is embedded through the Aura force:canvasApp tag and dropped on the page. apex:canvasApp is the Visualforce route, not the Lightning component pattern.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/canvas-apps.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 28b645b0f6a83743233db731b1380df2cc74a055
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:canvas-apps
+- kt:aura-components
+difficulty: 2
+created: '2026-12-11'
+status: active

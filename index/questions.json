@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 2950,
- "active": 2950,
+ "count": 3047,
+ "active": 3047,
  "questions": [
   {
    "id": "sf-000001",
@@ -50469,6 +50469,1624 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/lightning-login.md"
+  },
+  {
+   "id": "sf-002963",
+   "area": "architecture-practice",
+   "t": "In a TOGAF value stream, the exit criteria of one stage become the entrance criteria of the next stage.",
+   "f": "In a TOGAF value stream, the value item of one stage becomes the triggering stakeholder of the next stage.",
+   "x": "Stages are chained through their criteria: what one stage must achieve to exit is what the following stage needs to start. The triggering stakeholder belongs to the stream as a whole, not to each stage handoff.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:value-streams",
+    "kt:togaf"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/value-streams.md"
+  },
+  {
+   "id": "sf-002964",
+   "area": "architecture-practice",
+   "t": "A business-architecture value stream aggregates all paths into one left-to-right sequence and has no branching logic.",
+   "f": "A business-architecture value stream models each decision point as a branch so alternative paths can be shown left to right.",
+   "x": "Value streams are deliberately linear summaries of how value is delivered, which is what separates them from decision flows. Branching on decisions belongs in process diagrams, not in the value stream.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:value-streams",
+    "kt:business-process-mapping"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/value-streams.md"
+  },
+  {
+   "id": "sf-002965",
+   "area": "architecture-practice",
+   "t": "A business-architecture value stream stays strategic and carries no timing metrics; lead and processing times belong to lean value stream mapping.",
+   "f": "A business-architecture value stream records lead time and processing time for each stage, which lean value stream mapping then summarizes.",
+   "x": "Timing measures such as lead time and processing time are part of the lean value stream mapping technique. The business-architecture value stream is a strategic, outside-in view without those metrics.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:value-streams",
+    "kt:value-stream-mapping"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/value-streams.md"
+  },
+  {
+   "id": "sf-002966",
+   "area": "architecture-practice",
+   "t": "Under the WBS 100% rule, the children of any WBS element together contain exactly that element's work, no more and no less.",
+   "f": "Under the WBS 100% rule, the children of any WBS element must contain at least that element's work and may add related extra work.",
+   "x": "The 100% rule requires the child elements to sum precisely to their parent, so nothing is missed and nothing out of scope creeps in. Allowing extra work beneath a parent would break the rule.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:work-breakdown-structure"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/work-breakdown-structure.md"
+  },
+  {
+   "id": "sf-002967",
+   "area": "architecture-practice",
+   "t": "PMI places the control account above work packages, as the point where scope, budget and schedule are integrated for performance measurement.",
+   "f": "PMI places the control account below work packages, as the point where individual tasks are timed and costed for performance measurement.",
+   "x": "Work packages are the lowest WBS level; the control account sits above them and is where scope, budget and schedule come together for measuring performance. Nothing sits below the work package in the WBS.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:work-breakdown-structure"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/work-breakdown-structure.md"
+  },
+  {
+   "id": "sf-002968",
+   "area": "architecture-practice",
+   "t": "PMI advises building a WBS from deliverables and names turning it into a list of activities as the most common mistake.",
+   "f": "PMI advises building a WBS from activities and names turning it into a list of deliverables as the most common mistake.",
+   "x": "The WBS describes what the project produces, so PMI wants it organized around deliverables. Treating it as an activity list is the error PMI calls out most often; the false version swaps the two.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:work-breakdown-structure"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/work-breakdown-structure.md"
+  },
+  {
+   "id": "sf-002969",
+   "area": "automation",
+   "t": "Scheduled paths can be added in a record-triggered flow's Start element only when the flow is optimized for Actions and Related Records.",
+   "f": "Scheduled paths can be added in a record-triggered flow's Start element only when the flow is optimized for Fast Field Updates.",
+   "x": "Scheduled paths depend on the after-save mode, which Flow Builder labels Actions and Related Records. Fast Field Updates is the before-save mode and offers no scheduled paths.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-start-element",
+    "kt:scheduled-paths",
+    "kt:record-triggered-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-start-element.md"
+  },
+  {
+   "id": "sf-002970",
+   "area": "automation",
+   "t": "In the Start element, a record-triggered flow that fires when a record is deleted has no after-save (Actions and Related Records) option.",
+   "f": "In the Start element, a record-triggered flow that fires when a record is deleted has no before-save (Fast Field Updates) option.",
+   "x": "The delete trigger lacks the after-save choice, so a delete-triggered flow can't use the Actions and Related Records optimization. The false version names the wrong save phase.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-start-element",
+    "kt:record-triggered-flow"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-start-element.md"
+  },
+  {
+   "id": "sf-002971",
+   "area": "automation",
+   "t": "A schedule-triggered flow can query at most 50,000 records when its Start element selects an object to process.",
+   "f": "A schedule-triggered flow can query at most 250,000 records when its Start element selects an object to process.",
+   "x": "The record query cap for a schedule-triggered flow is 50,000. The 250,000 figure is the floor of the separate 24-hour cap on schedule-triggered interviews, not a query limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-start-element",
+    "kt:schedule-triggered-flow",
+    "kt:flow-limits"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-start-element.md"
+  },
+  {
+   "id": "sf-002972",
+   "area": "automation",
+   "t": "A TimeSlot record's type is either Normal or Extended, and Salesforce suggests Extended for representing overtime shifts.",
+   "f": "A TimeSlot record's type is either Normal or Holiday, and Salesforce suggests Holiday for representing overtime shifts.",
+   "x": "Time slots under operating hours are typed Normal or Extended, with Extended intended for overtime. Holidays are separate records linked to operating hours, not a time slot type.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:operating-hours"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/operating-hours.md"
+  },
+  {
+   "id": "sf-002973",
+   "area": "automation",
+   "t": "In Salesforce Scheduler, a work type with no operating hours is treated as always available.",
+   "f": "In Salesforce Scheduler, a work type with no operating hours inherits the operating hours of its service territory.",
+   "x": "Operating hours are optional on work types, and leaving them blank means the work type places no time restriction. Inheriting the territory's hours is what happens to a service territory member without its own hours, not a work type.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:operating-hours",
+    "kt:salesforce-scheduler"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/operating-hours.md"
+  },
+  {
+   "id": "sf-002974",
+   "area": "automation",
+   "t": "For Field Service appointment booking, the operating hours record's time zone is ignored and slots are read in the service territory's time zone.",
+   "f": "For Field Service appointment booking, the service territory's time zone is ignored and slots are read in the operating hours record's time zone.",
+   "x": "Appointment booking interprets arrival-window slots in the territory's time zone, regardless of the time zone saved on the operating hours record. The false version reverses which time zone wins.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:operating-hours",
+    "kt:field-service",
+    "kt:service-territories"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/operating-hours.md"
+  },
+  {
+   "id": "sf-002975",
+   "area": "clouds-and-products",
+   "t": "A Page Designer page type defined at experience/pages/promotions/promopage.json gets the type ID promotions.promopage.",
+   "f": "A Page Designer page type defined at experience/pages/promotions/promopage.json gets the type ID promopage, taken from the file name alone.",
+   "x": "Page Designer builds a type's ID from its path below the pages or components folder, joining the segments with dots. The file name alone would not be unique across subfolders, so it isn't used as the ID.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:page-designer",
+    "kt:b2c-commerce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/page-designer.md"
+  },
+  {
+   "id": "sf-002976",
+   "area": "clouds-and-products",
+   "t": "Salesforce recommends keeping Page Designer component nesting to five levels or fewer for performance.",
+   "f": "Salesforce recommends keeping Page Designer component nesting to ten levels or fewer for performance.",
+   "x": "Because layout components can hold regions with further components, pages can nest deeply, and Salesforce's guidance caps it at five levels. Ten levels is double the recommended depth.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:page-designer"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/page-designer.md"
+  },
+  {
+   "id": "sf-002977",
+   "area": "clouds-and-products",
+   "t": "To change an existing Page Designer component attribute's type, create a new component type and deprecate the old one, because altering it breaks stored data.",
+   "f": "To change an existing Page Designer component attribute's type, edit it in place, because Page Designer migrates the stored values to the new type.",
+   "x": "Merchant content is stored against the attribute's original type, so changing that type corrupts existing pages. Page Designer does no automatic migration, which is why a new component type is the safe route.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:page-designer"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/page-designer.md"
+  },
+  {
+   "id": "sf-002978",
+   "area": "clouds-and-products",
+   "t": "Since Salesforce's 2025 redesign, a superbadge is sized to take a prepared learner about one to three hours.",
+   "f": "Since Salesforce's 2025 redesign, a superbadge is sized to take a prepared learner about six to ten hours.",
+   "x": "The redesign rebranded the short superbadge units as superbadges of roughly one to three hours. The long-format superbadges of six hours or more were retired.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:superbadges",
+    "kt:trailhead"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/superbadges.md"
+  },
+  {
+   "id": "sf-002979",
+   "area": "clouds-and-products",
+   "t": "After the 2025 redesign, a superbadge's prerequisites became optional recommended learning, so they no longer gate access.",
+   "f": "After the 2025 redesign, a superbadge's recommended learning became mandatory prerequisites that must be completed before access.",
+   "x": "Salesforce removed prerequisite gating and quizzes, listing recommended learning that learners may skip. Skipping it makes the open-ended challenges harder but doesn't block entry.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:superbadges"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/superbadges.md"
+  },
+  {
+   "id": "sf-002980",
+   "area": "clouds-and-products",
+   "t": "Salesforce's 2025 announcement says superbadges are no longer considered credentials, and its security policy now allows collaboration.",
+   "f": "Salesforce's 2025 announcement says superbadges now count as product specialist credentials, and its security policy bans collaboration.",
+   "x": "The older Credentialing Program module treated superbadges as specialist-level credentials and banned collaboration, but the 2025 change dropped credential status and allowed collaboration, while discouraging posting full solutions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:superbadges",
+    "kt:salesforce-certification-program"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/superbadges.md"
+  },
+  {
+   "id": "sf-002981",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Lead Scoring gives each lead a score from 1 to 99, while Einstein Behavior Scoring rates prospect engagement on a 0 to 100 scale.",
+   "f": "Einstein Lead Scoring gives each lead a score from 0 to 100, while Einstein Behavior Scoring rates prospect engagement on a 1 to 99 scale.",
+   "x": "Lead Scoring measures fit with past conversions on a 1-99 scale, and Behavior Scoring in Account Engagement measures engagement on 0-100. The false version swaps the two ranges.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-lead-scoring",
+    "kt:einstein-behavior-scoring"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-lead-scoring.md"
+  },
+  {
+   "id": "sf-002982",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Lead Scoring's implementation guide asks for at least 1,000 leads created in the last 200 days, with at least 120 of them converted.",
+   "f": "Einstein Lead Scoring's implementation guide asks for at least 1,000 leads created in the last 200 days, with at least 500 of them converted.",
+   "x": "The documented minimum is 1,000 recent leads of which 120 converted to an account and contact. Requiring 500 conversions overstates the threshold; each segment must meet the real minimum on its own.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-lead-scoring",
+    "kt:lead-conversion"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-lead-scoring.md"
+  },
+  {
+   "id": "sf-002983",
+   "area": "data-cloud-and-ai",
+   "t": "When an org lacks enough conversion history, Einstein Lead Scoring starts with a global model built from anonymized data across many customers.",
+   "f": "When an org lacks enough conversion history, Einstein Lead Scoring stays inactive until the org's own data meets the minimum for a model.",
+   "x": "Einstein falls back to a global model trained on anonymized cross-customer data, then builds an org-specific model once enough history exists and keeps whichever performs better.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-lead-scoring"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-lead-scoring.md"
+  },
+  {
+   "id": "sf-002984",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Opportunity Scoring needs at least 200 closed-won and 200 closed-lost opportunities from the last 24 months, each open at least 2 days.",
+   "f": "Einstein Opportunity Scoring needs at least 100 closed-won and 100 closed-lost opportunities from the last 24 months, each open at least 2 days.",
+   "x": "The implementation guide sets the data minimum at 200 won and 200 lost opportunities in the past two years. Halving those counts understates what an org-specific model requires.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-opportunity-scoring"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-opportunity-scoring.md"
+  },
+  {
+   "id": "sf-002985",
+   "area": "data-cloud-and-ai",
+   "t": "Pipeline Inspection shows Einstein opportunity scores as tiers, where High covers scores from 67 to 99.",
+   "f": "Pipeline Inspection shows Einstein opportunity scores as tiers, where High covers scores from 80 to 99.",
+   "x": "Pipeline Inspection replaces the numeric score with High (67-99), Medium (34-66) and Low (1-33) tiers. A High band starting at 80 doesn't match those cut-offs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-opportunity-scoring",
+    "kt:pipeline-inspection"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-opportunity-scoring.md"
+  },
+  {
+   "id": "sf-002986",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Opportunity Scoring refreshes its model weekly, while new opportunity insights are generated several times a day.",
+   "f": "Einstein Opportunity Scoring refreshes its model every 10 days, while new opportunity insights are generated once a week.",
+   "x": "Opportunity Scoring retrains weekly and produces insights multiple times daily. A roughly 10-day reanalysis cycle is described for Einstein Lead Scoring, not opportunity scoring.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-opportunity-scoring"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-opportunity-scoring.md"
+  },
+  {
+   "id": "sf-002987",
+   "area": "data-cloud-and-ai",
+   "t": "After the first import, Unified Knowledge connectors resync every 1 to 2 hours, while sitemap-crawled website sources resync every 12 hours.",
+   "f": "After the first import, Unified Knowledge connectors resync every 12 hours, while sitemap-crawled website sources resync every 1 to 2 hours.",
+   "x": "Connector sources such as SharePoint or Confluence refresh every one to two hours, and sitemap sources on a slower 12-hour cycle. The false version swaps the two intervals.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:unified-knowledge"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/unified-knowledge.md"
+  },
+  {
+   "id": "sf-002988",
+   "area": "data-cloud-and-ai",
+   "t": "Unified Knowledge imports third-party content into Lightning Knowledge as read-only HTML or PDF, so edits belong in the source system.",
+   "f": "Unified Knowledge imports third-party content into Lightning Knowledge as editable drafts, and edits made in Salesforce sync back to the source system.",
+   "x": "Imported articles are read-only copies, and the source system stays the place to author changes, which the next sync picks up. There is no write-back to SharePoint, Confluence or the website.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:unified-knowledge",
+    "kt:knowledge-base"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/unified-knowledge.md"
+  },
+  {
+   "id": "sf-002989",
+   "area": "data-cloud-and-ai",
+   "t": "Enterprise Knowledge keeps an indexed copy of external content in Data 360, while Unified Knowledge imports it as Knowledge articles.",
+   "f": "Enterprise Knowledge imports external content as Knowledge articles, while Unified Knowledge keeps an indexed copy of it in Data 360.",
+   "x": "Unified Knowledge's output is Lightning Knowledge records; Enterprise Knowledge chunks and vector-indexes content in Data 360 for Agentforce retrieval and shows it in a separate related list. The false version reverses them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:unified-knowledge",
+    "kt:enterprise-knowledge"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/unified-knowledge.md"
+  },
+  {
+   "id": "sf-002990",
+   "area": "data-model",
+   "t": "A lookup field's default deleteConstraint is SetNull, which deletes the parent and clears the child's lookup value.",
+   "f": "A lookup field's default deleteConstraint is Restrict, which blocks deleting the parent while child records still point to it.",
+   "x": "Clearing the value (SetNull) is the default deletion option for lookups. Restrict is an available choice, but an admin must select it on the field.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:cascade-delete-behavior",
+    "kt:object-relationships",
+    "kt:metadata-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/cascade-delete-behavior.md"
+  },
+  {
+   "id": "sf-002991",
+   "area": "data-model",
+   "t": "One delete operation can't remove more than 100,000 combined parent and child records, or it fails with DELETE_OPERATION_TOO_LARGE.",
+   "f": "One delete operation can't remove more than 50,000 combined parent and child records, or it fails with DELETE_OPERATION_TOO_LARGE.",
+   "x": "The cascade ceiling counts the parent plus every child it takes with it, and it is 100,000 records. Large purges should be batched so each delete stays below that figure.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:cascade-delete-behavior"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/cascade-delete-behavior.md"
+  },
+  {
+   "id": "sf-002992",
+   "area": "data-model",
+   "t": "When a parent delete cascades to child records, Apex triggers on the deleted child records are not invoked.",
+   "f": "When a parent delete cascades to child records, after-delete Apex triggers on the deleted child records are invoked.",
+   "x": "Only the record that started the delete is evaluated by triggers; cascaded children disappear without firing theirs. Logic that must run when a child goes away belongs in the parent's delete trigger or a cleanup job.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:cascade-delete-behavior",
+    "kt:apex-triggers"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/cascade-delete-behavior.md"
+  },
+  {
+   "id": "sf-002993",
+   "area": "data-model",
+   "t": "An Order can be deleted only while its Status Category is Draft; once it is activated it can't be deleted.",
+   "f": "An Order can be deleted while its Status Category is Draft or Activated, as long as it has no reduction orders.",
+   "x": "Deletion is allowed only for Draft orders. The reduction-order condition governs a different action: moving an activated order back to Draft.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:orders"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/orders.md"
+  },
+  {
+   "id": "sf-002994",
+   "area": "data-model",
+   "t": "An order product can be reduced by a reduction order only while its AvailableQuantity field is above zero.",
+   "f": "An order product can be reduced by a reduction order only while its UnitPrice field is above zero.",
+   "x": "AvailableQuantity on the original order line tracks how much of it can still be reduced, so it must be positive. UnitPrice is the negotiated price and doesn't control reducibility.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:orders"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/orders.md"
+  },
+  {
+   "id": "sf-002995",
+   "area": "data-model",
+   "t": "Besides Draft and Activated, the Order Status Category Superseded exists only for Revenue Cloud Advanced, where supplemental orders use it.",
+   "f": "Besides Draft and Activated, the Order Status Category Superseded exists only for Salesforce CPQ, where amended orders use it.",
+   "x": "Superseded is a third status category available from API 64.0 for Revenue Cloud Advanced supplemental orders. It isn't tied to Salesforce CPQ amendments.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:orders"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/orders.md"
+  },
+  {
+   "id": "sf-002996",
+   "area": "data-model",
+   "t": "The ActivitiesSettings field for Shared Activities has been read-only since API v36.0, so a metadata deployment can't switch the feature on.",
+   "f": "The ActivitiesSettings field for Shared Activities has been writable since API v36.0, so a metadata deployment can switch the feature on.",
+   "x": "The setting can be retrieved in Activities.settings but not changed by deploying it; Shared Activities must be enabled through Activity Settings in each org.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:shared-activities",
+    "kt:metadata-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/shared-activities.md"
+  },
+  {
+   "id": "sf-002997",
+   "area": "data-model",
+   "t": "With Shared Activities on, if an activity's primary contact is deleted, the next contact in the activity's list becomes the primary contact.",
+   "f": "With Shared Activities on, if an activity's primary contact is deleted, the activity has no primary contact until a user picks a new one.",
+   "x": "Salesforce automatically promotes the next related contact to primary when the primary one is deleted, so the activity always keeps a primary contact without manual action.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:shared-activities",
+    "kt:activity-data-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/shared-activities.md"
+  },
+  {
+   "id": "sf-002998",
+   "area": "data-model",
+   "t": "Integrations on API version 23.0 or earlier can't query, update or delete tasks that are related to more than one contact.",
+   "f": "Integrations on API version 36.0 or earlier can't query, update or delete tasks that are related to more than one contact.",
+   "x": "The cut-off for multi-contact task support is API 23.0; later versions handle such tasks. Version 36.0 is when the ActivitiesSettings field became read-only, a different change.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:shared-activities"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/shared-activities.md"
+  },
+  {
+   "id": "sf-002999",
+   "area": "development",
+   "t": "An Apex switch expression must be an Integer, Long, sObject, String or Enum, so Boolean, Decimal, Date and Id values still need if statements.",
+   "f": "An Apex switch expression must be an Integer, Decimal, Date, String or Enum, so Boolean, Long, sObject and Id values still need if statements.",
+   "x": "Apex supports switching on exactly five types: Integer, Long, sObject, String and Enum. Decimal and Date are not switchable, while Long and sObject are.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-switch-statement",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-switch-statement.md"
+  },
+  {
+   "id": "sf-003000",
+   "area": "development",
+   "t": "Apex switch statements have no fall-through: the first matching when block runs and the statement exits, so no break is needed.",
+   "f": "Apex switch statements fall through like Java's: each matching when block runs into the next one unless a break statement ends it.",
+   "x": "In Apex only the matching block executes, after which control leaves the switch. Values that share logic go in one comma-separated when clause instead of relying on fall-through.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-switch-statement"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-switch-statement.md"
+  },
+  {
+   "id": "sf-003001",
+   "area": "development",
+   "t": "Salesforce used the keyword when in Apex switch statements instead of case because Case is already a standard sObject name.",
+   "f": "Salesforce used the keyword case in Apex switch statements instead of when because When is already a reserved date literal.",
+   "x": "Apex switch uses when clauses; the familiar case keyword was avoided since Case is a standard object class in Apex. There is no When date literal behind the choice.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-switch-statement"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-switch-statement.md"
+  },
+  {
+   "id": "sf-003002",
+   "area": "devops-and-alm",
+   "t": "The Apex Log Analyzer VS Code extension was built by FinancialForce, now Certinia, and is published free under the BSD-3-Clause license.",
+   "f": "The Apex Log Analyzer VS Code extension was built by Salesforce as part of its official Extension Pack and is licensed only for paying orgs.",
+   "x": "Salesforce recommends the extension, but it comes from FinancialForce (Certinia) and is free and open source. It is not part of Salesforce's own extension pack.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-log-analyzer",
+    "kt:salesforce-extensions-for-vs-code"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-log-analyzer.md"
+  },
+  {
+   "id": "sf-003003",
+   "area": "devops-and-alm",
+   "t": "Apex Log Analyzer parses a debug log that already exists rather than attaching to a running transaction as a live debugger.",
+   "f": "Apex Log Analyzer attaches to a running transaction as a live debugger rather than parsing a debug log that already exists.",
+   "x": "The extension works offline on downloaded .log files, visualizing them as a timeline, call tree and summaries. It never connects to live code execution.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-log-analyzer",
+    "kt:apex-logging-and-debug-logs"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-log-analyzer.md"
+  },
+  {
+   "id": "sf-003004",
+   "area": "devops-and-alm",
+   "t": "For full SOQL detail in Apex Log Analyzer, Certinia recommends capturing the debug log with the DB category at FINEST.",
+   "f": "For full SOQL detail in Apex Log Analyzer, Certinia recommends capturing the debug log with the DB category at INFO.",
+   "x": "The analyzer can only show what the log recorded, and complete query detail requires DB at FINEST. A lower DB level leaves out detail the Database view needs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-log-analyzer",
+    "kt:soql"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-log-analyzer.md"
+  },
+  {
+   "id": "sf-003005",
+   "area": "devops-and-alm",
+   "t": "The sf org refresh sandbox command auto-activates the refreshed sandbox by default, and the --no-auto-activate flag turns that off.",
+   "f": "The sf org refresh sandbox command leaves the refreshed sandbox inactive by default, and the --auto-activate flag turns activation on.",
+   "x": "In the CLI, auto-activation is the default behavior for refreshes, and a flag exists to opt out. The false version reverses the default and invents an opt-in flag.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:sandbox-refresh",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandbox-refresh.md"
+  },
+  {
+   "id": "sf-003006",
+   "area": "devops-and-alm",
+   "t": "The Manage Dev Sandboxes permission lets a user refresh Developer and Developer Pro sandboxes only; other types need Manage Sandboxes.",
+   "f": "The Manage Dev Sandboxes permission lets a user refresh Developer, Developer Pro and Partial Copy sandboxes; only Full needs Manage Sandboxes.",
+   "x": "Manage Dev Sandboxes is scoped to the two Developer types. Partial Copy and Full refreshes require the broader Manage Sandboxes permission.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:sandbox-refresh",
+    "kt:sandbox-types"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandbox-refresh.md"
+  },
+  {
+   "id": "sf-003007",
+   "area": "devops-and-alm",
+   "t": "A sandbox can't be renamed by refreshing it; to change its name, it must be deleted and recreated.",
+   "f": "A sandbox can be renamed by refreshing it, because the refresh dialog accepts a new name for the copy.",
+   "x": "Refreshing keeps the sandbox's identity, including its name, so renaming requires deleting the sandbox and creating a new one. The refresh only re-copies from the source.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:sandbox-refresh"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandbox-refresh.md"
+  },
+  {
+   "id": "sf-003008",
+   "area": "identity",
+   "t": "Salesforce has no Setup setting that caps concurrent sessions per user; the documented approach is a login flow that counts AuthSession records.",
+   "f": "Salesforce caps concurrent sessions per user with a Session Settings field; a login flow that counts AuthSession records is only needed for profiles.",
+   "x": "There is no built-in concurrent-session checkbox or field. Admins build the control as a login flow with an Apex plug-in that queries the user's AuthSession records and blocks logins over the limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:concurrent-session-limits",
+    "kt:login-flows",
+    "kt:session-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/concurrent-session-limits.md"
+  },
+  {
+   "id": "sf-003009",
+   "area": "identity",
+   "t": "Salesforce's concurrent-session sample counts only top-level AuthSession records, those whose ParentId is null, so child sessions aren't double-counted.",
+   "f": "Salesforce's concurrent-session sample counts only child AuthSession records, those whose ParentId is set, so top-level sessions aren't double-counted.",
+   "x": "Child sessions, such as Visualforce or content domains spawned by a UI login, share a parent and would overstate where the user is signed in. The sample therefore counts sessions with no ParentId.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:concurrent-session-limits",
+    "kt:soql"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/concurrent-session-limits.md"
+  },
+  {
+   "id": "sf-003010",
+   "area": "identity",
+   "t": "When the concurrent-session login flow sample finds too many sessions, it blocks the new login rather than ending the user's older sessions.",
+   "f": "When the concurrent-session login flow sample finds too many sessions, it ends the user's oldest session so the new login can proceed.",
+   "x": "The sample sets LoginFlow_ForceLogout to stop the new login and offers no option to end existing sessions. Automatically closing the oldest session was a preference of the retired legacy transaction security policy.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:concurrent-session-limits",
+    "kt:login-flows",
+    "kt:transaction-security-policies"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/concurrent-session-limits.md"
+  },
+  {
+   "id": "sf-003011",
+   "area": "identity",
+   "t": "Cloning the standard Identity User profile produces a custom profile that keeps the Identity user license.",
+   "f": "Cloning the standard Identity User profile produces a custom profile on the Salesforce Platform user license.",
+   "x": "A clone inherits its source profile's license, so admins can build several Identity profile variants without buying another license type. It doesn't switch to a Platform license.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:identity-only-license",
+    "kt:profiles"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/identity-only-license.md"
+  },
+  {
+   "id": "sf-003012",
+   "area": "identity",
+   "t": "In Account Engagement user sync, a custom profile cloned from Identity User maps to the Marketing role by default.",
+   "f": "In Account Engagement user sync, a custom profile cloned from Identity User maps to the Administrator role by default.",
+   "x": "Custom profiles default to the Account Engagement Marketing role, so any other role must be mapped explicitly in the connector's user sync settings.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:identity-only-license",
+    "kt:marketing-cloud-account-engagement"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/identity-only-license.md"
+  },
+  {
+   "id": "sf-003013",
+   "area": "identity",
+   "t": "The Identity Only license is meant for employees who need SSO without CRM apps, while the External Identity license serves customers and partners.",
+   "f": "The Identity Only license is meant for customers and partners who need SSO, while the External Identity license serves employees without CRM apps.",
+   "x": "Identity Only is an internal-user license for employee sign-in and app routing. External Identity is built for Experience Cloud sign-up and sign-in by external people. The false version swaps the audiences.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:identity-only-license",
+    "kt:external-identity-license"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/identity-only-license.md"
+  },
+  {
+   "id": "sf-003014",
+   "area": "integration",
+   "t": "A Canvas signed request carries an HMAC SHA-256 signature computed with the canvas app's consumer secret, which the app's server uses to verify it.",
+   "f": "A Canvas signed request carries an RSA signature computed with Salesforce's private key, which the app's server verifies with a public certificate.",
+   "x": "The signed request is the HMAC SHA-256 signature, a period, then the Base64-encoded JSON context. Because the key is the shared consumer secret, the app verifies it with that same secret, not a certificate.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:canvas-apps",
+    "kt:oauth-2-0"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/canvas-apps.md"
+  },
+  {
+   "id": "sf-003015",
+   "area": "integration",
+   "t": "A canvas app URL should not contain a # character, because the fragment and everything after it is stripped during the authorization flow.",
+   "f": "A canvas app URL should not contain a ? character, because the query string and everything after it is stripped during the authorization flow.",
+   "x": "The documented gotcha concerns the URL fragment: anything from # onward is lost during authorization. Query strings are not the subject of that warning.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:canvas-apps"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/canvas-apps.md"
+  },
+  {
+   "id": "sf-003016",
+   "area": "integration",
+   "t": "To show a canvas app on a Lightning record page, a common pattern wraps it in an Aura component using force:canvasApp and places that in Lightning App Builder.",
+   "f": "To show a canvas app on a Lightning record page, a common pattern wraps it in a Visualforce page using apex:canvasApp and places that in Lightning App Builder.",
+   "x": "With the canvas location set to Lightning Component, the app is embedded through the Aura force:canvasApp tag and dropped on the page. apex:canvasApp is the Visualforce route, not the Lightning component pattern.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:canvas-apps",
+    "kt:aura-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/canvas-apps.md"
+  },
+  {
+   "id": "sf-003017",
+   "area": "integration",
+   "t": "Lightning Sync stopped being offered to new Salesforce customers starting in Winter '21, and its extended retirement date is January 28, 2028.",
+   "f": "Lightning Sync stopped being offered to new Salesforce customers starting in Winter '24, and its extended retirement date is January 28, 2026.",
+   "x": "Salesforce closed Lightning Sync to new customers in Winter '21 and lists an extended retire date of January 28, 2028. Existing users should plan their move to Einstein Activity Capture.",
+   "release": "Winter '27",
+   "featureStatus": "deprecated",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-sync",
+    "kt:einstein-activity-capture"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/lightning-sync.md"
+  },
+  {
+   "id": "sf-003018",
+   "area": "integration",
+   "t": "Lightning Sync syncs only contacts and events, so email logging and tasks need a different tool.",
+   "f": "Lightning Sync syncs contacts, events and tasks, so only email logging needs a different tool.",
+   "x": "The feature's scope is limited to contacts and events between Salesforce and Exchange or Google. Tasks are outside it, as is email logging.",
+   "release": "Winter '27",
+   "featureStatus": "deprecated",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-sync"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/lightning-sync.md"
+  },
+  {
+   "id": "sf-003019",
+   "area": "integration",
+   "t": "The Lightning Sync service-account connection method stopped being available to Exchange Online customers on October 1, 2022, when Microsoft retired Basic Authentication.",
+   "f": "The Lightning Sync OAuth 2.0 connection method stopped being available to Exchange Online customers on October 1, 2022, when Microsoft retired Basic Authentication.",
+   "x": "The Exchange service account relied on Basic Authentication, so it was lost when Microsoft switched that off for Exchange Online. OAuth 2.0 is the method that remained for Office 365.",
+   "release": "Winter '27",
+   "featureStatus": "deprecated",
+   "certs": [],
+   "concepts": [
+    "kt:lightning-sync",
+    "kt:oauth-2-0"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/lightning-sync.md"
+  },
+  {
+   "id": "sf-003020",
+   "area": "platform-architecture",
+   "t": "In the Managed Runtime API, project and environment writes, builds and deploys share a per-user limit of 10 requests per minute and 100 per hour.",
+   "f": "In the Managed Runtime API, project and environment writes, builds and deploys share a per-user limit of 100 requests per minute and 1,000 per hour.",
+   "x": "Those write-type operations sit in one strict bucket of 10 per minute and 100 per hour, which can't be raised. The 1,000-per-minute figure belongs to the other GET endpoints.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:managed-runtime-api",
+    "kt:managed-runtime"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/managed-runtime-api.md"
+  },
+  {
+   "id": "sf-003021",
+   "area": "platform-architecture",
+   "t": "During Managed Runtime maintenance, write calls to the MRT API fail with HTTP 503 and the error code service_read_only, while reads keep working.",
+   "f": "During Managed Runtime maintenance, all calls to the MRT API, reads included, fail with HTTP 429 and the error code service_read_only.",
+   "x": "Maintenance puts MRT into read-only mode: GETs still succeed, and writes are refused with a 503. HTTP 429 is the response for exceeding rate limits, not maintenance.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:managed-runtime-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/managed-runtime-api.md"
+  },
+  {
+   "id": "sf-003022",
+   "area": "platform-architecture",
+   "t": "In the Managed Runtime API, environments are called targets, so they are created and patched under /api/projects/{id}/target/.",
+   "f": "In the Managed Runtime API, environments are called stages, so they are created and patched under /api/projects/{id}/stage/.",
+   "x": "The API's resource name for an MRT environment is target, and settings such as proxy configs or the production flag are changed by patching that target. There is no stage resource.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:managed-runtime-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/managed-runtime-api.md"
+  },
+  {
+   "id": "sf-003023",
+   "area": "public-sector-and-compliance",
+   "t": "Under the GLBA Safeguards Rule, unauthorized acquisition of unencrypted data about at least 500 consumers must be reported to the FTC within 30 days of discovery.",
+   "f": "Under the GLBA Safeguards Rule, unauthorized acquisition of unencrypted data about at least 5,000 consumers must be reported to the FTC within 30 days of discovery.",
+   "x": "The notification trigger is 500 consumers. The 5,000 figure is the size below which institutions are exempt from some Safeguards Rule provisions, not the breach threshold.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:gramm-leach-bliley-act",
+    "kt:data-breach-risk"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/gramm-leach-bliley-act.md"
+  },
+  {
+   "id": "sf-003024",
+   "area": "public-sector-and-compliance",
+   "t": "The GLBA Safeguards Rule requires the Qualified Individual to report in writing to the board at least annually on the information security program.",
+   "f": "The GLBA Safeguards Rule requires the Qualified Individual to report in writing to the board at least quarterly on the information security program.",
+   "x": "The rule sets an annual minimum for the Qualified Individual's written report to the board. Quarterly reporting is stricter than the rule demands.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:gramm-leach-bliley-act"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/gramm-leach-bliley-act.md"
+  },
+  {
+   "id": "sf-003025",
+   "area": "public-sector-and-compliance",
+   "t": "Under the GLBA Privacy Rule, customers get a privacy notice when the relationship starts and again annually while it lasts.",
+   "f": "Under the GLBA Privacy Rule, customers get a privacy notice when the relationship starts and again only when the institution's sharing practices change.",
+   "x": "The Privacy Rule calls for an initial notice plus an annual notice for as long as the customer relationship continues. A notice triggered only by changes understates that duty.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:gramm-leach-bliley-act"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/gramm-leach-bliley-act.md"
+  },
+  {
+   "id": "sf-003026",
+   "area": "security-and-sharing",
+   "t": "NIST's approved security strengths are 112, 128, 192 and 256 bits, and 80-bit strength is no longer acceptable for protecting data.",
+   "f": "NIST's approved security strengths are 128, 192 and 256 bits, and 112-bit strength is no longer acceptable for protecting data.",
+   "x": "NIST still approves 112-bit strength alongside 128, 192 and 256 bits. It is 80-bit strength that has been dropped as inadequate.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:cryptography"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/cryptography.md"
+  },
+  {
+   "id": "sf-003027",
+   "area": "security-and-sharing",
+   "t": "The Apex Crypto class supports AES-128, AES-192 and AES-256 in CBC mode, but only AES-256 in GCM mode.",
+   "f": "The Apex Crypto class supports AES-128, AES-192 and AES-256 in GCM mode, but only AES-256 in CBC mode.",
+   "x": "All three AES key sizes are available with CBC, while GCM is limited to 256-bit keys. The false version swaps which mode has the restricted choice.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:cryptography",
+    "kt:apex-crypto-class"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/cryptography.md"
+  },
+  {
+   "id": "sf-003028",
+   "area": "security-and-sharing",
+   "t": "NIST's August 2024 post-quantum standards define ML-KEM in FIPS 203 for key encapsulation and ML-DSA in FIPS 204 for digital signatures.",
+   "f": "NIST's August 2024 post-quantum standards define ML-DSA in FIPS 203 for key encapsulation and ML-KEM in FIPS 204 for digital signatures.",
+   "x": "FIPS 203 is ML-KEM, used for general encryption through key encapsulation, and FIPS 204 is ML-DSA, the signature scheme. The false version swaps the algorithm names.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:cryptography",
+    "kt:post-quantum-cryptography"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/cryptography.md"
+  },
+  {
+   "id": "sf-003029",
+   "area": "security-and-sharing",
+   "t": "HSTS can't protect a browser's very first visit to a site, which RFC 6797 calls the bootstrap MitM vulnerability; preloaded HSTS lists narrow it.",
+   "f": "HSTS can't protect a browser's visits after the max-age expires, which RFC 6797 calls the bootstrap MitM vulnerability; preloaded HSTS lists narrow it.",
+   "x": "Before the browser has ever received the Strict-Transport-Security header, its first plain-HTTP request can be intercepted. That first-visit gap is what RFC 6797 names the bootstrap vulnerability.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:man-in-the-middle-attack"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/man-in-the-middle-attack.md"
+  },
+  {
+   "id": "sf-003030",
+   "area": "security-and-sharing",
+   "t": "Salesforce's Secure Coding Guide says Aura and LWC must load external resources over HTTPS and also register the domain as a CSP Trusted Site.",
+   "f": "Salesforce's Secure Coding Guide says Aura and LWC loading external resources over HTTPS don't need the domain registered as a CSP Trusted Site.",
+   "x": "HTTPS protects the connection but doesn't grant access; the external domain must also be allowed as a CSP Trusted Site for components to load from it.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:man-in-the-middle-attack",
+    "kt:secure-coding"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/man-in-the-middle-attack.md"
+  },
+  {
+   "id": "sf-003031",
+   "area": "security-and-sharing",
+   "t": "For Apex callouts, Salesforce's Secure Coding Guide recommends Named Credentials and falls back to Remote Site Settings only when a named credential doesn't apply.",
+   "f": "For Apex callouts, Salesforce's Secure Coding Guide recommends Remote Site Settings and falls back to Named Credentials only when a remote site doesn't apply.",
+   "x": "Named Credentials centralize the endpoint and authentication over HTTPS, so the guide prefers them. Remote Site Settings are the fallback, not the first choice.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:man-in-the-middle-attack",
+    "kt:named-credentials"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/man-in-the-middle-attack.md"
+  },
+  {
+   "id": "sf-003032",
+   "area": "architecture-practice",
+   "t": "In the five-pillar Well-Architected Framework, the Agentic Enterprise material is an overlay with an agentic variant of each pillar, not a sixth pillar.",
+   "f": "In the five-pillar Well-Architected Framework, the Agentic Enterprise material is a sixth pillar that holds all guidance on autonomous agents.",
+   "x": "Each of the five pillars has a companion agentic variant, so agents are held to the same standards as other solutions. There is no separate sixth pillar for them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:well-architected-framework",
+    "kt:agentforce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/well-architected-framework.md"
+  },
+  {
+   "id": "sf-003033",
+   "area": "architecture-practice",
+   "t": "The Well-Architected Fairness pillar sets WCAG 2.2 AA as the accessibility target for custom components.",
+   "f": "The Well-Architected Fairness pillar sets WCAG 2.1 AAA as the accessibility target for custom components.",
+   "x": "Fairness covers accessibility, and its stated bar for custom components is WCAG 2.2 at level AA. Neither the older 2.1 version nor the stricter AAA level is the target.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:well-architected-framework"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/well-architected-framework.md"
+  },
+  {
+   "id": "sf-003034",
+   "area": "architecture-practice",
+   "t": "In the original three-capability Well-Architected model, Easy solutions were described as intentional, automated and engaging.",
+   "f": "In the original three-capability Well-Architected model, Easy solutions were described as secure, compliant and reliable.",
+   "x": "The legacy model defined Easy by the behaviors intentional, automated and engaging. Secure, compliant and reliable were the behaviors of Trusted solutions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:well-architected-framework"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/well-architected-framework.md"
+  },
+  {
+   "id": "sf-003035",
+   "area": "automation",
+   "t": "In Flow Builder, Screen, Action and Subflow are interaction elements, while Assignment, Decision and Loop are logic elements.",
+   "f": "In Flow Builder, Screen, Assignment and Subflow are interaction elements, while Action, Decision and Loop are logic elements.",
+   "x": "Flow Builder groups elements as interaction (Screen, Action, Subflow), data (Get, Create, Update, Delete Records) and logic (Assignment, Decision, Loop and the collection elements). Assignment is logic and Action is interaction.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-builder"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-builder.md"
+  },
+  {
+   "id": "sf-003036",
+   "area": "automation",
+   "t": "Flow can't share state across trigger invocations in a transaction the way Apex static variables or Platform Cache can.",
+   "f": "Flow can share state across trigger invocations in a transaction through global variables, the way Apex static variables do.",
+   "x": "The Architects decision guide lists cross-invocation state as an Apex capability that Flow lacks. Flow global variables don't persist values between separate trigger invocations.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-builder",
+    "kt:apex-triggers"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-builder.md"
+  },
+  {
+   "id": "sf-003037",
+   "area": "automation",
+   "t": "The Architects decision guide calls putting all of an object's automation into one large mega-flow an anti-pattern.",
+   "f": "The Architects decision guide recommends putting all of an object's automation into one large mega-flow to control its order.",
+   "x": "The guide warns against the single mega-flow and suggests Flow Trigger Explorer to order several flows on the same object instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-builder",
+    "kt:record-triggered-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-builder.md"
+  },
+  {
+   "id": "sf-003038",
+   "area": "clouds-and-products",
+   "t": "In Omni-Channel, the Least Active routing model picks the rep whose current work uses the least capacity, while Most Available picks the rep with the most free capacity.",
+   "f": "In Omni-Channel, the Least Active routing model picks the rep with the most free capacity, while Most Available picks the rep who has gone longest without an assignment.",
+   "x": "Least Active looks at how much capacity a rep's open work consumes, and Most Available looks at remaining free capacity. Time since last assignment is only a tie-breaker, not a routing model.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omni-channel"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/omni-channel.md"
+  },
+  {
+   "id": "sf-003039",
+   "area": "clouds-and-products",
+   "t": "Omni-Channel counts a work item as assigned as soon as it is routed to a rep, even if the rep then declines it.",
+   "f": "Omni-Channel counts a work item as assigned only once the rep accepts it, so a declined item isn't counted.",
+   "x": "Assignment is recorded at the moment of routing, regardless of whether the rep accepts or declines. That matters when reading assignment counts and tie-breaking behavior.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omni-channel"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/omni-channel.md"
+  },
+  {
+   "id": "sf-003040",
+   "area": "clouds-and-products",
+   "t": "Without Unified Routing, Amazon Connect caps an Omni-Channel routing configuration's Push Time-Out at 20 seconds.",
+   "f": "Without Unified Routing, Amazon Connect caps an Omni-Channel routing configuration's Push Time-Out at 60 seconds.",
+   "x": "Push Time-Out sets how long a rep has to accept work, and with Amazon Connect but no Unified Routing it can be at most 20 seconds. Sixty seconds exceeds that cap.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omni-channel"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/omni-channel.md"
+  },
+  {
+   "id": "sf-003041",
+   "area": "data-cloud-and-ai",
+   "t": "Because agents are non-deterministic, the Agent Development Lifecycle judges an agent by whether it reliably achieves its goal, not by an exact answer.",
+   "f": "Because agents are non-deterministic, the Agent Development Lifecycle judges an agent by whether it reproduces one exact expected answer each time.",
+   "x": "The same input can produce different outputs from an agent, so the ADLC measures goal achievement rather than exact-match responses. Demanding one fixed answer suits deterministic software, not agents.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agent-development-lifecycle",
+    "kt:agentforce"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agent-development-lifecycle.md"
+  },
+  {
+   "id": "sf-003042",
+   "area": "data-cloud-and-ai",
+   "t": "In Salesforce's product-facing lifecycle, the control and orchestrate phase adds multi-agent orchestration across vendors through MuleSoft Agent Fabric.",
+   "f": "In Salesforce's product-facing lifecycle, the control and orchestrate phase adds multi-agent orchestration across vendors through Data 360 session tracing.",
+   "x": "Cross-vendor governance and orchestration in that phase come from MuleSoft Agent Fabric. Data 360 session traces support observing and investigating production behavior, not orchestration.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agent-development-lifecycle"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agent-development-lifecycle.md"
+  },
+  {
+   "id": "sf-003043",
+   "area": "data-cloud-and-ai",
+   "t": "In a pro-code Agentforce workflow, the Agent Script definition lives in an authoring bundle of the AiAuthoringBundle metadata type.",
+   "f": "In a pro-code Agentforce workflow, the Agent Script definition lives in an authoring bundle of the AiEvaluationDefinition metadata type.",
+   "x": "AiAuthoringBundle holds the Agent Script agent definition that the CLI validates, publishes and activates. AiEvaluationDefinition is the metadata type for agent tests.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agent-development-lifecycle",
+    "kt:agentforce-dx"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agent-development-lifecycle.md"
+  },
+  {
+   "id": "sf-003044",
+   "area": "data-model",
+   "t": "A multilevel master-detail chain supports up to 3 custom detail levels, and an object can appear only once in the chain.",
+   "f": "A multilevel master-detail chain supports up to 5 custom detail levels, and an object can appear only once in the chain.",
+   "x": "Salesforce caps multilevel master-detail at three custom detail levels below the master. Five levels exceeds what the platform allows.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lookup-vs-master-detail",
+    "kt:object-relationships"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/lookup-vs-master-detail.md"
+  },
+  {
+   "id": "sf-003045",
+   "area": "data-model",
+   "t": "A master-detail field can't be added to a custom object that already has records; create a lookup, fill it on every record, then convert it.",
+   "f": "A master-detail field can be added to a custom object that already has records, as long as a default master record is chosen for them.",
+   "x": "Existing records would have no master, so Salesforce blocks adding the field directly. The supported route is a populated lookup that is then converted to master-detail.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lookup-vs-master-detail"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/lookup-vs-master-detail.md"
+  },
+  {
+   "id": "sf-003046",
+   "area": "data-model",
+   "t": "Converting a master-detail field to a lookup is blocked while the master has roll-up summary fields that reference the detail object.",
+   "f": "Converting a master-detail field to a lookup is allowed while the master has roll-up summary fields, which are converted to formula fields.",
+   "x": "Roll-up summaries need the master-detail relationship, so they must be deleted before converting to a lookup. Salesforce doesn't turn them into formula fields.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lookup-vs-master-detail",
+    "kt:roll-up-summary-field"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/lookup-vs-master-detail.md"
+  },
+  {
+   "id": "sf-003047",
+   "area": "development",
+   "t": "A Batch Apex QueryLocator can return up to 50 million records; a larger result fails the job immediately.",
+   "f": "A Batch Apex QueryLocator can return up to 5 million records; a larger result fails the job immediately.",
+   "x": "Returning a QueryLocator from start lets a batch job cover up to 50 million records. Five million understates that ceiling by a factor of ten.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:asynchronous-apex",
+    "kt:batch-apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/asynchronous-apex.md"
+  },
+  {
+   "id": "sf-003048",
+   "area": "development",
+   "t": "When enqueuing a Queueable job, a minimum delay of 0 to 10 minutes can be requested before it runs.",
+   "f": "When enqueuing a Queueable job, a minimum delay of 0 to 60 minutes can be requested before it runs.",
+   "x": "Queueable Apex supports a requested delay of up to 10 minutes. For work that must wait longer, scheduling is the appropriate tool, not a Queueable delay.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:asynchronous-apex",
+    "kt:queueable-apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/asynchronous-apex.md"
+  },
+  {
+   "id": "sf-003049",
+   "area": "development",
+   "t": "For large data volumes, the Apex guide offers Apex Cursors combined with chained Queueable jobs as a more flexible alternative to Batch Apex.",
+   "f": "For large data volumes, the Apex guide offers Apex Cursors combined with chained future methods as a more flexible alternative to Batch Apex.",
+   "x": "Cursors pair with Queueable chaining, since each Queueable can enqueue the next. Future methods can't call other future methods, so they can't form such a chain.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:asynchronous-apex",
+    "kt:queueable-apex",
+    "kt:batch-apex"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/asynchronous-apex.md"
+  },
+  {
+   "id": "sf-003050",
+   "area": "devops-and-alm",
+   "t": "Well-Architected guidance treats a hand-maintained package.xml manifest as acceptable only for early-stage or proof-of-concept projects.",
+   "f": "Well-Architected guidance treats a hand-maintained package.xml manifest as the recommended approach for mature multi-team release pipelines.",
+   "x": "Hand-curated manifests are tolerated only early on; as teams and change volume grow, the guidance points toward package-based, source-driven delivery instead.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:application-lifecycle-management",
+    "kt:well-architected-framework"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/application-lifecycle-management.md"
+  },
+  {
+   "id": "sf-003051",
+   "area": "devops-and-alm",
+   "t": "Lifecycle Center's DX Inspector can track changes even in environments that lack native source tracking.",
+   "f": "Lifecycle Center's DX Inspector can track changes only in environments that already have native source tracking enabled.",
+   "x": "DX Inspector exists to fill the gap where source tracking isn't available, such as some sandbox types. It doesn't depend on native tracking being present.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:application-lifecycle-management",
+    "kt:devops-center",
+    "kt:source-tracking"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/application-lifecycle-management.md"
+  },
+  {
+   "id": "sf-003052",
+   "area": "devops-and-alm",
+   "t": "Lifecycle Center can promote configuration data such as custom settings through a pipeline alongside metadata.",
+   "f": "Lifecycle Center can promote only metadata through a pipeline, so configuration data such as custom settings must be moved separately.",
+   "x": "Salesforce's built-in DevOps tool handles configuration data like custom settings together with metadata changes in its work items and pipeline.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:application-lifecycle-management",
+    "kt:devops-center"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/application-lifecycle-management.md"
+  },
+  {
+   "id": "sf-003054",
+   "area": "platform-architecture",
+   "t": "Apex limits the trigger recursion stack depth to 16 within a transaction.",
+   "f": "Apex limits the trigger recursion stack depth to 200 within a transaction.",
+   "x": "Triggers that fire other triggers can nest at most 16 levels deep. Two hundred is the trigger batch size, not the recursion depth.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:governor-limits",
+    "kt:apex-triggers"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/governor-limits.md"
+  },
+  {
+   "id": "sf-003055",
+   "area": "platform-architecture",
+   "t": "An Apex transaction's callouts share a cumulative timeout of 120 seconds across all of them.",
+   "f": "An Apex transaction's callouts share a cumulative timeout of 60 seconds across all of them.",
+   "x": "Besides the cap of 100 callouts, the total time spent waiting on callouts in one transaction is limited to 120 seconds. Sixty seconds halves the real allowance.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:governor-limits"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/governor-limits.md"
+  },
+  {
+   "id": "sf-003056",
+   "area": "architecture-practice",
+   "t": "A sandbox's refresh interval is counted from when copying starts, not from when the refresh was requested.",
+   "f": "A sandbox's refresh interval is counted from when the copy finishes and the sandbox is activated, not from when copying starts.",
+   "x": "Salesforce Help measures the minimum gap between refreshes from the start of copying. Activation or completion times don't reset the clock.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:environment-strategy",
+    "kt:sandbox-types"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/environment-strategy.md"
+  },
+  {
+   "id": "sf-003057",
+   "area": "architecture-practice",
+   "t": "Preview sandboxes are upgraded to the next release roughly six weeks before production, while non-preview sandboxes stay on the current release.",
+   "f": "Preview sandboxes are upgraded to the next release roughly two weeks before production, while non-preview sandboxes stay on the current release.",
+   "x": "The preview window is about six weeks, giving teams time to test the coming release in preview sandboxes. Production-bound changes should be built in non-preview sandboxes that match production.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:environment-strategy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/environment-strategy.md"
+  },
+  {
+   "id": "sf-003058",
+   "area": "architecture-practice",
+   "t": "A sandbox that reaches its storage limit stops accepting new data without sending any email notification.",
+   "f": "A sandbox that reaches its storage limit emails the admin and keeps accepting new data for a grace period.",
+   "x": "Sandboxes give no warning email at their storage cap; they simply refuse further data. Teams need to watch sandbox storage themselves.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:environment-strategy",
+    "kt:sandbox-types"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/environment-strategy.md"
+  },
+  {
+   "id": "sf-003059",
+   "area": "automation",
+   "t": "On February 18, 2026, Flow Orchestration stopped being a paid add-on and became a standard Flow type for all customers.",
+   "f": "On February 18, 2026, Flow Orchestration stopped being included in Flow and became a paid add-on licensed per orchestration run.",
+   "x": "Salesforce moved Orchestrator in the opposite direction: from a paid add-on to a standard Flow type, subject to edition-based Flow limits.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-orchestrator"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-orchestrator.md"
+  },
+  {
+   "id": "sf-003068",
+   "area": "platform-architecture",
+   "t": "The Winter '27 Apex guide caps the maximum execution time of a single Apex transaction at 10 minutes.",
+   "f": "The Winter '27 Apex guide caps the maximum execution time of a single Apex transaction at 60 minutes.",
+   "x": "Apart from CPU time, a whole transaction may run for at most 10 minutes of wall-clock time. An hour is far beyond what the governor allows.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:governor-limits"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/governor-limits.md"
   }
  ]
 }

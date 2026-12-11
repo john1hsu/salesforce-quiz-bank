@@ -1,0 +1,18 @@
+id: sf-003019
+product_area: integration
+true_statement: The Lightning Sync service-account connection method stopped being available to Exchange Online customers on October 1, 2022, when Microsoft retired Basic Authentication.
+false_statement: The Lightning Sync OAuth 2.0 connection method stopped being available to Exchange Online customers on October 1, 2022, when Microsoft retired Basic Authentication.
+explanation: The Exchange service account relied on Basic Authentication, so it was lost when Microsoft switched that off for Exchange Online. OAuth 2.0 is the method that remained for Office 365.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/lightning-sync.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 1cbb6b055c1cb1debbe48feeabedb332cbba6f46
+verified_release: Winter '27
+feature_status: deprecated
+concepts:
+- kt:lightning-sync
+- kt:oauth-2-0
+difficulty: 3
+created: '2026-12-11'
+status: active

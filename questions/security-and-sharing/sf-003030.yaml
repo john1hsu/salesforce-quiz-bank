@@ -1,0 +1,18 @@
+id: sf-003030
+product_area: security-and-sharing
+true_statement: Salesforce's Secure Coding Guide says Aura and LWC must load external resources over HTTPS and also register the domain as a CSP Trusted Site.
+false_statement: Salesforce's Secure Coding Guide says Aura and LWC loading external resources over HTTPS don't need the domain registered as a CSP Trusted Site.
+explanation: HTTPS protects the connection but doesn't grant access; the external domain must also be allowed as a CSP Trusted Site for components to load from it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/man-in-the-middle-attack.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 3c80a5ee6be6616c34c241d106f976aa7d2e30eb
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:man-in-the-middle-attack
+- kt:secure-coding
+difficulty: 2
+created: '2026-12-11'
+status: active

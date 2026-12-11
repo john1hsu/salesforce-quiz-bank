@@ -1,0 +1,18 @@
+id: sf-003005
+product_area: devops-and-alm
+true_statement: The sf org refresh sandbox command auto-activates the refreshed sandbox by default, and the --no-auto-activate flag turns that off.
+false_statement: The sf org refresh sandbox command leaves the refreshed sandbox inactive by default, and the --auto-activate flag turns activation on.
+explanation: In the CLI, auto-activation is the default behavior for refreshes, and a flag exists to opt out. The false version reverses the default and invents an opt-in flag.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/sandbox-refresh.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: c9d26e2c9958c16173089ff2dedb33eda4611d3e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:sandbox-refresh
+- kt:salesforce-cli
+difficulty: 2
+created: '2026-12-11'
+status: active

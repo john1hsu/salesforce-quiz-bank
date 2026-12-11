@@ -1,0 +1,17 @@
+id: sf-003055
+product_area: platform-architecture
+true_statement: An Apex transaction's callouts share a cumulative timeout of 120 seconds across all of them.
+false_statement: An Apex transaction's callouts share a cumulative timeout of 60 seconds across all of them.
+explanation: Besides the cap of 100 callouts, the total time spent waiting on callouts in one transaction is limited to 120 seconds. Sixty seconds halves the real allowance.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/governor-limits.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: e782f2c498b1136ea90f5baed2344672e4e57cea
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:governor-limits
+difficulty: 2
+created: '2026-12-11'
+status: active

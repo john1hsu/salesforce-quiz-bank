@@ -1,0 +1,19 @@
+id: sf-002969
+product_area: automation
+true_statement: Scheduled paths can be added in a record-triggered flow's Start element only when the flow is optimized for Actions and Related Records.
+false_statement: Scheduled paths can be added in a record-triggered flow's Start element only when the flow is optimized for Fast Field Updates.
+explanation: Scheduled paths depend on the after-save mode, which Flow Builder labels Actions and Related Records. Fast Field Updates is the before-save mode and offers no scheduled paths.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-start-element.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 829e6023817cc3b1d4f080ce15e929c75847b63b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-start-element
+- kt:scheduled-paths
+- kt:record-triggered-flow
+difficulty: 2
+created: '2026-12-11'
+status: active

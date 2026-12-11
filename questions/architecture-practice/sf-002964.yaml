@@ -1,0 +1,18 @@
+id: sf-002964
+product_area: architecture-practice
+true_statement: A business-architecture value stream aggregates all paths into one left-to-right sequence and has no branching logic.
+false_statement: A business-architecture value stream models each decision point as a branch so alternative paths can be shown left to right.
+explanation: Value streams are deliberately linear summaries of how value is delivered, which is what separates them from decision flows. Branching on decisions belongs in process diagrams, not in the value stream.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/value-streams.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: fee3acadb4e756df4bc66f31558a5f4cb56d16d3
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:value-streams
+- kt:business-process-mapping
+difficulty: 2
+created: '2026-12-11'
+status: active

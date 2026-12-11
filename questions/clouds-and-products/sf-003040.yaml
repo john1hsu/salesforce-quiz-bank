@@ -1,0 +1,17 @@
+id: sf-003040
+product_area: clouds-and-products
+true_statement: Without Unified Routing, Amazon Connect caps an Omni-Channel routing configuration's Push Time-Out at 20 seconds.
+false_statement: Without Unified Routing, Amazon Connect caps an Omni-Channel routing configuration's Push Time-Out at 60 seconds.
+explanation: Push Time-Out sets how long a rep has to accept work, and with Amazon Connect but no Unified Routing it can be at most 20 seconds. Sixty seconds exceeds that cap.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/omni-channel.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 3e0f4cf6e0dd1d5a5d1abaef2c5c95a303f915e7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omni-channel
+difficulty: 3
+created: '2026-12-11'
+status: active

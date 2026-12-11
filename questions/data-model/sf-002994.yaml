@@ -1,0 +1,17 @@
+id: sf-002994
+product_area: data-model
+true_statement: An order product can be reduced by a reduction order only while its AvailableQuantity field is above zero.
+false_statement: An order product can be reduced by a reduction order only while its UnitPrice field is above zero.
+explanation: AvailableQuantity on the original order line tracks how much of it can still be reduced, so it must be positive. UnitPrice is the negotiated price and doesn't control reducibility.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/orders.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: f5ff74acf6d0e9492d4d0e8e20b1fdf810aee3b4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:orders
+difficulty: 3
+created: '2026-12-11'
+status: active

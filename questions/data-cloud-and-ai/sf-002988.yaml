@@ -1,0 +1,18 @@
+id: sf-002988
+product_area: data-cloud-and-ai
+true_statement: Unified Knowledge imports third-party content into Lightning Knowledge as read-only HTML or PDF, so edits belong in the source system.
+false_statement: Unified Knowledge imports third-party content into Lightning Knowledge as editable drafts, and edits made in Salesforce sync back to the source system.
+explanation: Imported articles are read-only copies, and the source system stays the place to author changes, which the next sync picks up. There is no write-back to SharePoint, Confluence or the website.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/unified-knowledge.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 4fed5f74d54fd95ab01dac03ff18e4febfeb19e8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:unified-knowledge
+- kt:knowledge-base
+difficulty: 2
+created: '2026-12-11'
+status: active

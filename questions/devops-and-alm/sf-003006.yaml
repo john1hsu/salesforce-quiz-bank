@@ -1,0 +1,18 @@
+id: sf-003006
+product_area: devops-and-alm
+true_statement: The Manage Dev Sandboxes permission lets a user refresh Developer and Developer Pro sandboxes only; other types need Manage Sandboxes.
+false_statement: The Manage Dev Sandboxes permission lets a user refresh Developer, Developer Pro and Partial Copy sandboxes; only Full needs Manage Sandboxes.
+explanation: Manage Dev Sandboxes is scoped to the two Developer types. Partial Copy and Full refreshes require the broader Manage Sandboxes permission.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/sandbox-refresh.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: c9d26e2c9958c16173089ff2dedb33eda4611d3e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:sandbox-refresh
+- kt:sandbox-types
+difficulty: 2
+created: '2026-12-11'
+status: active

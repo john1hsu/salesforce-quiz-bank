@@ -1,0 +1,17 @@
+id: sf-003007
+product_area: devops-and-alm
+true_statement: A sandbox can't be renamed by refreshing it; to change its name, it must be deleted and recreated.
+false_statement: A sandbox can be renamed by refreshing it, because the refresh dialog accepts a new name for the copy.
+explanation: Refreshing keeps the sandbox's identity, including its name, so renaming requires deleting the sandbox and creating a new one. The refresh only re-copies from the source.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/sandbox-refresh.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: c9d26e2c9958c16173089ff2dedb33eda4611d3e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:sandbox-refresh
+difficulty: 2
+created: '2026-12-11'
+status: active

@@ -1,0 +1,18 @@
+id: sf-002970
+product_area: automation
+true_statement: In the Start element, a record-triggered flow that fires when a record is deleted has no after-save (Actions and Related Records) option.
+false_statement: In the Start element, a record-triggered flow that fires when a record is deleted has no before-save (Fast Field Updates) option.
+explanation: The delete trigger lacks the after-save choice, so a delete-triggered flow can't use the Actions and Related Records optimization. The false version names the wrong save phase.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-start-element.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 829e6023817cc3b1d4f080ce15e929c75847b63b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-start-element
+- kt:record-triggered-flow
+difficulty: 3
+created: '2026-12-11'
+status: active

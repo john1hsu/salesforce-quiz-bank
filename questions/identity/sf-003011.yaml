@@ -1,0 +1,18 @@
+id: sf-003011
+product_area: identity
+true_statement: Cloning the standard Identity User profile produces a custom profile that keeps the Identity user license.
+false_statement: Cloning the standard Identity User profile produces a custom profile on the Salesforce Platform user license.
+explanation: A clone inherits its source profile's license, so admins can build several Identity profile variants without buying another license type. It doesn't switch to a Platform license.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/identity-only-license.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 9481fe22b851256c86b09e1fc80b98813a1dfb0a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:identity-only-license
+- kt:profiles
+difficulty: 2
+created: '2026-12-11'
+status: active

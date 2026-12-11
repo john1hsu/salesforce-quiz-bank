@@ -1,0 +1,17 @@
+id: sf-003018
+product_area: integration
+true_statement: Lightning Sync syncs only contacts and events, so email logging and tasks need a different tool.
+false_statement: Lightning Sync syncs contacts, events and tasks, so only email logging needs a different tool.
+explanation: The feature's scope is limited to contacts and events between Salesforce and Exchange or Google. Tasks are outside it, as is email logging.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/lightning-sync.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 1cbb6b055c1cb1debbe48feeabedb332cbba6f46
+verified_release: Winter '27
+feature_status: deprecated
+concepts:
+- kt:lightning-sync
+difficulty: 1
+created: '2026-12-11'
+status: active

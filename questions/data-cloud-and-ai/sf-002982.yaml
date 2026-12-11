@@ -1,0 +1,18 @@
+id: sf-002982
+product_area: data-cloud-and-ai
+true_statement: Einstein Lead Scoring's implementation guide asks for at least 1,000 leads created in the last 200 days, with at least 120 of them converted.
+false_statement: Einstein Lead Scoring's implementation guide asks for at least 1,000 leads created in the last 200 days, with at least 500 of them converted.
+explanation: The documented minimum is 1,000 recent leads of which 120 converted to an account and contact. Requiring 500 conversions overstates the threshold; each segment must meet the real minimum on its own.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-lead-scoring.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 62abfdd1b6d2c0d4f8a0405b392155718004d2bd
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-lead-scoring
+- kt:lead-conversion
+difficulty: 2
+created: '2026-12-11'
+status: active

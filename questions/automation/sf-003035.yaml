@@ -1,0 +1,17 @@
+id: sf-003035
+product_area: automation
+true_statement: In Flow Builder, Screen, Action and Subflow are interaction elements, while Assignment, Decision and Loop are logic elements.
+false_statement: In Flow Builder, Screen, Assignment and Subflow are interaction elements, while Action, Decision and Loop are logic elements.
+explanation: Flow Builder groups elements as interaction (Screen, Action, Subflow), data (Get, Create, Update, Delete Records) and logic (Assignment, Decision, Loop and the collection elements). Assignment is logic and Action is interaction.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-builder.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 8dae100959873fdc07424265f85367629e05485e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-builder
+difficulty: 1
+created: '2026-12-11'
+status: active

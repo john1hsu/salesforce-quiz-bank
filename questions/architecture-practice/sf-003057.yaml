@@ -1,0 +1,17 @@
+id: sf-003057
+product_area: architecture-practice
+true_statement: Preview sandboxes are upgraded to the next release roughly six weeks before production, while non-preview sandboxes stay on the current release.
+false_statement: Preview sandboxes are upgraded to the next release roughly two weeks before production, while non-preview sandboxes stay on the current release.
+explanation: The preview window is about six weeks, giving teams time to test the coming release in preview sandboxes. Production-bound changes should be built in non-preview sandboxes that match production.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/environment-strategy.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: f948cd269fdbff8fd8cf94b77aacc21f612d0300
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:environment-strategy
+difficulty: 2
+created: '2026-12-11'
+status: active

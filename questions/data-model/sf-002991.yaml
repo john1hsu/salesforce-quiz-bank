@@ -1,0 +1,17 @@
+id: sf-002991
+product_area: data-model
+true_statement: One delete operation can't remove more than 100,000 combined parent and child records, or it fails with DELETE_OPERATION_TOO_LARGE.
+false_statement: One delete operation can't remove more than 50,000 combined parent and child records, or it fails with DELETE_OPERATION_TOO_LARGE.
+explanation: The cascade ceiling counts the parent plus every child it takes with it, and it is 100,000 records. Large purges should be batched so each delete stays below that figure.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/cascade-delete-behavior.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 4e9aaaf7dfb8d1aee23ebf246ad0207470e3003a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:cascade-delete-behavior
+difficulty: 2
+created: '2026-12-11'
+status: active

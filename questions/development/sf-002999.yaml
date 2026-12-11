@@ -1,0 +1,18 @@
+id: sf-002999
+product_area: development
+true_statement: An Apex switch expression must be an Integer, Long, sObject, String or Enum, so Boolean, Decimal, Date and Id values still need if statements.
+false_statement: An Apex switch expression must be an Integer, Decimal, Date, String or Enum, so Boolean, Long, sObject and Id values still need if statements.
+explanation: 'Apex supports switching on exactly five types: Integer, Long, sObject, String and Enum. Decimal and Date are not switchable, while Long and sObject are.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-switch-statement.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 39092b682251fe628acadac6b9de88f7fc4ce455
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-switch-statement
+- kt:apex
+difficulty: 2
+created: '2026-12-11'
+status: active

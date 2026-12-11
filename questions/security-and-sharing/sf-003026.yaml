@@ -1,0 +1,17 @@
+id: sf-003026
+product_area: security-and-sharing
+true_statement: NIST's approved security strengths are 112, 128, 192 and 256 bits, and 80-bit strength is no longer acceptable for protecting data.
+false_statement: NIST's approved security strengths are 128, 192 and 256 bits, and 112-bit strength is no longer acceptable for protecting data.
+explanation: NIST still approves 112-bit strength alongside 128, 192 and 256 bits. It is 80-bit strength that has been dropped as inadequate.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/cryptography.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: b7eb7cc7b31837004d620ec0706d55b4dceb194b
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:cryptography
+difficulty: 2
+created: '2026-12-11'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003003
+product_area: devops-and-alm
+true_statement: Apex Log Analyzer parses a debug log that already exists rather than attaching to a running transaction as a live debugger.
+false_statement: Apex Log Analyzer attaches to a running transaction as a live debugger rather than parsing a debug log that already exists.
+explanation: The extension works offline on downloaded .log files, visualizing them as a timeline, call tree and summaries. It never connects to live code execution.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/apex-log-analyzer.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 25021d0100d95c765c2f0cca630baf7ef5e2ceff
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-log-analyzer
+- kt:apex-logging-and-debug-logs
+difficulty: 1
+created: '2026-12-11'
+status: active

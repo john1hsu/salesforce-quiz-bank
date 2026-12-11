@@ -1,0 +1,18 @@
+id: sf-003028
+product_area: security-and-sharing
+true_statement: NIST's August 2024 post-quantum standards define ML-KEM in FIPS 203 for key encapsulation and ML-DSA in FIPS 204 for digital signatures.
+false_statement: NIST's August 2024 post-quantum standards define ML-DSA in FIPS 203 for key encapsulation and ML-KEM in FIPS 204 for digital signatures.
+explanation: FIPS 203 is ML-KEM, used for general encryption through key encapsulation, and FIPS 204 is ML-DSA, the signature scheme. The false version swaps the algorithm names.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/cryptography.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: b7eb7cc7b31837004d620ec0706d55b4dceb194b
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:cryptography
+- kt:post-quantum-cryptography
+difficulty: 2
+created: '2026-12-11'
+status: active

@@ -1,0 +1,17 @@
+id: sf-003039
+product_area: clouds-and-products
+true_statement: Omni-Channel counts a work item as assigned as soon as it is routed to a rep, even if the rep then declines it.
+false_statement: Omni-Channel counts a work item as assigned only once the rep accepts it, so a declined item isn't counted.
+explanation: Assignment is recorded at the moment of routing, regardless of whether the rep accepts or declines. That matters when reading assignment counts and tie-breaking behavior.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/omni-channel.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 3e0f4cf6e0dd1d5a5d1abaef2c5c95a303f915e7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omni-channel
+difficulty: 3
+created: '2026-12-11'
+status: active

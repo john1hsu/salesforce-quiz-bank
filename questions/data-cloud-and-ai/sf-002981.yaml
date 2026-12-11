@@ -1,0 +1,18 @@
+id: sf-002981
+product_area: data-cloud-and-ai
+true_statement: Einstein Lead Scoring gives each lead a score from 1 to 99, while Einstein Behavior Scoring rates prospect engagement on a 0 to 100 scale.
+false_statement: Einstein Lead Scoring gives each lead a score from 0 to 100, while Einstein Behavior Scoring rates prospect engagement on a 1 to 99 scale.
+explanation: Lead Scoring measures fit with past conversions on a 1-99 scale, and Behavior Scoring in Account Engagement measures engagement on 0-100. The false version swaps the two ranges.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-lead-scoring.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 62abfdd1b6d2c0d4f8a0405b392155718004d2bd
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-lead-scoring
+- kt:einstein-behavior-scoring
+difficulty: 2
+created: '2026-12-11'
+status: active

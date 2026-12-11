@@ -1,0 +1,19 @@
+id: sf-003008
+product_area: identity
+true_statement: Salesforce has no Setup setting that caps concurrent sessions per user; the documented approach is a login flow that counts AuthSession records.
+false_statement: Salesforce caps concurrent sessions per user with a Session Settings field; a login flow that counts AuthSession records is only needed for profiles.
+explanation: There is no built-in concurrent-session checkbox or field. Admins build the control as a login flow with an Apex plug-in that queries the user's AuthSession records and blocks logins over the limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/concurrent-session-limits.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: b451f5f480dd5d6772df84764fa8c5fd8f8431fe
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:concurrent-session-limits
+- kt:login-flows
+- kt:session-management
+difficulty: 2
+created: '2026-12-11'
+status: active

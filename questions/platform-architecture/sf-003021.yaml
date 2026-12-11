@@ -1,0 +1,17 @@
+id: sf-003021
+product_area: platform-architecture
+true_statement: During Managed Runtime maintenance, write calls to the MRT API fail with HTTP 503 and the error code service_read_only, while reads keep working.
+false_statement: During Managed Runtime maintenance, all calls to the MRT API, reads included, fail with HTTP 429 and the error code service_read_only.
+explanation: 'Maintenance puts MRT into read-only mode: GETs still succeed, and writes are refused with a 503. HTTP 429 is the response for exceeding rate limits, not maintenance.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/managed-runtime-api.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 0e277262f74b4a69d75b8b2b87cafc9e6338aed6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:managed-runtime-api
+difficulty: 3
+created: '2026-12-11'
+status: active

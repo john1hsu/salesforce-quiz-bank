@@ -1,0 +1,18 @@
+id: sf-002997
+product_area: data-model
+true_statement: With Shared Activities on, if an activity's primary contact is deleted, the next contact in the activity's list becomes the primary contact.
+false_statement: With Shared Activities on, if an activity's primary contact is deleted, the activity has no primary contact until a user picks a new one.
+explanation: Salesforce automatically promotes the next related contact to primary when the primary one is deleted, so the activity always keeps a primary contact without manual action.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/shared-activities.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 028061532e482ebc6b3e0c9ff90bb5c2586fd719
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:shared-activities
+- kt:activity-data-model
+difficulty: 2
+created: '2026-12-11'
+status: active

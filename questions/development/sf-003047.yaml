@@ -1,0 +1,18 @@
+id: sf-003047
+product_area: development
+true_statement: A Batch Apex QueryLocator can return up to 50 million records; a larger result fails the job immediately.
+false_statement: A Batch Apex QueryLocator can return up to 5 million records; a larger result fails the job immediately.
+explanation: Returning a QueryLocator from start lets a batch job cover up to 50 million records. Five million understates that ceiling by a factor of ten.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/asynchronous-apex.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: b1f2a5fd9a92ca425e18fbb4a889e54973141936
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:asynchronous-apex
+- kt:batch-apex
+difficulty: 2
+created: '2026-12-11'
+status: active

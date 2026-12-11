@@ -1,0 +1,18 @@
+id: sf-003048
+product_area: development
+true_statement: When enqueuing a Queueable job, a minimum delay of 0 to 10 minutes can be requested before it runs.
+false_statement: When enqueuing a Queueable job, a minimum delay of 0 to 60 minutes can be requested before it runs.
+explanation: Queueable Apex supports a requested delay of up to 10 minutes. For work that must wait longer, scheduling is the appropriate tool, not a Queueable delay.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/asynchronous-apex.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: b1f2a5fd9a92ca425e18fbb4a889e54973141936
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:asynchronous-apex
+- kt:queueable-apex
+difficulty: 2
+created: '2026-12-11'
+status: active

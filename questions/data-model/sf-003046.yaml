@@ -1,0 +1,18 @@
+id: sf-003046
+product_area: data-model
+true_statement: Converting a master-detail field to a lookup is blocked while the master has roll-up summary fields that reference the detail object.
+false_statement: Converting a master-detail field to a lookup is allowed while the master has roll-up summary fields, which are converted to formula fields.
+explanation: Roll-up summaries need the master-detail relationship, so they must be deleted before converting to a lookup. Salesforce doesn't turn them into formula fields.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/lookup-vs-master-detail.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: a4c58ed6d5cd847270520ae8008b7a81993ceb90
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lookup-vs-master-detail
+- kt:roll-up-summary-field
+difficulty: 3
+created: '2026-12-11'
+status: active

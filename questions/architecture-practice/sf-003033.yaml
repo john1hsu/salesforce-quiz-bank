@@ -1,0 +1,17 @@
+id: sf-003033
+product_area: architecture-practice
+true_statement: The Well-Architected Fairness pillar sets WCAG 2.2 AA as the accessibility target for custom components.
+false_statement: The Well-Architected Fairness pillar sets WCAG 2.1 AAA as the accessibility target for custom components.
+explanation: Fairness covers accessibility, and its stated bar for custom components is WCAG 2.2 at level AA. Neither the older 2.1 version nor the stricter AAA level is the target.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/well-architected-framework.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: f34357ad89a82131079d054eafe0b0532c7d5687
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:well-architected-framework
+difficulty: 2
+created: '2026-12-11'
+status: active

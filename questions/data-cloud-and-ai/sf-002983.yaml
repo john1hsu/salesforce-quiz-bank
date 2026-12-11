@@ -1,0 +1,17 @@
+id: sf-002983
+product_area: data-cloud-and-ai
+true_statement: When an org lacks enough conversion history, Einstein Lead Scoring starts with a global model built from anonymized data across many customers.
+false_statement: When an org lacks enough conversion history, Einstein Lead Scoring stays inactive until the org's own data meets the minimum for a model.
+explanation: Einstein falls back to a global model trained on anonymized cross-customer data, then builds an org-specific model once enough history exists and keeps whichever performs better.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-lead-scoring.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 62abfdd1b6d2c0d4f8a0405b392155718004d2bd
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-lead-scoring
+difficulty: 2
+created: '2026-12-11'
+status: active

@@ -1,0 +1,17 @@
+id: sf-003045
+product_area: data-model
+true_statement: A master-detail field can't be added to a custom object that already has records; create a lookup, fill it on every record, then convert it.
+false_statement: A master-detail field can be added to a custom object that already has records, as long as a default master record is chosen for them.
+explanation: Existing records would have no master, so Salesforce blocks adding the field directly. The supported route is a populated lookup that is then converted to master-detail.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/lookup-vs-master-detail.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: a4c58ed6d5cd847270520ae8008b7a81993ceb90
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lookup-vs-master-detail
+difficulty: 2
+created: '2026-12-11'
+status: active

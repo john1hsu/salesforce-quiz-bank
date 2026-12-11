@@ -1,0 +1,19 @@
+id: sf-003010
+product_area: identity
+true_statement: When the concurrent-session login flow sample finds too many sessions, it blocks the new login rather than ending the user's older sessions.
+false_statement: When the concurrent-session login flow sample finds too many sessions, it ends the user's oldest session so the new login can proceed.
+explanation: The sample sets LoginFlow_ForceLogout to stop the new login and offers no option to end existing sessions. Automatically closing the oldest session was a preference of the retired legacy transaction security policy.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/concurrent-session-limits.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: b451f5f480dd5d6772df84764fa8c5fd8f8431fe
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:concurrent-session-limits
+- kt:login-flows
+- kt:transaction-security-policies
+difficulty: 2
+created: '2026-12-11'
+status: active

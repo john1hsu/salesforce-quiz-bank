@@ -1,0 +1,18 @@
+id: sf-003009
+product_area: identity
+true_statement: Salesforce's concurrent-session sample counts only top-level AuthSession records, those whose ParentId is null, so child sessions aren't double-counted.
+false_statement: Salesforce's concurrent-session sample counts only child AuthSession records, those whose ParentId is set, so top-level sessions aren't double-counted.
+explanation: Child sessions, such as Visualforce or content domains spawned by a UI login, share a parent and would overstate where the user is signed in. The sample therefore counts sessions with no ParentId.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/concurrent-session-limits.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: b451f5f480dd5d6772df84764fa8c5fd8f8431fe
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:concurrent-session-limits
+- kt:soql
+difficulty: 3
+created: '2026-12-11'
+status: active

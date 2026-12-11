@@ -1,0 +1,17 @@
+id: sf-003038
+product_area: clouds-and-products
+true_statement: In Omni-Channel, the Least Active routing model picks the rep whose current work uses the least capacity, while Most Available picks the rep with the most free capacity.
+false_statement: In Omni-Channel, the Least Active routing model picks the rep with the most free capacity, while Most Available picks the rep who has gone longest without an assignment.
+explanation: Least Active looks at how much capacity a rep's open work consumes, and Most Available looks at remaining free capacity. Time since last assignment is only a tie-breaker, not a routing model.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/omni-channel.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 3e0f4cf6e0dd1d5a5d1abaef2c5c95a303f915e7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omni-channel
+difficulty: 2
+created: '2026-12-11'
+status: active

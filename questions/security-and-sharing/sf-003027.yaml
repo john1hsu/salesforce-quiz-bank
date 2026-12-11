@@ -1,0 +1,18 @@
+id: sf-003027
+product_area: security-and-sharing
+true_statement: The Apex Crypto class supports AES-128, AES-192 and AES-256 in CBC mode, but only AES-256 in GCM mode.
+false_statement: The Apex Crypto class supports AES-128, AES-192 and AES-256 in GCM mode, but only AES-256 in CBC mode.
+explanation: All three AES key sizes are available with CBC, while GCM is limited to 256-bit keys. The false version swaps which mode has the restricted choice.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/cryptography.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: b7eb7cc7b31837004d620ec0706d55b4dceb194b
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:cryptography
+- kt:apex-crypto-class
+difficulty: 3
+created: '2026-12-11'
+status: active

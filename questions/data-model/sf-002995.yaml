@@ -1,0 +1,17 @@
+id: sf-002995
+product_area: data-model
+true_statement: Besides Draft and Activated, the Order Status Category Superseded exists only for Revenue Cloud Advanced, where supplemental orders use it.
+false_statement: Besides Draft and Activated, the Order Status Category Superseded exists only for Salesforce CPQ, where amended orders use it.
+explanation: Superseded is a third status category available from API 64.0 for Revenue Cloud Advanced supplemental orders. It isn't tied to Salesforce CPQ amendments.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/orders.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: f5ff74acf6d0e9492d4d0e8e20b1fdf810aee3b4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:orders
+difficulty: 3
+created: '2026-12-11'
+status: active

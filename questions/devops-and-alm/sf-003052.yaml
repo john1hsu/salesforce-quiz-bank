@@ -1,0 +1,18 @@
+id: sf-003052
+product_area: devops-and-alm
+true_statement: Lifecycle Center can promote configuration data such as custom settings through a pipeline alongside metadata.
+false_statement: Lifecycle Center can promote only metadata through a pipeline, so configuration data such as custom settings must be moved separately.
+explanation: Salesforce's built-in DevOps tool handles configuration data like custom settings together with metadata changes in its work items and pipeline.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/application-lifecycle-management.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 2a48e1af828a9b147034e9b12c8bc6b6500671b7
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:application-lifecycle-management
+- kt:devops-center
+difficulty: 2
+created: '2026-12-11'
+status: active

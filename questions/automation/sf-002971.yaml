@@ -1,0 +1,19 @@
+id: sf-002971
+product_area: automation
+true_statement: A schedule-triggered flow can query at most 50,000 records when its Start element selects an object to process.
+false_statement: A schedule-triggered flow can query at most 250,000 records when its Start element selects an object to process.
+explanation: The record query cap for a schedule-triggered flow is 50,000. The 250,000 figure is the floor of the separate 24-hour cap on schedule-triggered interviews, not a query limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-start-element.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 829e6023817cc3b1d4f080ce15e929c75847b63b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-start-element
+- kt:schedule-triggered-flow
+- kt:flow-limits
+difficulty: 2
+created: '2026-12-11'
+status: active

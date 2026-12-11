@@ -1,0 +1,17 @@
+id: sf-002977
+product_area: clouds-and-products
+true_statement: To change an existing Page Designer component attribute's type, create a new component type and deprecate the old one, because altering it breaks stored data.
+false_statement: To change an existing Page Designer component attribute's type, edit it in place, because Page Designer migrates the stored values to the new type.
+explanation: Merchant content is stored against the attribute's original type, so changing that type corrupts existing pages. Page Designer does no automatic migration, which is why a new component type is the safe route.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/page-designer.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 37ca32825b00350a046bced4c1af1a85281489c6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:page-designer
+difficulty: 3
+created: '2026-12-11'
+status: active

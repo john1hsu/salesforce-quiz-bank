@@ -1,0 +1,18 @@
+id: sf-003014
+product_area: integration
+true_statement: A Canvas signed request carries an HMAC SHA-256 signature computed with the canvas app's consumer secret, which the app's server uses to verify it.
+false_statement: A Canvas signed request carries an RSA signature computed with Salesforce's private key, which the app's server verifies with a public certificate.
+explanation: The signed request is the HMAC SHA-256 signature, a period, then the Base64-encoded JSON context. Because the key is the shared consumer secret, the app verifies it with that same secret, not a certificate.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/canvas-apps.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 28b645b0f6a83743233db731b1380df2cc74a055
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:canvas-apps
+- kt:oauth-2-0
+difficulty: 3
+created: '2026-12-11'
+status: active

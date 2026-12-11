@@ -1,0 +1,17 @@
+id: sf-003001
+product_area: development
+true_statement: Salesforce used the keyword when in Apex switch statements instead of case because Case is already a standard sObject name.
+false_statement: Salesforce used the keyword case in Apex switch statements instead of when because When is already a reserved date literal.
+explanation: Apex switch uses when clauses; the familiar case keyword was avoided since Case is a standard object class in Apex. There is no When date literal behind the choice.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-switch-statement.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 39092b682251fe628acadac6b9de88f7fc4ce455
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-switch-statement
+difficulty: 1
+created: '2026-12-11'
+status: active

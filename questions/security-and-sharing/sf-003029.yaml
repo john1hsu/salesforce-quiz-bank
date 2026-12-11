@@ -1,0 +1,17 @@
+id: sf-003029
+product_area: security-and-sharing
+true_statement: HSTS can't protect a browser's very first visit to a site, which RFC 6797 calls the bootstrap MitM vulnerability; preloaded HSTS lists narrow it.
+false_statement: HSTS can't protect a browser's visits after the max-age expires, which RFC 6797 calls the bootstrap MitM vulnerability; preloaded HSTS lists narrow it.
+explanation: Before the browser has ever received the Strict-Transport-Security header, its first plain-HTTP request can be intercepted. That first-visit gap is what RFC 6797 names the bootstrap vulnerability.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/man-in-the-middle-attack.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 3c80a5ee6be6616c34c241d106f976aa7d2e30eb
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:man-in-the-middle-attack
+difficulty: 3
+created: '2026-12-11'
+status: active

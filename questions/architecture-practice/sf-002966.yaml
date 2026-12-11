@@ -1,0 +1,17 @@
+id: sf-002966
+product_area: architecture-practice
+true_statement: Under the WBS 100% rule, the children of any WBS element together contain exactly that element's work, no more and no less.
+false_statement: Under the WBS 100% rule, the children of any WBS element must contain at least that element's work and may add related extra work.
+explanation: The 100% rule requires the child elements to sum precisely to their parent, so nothing is missed and nothing out of scope creeps in. Allowing extra work beneath a parent would break the rule.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/work-breakdown-structure.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: c63dd101bd4172acf2aaad2a99e2729301888afc
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:work-breakdown-structure
+difficulty: 2
+created: '2026-12-11'
+status: active

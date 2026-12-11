@@ -1,0 +1,17 @@
+id: sf-002987
+product_area: data-cloud-and-ai
+true_statement: After the first import, Unified Knowledge connectors resync every 1 to 2 hours, while sitemap-crawled website sources resync every 12 hours.
+false_statement: After the first import, Unified Knowledge connectors resync every 12 hours, while sitemap-crawled website sources resync every 1 to 2 hours.
+explanation: Connector sources such as SharePoint or Confluence refresh every one to two hours, and sitemap sources on a slower 12-hour cycle. The false version swaps the two intervals.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/unified-knowledge.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 4fed5f74d54fd95ab01dac03ff18e4febfeb19e8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:unified-knowledge
+difficulty: 2
+created: '2026-12-11'
+status: active

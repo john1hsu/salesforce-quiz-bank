@@ -1,0 +1,17 @@
+id: sf-002984
+product_area: data-cloud-and-ai
+true_statement: Einstein Opportunity Scoring needs at least 200 closed-won and 200 closed-lost opportunities from the last 24 months, each open at least 2 days.
+false_statement: Einstein Opportunity Scoring needs at least 100 closed-won and 100 closed-lost opportunities from the last 24 months, each open at least 2 days.
+explanation: The implementation guide sets the data minimum at 200 won and 200 lost opportunities in the past two years. Halving those counts understates what an org-specific model requires.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-opportunity-scoring.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: f8b132097f9e9f58f6c2fead9b549f47f1d27f7b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-opportunity-scoring
+difficulty: 2
+created: '2026-12-11'
+status: active

@@ -1,0 +1,17 @@
+id: sf-002972
+product_area: automation
+true_statement: A TimeSlot record's type is either Normal or Extended, and Salesforce suggests Extended for representing overtime shifts.
+false_statement: A TimeSlot record's type is either Normal or Holiday, and Salesforce suggests Holiday for representing overtime shifts.
+explanation: Time slots under operating hours are typed Normal or Extended, with Extended intended for overtime. Holidays are separate records linked to operating hours, not a time slot type.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/operating-hours.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: b0b24cbb33bab1e8f0952b6981d6d26b33c2818f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:operating-hours
+difficulty: 2
+created: '2026-12-11'
+status: active

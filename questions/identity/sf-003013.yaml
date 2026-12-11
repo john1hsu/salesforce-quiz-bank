@@ -1,0 +1,18 @@
+id: sf-003013
+product_area: identity
+true_statement: The Identity Only license is meant for employees who need SSO without CRM apps, while the External Identity license serves customers and partners.
+false_statement: The Identity Only license is meant for customers and partners who need SSO, while the External Identity license serves employees without CRM apps.
+explanation: Identity Only is an internal-user license for employee sign-in and app routing. External Identity is built for Experience Cloud sign-up and sign-in by external people. The false version swaps the audiences.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/identity-only-license.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 9481fe22b851256c86b09e1fc80b98813a1dfb0a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:identity-only-license
+- kt:external-identity-license
+difficulty: 1
+created: '2026-12-11'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003037
+product_area: automation
+true_statement: The Architects decision guide calls putting all of an object's automation into one large mega-flow an anti-pattern.
+false_statement: The Architects decision guide recommends putting all of an object's automation into one large mega-flow to control its order.
+explanation: The guide warns against the single mega-flow and suggests Flow Trigger Explorer to order several flows on the same object instead.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-builder.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 8dae100959873fdc07424265f85367629e05485e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-builder
+- kt:record-triggered-flow
+difficulty: 2
+created: '2026-12-11'
+status: active

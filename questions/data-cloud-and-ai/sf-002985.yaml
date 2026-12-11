@@ -1,0 +1,18 @@
+id: sf-002985
+product_area: data-cloud-and-ai
+true_statement: Pipeline Inspection shows Einstein opportunity scores as tiers, where High covers scores from 67 to 99.
+false_statement: Pipeline Inspection shows Einstein opportunity scores as tiers, where High covers scores from 80 to 99.
+explanation: Pipeline Inspection replaces the numeric score with High (67-99), Medium (34-66) and Low (1-33) tiers. A High band starting at 80 doesn't match those cut-offs.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-opportunity-scoring.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: f8b132097f9e9f58f6c2fead9b549f47f1d27f7b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-opportunity-scoring
+- kt:pipeline-inspection
+difficulty: 2
+created: '2026-12-11'
+status: active

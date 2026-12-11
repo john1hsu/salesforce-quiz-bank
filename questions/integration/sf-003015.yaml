@@ -1,0 +1,17 @@
+id: sf-003015
+product_area: integration
+true_statement: 'A canvas app URL should not contain a # character, because the fragment and everything after it is stripped during the authorization flow.'
+false_statement: A canvas app URL should not contain a ? character, because the query string and everything after it is stripped during the authorization flow.
+explanation: 'The documented gotcha concerns the URL fragment: anything from # onward is lost during authorization. Query strings are not the subject of that warning.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/canvas-apps.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: 28b645b0f6a83743233db731b1380df2cc74a055
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:canvas-apps
+difficulty: 2
+created: '2026-12-11'
+status: active

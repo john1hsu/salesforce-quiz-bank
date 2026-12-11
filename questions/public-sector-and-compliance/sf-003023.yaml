@@ -1,0 +1,18 @@
+id: sf-003023
+product_area: public-sector-and-compliance
+true_statement: Under the GLBA Safeguards Rule, unauthorized acquisition of unencrypted data about at least 500 consumers must be reported to the FTC within 30 days of discovery.
+false_statement: Under the GLBA Safeguards Rule, unauthorized acquisition of unencrypted data about at least 5,000 consumers must be reported to the FTC within 30 days of discovery.
+explanation: The notification trigger is 500 consumers. The 5,000 figure is the size below which institutions are exempt from some Safeguards Rule provisions, not the breach threshold.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/gramm-leach-bliley-act.md
+  commit: faa7253d3ae0001d7dd94a170ae23df599b4b77b
+  blob: a3181d64760de249930bfc6241a83c4ea043a02e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:gramm-leach-bliley-act
+- kt:data-breach-risk
+difficulty: 2
+created: '2026-12-11'
+status: active
