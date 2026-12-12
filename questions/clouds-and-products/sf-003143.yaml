@@ -1,0 +1,19 @@
+id: sf-003143
+product_area: clouds-and-products
+true_statement: Service Setup Assistant can configure queues, Email-to-Case, Omni-Channel, Knowledge and macros in one pass, though skipping license prerequisites can leave setup incomplete.
+false_statement: Service Setup Assistant configures only queues and Email-to-Case, so Omni-Channel, Knowledge and macros must always be set up separately.
+explanation: The assistant covers a broad set of service features, including Omni-Channel, Knowledge, macros, layouts and reports. Its caveat is that features needing extra licenses may not finish if prerequisites are skipped.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/service-cloud.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: fcfda5ef942c35bcec0dcc3a2a36920971aaf6af
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:service-cloud
+- kt:service-setup-assistant
+- kt:omni-channel
+difficulty: 2
+created: '2026-12-12'
+status: active

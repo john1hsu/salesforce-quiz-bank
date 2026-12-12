@@ -1,0 +1,18 @@
+id: sf-003146
+product_area: data-cloud-and-ai
+true_statement: The classic Agentforce builder in Setup remains available with no announced sunset date, and classic and new agents can coexist in one org.
+false_statement: The classic Agentforce builder in Setup was retired when the new Agentforce Builder launched, so classic agents must be rebuilt before they can run.
+explanation: Salesforce kept the classic builder alongside the new Agentforce Studio builder and announced no end date. Agents built either way can run side by side in the same org.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: e5b33a4de1a707e159cbcd05df33eb0df041b2b1
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce
+- kt:agent-development-lifecycle
+difficulty: 2
+created: '2026-12-12'
+status: active

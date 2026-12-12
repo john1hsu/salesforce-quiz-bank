@@ -1,0 +1,18 @@
+id: sf-003118
+product_area: platform-architecture
+true_statement: The Domain layer in Apex Enterprise Patterns comes from Martin Fowler's Domain Model pattern and doesn't cover DDD's bounded contexts or ubiquitous language.
+false_statement: The Domain layer in Apex Enterprise Patterns comes from Eric Evans' domain-driven design and covers DDD's bounded contexts and ubiquitous language.
+explanation: Trailhead builds the Apex Domain layer on Fowler's Domain Model pattern, wrapping trigger logic in domain classes. It shares the word 'domain' but not DDD's strategic patterns.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/domain-driven-design.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 50116ba5c83e6e2e4a13c08535615e56f833144f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:domain-driven-design
+- kt:apex-enterprise-patterns
+difficulty: 2
+created: '2026-12-12'
+status: active

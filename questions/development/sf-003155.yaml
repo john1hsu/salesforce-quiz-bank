@@ -1,0 +1,18 @@
+id: sf-003155
+product_area: development
+true_statement: Calls to System.debug are excluded from Apex code coverage calculations.
+false_statement: Calls to System.debug count as uncovered lines in Apex code coverage unless a test explicitly executes them.
+explanation: Salesforce leaves System.debug statements out of the coverage calculation, along with test classes and test methods. They neither help nor hurt the 75% figure.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-testing.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: d52c3ce27e56d2ee4af95f5fff416b83eccf4ba2
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-testing
+- kt:apex
+difficulty: 1
+created: '2026-12-12'
+status: active

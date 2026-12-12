@@ -1,0 +1,18 @@
+id: sf-003088
+product_area: data-model
+true_statement: If a CampaignMember is created with both a ContactId and a LeadId, only the contact is inserted as the member.
+false_statement: If a CampaignMember is created with both a ContactId and a LeadId, only the lead is inserted as the member.
+explanation: The CampaignMember reference says the contact wins when both IDs are sent. The lead ID is ignored for the new member, so the false version picks the wrong record.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/campaigns-and-campaign-members.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 6909c0c6243d95f6af9aec8c40acad729f778b9e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:campaigns-and-campaign-members
+- kt:polymorphic-relationships
+difficulty: 3
+created: '2026-12-12'
+status: active

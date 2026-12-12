@@ -1,0 +1,18 @@
+id: sf-003164
+product_area: devops-and-alm
+true_statement: Besides DORA metrics, the DevOps Center Analytics tab shows a dashboard of the last 30 days of Agentforce Vibes activity.
+false_statement: Besides DORA metrics, the DevOps Center Analytics tab shows a dashboard of the last 12 months of Agentforce Vibes activity.
+explanation: The Agentforce Vibes dashboard covers a rolling 30 days. Twelve months is far longer than the documented window.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/devops-center.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: ed05756cb12d28086b0ed52b831f9736cb942614
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:devops-center
+- kt:agentforce
+difficulty: 3
+created: '2026-12-12'
+status: active

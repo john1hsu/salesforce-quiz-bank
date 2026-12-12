@@ -1,0 +1,18 @@
+id: sf-003097
+product_area: development
+true_statement: SOQL has no SELECT * wildcard; you name fields or use FIELDS(ALL), which returns only fields the running user can access.
+false_statement: SOQL supports a SELECT * wildcard, which returns every field on the object regardless of the running user's field access.
+explanation: Trailhead lists the missing wildcard as a key difference from SQL, tied to the multi-tenant design. FIELDS(ALL) is the closest option, and it respects the user's field access.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/sql.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 41d9bae4123a2fc4f3db7de96dd61a92558e5b6f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:sql
+- kt:soql
+difficulty: 1
+created: '2026-12-12'
+status: active

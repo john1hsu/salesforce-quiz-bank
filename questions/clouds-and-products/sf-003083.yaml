@@ -1,0 +1,18 @@
+id: sf-003083
+product_area: clouds-and-products
+true_statement: To attach Web-to-Lead leads to a campaign, the form needs a hidden Campaign_ID input and a member_status input valid for that campaign.
+false_statement: To attach Web-to-Lead leads to a campaign, the form needs only a hidden Campaign_ID input; the member status defaults to the campaign's first value.
+explanation: Both hidden fields are required for campaign attribution. Salesforce Help warns that without a member status the lead isn't added to the campaign at all.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/web-to-lead.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 6dc9110c41ba3e1aba2105bc4b8fcda490c43c4e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:web-to-lead
+- kt:campaigns-and-campaign-members
+difficulty: 2
+created: '2026-12-12'
+status: active

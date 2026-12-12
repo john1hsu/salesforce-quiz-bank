@@ -1,0 +1,18 @@
+id: sf-003093
+product_area: development
+true_statement: Salesforce introduced the Apex null coalescing operator (??) in the Spring '24 release.
+false_statement: Salesforce introduced the Apex null coalescing operator (??) in the Winter '21 release.
+explanation: The ?? operator arrived in Spring '24 as part of that release's Apex additions. Winter '21 is when the safe navigation operator (?.) shipped, a different feature.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/null-coalescing-operator.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 319fbb0d36b0d8b2fe31eb90b193629e0dd70d0a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:null-coalescing-operator
+- kt:apex
+difficulty: 1
+created: '2026-12-12'
+status: active

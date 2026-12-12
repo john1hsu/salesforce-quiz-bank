@@ -1,0 +1,18 @@
+id: sf-003108
+product_area: identity
+true_statement: Through the forgot-password link, a Salesforce user can request a reset at most 10 times an hour and change the password at most 5 times an hour.
+false_statement: Through the forgot-password link, a Salesforce user can request a reset at most 5 times an hour and change the password at most 10 times an hour.
+explanation: Salesforce allows 10 reset requests and 5 completed password changes per hour through the self-service link. The false version swaps the two caps.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/password-reset.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 3db36203bb78ce49a4608c30536c0162345c086b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:password-reset
+- kt:password-policies
+difficulty: 2
+created: '2026-12-12'
+status: active

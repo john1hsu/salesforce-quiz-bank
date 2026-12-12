@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 3047,
- "active": 3047,
+ "count": 3144,
+ "active": 3144,
  "questions": [
   {
    "id": "sf-000001",
@@ -52087,6 +52087,1674 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/governor-limits.md"
+  },
+  {
+   "id": "sf-003069",
+   "area": "architecture-practice",
+   "t": "Martin Fowler notes that the top value on a story point scale really means \"too big\", so such stories should be split rather than estimated.",
+   "f": "Martin Fowler notes that the top value on a story point scale really means \"very complex\", so such stories should get extra discussion rather than being split.",
+   "x": "Fowler treats the highest point value as a signal that the story's size is unknown and it needs splitting. Keeping it whole and debating it hides the unknown and weakens forecasts.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:story-point-estimation",
+    "kt:user-stories"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/story-point-estimation.md"
+  },
+  {
+   "id": "sf-003070",
+   "area": "architecture-practice",
+   "t": "A DHS-hosted cost-forum presentation warns that translating story points into hours, such as 1 point equals 4 hours, removes the benefit of relative sizing.",
+   "f": "A DHS-hosted cost-forum presentation recommends translating story points into hours, such as 1 point equals 4 hours, so estimates can be compared across teams.",
+   "x": "The presentation lists converting points to hours as a failure mode because it throws away relative sizing. It also says points can't be benchmarked across teams, since each team defines its own.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:story-point-estimation",
+    "kt:project-estimation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/story-point-estimation.md"
+  },
+  {
+   "id": "sf-003071",
+   "area": "architecture-practice",
+   "t": "Salesforce's engineering teams advise planning the next sprint on \"Yesterday's Weather\", meaning the team's average velocity, while checking each person's true capacity.",
+   "f": "Salesforce's engineering teams advise planning the next sprint on \"Yesterday's Weather\", meaning the team's best-ever velocity, while checking each person's true capacity.",
+   "x": "Yesterday's Weather is the team's average velocity, adjusted for leave and other time away. Planning on a best-ever sprint would routinely overcommit the team.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:story-point-estimation",
+    "kt:scrum",
+    "kt:agile-delivery"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/story-point-estimation.md"
+  },
+  {
+   "id": "sf-003072",
+   "area": "architecture-practice",
+   "t": "Waterfall delivery fixes the scope and estimates time and resources against it, whereas agile fixes time and resources and lets scope flex.",
+   "f": "Waterfall delivery fixes time and resources and lets scope flex, whereas agile fixes the scope and estimates time and resources against it.",
+   "x": "In waterfall the scope is set up front and the schedule and staffing are estimated to deliver it. Agile reverses this, holding time and team constant while scope adjusts, so the false version swaps the two models.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:waterfall-delivery",
+    "kt:agile-delivery"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/waterfall-delivery.md"
+  },
+  {
+   "id": "sf-003073",
+   "area": "architecture-practice",
+   "t": "Trailhead suggests waterfall for small, predictable projects with fixed scope, time and cost that don't depend heavily on stakeholder feedback once started.",
+   "f": "Trailhead suggests waterfall for large, cross-functional products whose requirements depend heavily on stakeholder feedback once started.",
+   "x": "Trailhead points waterfall at small, predictable, fixed projects that need little feedback after kickoff. Large, cross-functional, feedback-driven products are where GSA says agile fits better.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:waterfall-delivery",
+    "kt:agile-delivery"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/waterfall-delivery.md"
+  },
+  {
+   "id": "sf-003074",
+   "area": "architecture-practice",
+   "t": "California's playbook describes a modular approach that keeps the waterfall lifecycle but ships scope in components across releases, making iterations of four weeks or less attainable.",
+   "f": "California's playbook describes a modular approach that keeps the waterfall lifecycle but ships scope in components across releases, making iterations of twelve weeks or less attainable.",
+   "x": "The modular hybrid splits scope into components delivered over several releases so iterations of four weeks or less become realistic, easing a move toward agile. Twelve weeks is not the figure the playbook gives.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:waterfall-delivery",
+    "kt:agile-delivery"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/waterfall-delivery.md"
+  },
+  {
+   "id": "sf-003075",
+   "area": "automation",
+   "t": "After the third consecutive poller failure, an External System Change-Triggered Flow is deactivated and must be fixed and reactivated manually.",
+   "f": "After the third consecutive poller failure, an External System Change-Triggered Flow pauses and reactivates itself automatically at the next polling interval.",
+   "x": "The poller retries up to three times in a row, then Salesforce deactivates the flow. Nothing restarts it on its own; an admin has to fix the cause and reactivate it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:external-system-change-triggered-flow",
+    "kt:flow-fault-handling"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/external-system-change-triggered-flow.md"
+  },
+  {
+   "id": "sf-003076",
+   "area": "automation",
+   "t": "For an External System Change-Triggered Flow, a poll response over 128,000 characters, counting data and metadata, exceeds the payload limit.",
+   "f": "For an External System Change-Triggered Flow, a poll response over 32,000 characters, counting data and metadata, exceeds the payload limit.",
+   "x": "The documented payload ceiling for a poll response is 128,000 characters including metadata. 32,000 understates it by a factor of four.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:external-system-change-triggered-flow",
+    "kt:mulesoft-for-flow-integration"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/external-system-change-triggered-flow.md"
+  },
+  {
+   "id": "sf-003077",
+   "area": "automation",
+   "t": "A MuleSoft for Flow connection can be created in Flow Builder or the Automation app, but it can be edited or deleted only in the Automation app.",
+   "f": "A MuleSoft for Flow connection can be created only in the Automation app, but it can be edited or deleted from either Flow Builder or the Automation app.",
+   "x": "Connections can be set up while building a flow or in the Automation Lightning app, yet editing and deleting happen only on the app's Connections tab. The false version reverses where each action is allowed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:external-system-change-triggered-flow",
+    "kt:automation-lightning-app",
+    "kt:flow-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/external-system-change-triggered-flow.md"
+  },
+  {
+   "id": "sf-003078",
+   "area": "automation",
+   "t": "Cancel Run in Monitor Workflow Services cancels only job parts that haven't started, and parts that already completed are not rolled back.",
+   "f": "Cancel Run in Monitor Workflow Services cancels every job part of the run, and parts that already completed are rolled back.",
+   "x": "Cancelling stops only the parts still waiting to start; finished parts keep their results. There is no rollback of completed work, so the false version overstates what Cancel Run does.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:monitor-workflow-services",
+    "kt:batch-management",
+    "kt:data-processing-engine"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/monitor-workflow-services.md"
+  },
+  {
+   "id": "sf-003079",
+   "area": "automation",
+   "t": "Batch Management doesn't let you run more than five batch jobs at the same time.",
+   "f": "Batch Management doesn't let you run more than fifty batch jobs at the same time.",
+   "x": "The documented concurrency cap for Batch Management is five jobs at once. Fifty is not the limit Salesforce gives.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:monitor-workflow-services",
+    "kt:batch-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/monitor-workflow-services.md"
+  },
+  {
+   "id": "sf-003080",
+   "area": "automation",
+   "t": "If records resubmitted from a Monitor Workflow Services run fail again, you resubmit them from the new batch job the resubmission created, not the original run.",
+   "f": "If records resubmitted from a Monitor Workflow Services run fail again, you resubmit them from the original run, since the resubmission doesn't create a new batch job.",
+   "x": "Submit Failed Records starts a new run, and a second failure must be handled from that new job. The original run can't resubmit those records again.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:monitor-workflow-services",
+    "kt:batch-management"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/monitor-workflow-services.md"
+  },
+  {
+   "id": "sf-003081",
+   "area": "clouds-and-products",
+   "t": "An org can capture up to 500 Web-to-Lead requests per day, and Salesforce Customer Support can raise that limit.",
+   "f": "An org can capture up to 50 Web-to-Lead requests per day, and Salesforce Customer Support can raise that limit.",
+   "x": "Salesforce Help puts the daily Web-to-Lead capture limit at 500, adjustable by Support. Fifty is far below the documented figure.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:web-to-lead",
+    "kt:sales-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/web-to-lead.md"
+  },
+  {
+   "id": "sf-003082",
+   "area": "clouds-and-products",
+   "t": "The Web-to-Lead daily limit resets at midnight UTC, and raising the limit mid-day doesn't release pending requests before the next reset.",
+   "f": "The Web-to-Lead daily limit resets at midnight in the org's default time zone, and raising the limit mid-day releases pending requests right away.",
+   "x": "The reset happens at midnight UTC, not local org time. A mid-day limit increase still leaves queued requests waiting until that reset.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:web-to-lead",
+    "kt:web-to-case"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/web-to-lead.md"
+  },
+  {
+   "id": "sf-003083",
+   "area": "clouds-and-products",
+   "t": "To attach Web-to-Lead leads to a campaign, the form needs a hidden Campaign_ID input and a member_status input valid for that campaign.",
+   "f": "To attach Web-to-Lead leads to a campaign, the form needs only a hidden Campaign_ID input; the member status defaults to the campaign's first value.",
+   "x": "Both hidden fields are required for campaign attribution. Salesforce Help warns that without a member status the lead isn't added to the campaign at all.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:web-to-lead",
+    "kt:campaigns-and-campaign-members"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/web-to-lead.md"
+  },
+  {
+   "id": "sf-003084",
+   "area": "data-cloud-and-ai",
+   "t": "NIST's AI Risk Management Framework organizes risk work into four functions: govern, map, measure and manage.",
+   "f": "NIST's AI Risk Management Framework organizes risk work into four functions: identify, protect, detect and respond.",
+   "x": "The AI RMF's four functions are govern, map, measure and manage. Identify, protect, detect and respond come from a different style of security framework, not the AI RMF.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:artificial-intelligence",
+    "kt:einstein-trust-layer"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/artificial-intelligence.md"
+  },
+  {
+   "id": "sf-003085",
+   "area": "data-cloud-and-ai",
+   "t": "The 1956 Dartmouth Summer Research Project on Artificial Intelligence, organized by John McCarthy, is widely regarded as the birth of AI as a research field.",
+   "f": "The 1966 Dartmouth Summer Research Project on Artificial Intelligence, organized by John McCarthy, is widely regarded as the birth of AI as a research field.",
+   "x": "Dartmouth dates the founding workshop to 1956. Moving it a decade later misplaces the event that launched AI research.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:artificial-intelligence",
+    "kt:computer-science"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/artificial-intelligence.md"
+  },
+  {
+   "id": "sf-003086",
+   "area": "data-cloud-and-ai",
+   "t": "On the Salesforce AI Associate exam, ethical considerations of AI carry the largest weight at 39%, ahead of data for AI at 36%.",
+   "f": "On the Salesforce AI Associate exam, AI capabilities in CRM carry the largest weight at 39%, ahead of data for AI at 36%.",
+   "x": "Ethics is the heaviest section at 39%, with data for AI at 36%. AI capabilities in CRM is the smallest section at just 8%.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:artificial-intelligence",
+    "kt:generative-ai"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/artificial-intelligence.md"
+  },
+  {
+   "id": "sf-003087",
+   "area": "data-model",
+   "t": "A Salesforce campaign hierarchy supports at most five levels, with child campaign metrics rolling up to their parents.",
+   "f": "A Salesforce campaign hierarchy supports at most three levels, with child campaign metrics rolling up to their parents.",
+   "x": "Campaign hierarchies can go five levels deep, letting a programme be reported as a whole and by tactic. Three levels understates the documented limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:campaigns-and-campaign-members",
+    "kt:standard-objects"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/campaigns-and-campaign-members.md"
+  },
+  {
+   "id": "sf-003088",
+   "area": "data-model",
+   "t": "If a CampaignMember is created with both a ContactId and a LeadId, only the contact is inserted as the member.",
+   "f": "If a CampaignMember is created with both a ContactId and a LeadId, only the lead is inserted as the member.",
+   "x": "The CampaignMember reference says the contact wins when both IDs are sent. The lead ID is ignored for the new member, so the false version picks the wrong record.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:campaigns-and-campaign-members",
+    "kt:polymorphic-relationships"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/campaigns-and-campaign-members.md"
+  },
+  {
+   "id": "sf-003089",
+   "area": "data-model",
+   "t": "An invalid CampaignMember status is silently replaced by the campaign's default status rather than causing an error.",
+   "f": "An invalid CampaignMember status causes the insert to fail with an error rather than being replaced by the campaign's default status.",
+   "x": "Salesforce quietly swaps an unrecognized status for the campaign's default. Only when there is no default is the value stored as given, with HasResponded left false.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:campaigns-and-campaign-members"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/campaigns-and-campaign-members.md"
+  },
+  {
+   "id": "sf-003090",
+   "area": "development",
+   "t": "Dynamic SOSL's Search.query() returns a list of lists of sObjects, one list per object type, in the order the RETURNING clause names them.",
+   "f": "Dynamic SOSL's Search.query() returns a single flat list of sObjects across all object types, sorted by search relevance.",
+   "x": "Search.query() gives back one inner list per object type, ordered to match RETURNING, just like inline SOSL. It doesn't merge results into one relevance-ranked list.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dynamic-apex",
+    "kt:sosl"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/dynamic-apex.md"
+  },
+  {
+   "id": "sf-003091",
+   "area": "development",
+   "t": "In dynamic Apex, searches that use WITH SNIPPET call Search.find(), which returns a Search.SearchResults object exposing each record and its highlighted snippet.",
+   "f": "In dynamic Apex, searches that use WITH SNIPPET call Search.query(), which returns a list of lists exposing each record and its highlighted snippet.",
+   "x": "Snippet searches go through Search.find() and its Search.SearchResults wrapper, which pairs each record with its snippet. Search.query() returns plain sObject lists without snippet data.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dynamic-apex",
+    "kt:sosl"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/dynamic-apex.md"
+  },
+  {
+   "id": "sf-003092",
+   "area": "development",
+   "t": "When populating a lookup with dynamic DML, set the parent ID on the foreign-key field itself, because an ID set on a nested parent sObject is ignored.",
+   "f": "When populating a lookup with dynamic DML, set the parent ID on a nested parent sObject, because an ID set on the foreign-key field itself is ignored.",
+   "x": "DML reads the parent from the foreign-key field such as AccountId. An Id placed inside a nested parent sObject has no effect, so the false version reverses which one counts.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dynamic-apex",
+    "kt:apex-dml",
+    "kt:external-id-fields"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/dynamic-apex.md"
+  },
+  {
+   "id": "sf-003093",
+   "area": "development",
+   "t": "Salesforce introduced the Apex null coalescing operator (??) in the Spring '24 release.",
+   "f": "Salesforce introduced the Apex null coalescing operator (??) in the Winter '21 release.",
+   "x": "The ?? operator arrived in Spring '24 as part of that release's Apex additions. Winter '21 is when the safe navigation operator (?.) shipped, a different feature.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:null-coalescing-operator",
+    "kt:apex"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/null-coalescing-operator.md"
+  },
+  {
+   "id": "sf-003094",
+   "area": "development",
+   "t": "In the Apex expression a ?? b, the right operand b is evaluated only when a is null.",
+   "f": "In the Apex expression a ?? b, both operands are always evaluated before Apex chooses which value to return.",
+   "x": "Apex evaluates the left side once and touches the right side only if it needs the fallback. That makes an expensive or side-effecting right operand safe to use.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:null-coalescing-operator",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/null-coalescing-operator.md"
+  },
+  {
+   "id": "sf-003095",
+   "area": "development",
+   "t": "The Apex ?? operator cannot be used inside a SOQL or SOSL bind expression such as :X??query; compute the value into a variable first.",
+   "f": "The Apex ?? operator can be used inside a SOQL or SOSL bind expression such as :X??query, so no separate variable is needed.",
+   "x": "Bind expressions don't accept the null coalescing operator. The fallback has to be resolved into a local variable before it is bound in the query.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:null-coalescing-operator",
+    "kt:static-soql",
+    "kt:soql"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/null-coalescing-operator.md"
+  },
+  {
+   "id": "sf-003096",
+   "area": "development",
+   "t": "SQL began at IBM as SEQUEL and was standardized by ANSI in 1986 and by ISO in 1987.",
+   "f": "SQL began at Oracle as SEQUEL and was standardized by ANSI in 1996 and by ISO in 1997.",
+   "x": "Chamberlin and Boyce created SEQUEL at IBM, and the language was standardized by ANSI in 1986 and ISO in 1987. The false version moves both the origin and the dates.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:sql",
+    "kt:relational-database"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/sql.md"
+  },
+  {
+   "id": "sf-003097",
+   "area": "development",
+   "t": "SOQL has no SELECT * wildcard; you name fields or use FIELDS(ALL), which returns only fields the running user can access.",
+   "f": "SOQL supports a SELECT * wildcard, which returns every field on the object regardless of the running user's field access.",
+   "x": "Trailhead lists the missing wildcard as a key difference from SQL, tied to the multi-tenant design. FIELDS(ALL) is the closest option, and it respects the user's field access.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:sql",
+    "kt:soql"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/sql.md"
+  },
+  {
+   "id": "sf-003098",
+   "area": "development",
+   "t": "In SOQL, the AS keyword isn't supported, and aliases work only in aggregate queries that use GROUP BY.",
+   "f": "In SOQL, the AS keyword is supported for aliasing any field, in both aggregate and non-aggregate queries.",
+   "x": "SOQL drops SQL's AS keyword entirely. Aliases are allowed only for aggregate results in GROUP BY queries, so general field aliasing doesn't carry over from SQL.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:sql",
+    "kt:soql"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/sql.md"
+  },
+  {
+   "id": "sf-003099",
+   "area": "devops-and-alm",
+   "t": "An org can have at most 1,000 entitlement processes, and each entitlement process can have at most 10 milestones.",
+   "f": "An org can have at most 1,000 entitlement processes, and each entitlement process can have at most 100 milestones.",
+   "x": "Salesforce caps each entitlement process at 10 milestones, alongside the 1,000-process org limit. One hundred milestones per process is ten times the real cap.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:entitlement-process-metadata",
+    "kt:entitlement-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/entitlement-process-metadata.md"
+  },
+  {
+   "id": "sf-003100",
+   "area": "devops-and-alm",
+   "t": "In EntitlementProcess metadata, a milestone time trigger with a negative timeLength is a warning, while a positive timeLength is a violation.",
+   "f": "In EntitlementProcess metadata, a milestone time trigger with a positive timeLength is a warning, while a negative timeLength is a violation.",
+   "x": "Negative lengths fire before the target time, so they act as warnings; positive lengths fire after it and are violations. The false version flips the sign convention.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:entitlement-process-metadata",
+    "kt:metadata-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/entitlement-process-metadata.md"
+  },
+  {
+   "id": "sf-003101",
+   "area": "devops-and-alm",
+   "t": "After an entitlement process is activated, you can't delete its milestones or create milestone actions; you create a new version instead.",
+   "f": "After an entitlement process is activated, you can still delete its milestones and create milestone actions without creating a new version.",
+   "x": "Activation partly locks the process, blocking milestone deletion and new milestone actions. Salesforce's workaround is a new process version with the changed milestone settings.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:entitlement-process-metadata",
+    "kt:entitlement-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/entitlement-process-metadata.md"
+  },
+  {
+   "id": "sf-003102",
+   "area": "devops-and-alm",
+   "t": "A pre-release scratch org can be created only from a pre-release trial Dev Hub org, while preview scratch orgs work from your normal Dev Hub.",
+   "f": "A pre-release scratch org can be created from your normal Dev Hub, while preview scratch orgs need a pre-release trial Dev Hub org.",
+   "x": "The Salesforce DX guide ties pre-release scratch orgs to a special pre-release trial Dev Hub, subject to availability. Preview scratch orgs need no special Dev Hub, so the false version swaps the two.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:pre-release-orgs",
+    "kt:scratch-orgs",
+    "kt:dev-hub"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/pre-release-orgs.md"
+  },
+  {
+   "id": "sf-003103",
+   "area": "devops-and-alm",
+   "t": "Salesforce says a pre-release build isn't built to handle scale and carries no Support service-level agreements.",
+   "f": "Salesforce says a pre-release build is built to handle production scale and carries the same Support service-level agreements as production.",
+   "x": "Pre-release orgs are early builds for learning and exploring, so Salesforce gives no scale guarantee and no Support SLAs. Treating them as production-grade misreads their purpose.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:pre-release-orgs",
+    "kt:salesforce-seasonal-releases"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/pre-release-orgs.md"
+  },
+  {
+   "id": "sf-003104",
+   "area": "devops-and-alm",
+   "t": "In the Winter '27 countdown, pre-release org sign-up opened on August 13, 2026, before the release notes came out on August 19.",
+   "f": "In the Winter '27 countdown, pre-release org sign-up opened on August 28, 2026, after the release notes and alongside the start of sandbox preview.",
+   "x": "Pre-release sign-up was the first milestone, on August 13, ahead of the release notes on August 19. Sandbox preview started later, on August 28.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:pre-release-orgs",
+    "kt:sandbox-preview",
+    "kt:salesforce-seasonal-releases"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/pre-release-orgs.md"
+  },
+  {
+   "id": "sf-003105",
+   "area": "identity",
+   "t": "Apps that authenticate with the username-password OAuth flow don't appear on the Connected Apps OAuth Usage page, so it isn't a complete inventory of API clients.",
+   "f": "Apps that authenticate with the device flow don't appear on the Connected Apps OAuth Usage page, so it isn't a complete inventory of API clients.",
+   "x": "Salesforce documents that username-password flow apps are left off the page. Device flow apps do show up there, and were in fact blocked under the 2025 uninstalled-app restriction.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:connected-apps-oauth-usage",
+    "kt:username-password-flow",
+    "kt:connected-apps"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/connected-apps-oauth-usage.md"
+  },
+  {
+   "id": "sf-003106",
+   "area": "identity",
+   "t": "The Approve Uninstalled Connected Apps permission was added automatically to the standard System Administrator profile, but not to custom or cloned profiles.",
+   "f": "The Approve Uninstalled Connected Apps permission was added automatically to the standard System Administrator profile and to every custom or cloned admin profile.",
+   "x": "Only the standard System Administrator profile got the permission automatically. Cloned and custom profiles lack it, which is why integration users on them can break until the app is installed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:connected-apps-oauth-usage",
+    "kt:permission-sets"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/connected-apps-oauth-usage.md"
+  },
+  {
+   "id": "sf-003107",
+   "area": "identity",
+   "t": "Salesforce has scheduled SOAP API login(), which depends on Use Any API Client, to retire in Summer '27.",
+   "f": "Salesforce has scheduled SOAP API login(), which depends on Use Any API Client, to retire in Winter '26.",
+   "x": "Salesforce steers new integrations away from SOAP login(), which is set to retire in Summer '27. Winter '26 is not the retirement release the guidance gives.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:connected-apps-oauth-usage",
+    "kt:api-access-control",
+    "kt:integration-security"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/connected-apps-oauth-usage.md"
+  },
+  {
+   "id": "sf-003108",
+   "area": "identity",
+   "t": "Through the forgot-password link, a Salesforce user can request a reset at most 10 times an hour and change the password at most 5 times an hour.",
+   "f": "Through the forgot-password link, a Salesforce user can request a reset at most 5 times an hour and change the password at most 10 times an hour.",
+   "x": "Salesforce allows 10 reset requests and 5 completed password changes per hour through the self-service link. The false version swaps the two caps.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:password-reset",
+    "kt:password-policies"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/password-reset.md"
+  },
+  {
+   "id": "sf-003109",
+   "area": "identity",
+   "t": "An admin resetting a locked-out user's password also unlocks the account and replaces the user's security token.",
+   "f": "An admin resetting a locked-out user's password leaves the account locked and keeps the user's existing security token.",
+   "x": "An admin reset unlocks the user and issues a new security token by email, except for API-only users. The false version claims neither effect happens.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:password-reset",
+    "kt:user-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/password-reset.md"
+  },
+  {
+   "id": "sf-003110",
+   "area": "identity",
+   "t": "The error \"Your password cannot be reset at this time\" usually means the one-day minimum password lifetime policy allows only one change per 24 hours.",
+   "f": "The error \"Your password cannot be reset at this time\" usually means the user has hit the lockout threshold for invalid login attempts.",
+   "x": "Salesforce traces this message to the minimum password lifetime setting, which limits changes to one per day. The fix is to wait or turn the policy off, not to unlock the user.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:password-reset",
+    "kt:password-policies"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/password-reset.md"
+  },
+  {
+   "id": "sf-003111",
+   "area": "integration",
+   "t": "The old LINK marketplace URL has redirected to the Commerce Cloud collection on AppExchange since 31 March 2023.",
+   "f": "The old LINK marketplace URL has redirected to the Commerce Cloud collection on the Salesforce Developers site since 31 March 2023.",
+   "x": "Salesforce moved all LINK apps, cartridges and headless integrations alike, to AppExchange. The redirect points to AppExchange's Commerce Cloud collection, not a developer site.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:link-cartridges",
+    "kt:appexchange"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/link-cartridges.md"
+  },
+  {
+   "id": "sf-003112",
+   "area": "integration",
+   "t": "Since early December 2022, LINK partners no longer need B2C Commerce integration certification and instead follow AppExchange security requirements.",
+   "f": "Since early December 2022, LINK partners must pass both B2C Commerce integration certification and the AppExchange security requirements.",
+   "x": "The B2C-specific certification stopped being required in late 2022 and AppExchange security requirements took its place. There is no longer a double gate.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:link-cartridges",
+    "kt:appexchange-security-review"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/link-cartridges.md"
+  },
+  {
+   "id": "sf-003113",
+   "area": "integration",
+   "t": "When a LINK cartridge supplies hooks, it must sit on the site cartridge path, not the Business Manager cartridge path.",
+   "f": "When a LINK cartridge supplies hooks, it must sit on the Business Manager cartridge path, not the site cartridge path.",
+   "x": "Hooks are resolved from the storefront site's cartridge path, so the cartridge has to be registered there. Putting it only on the Business Manager path would leave the hooks unused.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:link-cartridges",
+    "kt:business-manager",
+    "kt:b2c-commerce"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/link-cartridges.md"
+  },
+  {
+   "id": "sf-003114",
+   "area": "integration",
+   "t": "Heroku supports each Postgres major version for three years, while the PostgreSQL project itself supports a major version for five.",
+   "f": "Heroku supports each Postgres major version for five years, while the PostgreSQL project itself supports a major version for three.",
+   "x": "Heroku runs a shorter support clock than upstream: three years per major version against the project's five. The false version swaps the two durations.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:postgresql",
+    "kt:heroku-postgres"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/postgresql.md"
+  },
+  {
+   "id": "sf-003115",
+   "area": "integration",
+   "t": "Three months after Heroku deprecates a Postgres major version, new databases can't be created on it, and forced upgrades are scheduled at five months.",
+   "f": "Three months after Heroku deprecates a Postgres major version, forced upgrades are scheduled, and new databases can't be created on it after five months.",
+   "x": "Heroku first stops new databases on the deprecated version at three months, schedules forced upgrades at five, and restricts access at six. The false version reverses the first two steps.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:postgresql",
+    "kt:heroku-postgres"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/postgresql.md"
+  },
+  {
+   "id": "sf-003116",
+   "area": "integration",
+   "t": "Data 360 PostgreSQL connections offer only basic authentication, so Salesforce's guidance points to a dedicated, least-privilege database user scoped by schema.",
+   "f": "Data 360 PostgreSQL connections offer only OAuth 2.0 authentication, so Salesforce's guidance points to a dedicated, least-privilege database user scoped by schema.",
+   "x": "The connector takes a username and password and nothing else, which is why a narrowly scoped user matters. OAuth 2.0 isn't an option for this connection.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:postgresql",
+    "kt:data-cloud",
+    "kt:data-streams"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/postgresql.md"
+  },
+  {
+   "id": "sf-003117",
+   "area": "platform-architecture",
+   "t": "In domain-driven design, a bounded context is a boundary inside which one model and one language apply, so a term can mean something different elsewhere.",
+   "f": "In domain-driven design, an aggregate is a boundary inside which one model and one language apply, so a term can mean something different elsewhere.",
+   "x": "The bounded context is the strategic pattern that scopes a model and its vocabulary. Aggregates are tactical building blocks that guard data integrity inside a model, not language boundaries.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:domain-driven-design",
+    "kt:software-architecture"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/domain-driven-design.md"
+  },
+  {
+   "id": "sf-003118",
+   "area": "platform-architecture",
+   "t": "The Domain layer in Apex Enterprise Patterns comes from Martin Fowler's Domain Model pattern and doesn't cover DDD's bounded contexts or ubiquitous language.",
+   "f": "The Domain layer in Apex Enterprise Patterns comes from Eric Evans' domain-driven design and covers DDD's bounded contexts and ubiquitous language.",
+   "x": "Trailhead builds the Apex Domain layer on Fowler's Domain Model pattern, wrapping trigger logic in domain classes. It shares the word 'domain' but not DDD's strategic patterns.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:domain-driven-design",
+    "kt:apex-enterprise-patterns"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/domain-driven-design.md"
+  },
+  {
+   "id": "sf-003119",
+   "area": "platform-architecture",
+   "t": "In Salesforce's IT service management example of DDD, incident management is a core domain, knowledge management is supporting, and logging is generic.",
+   "f": "In Salesforce's IT service management example of DDD, knowledge management is a core domain, incident management is supporting, and logging is generic.",
+   "x": "Salesforce's architects classify incident management as the core, differentiating domain, with knowledge management as supporting. The false version swaps those two.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:domain-driven-design",
+    "kt:org-strategy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/domain-driven-design.md"
+  },
+  {
+   "id": "sf-003120",
+   "area": "platform-architecture",
+   "t": "In the Query Plan tool, a plan's Cost is measured against the selectivity threshold, and a top plan with a cost above 1 means a full table scan.",
+   "f": "In the Query Plan tool, a plan's Cost is measured against the selectivity threshold, and a top plan with a cost below 1 means a full table scan.",
+   "x": "Cost is relative to the selectivity threshold, so values above 1 are non-selective and the optimizer falls back to scanning the table. A cost below 1 indicates a selective plan.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:query-plan-tool",
+    "kt:query-optimizer-selectivity",
+    "kt:large-data-volumes"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/query-plan-tool.md"
+  },
+  {
+   "id": "sf-003121",
+   "area": "platform-architecture",
+   "t": "The Developer Console Query Plan button is off by default and appears only after Enable Query Plan is set to true under Help > Preferences.",
+   "f": "The Developer Console Query Plan button is on by default and can be hidden by setting Enable Query Plan to false under Help > Preferences.",
+   "x": "The tool ships switched off in the Developer Console. A developer has to turn on Enable Query Plan in Preferences before the button shows up in the Query Editor tab.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:query-plan-tool",
+    "kt:developer-console"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/query-plan-tool.md"
+  },
+  {
+   "id": "sf-003122",
+   "area": "platform-architecture",
+   "t": "The REST API Query resource returns query plans when called with an explain parameter, accepting a SOQL string or the ID of a report or list view.",
+   "f": "The REST API Query resource returns query plans when called with an explain parameter, but it accepts only a SOQL string, not report or list view IDs.",
+   "x": "The explain option can analyze a SOQL statement, a report or a list view by ID, which makes it handy for scripted checks. The false version drops the report and list view support.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:query-plan-tool",
+    "kt:rest-api",
+    "kt:soql"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/query-plan-tool.md"
+  },
+  {
+   "id": "sf-003123",
+   "area": "platform-architecture",
+   "t": "In Salesforce Archive, purge policies override archive retention dates for erasure requests, and purged data cannot be recovered.",
+   "f": "In Salesforce Archive, purge policies override archive retention dates for erasure requests, and purged data can be restored by unarchiving it.",
+   "x": "Purging is the erasure tool for requests such as GDPR's right to be forgotten, and it is permanent. Unarchive brings back archived records, not purged ones.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-archive",
+    "kt:general-data-protection-regulation",
+    "kt:privacy-center"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/salesforce-archive.md"
+  },
+  {
+   "id": "sf-003124",
+   "area": "platform-architecture",
+   "t": "Salesforce Archive's legal hold freezes records involved in active litigation so that retention rules don't delete them.",
+   "f": "Salesforce Archive's legal hold moves records involved in active litigation back into production so that users can edit them.",
+   "x": "Legal hold preserves archived records by stopping retention-based deletion while litigation is open. It doesn't unarchive or unlock them for editing.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-archive",
+    "kt:data-governance"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/salesforce-archive.md"
+  },
+  {
+   "id": "sf-003125",
+   "area": "platform-architecture",
+   "t": "Trailhead says a Salesforce Archive policy's retention period can extend for up to 99 years.",
+   "f": "Trailhead says a Salesforce Archive policy's retention period can extend for up to 10 years.",
+   "x": "The Trailhead unit gives 99 years as the maximum retention, after which Archive removes the data automatically. Ten years understates the documented ceiling.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-archive",
+    "kt:archiving-strategy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/salesforce-archive.md"
+  },
+  {
+   "id": "sf-003126",
+   "area": "public-sector-and-compliance",
+   "t": "The EU's Digital Operational Resilience Act, Regulation (EU) 2022/2554, has applied since 17 January 2025.",
+   "f": "The EU's Digital Operational Resilience Act, Regulation (EU) 2022/2554, has applied since 17 October 2024.",
+   "x": "DORA was adopted in December 2022 and became applicable on 17 January 2025. October 2024 is not its application date.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:dora",
+    "kt:security-compliance-frameworks"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/dora.md"
+  },
+  {
+   "id": "sf-003127",
+   "area": "public-sector-and-compliance",
+   "t": "DORA requires advanced penetration testing by certified testers at least every three years as part of digital operational resilience testing.",
+   "f": "DORA requires advanced penetration testing by certified testers at least once a year as part of digital operational resilience testing.",
+   "x": "The regulation sets a cadence of at least every three years for advanced penetration testing. Annual testing is stricter than what DORA mandates.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:dora",
+    "kt:penetration-testing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/dora.md"
+  },
+  {
+   "id": "sf-003128",
+   "area": "public-sector-and-compliance",
+   "t": "Under DORA, each critical ICT third-party provider is assigned a Lead Overseer drawn from the European Supervisory Authorities: EBA, EIOPA and ESMA.",
+   "f": "Under DORA, each critical ICT third-party provider is assigned a Lead Overseer drawn from the national competent authorities of the provider's home Member State.",
+   "x": "Oversight of critical ICT providers is direct at EU level, led by one of the three ESAs with a Joint Examination Team. National authorities handle penalties for financial entities, not this oversight.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:dora",
+    "kt:shared-responsibility-model"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/dora.md"
+  },
+  {
+   "id": "sf-003129",
+   "area": "public-sector-and-compliance",
+   "t": "Under FERPA, an institution must let parents or eligible students inspect requested education records within 45 days of the request.",
+   "f": "Under FERPA, an institution must let parents or eligible students inspect requested education records within 10 days of the request.",
+   "x": "The FERPA regulations give institutions 45 days to comply with an inspection request. Ten days is far shorter than the law requires.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:ferpa",
+    "kt:education-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/ferpa.md"
+  },
+  {
+   "id": "sf-003130",
+   "area": "public-sector-and-compliance",
+   "t": "FERPA rights transfer from parents to the student once the student turns 18 or attends a postsecondary institution.",
+   "f": "FERPA rights transfer from parents to the student once the student turns 21 or graduates from a postsecondary institution.",
+   "x": "A student becomes an eligible student at 18 or on entering postsecondary education, and the parents' rights pass to them then. Neither 21 nor graduation is the trigger.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:ferpa",
+    "kt:security-compliance-frameworks"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/ferpa.md"
+  },
+  {
+   "id": "sf-003131",
+   "area": "public-sector-and-compliance",
+   "t": "The Department of Education's cloud FAQ says FERPA doesn't require student records to be stored in the US, though it treats US storage as a best practice.",
+   "f": "The Department of Education's cloud FAQ says FERPA requires student records to be stored in the US, so offshore hosting breaks the school-official exception.",
+   "x": "FERPA has no data-residency rule; the FAQ only recommends US storage for sensitive records. The school-official exception turns on function, direct control and redisclosure limits, not location.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:ferpa",
+    "kt:education-cloud"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/ferpa.md"
+  },
+  {
+   "id": "sf-003132",
+   "area": "public-sector-and-compliance",
+   "t": "ISO 31000:2018 offers risk management guidelines rather than requirements, so organizations cannot be certified against it.",
+   "f": "ISO 31000:2018 sets risk management requirements, so organizations can be certified against it by an accredited body.",
+   "x": "ISO 31000 is a guidance standard; it can shape audit programmes, but nobody is ISO 31000 certified. Certifiable management-system standards such as ISO/IEC 27001 work differently.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:risk-management",
+    "kt:governance-risk-and-compliance"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/risk-management.md"
+  },
+  {
+   "id": "sf-003133",
+   "area": "public-sector-and-compliance",
+   "t": "NIST SP 800-39 frames information security risk management as four linked activities: frame, assess, respond and monitor.",
+   "f": "NIST SP 800-39 frames information security risk management as four linked activities: identify, analyze, treat and accept.",
+   "x": "SP 800-39's cycle is frame, assess, respond and monitor, applied across three organizational tiers. The false list borrows generic terms that are not the publication's four activities.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:risk-management",
+    "kt:nist-risk-management-framework",
+    "kt:continuous-monitoring"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/risk-management.md"
+  },
+  {
+   "id": "sf-003134",
+   "area": "public-sector-and-compliance",
+   "t": "NIST SP 800-39 places the decision on organizational risk tolerance at the top, organization tier rather than leaving it to each system owner.",
+   "f": "NIST SP 800-39 places the decision on organizational risk tolerance at the information system tier, leaving it to each system owner.",
+   "x": "Setting and communicating risk tolerance is a central top-tier task in SP 800-39, so systems score risk consistently. Delegating it to each system owner is what the guidance avoids.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:risk-management",
+    "kt:information-security"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/risk-management.md"
+  },
+  {
+   "id": "sf-003135",
+   "area": "security-and-sharing",
+   "t": "In MTA-STS testing mode, mail may still be delivered to a host that fails the policy checks, but the failures should be reported through TLS reporting.",
+   "f": "In MTA-STS testing mode, the sender must not deliver to a host that fails the policy checks, and the failures should be reported through TLS reporting.",
+   "x": "Testing mode lets delivery continue while failures are reported, which is why Microsoft advises starting there. Refusing delivery on failure is what enforce mode does.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:mta-sts",
+    "kt:smtp-tls-reporting"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/mta-sts.md"
+  },
+  {
+   "id": "sf-003136",
+   "area": "security-and-sharing",
+   "t": "An MTA-STS policy's max_age is given in seconds and capped at 31,557,600, which is about one year.",
+   "f": "An MTA-STS policy's max_age is given in seconds and capped at 86,400, which is about one day.",
+   "x": "RFC 8461 caps max_age at 31,557,600 seconds, roughly a year. A day is how often the RFC suggests senders refresh the policy, not the max_age ceiling.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:mta-sts",
+    "kt:email-security"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/mta-sts.md"
+  },
+  {
+   "id": "sf-003137",
+   "area": "security-and-sharing",
+   "t": "When a sending server also does DANE, a passing MTA-STS check must not override a failing DANE validation.",
+   "f": "When a sending server also does DANE, a passing MTA-STS check overrides a failing DANE validation, so the message is delivered.",
+   "x": "RFC 8461 says DANE failures win: MTA-STS success can't rescue a host that fails DANE validation. The false version reverses that precedence.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:mta-sts",
+    "kt:dane",
+    "kt:transport-layer-security"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/mta-sts.md"
+  },
+  {
+   "id": "sf-003138",
+   "area": "security-and-sharing",
+   "t": "NIST IR 8547 says NIST will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow it under NIST standards after 2035.",
+   "f": "NIST IR 8547 says NIST will deprecate quantum-vulnerable public-key cryptography after 2035 and disallow it under NIST standards after 2040.",
+   "x": "The NIST timeline marks RSA, ECDSA and similar schemes as deprecated after 2030 and disallowed after 2035. The false version pushes both milestones five years later.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:post-quantum-cryptography",
+    "kt:cryptography"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/post-quantum-cryptography.md"
+  },
+  {
+   "id": "sf-003139",
+   "area": "security-and-sharing",
+   "t": "NIST chose HQC in March 2025 as a backup KEM to ML-KEM because it uses error-correcting codes instead of structured lattices.",
+   "f": "NIST chose HQC in March 2025 as a replacement for ML-KEM because it uses structured lattices instead of error-correcting codes.",
+   "x": "HQC is a backup built on different mathematics, error-correcting codes, so a flaw in lattices wouldn't break both. NIST still recommends ML-KEM for general encryption.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:post-quantum-cryptography",
+    "kt:crypto-agility"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/post-quantum-cryptography.md"
+  },
+  {
+   "id": "sf-003140",
+   "area": "security-and-sharing",
+   "t": "Harvest now, decrypt later threatens key exchange because recorded traffic can be decrypted later, while digital signatures aren't exposed to that attack.",
+   "f": "Harvest now, decrypt later threatens digital signatures because recorded signatures can be forged later, while key exchange isn't exposed to that attack.",
+   "x": "Captured ciphertext can be broken once a quantum computer exists, so confidentiality of key exchange is the immediate risk. Signatures aren't exposed this way, though NIST still wants their slow transition started.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:post-quantum-cryptography",
+    "kt:harvest-now-decrypt-later",
+    "kt:transport-layer-security"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/post-quantum-cryptography.md"
+  },
+  {
+   "id": "sf-003141",
+   "area": "clouds-and-products",
+   "t": "An entitlement process must be activated before it can be applied to an entitlement.",
+   "f": "An entitlement process can be applied to an entitlement while still inactive, and it activates automatically on the first case.",
+   "x": "Trailhead requires the entitlement process to be active before you link it to an entitlement. There is no automatic activation when a case arrives.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:service-cloud",
+    "kt:entitlement-management"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/service-cloud.md"
+  },
+  {
+   "id": "sf-003142",
+   "area": "clouds-and-products",
+   "t": "Salesforce now markets Service Cloud as Agentforce Service, and its product pages describe it as formerly Service Cloud.",
+   "f": "Salesforce now markets Service Cloud as Agentforce Contact Center, and its product pages describe it as formerly Service Cloud.",
+   "x": "The product's current marketing name is Agentforce Service. Agentforce Contact Center is a separate add-on for contact-center scale, not the renamed product.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:service-cloud",
+    "kt:agentforce"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/service-cloud.md"
+  },
+  {
+   "id": "sf-003143",
+   "area": "clouds-and-products",
+   "t": "Service Setup Assistant can configure queues, Email-to-Case, Omni-Channel, Knowledge and macros in one pass, though skipping license prerequisites can leave setup incomplete.",
+   "f": "Service Setup Assistant configures only queues and Email-to-Case, so Omni-Channel, Knowledge and macros must always be set up separately.",
+   "x": "The assistant covers a broad set of service features, including Omni-Channel, Knowledge, macros, layouts and reports. Its caveat is that features needing extra licenses may not finish if prerequisites are skipped.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:service-cloud",
+    "kt:service-setup-assistant",
+    "kt:omni-channel"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/service-cloud.md"
+  },
+  {
+   "id": "sf-003144",
+   "area": "data-cloud-and-ai",
+   "t": "The Agentforce employee agent, which helps users find data and carry out tasks in their workflow, is the product formerly known as Einstein Copilot.",
+   "f": "The Agentforce Service Agent, which answers customers in self-service channels, is the product formerly known as Einstein Copilot.",
+   "x": "Einstein Copilot was the employee-facing assistant inside the CRM, and it became the Agentforce employee agent. Service Agent is a customer-facing prebuilt agent type, not the renamed Copilot.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce",
+    "kt:salesforce-platform"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce.md"
+  },
+  {
+   "id": "sf-003145",
+   "area": "data-cloud-and-ai",
+   "t": "In Agent Script, transitions between subagents are one-way and discard the prompt assembled so far.",
+   "f": "In Agent Script, transitions between subagents return to the caller afterwards and keep the prompt assembled so far.",
+   "x": "A transition hands control to another subagent without coming back, and the partially built prompt is thrown away. The false version describes a call-and-return model that Agent Script doesn't use.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce",
+    "kt:agent-script",
+    "kt:atlas-reasoning-engine"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce.md"
+  },
+  {
+   "id": "sf-003146",
+   "area": "data-cloud-and-ai",
+   "t": "The classic Agentforce builder in Setup remains available with no announced sunset date, and classic and new agents can coexist in one org.",
+   "f": "The classic Agentforce builder in Setup was retired when the new Agentforce Builder launched, so classic agents must be rebuilt before they can run.",
+   "x": "Salesforce kept the classic builder alongside the new Agentforce Studio builder and announced no end date. Agents built either way can run side by side in the same org.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:agentforce",
+    "kt:agent-development-lifecycle"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce.md"
+  },
+  {
+   "id": "sf-003147",
+   "area": "data-model",
+   "t": "For lookup skew on a catch-all value, Salesforce suggests a picklist when only a few values are needed and no related data is required, because a picklist takes no lock.",
+   "f": "For lookup skew on a catch-all value, Salesforce suggests a master-detail relationship when only a few values are needed, because master-detail takes no lock.",
+   "x": "Lookups lock their target on every save; replacing a low-cardinality lookup with a picklist removes that lock entirely. Master-detail fields lock their parent too, so they don't solve the problem.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-skew",
+    "kt:record-locking",
+    "kt:lookup-vs-master-detail"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/data-skew.md"
+  },
+  {
+   "id": "sf-003148",
+   "area": "data-model",
+   "t": "Salesforce's lookup skew guidance gives no numeric threshold, unlike the 10,000-record figure it gives for parent-child and ownership skew.",
+   "f": "Salesforce's lookup skew guidance sets a threshold of 10,000 records per lookup value, the same figure it gives for parent-child and ownership skew.",
+   "x": "Only parent-child and ownership skew come with the 10,000 figure; the lookup skew guidance uses an example of about 166,000 records per value but sets no threshold.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-skew",
+    "kt:large-data-volumes"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/data-skew.md"
+  },
+  {
+   "id": "sf-003149",
+   "area": "data-model",
+   "t": "Salesforce has no dedicated tool for finding lookup skew, so teams review lookup fields on high-volume objects with heavy concurrent inserts or updates.",
+   "f": "Salesforce provides a dedicated Lookup Skew Analyzer in Setup that flags lookup values referenced by too many records.",
+   "x": "The guidance says there's no built-in detector; you focus on busy, high-volume objects and analyze their lookup values yourself. The Setup analyzer in the false version doesn't exist per the article.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-skew",
+    "kt:record-locking"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/data-skew.md"
+  },
+  {
+   "id": "sf-003150",
+   "area": "data-model",
+   "t": "Relative date literals such as \"last 90 days\" can't be used as roll-up summary filter criteria, and neither can multi-select picklists.",
+   "f": "Relative date literals such as \"last 90 days\" can be used as roll-up summary filter criteria, though multi-select picklists can't.",
+   "x": "Gearset lists relative date literals among the unsupported roll-up filter criteria, alongside long text areas, multi-select picklists and cross-object formulas. Only fixed criteria work.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:roll-up-summary-field",
+    "kt:object-relationships"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/roll-up-summary-field.md"
+  },
+  {
+   "id": "sf-003151",
+   "area": "data-model",
+   "t": "Once a roll-up summary field is saved, its summarized detail object can't be changed.",
+   "f": "Once a roll-up summary field is saved, its summarized detail object can still be switched to another child object.",
+   "x": "The summarized object is locked in when the roll-up is created, and referenced fields can't be deleted while it exists. Choosing a different child means building a new field.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:roll-up-summary-field",
+    "kt:lookup-vs-master-detail"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/roll-up-summary-field.md"
+  },
+  {
+   "id": "sf-003152",
+   "area": "data-model",
+   "t": "In Metadata API, a roll-up summary CustomField may leave summarizedField empty only when its summaryOperation is Count.",
+   "f": "In Metadata API, a roll-up summary CustomField may leave summarizedField empty only when its summaryOperation is Sum.",
+   "x": "A count tallies child records, so it needs no field to aggregate. Sum, Min and Max all aggregate a specific detail field, so they require summarizedField.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:roll-up-summary-field",
+    "kt:metadata-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/roll-up-summary-field.md"
+  },
+  {
+   "id": "sf-003153",
+   "area": "development",
+   "t": "Test.startTest() and Test.stopTest() can each be called only once per Apex test method.",
+   "f": "Test.startTest() and Test.stopTest() can each be called up to five times per Apex test method, giving fresh limits each time.",
+   "x": "The Apex guide allows a single startTest/stopTest block per test method. Code that needs several fresh limit contexts must be split into separate test methods.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-testing",
+    "kt:governor-limits"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-testing.md"
+  },
+  {
+   "id": "sf-003154",
+   "area": "development",
+   "t": "If a batch job's execute method throws an unhandled exception during Test.stopTest(), its finish method doesn't run in test context.",
+   "f": "If a batch job's execute method throws an unhandled exception during Test.stopTest(), its finish method still runs in test context.",
+   "x": "An unhandled exception halts the synchronous replay of async work at stopTest, so later steps such as finish are skipped. Tests of error paths must account for that.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-testing",
+    "kt:asynchronous-apex"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-testing.md"
+  },
+  {
+   "id": "sf-003155",
+   "area": "development",
+   "t": "Calls to System.debug are excluded from Apex code coverage calculations.",
+   "f": "Calls to System.debug count as uncovered lines in Apex code coverage unless a test explicitly executes them.",
+   "x": "Salesforce leaves System.debug statements out of the coverage calculation, along with test classes and test methods. They neither help nor hurt the 75% figure.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-testing",
+    "kt:apex"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-testing.md"
+  },
+  {
+   "id": "sf-003156",
+   "area": "development",
+   "t": "In an Apex trigger, Trigger.newMap is available in before update and in after insert, update and undelete, but not in before insert.",
+   "f": "In an Apex trigger, Trigger.newMap is available in before insert and before update, but not in any after context.",
+   "x": "Before insert records have no Ids yet, so there is no newMap there; it exists in before update and the after insert, update and undelete contexts. The false version gets both sides wrong.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-triggers",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-triggers.md"
+  },
+  {
+   "id": "sf-003157",
+   "area": "development",
+   "t": "In an Apex after trigger, the records that fired the trigger are read-only, so after triggers are the place to change other records.",
+   "f": "In an Apex after trigger, the records that fired the trigger can be edited in Trigger.new and are saved without extra DML.",
+   "x": "Only before triggers let you change Trigger.new values that persist automatically. In after triggers those records are read-only, and the trigger works on related records instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-triggers",
+    "kt:order-of-execution"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-triggers.md"
+  },
+  {
+   "id": "sf-003158",
+   "area": "development",
+   "t": "Field history isn't written until an Apex trigger finishes, and fields with invalid values, such as a formula dividing by zero, appear as null in trigger context.",
+   "f": "Field history is written before an Apex trigger runs, and fields with invalid values, such as a formula dividing by zero, cause the trigger to throw an exception.",
+   "x": "Field history rows are recorded only after the trigger completes, and invalid field values show up as null in Trigger.new or Trigger.old rather than raising errors.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-triggers",
+    "kt:order-of-execution"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-triggers.md"
+  },
+  {
+   "id": "sf-003159",
+   "area": "devops-and-alm",
+   "t": "A change set can't delete or rename a component, so deletions are done by hand in the target org.",
+   "f": "A change set can delete or rename a component if the change is marked as destructive before upload.",
+   "x": "Change sets only add and update metadata. Deleting, or renaming by deleting the old component, has to happen manually in the target org.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:change-sets",
+    "kt:application-lifecycle-management"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/change-sets.md"
+  },
+  {
+   "id": "sf-003160",
+   "area": "devops-and-alm",
+   "t": "An uploaded change set can't be edited; to add a missing component you clone it, add the component and upload the clone.",
+   "f": "An uploaded change set can still be edited in the source org, and adding a missing component updates the inbound copy automatically.",
+   "x": "Once uploaded, a change set is frozen. Salesforce's fix for a missed dependency is to clone the set, add what's missing and upload again.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:change-sets",
+    "kt:environment-strategy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/change-sets.md"
+  },
+  {
+   "id": "sf-003161",
+   "area": "devops-and-alm",
+   "t": "While an inbound change set deploys, the target org's records can still be read and written, but metadata can't be changed in Setup.",
+   "f": "While an inbound change set deploys, the target org is fully locked, so neither records nor metadata can be changed until it finishes.",
+   "x": "The deployment lock applies to metadata changes in Setup. Users can keep reading and writing records during the deploy.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:change-sets",
+    "kt:metadata-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/change-sets.md"
+  },
+  {
+   "id": "sf-003162",
+   "area": "devops-and-alm",
+   "t": "In DevOps Center, back sync brings a development environment up to date with changes that have already reached the first pipeline stage.",
+   "f": "In DevOps Center, back sync pushes a development environment's uncommitted changes straight into the production stage, skipping earlier stages.",
+   "x": "Back sync flows changes backwards from the first stage into a developer's environment so it stays current. It never bypasses the pipeline's promotion path.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:devops-center",
+    "kt:source-tracking"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/devops-center.md"
+  },
+  {
+   "id": "sf-003163",
+   "area": "devops-and-alm",
+   "t": "DevOps Center's Governance feature, which sets policies for developers and coding agents and monitors agent activity, is still labeled Beta.",
+   "f": "DevOps Center's Governance feature, which sets policies for developers and coding agents and monitors agent activity, is generally available.",
+   "x": "Salesforce Help still marks Governance as Beta in Winter '27. Testing and quality gates are the parts that are on by default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:devops-center",
+    "kt:agentforce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/devops-center.md"
+  },
+  {
+   "id": "sf-003164",
+   "area": "devops-and-alm",
+   "t": "Besides DORA metrics, the DevOps Center Analytics tab shows a dashboard of the last 30 days of Agentforce Vibes activity.",
+   "f": "Besides DORA metrics, the DevOps Center Analytics tab shows a dashboard of the last 12 months of Agentforce Vibes activity.",
+   "x": "The Agentforce Vibes dashboard covers a rolling 30 days. Twelve months is far longer than the documented window.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:devops-center",
+    "kt:agentforce"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/devops-center.md"
+  },
+  {
+   "id": "sf-003165",
+   "area": "devops-and-alm",
+   "t": "A single Metadata API deployment can contain at most 45,000 custom fields, counted across the CustomObject and CustomField sections of the manifest.",
+   "f": "A single Metadata API deployment can contain at most 10,000 custom fields, counted across the CustomObject and CustomField sections of the manifest.",
+   "x": "The custom field cap per deployment is 45,000. The 10,000 figure is the separate limit on files per deploy or retrieve, not on custom fields.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:metadata-api",
+    "kt:package-xml-manifest"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/metadata-api.md"
   }
  ]
 }

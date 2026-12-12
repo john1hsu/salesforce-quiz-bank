@@ -1,0 +1,18 @@
+id: sf-003150
+product_area: data-model
+true_statement: Relative date literals such as "last 90 days" can't be used as roll-up summary filter criteria, and neither can multi-select picklists.
+false_statement: Relative date literals such as "last 90 days" can be used as roll-up summary filter criteria, though multi-select picklists can't.
+explanation: Gearset lists relative date literals among the unsupported roll-up filter criteria, alongside long text areas, multi-select picklists and cross-object formulas. Only fixed criteria work.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/roll-up-summary-field.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 28aeb5785f5794844bfe6088ece937e5c74e58b0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:roll-up-summary-field
+- kt:object-relationships
+difficulty: 2
+created: '2026-12-12'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003099
+product_area: devops-and-alm
+true_statement: An org can have at most 1,000 entitlement processes, and each entitlement process can have at most 10 milestones.
+false_statement: An org can have at most 1,000 entitlement processes, and each entitlement process can have at most 100 milestones.
+explanation: Salesforce caps each entitlement process at 10 milestones, alongside the 1,000-process org limit. One hundred milestones per process is ten times the real cap.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/entitlement-process-metadata.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 624edf71232ef8b14838dec8827056c40a0d2f62
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:entitlement-process-metadata
+- kt:entitlement-management
+difficulty: 2
+created: '2026-12-12'
+status: active

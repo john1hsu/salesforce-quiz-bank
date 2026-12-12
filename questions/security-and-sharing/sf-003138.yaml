@@ -1,0 +1,18 @@
+id: sf-003138
+product_area: security-and-sharing
+true_statement: NIST IR 8547 says NIST will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow it under NIST standards after 2035.
+false_statement: NIST IR 8547 says NIST will deprecate quantum-vulnerable public-key cryptography after 2035 and disallow it under NIST standards after 2040.
+explanation: The NIST timeline marks RSA, ECDSA and similar schemes as deprecated after 2030 and disallowed after 2035. The false version pushes both milestones five years later.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/post-quantum-cryptography.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: a98bb63639f048fe8bcc90f5d4d8b3bb82fa95a4
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:post-quantum-cryptography
+- kt:cryptography
+difficulty: 2
+created: '2026-12-12'
+status: active

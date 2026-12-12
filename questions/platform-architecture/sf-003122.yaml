@@ -1,0 +1,19 @@
+id: sf-003122
+product_area: platform-architecture
+true_statement: The REST API Query resource returns query plans when called with an explain parameter, accepting a SOQL string or the ID of a report or list view.
+false_statement: The REST API Query resource returns query plans when called with an explain parameter, but it accepts only a SOQL string, not report or list view IDs.
+explanation: The explain option can analyze a SOQL statement, a report or a list view by ID, which makes it handy for scripted checks. The false version drops the report and list view support.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/query-plan-tool.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: d65d5d0f1e0d81c105b649fc649d1c70f00dd483
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:query-plan-tool
+- kt:rest-api
+- kt:soql
+difficulty: 2
+created: '2026-12-12'
+status: active

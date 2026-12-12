@@ -1,0 +1,19 @@
+id: sf-003145
+product_area: data-cloud-and-ai
+true_statement: In Agent Script, transitions between subagents are one-way and discard the prompt assembled so far.
+false_statement: In Agent Script, transitions between subagents return to the caller afterwards and keep the prompt assembled so far.
+explanation: A transition hands control to another subagent without coming back, and the partially built prompt is thrown away. The false version describes a call-and-return model that Agent Script doesn't use.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/agentforce.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: e5b33a4de1a707e159cbcd05df33eb0df041b2b1
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:agentforce
+- kt:agent-script
+- kt:atlas-reasoning-engine
+difficulty: 3
+created: '2026-12-12'
+status: active

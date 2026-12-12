@@ -1,0 +1,19 @@
+id: sf-003140
+product_area: security-and-sharing
+true_statement: Harvest now, decrypt later threatens key exchange because recorded traffic can be decrypted later, while digital signatures aren't exposed to that attack.
+false_statement: Harvest now, decrypt later threatens digital signatures because recorded signatures can be forged later, while key exchange isn't exposed to that attack.
+explanation: Captured ciphertext can be broken once a quantum computer exists, so confidentiality of key exchange is the immediate risk. Signatures aren't exposed this way, though NIST still wants their slow transition started.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/post-quantum-cryptography.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: a98bb63639f048fe8bcc90f5d4d8b3bb82fa95a4
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:post-quantum-cryptography
+- kt:harvest-now-decrypt-later
+- kt:transport-layer-security
+difficulty: 2
+created: '2026-12-12'
+status: active

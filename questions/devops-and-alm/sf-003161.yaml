@@ -1,0 +1,18 @@
+id: sf-003161
+product_area: devops-and-alm
+true_statement: While an inbound change set deploys, the target org's records can still be read and written, but metadata can't be changed in Setup.
+false_statement: While an inbound change set deploys, the target org is fully locked, so neither records nor metadata can be changed until it finishes.
+explanation: The deployment lock applies to metadata changes in Setup. Users can keep reading and writing records during the deploy.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/change-sets.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 79eeef2b83eb7542dec236620b29811d0e5b86db
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:change-sets
+- kt:metadata-api
+difficulty: 2
+created: '2026-12-12'
+status: active

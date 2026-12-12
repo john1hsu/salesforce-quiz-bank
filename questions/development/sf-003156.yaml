@@ -1,0 +1,18 @@
+id: sf-003156
+product_area: development
+true_statement: In an Apex trigger, Trigger.newMap is available in before update and in after insert, update and undelete, but not in before insert.
+false_statement: In an Apex trigger, Trigger.newMap is available in before insert and before update, but not in any after context.
+explanation: Before insert records have no Ids yet, so there is no newMap there; it exists in before update and the after insert, update and undelete contexts. The false version gets both sides wrong.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-triggers.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: b1377e97b677b1564b10f0ecfcae55635189ccb7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-triggers
+- kt:apex
+difficulty: 2
+created: '2026-12-12'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003160
+product_area: devops-and-alm
+true_statement: An uploaded change set can't be edited; to add a missing component you clone it, add the component and upload the clone.
+false_statement: An uploaded change set can still be edited in the source org, and adding a missing component updates the inbound copy automatically.
+explanation: Once uploaded, a change set is frozen. Salesforce's fix for a missed dependency is to clone the set, add what's missing and upload again.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/change-sets.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 79eeef2b83eb7542dec236620b29811d0e5b86db
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:change-sets
+- kt:environment-strategy
+difficulty: 2
+created: '2026-12-12'
+status: active

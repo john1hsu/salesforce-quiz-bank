@@ -1,0 +1,19 @@
+id: sf-003105
+product_area: identity
+true_statement: Apps that authenticate with the username-password OAuth flow don't appear on the Connected Apps OAuth Usage page, so it isn't a complete inventory of API clients.
+false_statement: Apps that authenticate with the device flow don't appear on the Connected Apps OAuth Usage page, so it isn't a complete inventory of API clients.
+explanation: Salesforce documents that username-password flow apps are left off the page. Device flow apps do show up there, and were in fact blocked under the 2025 uninstalled-app restriction.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/connected-apps-oauth-usage.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: edd11131b23758c49a67fb2967c5259e98c1f4ee
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:connected-apps-oauth-usage
+- kt:username-password-flow
+- kt:connected-apps
+difficulty: 3
+created: '2026-12-12'
+status: active

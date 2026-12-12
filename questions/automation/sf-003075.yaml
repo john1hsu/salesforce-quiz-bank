@@ -1,0 +1,18 @@
+id: sf-003075
+product_area: automation
+true_statement: After the third consecutive poller failure, an External System Change-Triggered Flow is deactivated and must be fixed and reactivated manually.
+false_statement: After the third consecutive poller failure, an External System Change-Triggered Flow pauses and reactivates itself automatically at the next polling interval.
+explanation: The poller retries up to three times in a row, then Salesforce deactivates the flow. Nothing restarts it on its own; an admin has to fix the cause and reactivate it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/external-system-change-triggered-flow.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: eac2d865a9cb8ec212823dbb2ca120e57bac14b0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:external-system-change-triggered-flow
+- kt:flow-fault-handling
+difficulty: 2
+created: '2026-12-12'
+status: active

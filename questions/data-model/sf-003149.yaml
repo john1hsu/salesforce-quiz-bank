@@ -1,0 +1,18 @@
+id: sf-003149
+product_area: data-model
+true_statement: Salesforce has no dedicated tool for finding lookup skew, so teams review lookup fields on high-volume objects with heavy concurrent inserts or updates.
+false_statement: Salesforce provides a dedicated Lookup Skew Analyzer in Setup that flags lookup values referenced by too many records.
+explanation: The guidance says there's no built-in detector; you focus on busy, high-volume objects and analyze their lookup values yourself. The Setup analyzer in the false version doesn't exist per the article.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/data-skew.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: cadacb4348fb2d82a3176b989a2c963d61316931
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-skew
+- kt:record-locking
+difficulty: 2
+created: '2026-12-12'
+status: active

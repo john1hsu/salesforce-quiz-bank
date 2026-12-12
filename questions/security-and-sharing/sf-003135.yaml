@@ -1,0 +1,18 @@
+id: sf-003135
+product_area: security-and-sharing
+true_statement: In MTA-STS testing mode, mail may still be delivered to a host that fails the policy checks, but the failures should be reported through TLS reporting.
+false_statement: In MTA-STS testing mode, the sender must not deliver to a host that fails the policy checks, and the failures should be reported through TLS reporting.
+explanation: Testing mode lets delivery continue while failures are reported, which is why Microsoft advises starting there. Refusing delivery on failure is what enforce mode does.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/mta-sts.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 540be7d42addab97b1d62e8e3e454d2223751b7c
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:mta-sts
+- kt:smtp-tls-reporting
+difficulty: 2
+created: '2026-12-12'
+status: active

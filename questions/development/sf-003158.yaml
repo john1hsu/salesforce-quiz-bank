@@ -1,0 +1,18 @@
+id: sf-003158
+product_area: development
+true_statement: Field history isn't written until an Apex trigger finishes, and fields with invalid values, such as a formula dividing by zero, appear as null in trigger context.
+false_statement: Field history is written before an Apex trigger runs, and fields with invalid values, such as a formula dividing by zero, cause the trigger to throw an exception.
+explanation: Field history rows are recorded only after the trigger completes, and invalid field values show up as null in Trigger.new or Trigger.old rather than raising errors.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-triggers.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: b1377e97b677b1564b10f0ecfcae55635189ccb7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-triggers
+- kt:order-of-execution
+difficulty: 3
+created: '2026-12-12'
+status: active

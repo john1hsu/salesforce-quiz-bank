@@ -1,0 +1,19 @@
+id: sf-003107
+product_area: identity
+true_statement: Salesforce has scheduled SOAP API login(), which depends on Use Any API Client, to retire in Summer '27.
+false_statement: Salesforce has scheduled SOAP API login(), which depends on Use Any API Client, to retire in Winter '26.
+explanation: Salesforce steers new integrations away from SOAP login(), which is set to retire in Summer '27. Winter '26 is not the retirement release the guidance gives.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/connected-apps-oauth-usage.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: edd11131b23758c49a67fb2967c5259e98c1f4ee
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:connected-apps-oauth-usage
+- kt:api-access-control
+- kt:integration-security
+difficulty: 2
+created: '2026-12-12'
+status: active

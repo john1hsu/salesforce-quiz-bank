@@ -1,0 +1,18 @@
+id: sf-003114
+product_area: integration
+true_statement: Heroku supports each Postgres major version for three years, while the PostgreSQL project itself supports a major version for five.
+false_statement: Heroku supports each Postgres major version for five years, while the PostgreSQL project itself supports a major version for three.
+explanation: 'Heroku runs a shorter support clock than upstream: three years per major version against the project''s five. The false version swaps the two durations.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/postgresql.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 90d1af939a2d5ec1de2105765f2df04c76e5a647
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:postgresql
+- kt:heroku-postgres
+difficulty: 2
+created: '2026-12-12'
+status: active

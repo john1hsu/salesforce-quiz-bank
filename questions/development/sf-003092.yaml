@@ -1,0 +1,19 @@
+id: sf-003092
+product_area: development
+true_statement: When populating a lookup with dynamic DML, set the parent ID on the foreign-key field itself, because an ID set on a nested parent sObject is ignored.
+false_statement: When populating a lookup with dynamic DML, set the parent ID on a nested parent sObject, because an ID set on the foreign-key field itself is ignored.
+explanation: DML reads the parent from the foreign-key field such as AccountId. An Id placed inside a nested parent sObject has no effect, so the false version reverses which one counts.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/dynamic-apex.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: d9d76a19e905e3dee4570978b9336ff246fda842
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dynamic-apex
+- kt:apex-dml
+- kt:external-id-fields
+difficulty: 3
+created: '2026-12-12'
+status: active

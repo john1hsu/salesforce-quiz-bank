@@ -1,0 +1,18 @@
+id: sf-003076
+product_area: automation
+true_statement: For an External System Change-Triggered Flow, a poll response over 128,000 characters, counting data and metadata, exceeds the payload limit.
+false_statement: For an External System Change-Triggered Flow, a poll response over 32,000 characters, counting data and metadata, exceeds the payload limit.
+explanation: The documented payload ceiling for a poll response is 128,000 characters including metadata. 32,000 understates it by a factor of four.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/external-system-change-triggered-flow.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: eac2d865a9cb8ec212823dbb2ca120e57bac14b0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:external-system-change-triggered-flow
+- kt:mulesoft-for-flow-integration
+difficulty: 2
+created: '2026-12-12'
+status: active

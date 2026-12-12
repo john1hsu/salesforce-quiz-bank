@@ -1,0 +1,19 @@
+id: sf-003095
+product_area: development
+true_statement: The Apex ?? operator cannot be used inside a SOQL or SOSL bind expression such as :X??query; compute the value into a variable first.
+false_statement: The Apex ?? operator can be used inside a SOQL or SOSL bind expression such as :X??query, so no separate variable is needed.
+explanation: Bind expressions don't accept the null coalescing operator. The fallback has to be resolved into a local variable before it is bound in the query.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/null-coalescing-operator.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 319fbb0d36b0d8b2fe31eb90b193629e0dd70d0a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:null-coalescing-operator
+- kt:static-soql
+- kt:soql
+difficulty: 2
+created: '2026-12-12'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003148
+product_area: data-model
+true_statement: Salesforce's lookup skew guidance gives no numeric threshold, unlike the 10,000-record figure it gives for parent-child and ownership skew.
+false_statement: Salesforce's lookup skew guidance sets a threshold of 10,000 records per lookup value, the same figure it gives for parent-child and ownership skew.
+explanation: Only parent-child and ownership skew come with the 10,000 figure; the lookup skew guidance uses an example of about 166,000 records per value but sets no threshold.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/data-skew.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: cadacb4348fb2d82a3176b989a2c963d61316931
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-skew
+- kt:large-data-volumes
+difficulty: 3
+created: '2026-12-12'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003125
+product_area: platform-architecture
+true_statement: Trailhead says a Salesforce Archive policy's retention period can extend for up to 99 years.
+false_statement: Trailhead says a Salesforce Archive policy's retention period can extend for up to 10 years.
+explanation: The Trailhead unit gives 99 years as the maximum retention, after which Archive removes the data automatically. Ten years understates the documented ceiling.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/salesforce-archive.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: a54c87e088c0ec9405b0738869272b8509f9be4f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-archive
+- kt:archiving-strategy
+difficulty: 2
+created: '2026-12-12'
+status: active

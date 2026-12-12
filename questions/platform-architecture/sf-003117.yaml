@@ -1,0 +1,18 @@
+id: sf-003117
+product_area: platform-architecture
+true_statement: In domain-driven design, a bounded context is a boundary inside which one model and one language apply, so a term can mean something different elsewhere.
+false_statement: In domain-driven design, an aggregate is a boundary inside which one model and one language apply, so a term can mean something different elsewhere.
+explanation: The bounded context is the strategic pattern that scopes a model and its vocabulary. Aggregates are tactical building blocks that guard data integrity inside a model, not language boundaries.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/domain-driven-design.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 50116ba5c83e6e2e4a13c08535615e56f833144f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:domain-driven-design
+- kt:software-architecture
+difficulty: 1
+created: '2026-12-12'
+status: active

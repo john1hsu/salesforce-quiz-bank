@@ -1,0 +1,19 @@
+id: sf-003147
+product_area: data-model
+true_statement: For lookup skew on a catch-all value, Salesforce suggests a picklist when only a few values are needed and no related data is required, because a picklist takes no lock.
+false_statement: For lookup skew on a catch-all value, Salesforce suggests a master-detail relationship when only a few values are needed, because master-detail takes no lock.
+explanation: Lookups lock their target on every save; replacing a low-cardinality lookup with a picklist removes that lock entirely. Master-detail fields lock their parent too, so they don't solve the problem.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/data-skew.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: cadacb4348fb2d82a3176b989a2c963d61316931
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-skew
+- kt:record-locking
+- kt:lookup-vs-master-detail
+difficulty: 3
+created: '2026-12-12'
+status: active

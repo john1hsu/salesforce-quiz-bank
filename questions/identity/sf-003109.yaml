@@ -1,0 +1,18 @@
+id: sf-003109
+product_area: identity
+true_statement: An admin resetting a locked-out user's password also unlocks the account and replaces the user's security token.
+false_statement: An admin resetting a locked-out user's password leaves the account locked and keeps the user's existing security token.
+explanation: An admin reset unlocks the user and issues a new security token by email, except for API-only users. The false version claims neither effect happens.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/password-reset.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 3db36203bb78ce49a4608c30536c0162345c086b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:password-reset
+- kt:user-management
+difficulty: 2
+created: '2026-12-12'
+status: active

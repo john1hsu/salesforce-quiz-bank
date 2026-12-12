@@ -1,0 +1,18 @@
+id: sf-003091
+product_area: development
+true_statement: In dynamic Apex, searches that use WITH SNIPPET call Search.find(), which returns a Search.SearchResults object exposing each record and its highlighted snippet.
+false_statement: In dynamic Apex, searches that use WITH SNIPPET call Search.query(), which returns a list of lists exposing each record and its highlighted snippet.
+explanation: Snippet searches go through Search.find() and its Search.SearchResults wrapper, which pairs each record with its snippet. Search.query() returns plain sObject lists without snippet data.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/dynamic-apex.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: d9d76a19e905e3dee4570978b9336ff246fda842
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dynamic-apex
+- kt:sosl
+difficulty: 3
+created: '2026-12-12'
+status: active

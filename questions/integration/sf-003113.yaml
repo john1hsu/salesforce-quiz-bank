@@ -1,0 +1,19 @@
+id: sf-003113
+product_area: integration
+true_statement: When a LINK cartridge supplies hooks, it must sit on the site cartridge path, not the Business Manager cartridge path.
+false_statement: When a LINK cartridge supplies hooks, it must sit on the Business Manager cartridge path, not the site cartridge path.
+explanation: Hooks are resolved from the storefront site's cartridge path, so the cartridge has to be registered there. Putting it only on the Business Manager path would leave the hooks unused.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/link-cartridges.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: faac3157f3b6e3a512aecfb0e65b26287671c36f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:link-cartridges
+- kt:business-manager
+- kt:b2c-commerce
+difficulty: 3
+created: '2026-12-12'
+status: active

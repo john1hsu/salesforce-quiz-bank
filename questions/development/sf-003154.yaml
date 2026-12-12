@@ -1,0 +1,18 @@
+id: sf-003154
+product_area: development
+true_statement: If a batch job's execute method throws an unhandled exception during Test.stopTest(), its finish method doesn't run in test context.
+false_statement: If a batch job's execute method throws an unhandled exception during Test.stopTest(), its finish method still runs in test context.
+explanation: An unhandled exception halts the synchronous replay of async work at stopTest, so later steps such as finish are skipped. Tests of error paths must account for that.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-testing.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: d52c3ce27e56d2ee4af95f5fff416b83eccf4ba2
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-testing
+- kt:asynchronous-apex
+difficulty: 3
+created: '2026-12-12'
+status: active

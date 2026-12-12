@@ -1,0 +1,19 @@
+id: sf-003120
+product_area: platform-architecture
+true_statement: In the Query Plan tool, a plan's Cost is measured against the selectivity threshold, and a top plan with a cost above 1 means a full table scan.
+false_statement: In the Query Plan tool, a plan's Cost is measured against the selectivity threshold, and a top plan with a cost below 1 means a full table scan.
+explanation: Cost is relative to the selectivity threshold, so values above 1 are non-selective and the optimizer falls back to scanning the table. A cost below 1 indicates a selective plan.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/query-plan-tool.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: d65d5d0f1e0d81c105b649fc649d1c70f00dd483
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:query-plan-tool
+- kt:query-optimizer-selectivity
+- kt:large-data-volumes
+difficulty: 2
+created: '2026-12-12'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003090
+product_area: development
+true_statement: Dynamic SOSL's Search.query() returns a list of lists of sObjects, one list per object type, in the order the RETURNING clause names them.
+false_statement: Dynamic SOSL's Search.query() returns a single flat list of sObjects across all object types, sorted by search relevance.
+explanation: Search.query() gives back one inner list per object type, ordered to match RETURNING, just like inline SOSL. It doesn't merge results into one relevance-ranked list.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/dynamic-apex.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: d9d76a19e905e3dee4570978b9336ff246fda842
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dynamic-apex
+- kt:sosl
+difficulty: 2
+created: '2026-12-12'
+status: active

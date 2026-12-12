@@ -1,0 +1,18 @@
+id: sf-003087
+product_area: data-model
+true_statement: A Salesforce campaign hierarchy supports at most five levels, with child campaign metrics rolling up to their parents.
+false_statement: A Salesforce campaign hierarchy supports at most three levels, with child campaign metrics rolling up to their parents.
+explanation: Campaign hierarchies can go five levels deep, letting a programme be reported as a whole and by tactic. Three levels understates the documented limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/campaigns-and-campaign-members.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 6909c0c6243d95f6af9aec8c40acad729f778b9e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:campaigns-and-campaign-members
+- kt:standard-objects
+difficulty: 2
+created: '2026-12-12'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003139
+product_area: security-and-sharing
+true_statement: NIST chose HQC in March 2025 as a backup KEM to ML-KEM because it uses error-correcting codes instead of structured lattices.
+false_statement: NIST chose HQC in March 2025 as a replacement for ML-KEM because it uses structured lattices instead of error-correcting codes.
+explanation: HQC is a backup built on different mathematics, error-correcting codes, so a flaw in lattices wouldn't break both. NIST still recommends ML-KEM for general encryption.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/post-quantum-cryptography.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: a98bb63639f048fe8bcc90f5d4d8b3bb82fa95a4
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:post-quantum-cryptography
+- kt:crypto-agility
+difficulty: 3
+created: '2026-12-12'
+status: active

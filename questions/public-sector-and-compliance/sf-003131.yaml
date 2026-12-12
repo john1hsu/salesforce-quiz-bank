@@ -1,0 +1,18 @@
+id: sf-003131
+product_area: public-sector-and-compliance
+true_statement: The Department of Education's cloud FAQ says FERPA doesn't require student records to be stored in the US, though it treats US storage as a best practice.
+false_statement: The Department of Education's cloud FAQ says FERPA requires student records to be stored in the US, so offshore hosting breaks the school-official exception.
+explanation: FERPA has no data-residency rule; the FAQ only recommends US storage for sensitive records. The school-official exception turns on function, direct control and redisclosure limits, not location.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/ferpa.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 70c9bcd362588e5f32459b35e90809be94f8b040
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:ferpa
+- kt:education-cloud
+difficulty: 3
+created: '2026-12-12'
+status: active

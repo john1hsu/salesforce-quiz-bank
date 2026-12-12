@@ -1,0 +1,19 @@
+id: sf-003077
+product_area: automation
+true_statement: A MuleSoft for Flow connection can be created in Flow Builder or the Automation app, but it can be edited or deleted only in the Automation app.
+false_statement: A MuleSoft for Flow connection can be created only in the Automation app, but it can be edited or deleted from either Flow Builder or the Automation app.
+explanation: Connections can be set up while building a flow or in the Automation Lightning app, yet editing and deleting happen only on the app's Connections tab. The false version reverses where each action is allowed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/external-system-change-triggered-flow.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: eac2d865a9cb8ec212823dbb2ca120e57bac14b0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:external-system-change-triggered-flow
+- kt:automation-lightning-app
+- kt:flow-builder
+difficulty: 2
+created: '2026-12-12'
+status: active

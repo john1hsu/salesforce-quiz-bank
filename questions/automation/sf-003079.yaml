@@ -1,0 +1,18 @@
+id: sf-003079
+product_area: automation
+true_statement: Batch Management doesn't let you run more than five batch jobs at the same time.
+false_statement: Batch Management doesn't let you run more than fifty batch jobs at the same time.
+explanation: The documented concurrency cap for Batch Management is five jobs at once. Fifty is not the limit Salesforce gives.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/monitor-workflow-services.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: 738275be7bb48efb864db0f8dcfdfd1e384adfaf
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:monitor-workflow-services
+- kt:batch-management
+difficulty: 2
+created: '2026-12-12'
+status: active

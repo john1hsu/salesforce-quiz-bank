@@ -1,0 +1,18 @@
+id: sf-003153
+product_area: development
+true_statement: Test.startTest() and Test.stopTest() can each be called only once per Apex test method.
+false_statement: Test.startTest() and Test.stopTest() can each be called up to five times per Apex test method, giving fresh limits each time.
+explanation: The Apex guide allows a single startTest/stopTest block per test method. Code that needs several fresh limit contexts must be split into separate test methods.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-testing.md
+  commit: d10c212f35343fb4078c672521e0598dcfb4e022
+  blob: d52c3ce27e56d2ee4af95f5fff416b83eccf4ba2
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-testing
+- kt:governor-limits
+difficulty: 2
+created: '2026-12-12'
+status: active
