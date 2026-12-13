@@ -1,0 +1,18 @@
+id: sf-003229
+product_area: security-and-sharing
+true_statement: NGAC grants a request only if the user holds a derived privilege for each required right in every policy class containing the target, and no prohibition applies.
+false_statement: NGAC grants a request if the user holds a derived privilege for each required right in any one policy class containing the target, and no prohibition applies.
+explanation: When a target sits in several policy classes, NGAC requires the privilege to be derived in all of them, which is how it enforces multiple policies at once. Satisfying just one policy class is not enough.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/next-generation-access-control.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 05214fd97d3eae22a9acb979b1a09ea011a5638e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:next-generation-access-control
+- kt:attribute-based-access-control
+difficulty: 3
+created: '2026-12-13'
+status: active

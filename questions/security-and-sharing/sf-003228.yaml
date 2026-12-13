@@ -1,0 +1,18 @@
+id: sf-003228
+product_area: security-and-sharing
+true_statement: Under RFC 7672, if a sender finds usable TLSA records but can't authenticate the MX host, it tries the next MX host or delays delivery.
+false_statement: Under RFC 7672, if a sender finds usable TLSA records but can't authenticate the MX host, it falls back to unauthenticated opportunistic TLS.
+explanation: DANE for SMTP makes authenticated TLS mandatory once usable TLSA records exist, so failure means moving to another MX or deferring, never downgrading. Opportunistic TLS is only for domains that publish no TLSA records.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/dane.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 9a81bb738e9fcc4b6d9043ad3b81bb88687aef9a
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:dane
+- kt:man-in-the-middle-attack
+difficulty: 2
+created: '2026-12-13'
+status: active

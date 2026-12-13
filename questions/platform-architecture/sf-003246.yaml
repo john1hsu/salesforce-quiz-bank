@@ -1,0 +1,18 @@
+id: sf-003246
+product_area: platform-architecture
+true_statement: As noisy-neighbor protection, Salesforce's Vegacache layer gives each customer a guaranteed cache size.
+false_statement: As noisy-neighbor protection, Salesforce's Vegacache layer lets the busiest customer on a cell take the whole shared cache.
+explanation: Vegacache guarantees each customer its own cache allocation, so one tenant can't crowd others out. Letting the busiest tenant take the whole cache would defeat noisy-neighbor protection.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/multitenancy.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: ef21718d84575e6f8cea665a527acfa88c07b663
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:multitenancy
+- kt:hyperforce
+difficulty: 2
+created: '2026-12-13'
+status: active

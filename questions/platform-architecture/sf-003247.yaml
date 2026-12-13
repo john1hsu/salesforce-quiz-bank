@@ -1,0 +1,18 @@
+id: sf-003247
+product_area: platform-architecture
+true_statement: If a duplicate rule blocks a save, the record is never saved, so its after triggers and later save steps don't run.
+false_statement: If a duplicate rule blocks a save, the record is saved and its after triggers still run before the save is rolled back at commit.
+explanation: Duplicate rules are evaluated before the record is written to the database, and a blocking rule ends the save there. After triggers only fire after that uncommitted save, so they never run.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/order-of-execution.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: a753a212ed1580d3eaddc63c30d1033949d8833c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:order-of-execution
+- kt:apex-triggers
+difficulty: 2
+created: '2026-12-13'
+status: active

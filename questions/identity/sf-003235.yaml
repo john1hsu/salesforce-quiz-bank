@@ -1,0 +1,17 @@
+id: sf-003235
+product_area: identity
+true_statement: Connected apps can be created in Group, Essentials, Professional, Enterprise, Performance, Unlimited and Developer editions, and installed in all editions.
+false_statement: Connected apps can be created only in Enterprise, Performance, Unlimited and Developer editions, and installed only in those same editions.
+explanation: Salesforce lets orgs from Group and Essentials upward create connected apps, and any edition can install one. Restricting creation and installation to Enterprise and above misstates both rules.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/connected-apps.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 30929abededa87ad7f1892da4fad632157558dd4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:connected-apps
+difficulty: 2
+created: '2026-12-13'
+status: active

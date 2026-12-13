@@ -1,0 +1,18 @@
+id: sf-003214
+product_area: integration
+true_statement: An Agent Fabric broker can call every tool on an MCP server by default, so allowed lists are advised, since modern LLMs handle about 20 to 25 tools per context before accuracy drops.
+false_statement: An Agent Fabric broker can call only the MCP server tools an admin explicitly allows, since modern LLMs handle about 20 to 25 tools per context before accuracy drops.
+explanation: By default an Agent Fabric broker sees every tool an MCP server exposes, which is why the architecture guide recommends allowed lists to stay within the roughly 20 to 25 tools an LLM can handle well. Tool access isn't restricted to an allowed list unless you configure one.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/mulesoft-agent-fabric.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: dcfd9badd9cfd0733f7af82eda80da1f34a59808
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mulesoft-agent-fabric
+- kt:model-context-protocol
+difficulty: 3
+created: '2026-12-13'
+status: active

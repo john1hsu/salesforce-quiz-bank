@@ -1,0 +1,18 @@
+id: sf-003186
+product_area: data-cloud-and-ai
+true_statement: Models marked beta in the Agentforce model guide are meant for sandbox or development orgs only, not for production use.
+false_statement: Models marked beta in the Agentforce model guide are meant for production orgs only, not for sandbox or development use.
+explanation: Beta models are flagged so they stay in sandbox and development orgs while they mature. The guide does not reserve them for production; production use is exactly what it advises against.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/large-language-models.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 5147fefab4d2eaeb46e0dc2505d91ebfe25dc9ac
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:large-language-models
+- kt:agentforce
+difficulty: 2
+created: '2026-12-13'
+status: active

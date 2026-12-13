@@ -1,0 +1,18 @@
+id: sf-003191
+product_area: data-model
+true_statement: Historical Trending keeps data for the previous 3 months plus the current month, or up to 12 months of Opportunity history with Historical Trending for Pipeline Inspection.
+false_statement: Historical Trending keeps data for the previous 12 months plus the current month, or up to 24 months of Opportunity history with Historical Trending for Pipeline Inspection.
+explanation: Standard retention covers three prior months and the current month, and the Pipeline Inspection option extends Opportunity history to 12 months. The 12 and 24 month figures overstate both windows.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/historical-trending.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: cd2754cdb8960e6f4eda02cdf7331fdbf2b3482c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:historical-trending
+- kt:pipeline-inspection
+difficulty: 2
+created: '2026-12-13'
+status: active

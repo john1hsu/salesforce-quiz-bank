@@ -1,0 +1,18 @@
+id: sf-003195
+product_area: data-model
+true_statement: Relational databases use ACID transactions and favour consistency over availability, whereas NoSQL stores described by BASE favour availability.
+false_statement: Relational databases use BASE transactions and favour availability over consistency, whereas NoSQL stores described by ACID favour consistency.
+explanation: Trailhead contrasts the ACID guarantees of relational systems, which put consistency first, with the BASE model of many NoSQL stores, which put availability first. The false statement swaps the two acronyms and their priorities.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/relational-database.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: f420b976046ebd05a655d89f6c0fea914a14bb3b
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:relational-database
+- kt:computer-science
+difficulty: 1
+created: '2026-12-13'
+status: active

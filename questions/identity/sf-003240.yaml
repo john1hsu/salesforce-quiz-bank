@@ -1,0 +1,18 @@
+id: sf-003240
+product_area: identity
+true_statement: Salesforce Help notes that an external client app can be distributed in either a first- or second-generation managed package.
+false_statement: Salesforce Help notes that an external client app can be distributed only in a second-generation managed package, never a first-generation one.
+explanation: Second-generation packaging is the headline use case, but Salesforce Help states that both 1GP and 2GP managed packages can carry an external client app. Excluding first-generation packages is wrong.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/external-client-apps.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: c77b8bfa4441adebbaa66b48d4f691b4e4a0dc96
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:external-client-apps
+- kt:second-generation-managed-packages
+difficulty: 2
+created: '2026-12-13'
+status: active

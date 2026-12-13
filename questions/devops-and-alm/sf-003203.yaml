@@ -1,0 +1,19 @@
+id: sf-003203
+product_area: devops-and-alm
+true_statement: Workbench works only with editions that have API access, such as Enterprise, Unlimited and Professional Edition with API enabled.
+false_statement: Workbench works with every Salesforce edition, including Professional Edition without API access, because it runs in the browser instead of through the APIs.
+explanation: Every Workbench feature is a thin client over Salesforce APIs, so an org must have API access for it to work. Running in a browser doesn't remove that dependency.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/workbench.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: adb2f7bb3a3654a2d479a111f5ef86fb7603e03a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:workbench
+- kt:rest-api
+- kt:soap-api
+difficulty: 2
+created: '2026-12-13'
+status: active

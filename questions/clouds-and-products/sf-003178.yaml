@@ -1,0 +1,17 @@
+id: sf-003178
+product_area: clouds-and-products
+true_statement: In a Sales Planning product hierarchy, child products inherit their parent product's seasonality by default, and a node's seasonality values must total 100%.
+false_statement: In a Sales Planning product hierarchy, child products get an even seasonality split by default, and a node's seasonality values must total 100%.
+explanation: Sales Planning copies the parent's seasonality down to child products unless you change it, with each node's values adding up to 100%. Children don't start from an even split; they start from the parent's pattern.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/sales-planning.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 8bd614e6d83c5e09243db7a0f397c60485e3a68f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:sales-planning
+difficulty: 2
+created: '2026-12-13'
+status: active

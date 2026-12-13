@@ -1,0 +1,18 @@
+id: sf-003196
+product_area: development
+true_statement: Salesforce caps the number of times an Apex regular expression can access its input sequence at 1,000,000, and reaching the cap throws a runtime error.
+false_statement: Salesforce caps the number of times an Apex regular expression can access its input sequence at 100,000, and reaching the cap silently returns no match.
+explanation: The Apex Developer Guide sets the regex input-access limit at 1,000,000 and says exceeding it raises a runtime error. The false version shrinks the limit and claims a silent no-match instead of an error.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-pattern-and-matcher-classes.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: eb4ae716a5edab51114b692ae6f12c11ad63712c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-pattern-and-matcher-classes
+- kt:apex
+difficulty: 2
+created: '2026-12-13'
+status: active

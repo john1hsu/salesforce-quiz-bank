@@ -1,0 +1,19 @@
+id: sf-003227
+product_area: security-and-sharing
+true_statement: With a TLSA record of usage 3 (DANE-EE), the server's certificate expiry date and name mismatch are ignored, because validity comes from the DNSSEC-signed record.
+false_statement: With a TLSA record of usage 1 (PKIX-EE), the server's certificate expiry date and name mismatch are ignored, because validity comes from the DNSSEC-signed record.
+explanation: Only DANE-EE (usage 3) treats the record itself as the source of trust, so the certificate's names and expiry don't matter. PKIX-EE (usage 1) is a constraint on a CA-validated certificate, which still has to pass normal PKIX checks.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/dane.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 9a81bb738e9fcc4b6d9043ad3b81bb88687aef9a
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:dane
+- kt:dnssec
+- kt:transport-layer-security
+difficulty: 3
+created: '2026-12-13'
+status: active

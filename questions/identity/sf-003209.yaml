@@ -1,0 +1,18 @@
+id: sf-003209
+product_area: identity
+true_statement: Users with Chatter External or Chatter Free licenses cannot reset a Salesforce security token at all.
+false_statement: Users with Chatter External or Chatter Free licenses can reset a Salesforce security token only from a trusted IP range.
+explanation: Salesforce Help states that these two Chatter licenses have no way to reset a security token, regardless of network. There is no trusted-network exception that lets them do it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/security-token.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: c2d0ce4040e3c3513ce6d01c1ac4afbd940e4429
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:security-token
+- kt:user-management
+difficulty: 2
+created: '2026-12-13'
+status: active

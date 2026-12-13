@@ -1,0 +1,17 @@
+id: sf-003177
+product_area: automation
+true_statement: A Response Action placed mid-way through an Integration Procedure stops execution when its condition is true, so such conditions should be mutually exclusive.
+false_statement: A Response Action placed mid-way through an Integration Procedure sends its JSON to the caller and then lets the remaining steps keep running in the background.
+explanation: When a mid-procedure Response Action's condition is true, the procedure ends there, which is why Salesforce asks for mutually exclusive conditions and a final Response Action at the end. It doesn't hand off the remaining steps to background processing.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/omnistudio-integration-procedures.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 7d7915b2e5cf85a16d9f99bc8fb4459b197024fd
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omnistudio-integration-procedures
+difficulty: 2
+created: '2026-12-13'
+status: active

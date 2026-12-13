@@ -1,0 +1,18 @@
+id: sf-003230
+product_area: security-and-sharing
+true_statement: NIST SP 800-178 notes that XACML can use environmental attributes such as time and location, which NGAC does not take into account.
+false_statement: NIST SP 800-178 notes that NGAC can use environmental attributes such as time and location, which XACML does not take into account.
+explanation: In the scope comparison of SP 800-178, XACML comes out ahead because its rules can consider environmental conditions like time and location, while NGAC's model leaves them out. The false statement reverses the two standards.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/next-generation-access-control.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 05214fd97d3eae22a9acb979b1a09ea011a5638e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:next-generation-access-control
+- kt:xacml
+difficulty: 2
+created: '2026-12-13'
+status: active

@@ -1,0 +1,19 @@
+id: sf-003205
+product_area: identity
+true_statement: A SOQL WHERE clause on the LoginEvent big object may filter only on EventDate, or on EventDate together with EventIdentifier.
+false_statement: A SOQL WHERE clause on the LoginEvent big object may filter on any indexed field, such as UserId, SourceIp or LoginType.
+explanation: LoginEvent supports only query() and describeSObjects(), and its filters are limited to EventDate alone or EventDate plus EventIdentifier with basic comparison operators. Filtering directly on fields like UserId or SourceIp isn't allowed, so you narrow by time and refine the results elsewhere.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/loginevent.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 8a2909a342234eb4c661671225765a10c2ce8d93
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:loginevent
+- kt:soql
+- kt:big-objects
+difficulty: 2
+created: '2026-12-13'
+status: active

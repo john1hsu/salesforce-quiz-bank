@@ -1,0 +1,19 @@
+id: sf-003225
+product_area: public-sector-and-compliance
+true_statement: In FedRAMP's Rev5 process, a change both sides agree is routine and recurring, such as patching, continues under monthly continuous monitoring without a Significant Change Request.
+false_statement: In FedRAMP's Rev5 process, a change both sides agree is routine and recurring, such as patching, still needs a Significant Change Request with a copy of the SIA.
+explanation: After the provider's SIA is discussed with the authorizing official, routine recurring changes like patching or elasticity stay in monthly continuous monitoring. Only changes that are not routine go through a Significant Change Request that includes the SIA.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/security-impact-analysis.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 2a55109d7056dbaf57e10346dd4a9c4936fc2719
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:security-impact-analysis
+- kt:fedramp-significant-change-request
+- kt:continuous-monitoring
+difficulty: 2
+created: '2026-12-13'
+status: active

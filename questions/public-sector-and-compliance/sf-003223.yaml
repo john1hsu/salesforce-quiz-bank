@@ -1,0 +1,18 @@
+id: sf-003223
+product_area: public-sector-and-compliance
+true_statement: In the Department of Education's baselines, CM-4(1), analysis in a separate test environment, applies at High only, while CM-4(2) applies at Moderate and High.
+false_statement: In the Department of Education's baselines, CM-4(1), analysis in a separate test environment, applies at Moderate and High, while CM-4(2) applies at High only.
+explanation: Education places the isolated test environment enhancement CM-4(1) at High alone and the post-change verification enhancement CM-4(2) at Moderate and High. The false statement swaps the two baselines.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/security-impact-analysis.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 2a55109d7056dbaf57e10346dd4a9c4936fc2719
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:security-impact-analysis
+- kt:nist-sp-800-53
+difficulty: 3
+created: '2026-12-13'
+status: active

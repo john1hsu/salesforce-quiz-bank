@@ -1,0 +1,18 @@
+id: sf-003206
+product_area: identity
+true_statement: LoginEvent's AdditionalInfo field stores custom x-sfdc-addinfo-* HTTP headers as JSON, up to 30 field names with values of at most 255 characters.
+false_statement: LoginEvent's AdditionalInfo field stores custom x-sfdc-addinfo-* HTTP headers as JSON, up to 10 field names with values of at most 1,000 characters.
+explanation: AdditionalInfo captures custom headers sent with the login so teams can build their own investigations, and it accepts up to 30 header names with each value capped at 255 characters. The 10-name and 1,000-character figures are wrong on both counts.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/loginevent.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 8a2909a342234eb4c661671225765a10c2ce8d93
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:loginevent
+- kt:event-monitoring
+difficulty: 2
+created: '2026-12-13'
+status: active

@@ -1,0 +1,19 @@
+id: sf-003188
+product_area: data-cloud-and-ai
+true_statement: Visual Segment Creation to Data 360 needs a viz built on a single live, direct connection to Data 360; extracts and published data sources aren't supported.
+false_statement: Visual Segment Creation to Data 360 needs a viz built on a Tableau extract of Data 360 data; live connections and published data sources aren't supported.
+explanation: The feature only works when the viz uses one live, direct Data 360 connection. Extracts are among the unsupported source types, not the required one.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/tableau-visual-segment-creation.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: dbe03bb7256e7585ae078b0c44d926d6e896a8a6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:tableau-visual-segment-creation
+- kt:tableau
+- kt:data-cloud
+difficulty: 2
+created: '2026-12-13'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003245
+product_area: platform-architecture
+true_statement: In Salesforce's multitenant design, object and field definitions are kept in a Universal Data Dictionary of tables such as MT_Objects and MT_Fields.
+false_statement: In Salesforce's multitenant design, object and field definitions are kept in a separate physical schema that the platform generates for each org.
+explanation: The platform records each org's objects and fields as rows in shared dictionary tables like MT_Objects and MT_Fields. No per-org physical schema is generated; one schema serves every tenant.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/multitenancy.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: ef21718d84575e6f8cea665a527acfa88c07b663
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:multitenancy
+- kt:metadata-driven-architecture
+difficulty: 3
+created: '2026-12-13'
+status: active

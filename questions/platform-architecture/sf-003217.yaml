@@ -1,0 +1,19 @@
+id: sf-003217
+product_area: platform-architecture
+true_statement: 'Only deliverable pushes count toward the hourly push limit: a notification to 1,000 users, 100 of whom lack the app, counts as 900.'
+false_statement: 'Every recipient counts toward the hourly push limit: a notification to 1,000 users, 100 of whom lack the app, counts as 1,000.'
+explanation: The Mobile Notifications Implementation Guide meters only pushes that can actually reach a device, so users without the app installed aren't counted. Counting every recipient overstates usage.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/push-notification-limits.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 0aaaf800af4a72378c91dd5a015ec0c413911052
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:push-notification-limits
+- kt:custom-notifications
+- kt:salesforce-mobile-app
+difficulty: 2
+created: '2026-12-13'
+status: active

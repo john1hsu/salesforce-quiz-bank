@@ -1,0 +1,18 @@
+id: sf-003233
+product_area: devops-and-alm
+true_statement: When moving CI from sfdx (v7) to sf (v2), the sfdx-cli npm package must be replaced, because installing both fails with an EEXIST error.
+false_statement: When moving CI from sfdx (v7) to sf (v2), the sfdx-cli npm package can stay installed, because sf (v2) runs side by side with it under its own name.
+explanation: Teams on v7 must uninstall it before installing v2, so CI should swap the sfdx-cli npm install for @salesforce/cli. Keeping both packages makes the install fail with an EEXIST error rather than running side by side.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/salesforce-cli.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: f5b6c86935d21e3b858451d70afea5592f6df01c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-cli
+- kt:salesforce-dx
+difficulty: 2
+created: '2026-12-13'
+status: active

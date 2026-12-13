@@ -1,0 +1,18 @@
+id: sf-003197
+product_area: development
+true_statement: Apex Matcher methods such as group(), start() and end() accept only numeric group indexes; there is no overload that takes a named capture group.
+false_statement: Apex Matcher methods such as group(), start() and end() accept a named capture group as a string, just as they accept a numeric group index.
+explanation: The Matcher reference documents group, start and end with integer indexes only, numbered from one, so named-group lookups aren't available. Code ported from Java that relies on group(String name) has to switch to numeric indexes.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-pattern-and-matcher-classes.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: eb4ae716a5edab51114b692ae6f12c11ad63712c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-pattern-and-matcher-classes
+- kt:apex
+difficulty: 3
+created: '2026-12-13'
+status: active

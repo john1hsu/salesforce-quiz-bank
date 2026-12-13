@@ -1,0 +1,19 @@
+id: sf-003185
+product_area: data-cloud-and-ai
+true_statement: As of Winter '27, Anthropic and Amazon models used by Agentforce run on Amazon Bedrock entirely within the Salesforce trust boundary.
+false_statement: As of Winter '27, OpenAI and Google models used by Agentforce run on Azure entirely within the Salesforce trust boundary.
+explanation: The Agentforce developer guide says Anthropic and Amazon models are hosted on Amazon Bedrock inside the Salesforce trust boundary. Other providers run in a shared trust zone or are reached through bring-your-own-LLM.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/large-language-models.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 5147fefab4d2eaeb46e0dc2505d91ebfe25dc9ac
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:large-language-models
+- kt:agentforce
+- kt:einstein-trust-layer
+difficulty: 3
+created: '2026-12-13'
+status: active

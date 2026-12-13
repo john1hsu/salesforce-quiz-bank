@@ -1,0 +1,18 @@
+id: sf-003237
+product_area: identity
+true_statement: Switching a connected app's Permitted Users to admin-approved immediately cuts off users who lack a profile or permission set granting the app.
+false_statement: Switching a connected app's Permitted Users to admin-approved cuts off users who lack a profile or permission set grant only once their refresh tokens expire.
+explanation: Moving to admin-approved access takes effect at once for anyone without a profile or permission set assignment, so grants should be in place before the switch. There is no grace period tied to refresh token expiry.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/connected-apps.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 30929abededa87ad7f1892da4fad632157558dd4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:connected-apps
+- kt:salesforce-identity
+difficulty: 2
+created: '2026-12-13'
+status: active

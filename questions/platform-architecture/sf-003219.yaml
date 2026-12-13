@@ -1,0 +1,18 @@
+id: sf-003219
+product_area: platform-architecture
+true_statement: Pushes sent from the Test Push Notification page go to one recipient each and still consume the org's hourly push allowance.
+false_statement: Pushes sent from the Test Push Notification page go to one recipient each and are exempt from the org's hourly push allowance.
+explanation: The limits apply to test and production notifications alike, so each test push draws on the same hourly pool as real alerts. Treating test sends as exempt can hide how fast the allowance is used.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/push-notification-limits.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 0aaaf800af4a72378c91dd5a015ec0c413911052
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:push-notification-limits
+- kt:mobile-sdk
+difficulty: 2
+created: '2026-12-13'
+status: active

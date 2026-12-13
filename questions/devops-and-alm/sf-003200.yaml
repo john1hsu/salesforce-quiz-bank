@@ -1,0 +1,18 @@
+id: sf-003200
+product_area: devops-and-alm
+true_statement: A SignupRequest can set a trial length for the new org, but that length can't exceed the trial days defined on the Trialforce template.
+false_statement: A SignupRequest can set a trial length for the new org that exceeds the trial days defined on the Trialforce template, extending the trial beyond its default.
+explanation: The optional trial-length field on SignupRequest is capped by the template's own trial days. It can shorten a trial, but it can't be used to lengthen one past what the template allows.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/signup-request-api.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 7c7be5bbd2fb5b6edca17ad0839c358d24a71867
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:signup-request-api
+- kt:trialforce
+difficulty: 2
+created: '2026-12-13'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003201
+product_area: devops-and-alm
+true_statement: The SignupRequest country field takes a two-letter ISO code, which also sets the new trial org's default language.
+false_statement: The SignupRequest country field takes a two-letter ISO code, which also sets the new trial org's default currency.
+explanation: Per the object reference, the country code on a sign-up drives the trial org's default language, and a separate preferred-language field can be set too. The article ties the country code to language, not to currency.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/signup-request-api.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 7c7be5bbd2fb5b6edca17ad0839c358d24a71867
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:signup-request-api
+- kt:trialforce
+difficulty: 2
+created: '2026-12-13'
+status: active

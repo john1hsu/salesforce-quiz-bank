@@ -1,0 +1,18 @@
+id: sf-003226
+product_area: security-and-sharing
+true_statement: 'RFC 7671 recommends that most sites publish TLSA records of type 3 1 1: DANE-EE usage, the public key selector and a SHA-256 hash.'
+false_statement: 'RFC 7671 recommends that most sites publish TLSA records of type 2 0 2: DANE-TA usage, the full certificate selector and a SHA-512 hash.'
+explanation: The operational guidance favours 3 1 1, which pins the server's own public key by SHA-256 hash. A 2 0 2 record (trust anchor, full certificate, SHA-512) is valid syntax but not the recommended default.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/dane.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 9a81bb738e9fcc4b6d9043ad3b81bb88687aef9a
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:dane
+- kt:certificate-and-key-management
+difficulty: 2
+created: '2026-12-13'
+status: active

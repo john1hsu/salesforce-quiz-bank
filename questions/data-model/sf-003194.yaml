@@ -1,0 +1,19 @@
+id: sf-003194
+product_area: data-model
+true_statement: Because native indexes on Salesforce's flex columns are impractical, the platform copies field values into pivot tables such as MT_Indexes to make them searchable.
+false_statement: Because native indexes on Salesforce's flex columns are cheap, the platform adds a database index directly to each flex column of MT_Data to make values searchable.
+explanation: Salesforce's records sit in variable-length flex columns of the shared MT_Data table, which can't sensibly carry native indexes. The platform therefore maintains pivot tables like MT_Indexes and MT_Relationships instead of indexing the flex columns themselves.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/relational-database.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: f420b976046ebd05a655d89f6c0fea914a14bb3b
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:relational-database
+- kt:multitenancy
+- kt:metadata-driven-architecture
+difficulty: 3
+created: '2026-12-13'
+status: active

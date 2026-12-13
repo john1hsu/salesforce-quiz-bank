@@ -1,0 +1,19 @@
+id: sf-003238
+product_area: identity
+true_statement: Salesforce recommends one authorization plugin per external client app, because profile and permission set assignments apply to every plugin on the app.
+false_statement: Salesforce recommends one authorization plugin per external client app, because each plugin on the app can hold only one profile or permission set assignment.
+explanation: Access assignments on an external client app are shared by all of its plugins, so keeping one authorization plugin per app keeps each grant scoped to one purpose. The guidance isn't about any per-plugin cap on assignments.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/external-client-apps.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: c77b8bfa4441adebbaa66b48d4f691b4e4a0dc96
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:external-client-apps
+- kt:oauth-2-flows-in-salesforce
+- kt:single-sign-on-saml
+difficulty: 3
+created: '2026-12-13'
+status: active

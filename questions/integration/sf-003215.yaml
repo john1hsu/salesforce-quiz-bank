@@ -1,0 +1,19 @@
+id: sf-003215
+product_area: integration
+true_statement: Agent Fabric's Agent Visualizer shows runtime traffic only for services published to Anypoint Exchange that have an Omni Gateway instance in front of them.
+false_statement: Agent Fabric's Agent Visualizer shows runtime traffic for any agent found by a scanner, even if the service isn't published to Exchange or fronted by Omni Gateway.
+explanation: Agent Visualizer draws live traffic only for services that are published to Exchange and fronted by an Omni Gateway instance. Being discovered by a scanner registers an agent, but it doesn't produce traffic data on its own.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/mulesoft-agent-fabric.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: dcfd9badd9cfd0733f7af82eda80da1f34a59808
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mulesoft-agent-fabric
+- kt:omni-gateway
+- kt:anypoint-exchange
+difficulty: 2
+created: '2026-12-13'
+status: active

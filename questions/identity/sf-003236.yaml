@@ -1,0 +1,18 @@
+id: sf-003236
+product_area: identity
+true_statement: A connected app for a canvas app that uses signed requests needs admin-approved users, refresh tokens that expire immediately, and access granted through profiles or permission sets.
+false_statement: A connected app for a canvas app that uses signed requests needs self-authorizing users, refresh tokens valid until revoked, and access granted through profiles or permission sets.
+explanation: Signed-request canvas apps rely on pre-authorized access, so the app must use admin-approved users and immediately expiring refresh tokens. Self-authorization and the valid-until-revoked default are the opposite settings.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/connected-apps.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 30929abededa87ad7f1892da4fad632157558dd4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:connected-apps
+- kt:oauth-2-flows-in-salesforce
+difficulty: 3
+created: '2026-12-13'
+status: active

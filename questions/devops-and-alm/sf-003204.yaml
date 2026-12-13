@@ -1,0 +1,19 @@
+id: sf-003204
+product_area: devops-and-alm
+true_statement: In Workbench's Streaming push topic tool, every field named in the push topic query fires a notification when its value changes, so narrow queries reduce noise.
+false_statement: In Workbench's Streaming push topic tool, only fields named in the query's WHERE clause fire a notification when their value changes, so wide SELECT lists add no noise.
+explanation: The Salesforce Admins blog warns that any field included in a push topic query triggers a notification on change, which is why queries should be kept narrow. Restricting triggers to WHERE-clause fields is not how the tool behaves per the article.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/workbench.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: adb2f7bb3a3654a2d479a111f5ef86fb7603e03a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:workbench
+- kt:streaming-api
+- kt:soql
+difficulty: 2
+created: '2026-12-13'
+status: active

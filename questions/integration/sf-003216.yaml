@@ -1,0 +1,18 @@
+id: sf-003216
+product_area: integration
+true_statement: Agent Fabric enforces its A2A and MCP governance policies at Omni Gateway, the MuleSoft gateway formerly called Flex Gateway.
+false_statement: Agent Fabric enforces its A2A and MCP governance policies inside the Agent Broker, the MuleSoft component formerly called Flex Gateway.
+explanation: Agent Governance applies A2A and MCP policies at Omni Gateway, which is the renamed Flex Gateway, and every A2A and MCP call goes through it. The Agent Broker is the LLM-driven router, not the policy enforcement point or the former Flex Gateway.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/mulesoft-agent-fabric.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: dcfd9badd9cfd0733f7af82eda80da1f34a59808
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mulesoft-agent-fabric
+- kt:omni-gateway
+difficulty: 2
+created: '2026-12-13'
+status: active

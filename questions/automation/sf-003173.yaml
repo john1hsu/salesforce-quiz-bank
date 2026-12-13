@@ -1,0 +1,17 @@
+id: sf-003173
+product_area: automation
+true_statement: MuleSoft RPA usage is metered in bot minutes per parallel session, and test runs consume those minutes as well as production runs.
+false_statement: MuleSoft RPA usage is metered in bot minutes per parallel session, but test runs are free and only production runs consume those minutes.
+explanation: MuleSoft RPA counts consumption as bot minutes for each parallel session, and the glossary says test runs are counted too. Assuming testing is free can lead to underestimating consumption.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/mulesoft-rpa.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: c85b9005234d9e4a2152a71963fb1f946dbba09a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mulesoft-rpa
+difficulty: 2
+created: '2026-12-13'
+status: active

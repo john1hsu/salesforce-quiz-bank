@@ -1,0 +1,18 @@
+id: sf-003207
+product_area: identity
+true_statement: On a LoginEvent record, LoginKey groups every event from one login session, while SessionKey is often null because the event is captured before a session exists.
+false_statement: On a LoginEvent record, SessionKey groups every event from one login session, while LoginKey is often null because the event is captured before a session exists.
+explanation: Login events are recorded before Salesforce creates a session, so SessionKey is frequently empty and LoginKey is the field that ties a login to the activity that follows it. The false statement swaps the roles of the two fields.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/loginevent.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 8a2909a342234eb4c661671225765a10c2ce8d93
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:loginevent
+- kt:session-management
+difficulty: 3
+created: '2026-12-13'
+status: active

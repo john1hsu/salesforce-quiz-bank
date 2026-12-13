@@ -1,0 +1,18 @@
+id: sf-003234
+product_area: devops-and-alm
+true_statement: Salesforce CLI config variables can be global or local to a DX project, and inside the project directory the local value wins.
+false_statement: Salesforce CLI config variables can be global or local to a DX project, and inside the project directory the global value wins.
+explanation: Local config values take precedence over global ones when you run commands inside the project directory. The false statement reverses that precedence.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/salesforce-cli.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: f5b6c86935d21e3b858451d70afea5592f6df01c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-cli
+- kt:salesforce-dx
+difficulty: 1
+created: '2026-12-13'
+status: active

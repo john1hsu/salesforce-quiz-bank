@@ -1,0 +1,18 @@
+id: sf-003208
+product_area: identity
+true_statement: The Reset My Security Token option is hidden for users whose profile has login IP ranges; removing those ranges brings the option back.
+false_statement: The Reset My Security Token option is hidden for users whose org has trusted IP ranges; removing those ranges brings the option back.
+explanation: Salesforce hides the token reset page when the user's profile defines login IP ranges, and admins restore it by removing them. Org-wide trusted IP ranges decide when a token is needed, but they don't hide the reset option.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/security-token.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: c2d0ce4040e3c3513ce6d01c1ac4afbd940e4429
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:security-token
+- kt:login-ip-ranges-and-trusted-ip-ranges
+difficulty: 2
+created: '2026-12-13'
+status: active

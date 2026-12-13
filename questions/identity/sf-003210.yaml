@@ -1,0 +1,19 @@
+id: sf-003210
+product_area: identity
+true_statement: A user with the Multi-Factor Authentication for API Logins permission and a connected authenticator app adds a time-based code instead of the security token; sending the token returns an error.
+false_statement: A user with the Multi-Factor Authentication for API Logins permission and a connected authenticator app adds a time-based code after the security token; omitting the token returns an error.
+explanation: With MFA for API logins set up, the authenticator's time-based code replaces the security token, and appending the standard token causes the login to fail. The code is not added on top of the token.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/security-token.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: c2d0ce4040e3c3513ce6d01c1ac4afbd940e4429
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:security-token
+- kt:multi-factor-authentication
+- kt:soap-api
+difficulty: 2
+created: '2026-12-13'
+status: active

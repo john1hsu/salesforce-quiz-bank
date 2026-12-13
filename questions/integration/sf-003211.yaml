@@ -1,0 +1,17 @@
+id: sf-003211
+product_area: integration
+true_statement: 'Anypoint Exchange asset versions are immutable: publishing to a version that already exists returns a 409 conflict, so you publish a new patch version instead.'
+false_statement: 'Anypoint Exchange asset versions can be overwritten: publishing to a version that already exists replaces its contents, so you can republish without bumping the version.'
+explanation: Exchange treats each published version as immutable and rejects a repeat publish to the same version with a 409 conflict. The fix is to publish a new patch version, not to overwrite the old one.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/anypoint-exchange.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 7595d5b0725918c4a3f82f7db8cc6212821bb6f3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:anypoint-exchange
+difficulty: 2
+created: '2026-12-13'
+status: active

@@ -1,0 +1,17 @@
+id: sf-003231
+product_area: security-and-sharing
+true_statement: In the NGAC functional architecture, the Event Processing Point checks obligations after an operation succeeds, while the Resource Access Point performs reads and writes on object content.
+false_statement: In the NGAC functional architecture, the Policy Administration Point checks obligations after an operation succeeds, while the Resource Access Point performs reads and writes on object content.
+explanation: NGAC assigns obligation handling to the Event Processing Point, which reacts once an operation has completed. The Policy Administration Point applies administrative changes to policy data and does not evaluate obligations.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/next-generation-access-control.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 05214fd97d3eae22a9acb979b1a09ea011a5638e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:next-generation-access-control
+difficulty: 2
+created: '2026-12-13'
+status: active

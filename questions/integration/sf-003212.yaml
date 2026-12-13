@@ -1,0 +1,18 @@
+id: sf-003212
+product_area: integration
+true_statement: Making an Anypoint Exchange asset public doesn't open the API itself; runtime policies such as client ID enforcement or OAuth still decide who can call it.
+false_statement: Making an Anypoint Exchange asset public opens the API itself to any caller, so runtime policies such as client ID enforcement or OAuth no longer apply to it.
+explanation: Exchange visibility only controls who can discover the asset and its portal. Calls to the running API are still governed by runtime policies like client ID enforcement or OAuth, so publishing publicly doesn't bypass them.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/anypoint-exchange.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 7595d5b0725918c4a3f82f7db8cc6212821bb6f3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:anypoint-exchange
+- kt:anypoint-api-manager
+difficulty: 2
+created: '2026-12-13'
+status: active

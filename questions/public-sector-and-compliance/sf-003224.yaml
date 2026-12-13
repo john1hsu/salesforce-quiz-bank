@@ -1,0 +1,18 @@
+id: sf-003224
+product_area: public-sector-and-compliance
+true_statement: NIST SP 800-128 has the initial security impact analysis completed before the change control board approves the change, with the system security officer in the primary role.
+false_statement: NIST SP 800-128 has the initial security impact analysis completed after the change is implemented, with the change control board chair in the primary role.
+explanation: SP 800-128 puts the initial SIA ahead of CCB approval and gives the system security officer the lead, then confirms the analysis later during operations. Running it only after implementation is the after-the-fact paperwork gap the guidance warns against.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/security-impact-analysis.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 2a55109d7056dbaf57e10346dd4a9c4936fc2719
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:security-impact-analysis
+- kt:change-control-board
+difficulty: 2
+created: '2026-12-13'
+status: active

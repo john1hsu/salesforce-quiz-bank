@@ -1,0 +1,18 @@
+id: sf-003190
+product_area: data-model
+true_statement: Historical Trending can track up to 8 fields per object; on Opportunities five standard fields are preselected, leaving room for three more.
+false_statement: Historical Trending can track up to 20 fields per object; on Opportunities five standard fields are preselected, leaving room for fifteen more.
+explanation: Each object is capped at 8 trended fields, and Opportunities preselect Amount, Close Date, Forecast Category, Probability and Stage, so three slots remain. The cap is not 20.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/historical-trending.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: cd2754cdb8960e6f4eda02cdf7331fdbf2b3482c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:historical-trending
+- kt:reports-and-dashboards
+difficulty: 2
+created: '2026-12-13'
+status: active

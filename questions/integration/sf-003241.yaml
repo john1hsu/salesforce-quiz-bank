@@ -1,0 +1,17 @@
+id: sf-003241
+product_area: integration
+true_statement: When Salesforce can't generate a normal change event, it sends a gap event with the record ID but no field data, so the subscriber must re-query the record.
+false_statement: When Salesforce can't generate a normal change event, it sends a gap event with the changed field data but no record ID, so the subscriber must replay the channel.
+explanation: A gap event identifies the affected record but carries none of its field values, so subscribers fetch the current record from Salesforce. The false version inverts what the gap event contains.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/change-data-capture.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 220580af17a586c594c53285e92aa1acd137c2f6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:change-data-capture
+difficulty: 2
+created: '2026-12-13'
+status: active

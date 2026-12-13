@@ -1,0 +1,18 @@
+id: sf-003166
+product_area: architecture-practice
+true_statement: 'In Virginia Tech''s integrated change control procedure, every change request ends in one of three states: implemented, deferred or rejected.'
+false_statement: 'In Virginia Tech''s integrated change control procedure, every change request ends in one of three states: approved, escalated or withdrawn.'
+explanation: The procedure records each analyzed request as implemented, deferred or rejected, and even rejected ones stay in the change log. Approved, escalated and withdrawn are not the outcome states it defines.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/change-order-process.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: a33a9d4d95185ecc6dcefc0c9c5ad8b3d6baab24
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:change-order-process
+- kt:risk-and-assumption-logs
+difficulty: 2
+created: '2026-12-13'
+status: active

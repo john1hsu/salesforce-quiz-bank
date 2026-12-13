@@ -1,0 +1,17 @@
+id: sf-003232
+product_area: devops-and-alm
+true_statement: Salesforce CLI encrypts its local auth files with 128-bit encryption by default, and 256-bit encryption can be turned on.
+false_statement: Salesforce CLI encrypts its local auth files with 256-bit encryption by default, and 128-bit encryption can be turned on for speed.
+explanation: The CLI's default for locally stored org credentials is 128-bit encryption, with 256-bit available as an opt-in. The false version swaps the default and the optional strength.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/salesforce-cli.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: f5b6c86935d21e3b858451d70afea5592f6df01c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-cli
+difficulty: 2
+created: '2026-12-13'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003198
+product_area: development
+true_statement: In Apex Matcher replacement strings, $ and \ have special meaning, so literal replacement text should be wrapped with Matcher.quoteReplacement().
+false_statement: In Apex Matcher replacement strings, $ and \ have special meaning, so literal replacement text should be wrapped with Pattern.quote().
+explanation: replaceAll and replaceFirst treat $ as a group reference and backslash as an escape, and Matcher.quoteReplacement() neutralises them. Pattern.quote() instead makes a string literal inside the regular expression itself, not inside the replacement.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-pattern-and-matcher-classes.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: eb4ae716a5edab51114b692ae6f12c11ad63712c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-pattern-and-matcher-classes
+- kt:dynamic-apex
+difficulty: 2
+created: '2026-12-13'
+status: active

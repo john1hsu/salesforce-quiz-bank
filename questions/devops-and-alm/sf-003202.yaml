@@ -1,0 +1,18 @@
+id: sf-003202
+product_area: devops-and-alm
+true_statement: Salesforce hosts Workbench at workbench.developerforce.com, but it is not a supported Salesforce product and comes with no service level agreement.
+false_statement: Salesforce hosts Workbench at workbench.developerforce.com as a supported Salesforce product, covered by the org's standard support and service level agreement.
+explanation: Workbench's About page and terms state it is unsupported, free and offered without SLAs, with help routed to Stack Overflow and GitHub. Being hosted by Salesforce does not bring it under Salesforce support.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/workbench.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: adb2f7bb3a3654a2d479a111f5ef86fb7603e03a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:workbench
+- kt:salesforce-apis
+difficulty: 1
+created: '2026-12-13'
+status: active

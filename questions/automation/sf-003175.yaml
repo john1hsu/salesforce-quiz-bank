@@ -1,0 +1,19 @@
+id: sf-003175
+product_area: automation
+true_statement: When an Integration Procedure has both Chainable and Queueable Chainable set, Queueable Chainable takes precedence and runs the work as a queueable Apex job with higher limits.
+false_statement: When an Integration Procedure has both Chainable and Queueable Chainable set, Chainable takes precedence and continues the work in a new synchronous transaction.
+explanation: Queueable Chainable starts a queueable Apex job with higher limits and overrides Chainable when both are configured. Chainable on its own saves interim results and continues in a new transaction, but it doesn't win when both are set.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/omnistudio-integration-procedures.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 7d7915b2e5cf85a16d9f99bc8fb4459b197024fd
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omnistudio-integration-procedures
+- kt:queueable-apex
+- kt:governor-limits
+difficulty: 3
+created: '2026-12-13'
+status: active

@@ -1,0 +1,17 @@
+id: sf-003174
+product_area: automation
+true_statement: A MuleSoft RPA bot can run on a different host from the one used to record and build, as long as the sessions have similar settings such as screen resolution and font size.
+false_statement: A MuleSoft RPA bot must run on the same host that was used to record and build the automation, because recorded steps can't be replayed on another machine.
+explanation: Bots may run on other hosts, but because UI automation depends on what is on screen, the run session must match the build session's settings, such as resolution and font size. Nothing ties a bot to the original recording machine.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/mulesoft-rpa.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: c85b9005234d9e4a2152a71963fb1f946dbba09a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mulesoft-rpa
+difficulty: 2
+created: '2026-12-13'
+status: active

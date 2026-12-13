@@ -1,0 +1,19 @@
+id: sf-003179
+product_area: clouds-and-products
+true_statement: Besides a Sales Planning permission set, Sales Planning users also need a Data Pipelines or CRM Analytics permission set such as CRM Analytics Growth User.
+false_statement: Besides a Sales Planning permission set, Sales Planning users also need a Data Cloud permission set such as Data Cloud User.
+explanation: Access pairs a Sales Planning Admin, Ops Manager or Ops Analyst set with a Query for Datapipelines, CRM Analytics Plus or CRM Analytics Growth set, so plan access depends on CRM Analytics licensing. Data Cloud is a possible data source, not the required second permission set.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/sales-planning.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 8bd614e6d83c5e09243db7a0f397c60485e3a68f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:sales-planning
+- kt:crm-analytics
+- kt:permission-sets
+difficulty: 2
+created: '2026-12-13'
+status: active

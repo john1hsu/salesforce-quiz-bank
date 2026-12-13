@@ -1,0 +1,19 @@
+id: sf-003242
+product_area: integration
+true_statement: An Apex change event trigger, such as one on AccountChangeEvent, supports only the after insert event and runs asynchronously after the original transaction.
+false_statement: An Apex change event trigger, such as one on AccountChangeEvent, supports before insert and after insert and runs inside the original transaction.
+explanation: Change event triggers can only be declared for after insert and execute asynchronously, outside the transaction that changed the record. They have no before context and never run in the originating transaction.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/change-data-capture.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 220580af17a586c594c53285e92aa1acd137c2f6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:change-data-capture
+- kt:apex-triggers
+- kt:asynchronous-apex
+difficulty: 2
+created: '2026-12-13'
+status: active

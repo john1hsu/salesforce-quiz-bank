@@ -1,0 +1,17 @@
+id: sf-003172
+product_area: automation
+true_statement: MuleSoft RPA Builder, Recorder and Bot run only on Windows hosts, such as Windows 10 or 11 and Windows Server 2019 or 2022.
+false_statement: MuleSoft RPA Builder, Recorder and Bot run on Windows, macOS or Linux hosts, while only RPA Manager requires Windows Server 2019 or 2022.
+explanation: All three desktop-side MuleSoft RPA applications are Windows-only, supported on Windows 10/11 and Windows Server 2019/2022. RPA Manager is the cloud control plane inside Anypoint Platform, not a Windows install, and macOS or Linux hosts aren't supported for the bots.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/mulesoft-rpa.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: c85b9005234d9e4a2152a71963fb1f946dbba09a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:mulesoft-rpa
+difficulty: 2
+created: '2026-12-13'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003189
+product_area: data-cloud-and-ai
+true_statement: Tableau's population count in Visual Segment Creation counts every record in the viz, while the Data 360 segment counts distinct individuals, so use COUNTD to match them.
+false_statement: Tableau's population count in Visual Segment Creation counts distinct individuals, while the Data 360 segment counts every record, so use SUM to match them.
+explanation: Tableau counts all records shown in the viz but a segment counts unique individuals, so the numbers can differ. Using COUNTD in the viz brings Tableau's count in line with the segment's.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/tableau-visual-segment-creation.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: dbe03bb7256e7585ae078b0c44d926d6e896a8a6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:tableau-visual-segment-creation
+- kt:data-cloud-segmentation
+difficulty: 3
+created: '2026-12-13'
+status: active

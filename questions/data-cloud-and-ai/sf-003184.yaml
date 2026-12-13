@@ -1,0 +1,19 @@
+id: sf-003184
+product_area: data-cloud-and-ai
+true_statement: Per the Agentforce model guide, turning on data masking limits a model's context to 65,536 tokens.
+false_statement: Per the Agentforce model guide, turning on data masking limits a model's context to 8,192 tokens.
+explanation: The Agentforce supported-models guide caps context at 65,536 tokens when data masking is enabled, so masking can shrink usable context. 8,192 tokens is not the stated figure.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/large-language-models.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 5147fefab4d2eaeb46e0dc2505d91ebfe25dc9ac
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:large-language-models
+- kt:einstein-trust-layer
+- kt:agentforce
+difficulty: 3
+created: '2026-12-13'
+status: active

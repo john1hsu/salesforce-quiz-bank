@@ -1,0 +1,18 @@
+id: sf-003244
+product_area: platform-architecture
+true_statement: In Salesforce's generic MT_Data table, two fields of the same object can't share a flex column slot, but fields of different objects can.
+false_statement: In Salesforce's generic MT_Data table, each flex column slot is reserved for a single field across the whole org, so different objects never reuse a slot.
+explanation: All records live in one MT_Data table with variable-length flex value columns, and a slot can be reused across objects but never by two fields of one object. The false version reverses that rule.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/multitenancy.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: ef21718d84575e6f8cea665a527acfa88c07b663
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:multitenancy
+- kt:metadata-driven-architecture
+difficulty: 3
+created: '2026-12-13'
+status: active

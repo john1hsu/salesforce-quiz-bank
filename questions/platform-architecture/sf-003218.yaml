@@ -1,0 +1,18 @@
+id: sf-003218
+product_area: platform-architecture
+true_statement: Salesforce's hourly mobile push notification caps don't apply to Marketing Cloud MobilePush, which has its own sending model.
+false_statement: Salesforce's hourly mobile push notification caps also govern Marketing Cloud MobilePush, which draws from the same org-wide hourly pool.
+explanation: The guide scopes the org-wide hourly caps to pushes for the Salesforce mobile app and Mobile SDK apps, and explicitly excludes Marketing Cloud MobilePush. MobilePush is governed by its own model, not this pool.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/push-notification-limits.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 0aaaf800af4a72378c91dd5a015ec0c413911052
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:push-notification-limits
+- kt:governor-limits
+difficulty: 2
+created: '2026-12-13'
+status: active

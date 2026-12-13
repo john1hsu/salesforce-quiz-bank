@@ -1,0 +1,18 @@
+id: sf-003248
+product_area: platform-architecture
+true_statement: At API version 53.0 and earlier, after-save record-triggered flows run after entitlement rules rather than before them.
+false_statement: At API version 53.0 and earlier, after-save record-triggered flows run before before triggers rather than after them.
+explanation: In current versions after-save flows run just before entitlement rules, but the legacy behaviour at API 53.0 and earlier places them after entitlement rules. No version runs after-save flows ahead of before triggers.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/order-of-execution.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: a753a212ed1580d3eaddc63c30d1033949d8833c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:order-of-execution
+- kt:record-triggered-flow
+difficulty: 3
+created: '2026-12-13'
+status: active

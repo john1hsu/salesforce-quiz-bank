@@ -1,0 +1,19 @@
+id: sf-003199
+product_area: devops-and-alm
+true_statement: A SignupRequest proxy sign-up must supply both ConnectedAppConsumerKey and ConnectedAppCallbackUrl; if either is missing, the request fails with error S-1014.
+false_statement: A SignupRequest proxy sign-up needs only ConnectedAppConsumerKey; ConnectedAppCallbackUrl is optional and defaults to the connected app's registered callback.
+explanation: The SignupRequest object reference requires the consumer key and callback URL together for a proxy sign-up and returns S-1014 when they aren't both present. The callback URL is not optional and has no default.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/signup-request-api.md
+  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
+  blob: 7c7be5bbd2fb5b6edca17ad0839c358d24a71867
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:signup-request-api
+- kt:connected-apps
+- kt:rest-api
+difficulty: 3
+created: '2026-12-13'
+status: active
