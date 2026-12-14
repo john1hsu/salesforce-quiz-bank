@@ -1,0 +1,18 @@
+id: sf-003298
+product_area: identity
+true_statement: In Spring '24 the Minimum Access – API Only Integrations profile replaced the API Only Systems Integrations profile in new orgs, while existing orgs keep the old profile.
+false_statement: In Spring '24 the Minimum Access – API Only Integrations profile replaced the API Only Systems Integrations profile in all orgs, and existing orgs had the old profile removed.
+explanation: The new profile is the default only for orgs created after the change. Older orgs still have the API Only Systems Integrations profile.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/api-only-user-permission.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: a7fdeb2dcddd14908e9fbca3b19603dc93c93bdc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:api-only-user-permission
+- kt:profiles
+difficulty: 2
+created: '2026-12-14'
+status: active

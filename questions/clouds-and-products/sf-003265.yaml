@@ -1,0 +1,18 @@
+id: sf-003265
+product_area: clouds-and-products
+true_statement: In Automotive Cloud booking, OEMs and dealers can book test drives and service appointments, but customers can book only service appointments.
+false_statement: In Automotive Cloud booking, OEMs and dealers can book test drives and service appointments, but customers can book only test drives.
+explanation: The Scheduler-based booking lets dealers and OEMs schedule both kinds of appointment. Customer self-booking is limited to service appointments, not test drives.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/automotive-cloud.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 1571ef1b078d26af89d575dcd2050a1afc01d371
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:automotive-cloud
+- kt:salesforce-scheduler
+difficulty: 2
+created: '2026-12-14'
+status: active

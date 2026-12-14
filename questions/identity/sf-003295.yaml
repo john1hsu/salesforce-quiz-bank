@@ -1,0 +1,18 @@
+id: sf-003295
+product_area: identity
+true_statement: A security-reviewed partner app can get REST API access in Group and Professional Edition orgs through connected-app allowlisting, but Bulk API 2.0 stays unavailable there.
+false_statement: A security-reviewed partner app can get Bulk API 2.0 access in Group and Professional Edition orgs through connected-app allowlisting, but REST API stays unavailable there.
+explanation: Allowlisting opens REST access for approved partner apps, and SOAP can use an API token. Bulk API 2.0 remains off in those editions.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/api-enabled-permission.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 7f84647f8fa89fb955a3608c19a64996105c62f7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:api-enabled-permission
+- kt:salesforce-editions
+difficulty: 3
+created: '2026-12-14'
+status: active

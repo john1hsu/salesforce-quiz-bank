@@ -1,0 +1,17 @@
+id: sf-003294
+product_area: identity
+true_statement: An API call to a Salesforce org that has no API access fails with the API_DISABLED_FOR_ORG error.
+false_statement: An API call to a Salesforce org that has no API access fails with the INVALID_SESSION_ID error.
+explanation: When the org itself lacks API access, Salesforce returns API_DISABLED_FOR_ORG. INVALID_SESSION_ID is about an expired or bad session, not a missing org entitlement.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/api-enabled-permission.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 7f84647f8fa89fb955a3608c19a64996105c62f7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:api-enabled-permission
+difficulty: 2
+created: '2026-12-14'
+status: active

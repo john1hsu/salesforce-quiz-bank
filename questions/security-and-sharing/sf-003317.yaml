@@ -1,0 +1,18 @@
+id: sf-003317
+product_area: security-and-sharing
+true_statement: DNSSEC provides origin authentication and integrity for DNS data, but no confidentiality, so queries and answers can still be read on the path.
+false_statement: DNSSEC provides origin authentication, integrity and confidentiality for DNS data, so queries and answers can't be read on the path.
+explanation: RFC 4033 says DNSSEC signs data but doesn't encrypt it. Hiding client queries is the separate job of encrypted DNS.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/dnssec.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 02f91ebb0760740da34eab3861723cf22ce52422
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:dnssec
+- kt:domain-name-system
+difficulty: 1
+created: '2026-12-14'
+status: active

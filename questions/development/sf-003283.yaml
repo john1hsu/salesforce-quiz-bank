@@ -1,0 +1,17 @@
+id: sf-003283
+product_area: development
+true_statement: Marking an LWC lifecycle hook as async doesn't help, because the framework doesn't await the promise the hook returns.
+false_statement: Marking an LWC lifecycle hook as async is recommended, because the framework awaits the promise the hook returns before rendering.
+explanation: The framework ignores a returned promise, so an async hook gives a false sense of ordering. Call a separate async method from the hook instead.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lwc-lifecycle-hooks.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 4216c849ceab160fc9c1d57c5f7a7d610087b35f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lwc-lifecycle-hooks
+difficulty: 2
+created: '2026-12-14'
+status: active

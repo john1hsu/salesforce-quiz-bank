@@ -1,0 +1,18 @@
+id: sf-003320
+product_area: security-and-sharing
+true_statement: A domain opts in to SMTP TLS Reporting by publishing a TXT record at _smtp._tls.<domain> that starts with v=TLSRPTv1 and contains a rua field.
+false_statement: A domain opts in to SMTP TLS Reporting by publishing a TXT record at _mta-sts.<domain> that starts with v=TLSRPTv1 and contains a rua field.
+explanation: RFC 8460 puts the TLS-RPT record under the _smtp._tls label. The _mta-sts label belongs to the separate MTA-STS policy record.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/smtp-tls-reporting.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 7a3da7b9ec8ab809af1c944b6e206ab402499224
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:smtp-tls-reporting
+- kt:mta-sts
+difficulty: 2
+created: '2026-12-14'
+status: active

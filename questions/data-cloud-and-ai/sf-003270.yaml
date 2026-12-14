@@ -1,0 +1,17 @@
+id: sf-003270
+product_area: data-cloud-and-ai
+true_statement: Einstein Segment Creation skips attributes that have fewer than 10 results in the population.
+false_statement: Einstein Segment Creation skips attributes that have fewer than 1,000 results in the population.
+explanation: As a bias and quality control, Einstein ignores attributes with under 10 results. The threshold is 10, not 1,000.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-segment-creation.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 97647ef4a1239f9f2af809c21647914a2ffcb0bf
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-segment-creation
+difficulty: 2
+created: '2026-12-14'
+status: active

@@ -1,0 +1,17 @@
+id: sf-003285
+product_area: development
+true_statement: In LWC mixed shadow mode, a synthetic-shadow component can contain native-shadow children, but not the reverse, so migration starts at leaf components.
+false_statement: In LWC mixed shadow mode, a native-shadow component can contain synthetic-shadow children, but not the reverse, so migration starts at the root component.
+explanation: Native shadow is inherited downward, so nothing under a native component can be synthetic. That is why teams convert leaves first and work upward.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/shadow-dom.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 7025f4b184ba113a18931196c5dd26f2bf545e07
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:shadow-dom
+difficulty: 3
+created: '2026-12-14'
+status: active

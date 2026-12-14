@@ -1,0 +1,17 @@
+id: sf-003304
+product_area: integration
+true_statement: Anypoint Code Builder's documented minimum hardware is 8 cores, 32 GB of RAM and 50 GB of free disk on an NVMe SSD.
+false_statement: Anypoint Code Builder's documented minimum hardware is 4 cores, 8 GB of RAM and 10 GB of free disk on any drive.
+explanation: The IDE is resource-hungry, so MuleSoft lists 8 cores, 32 GB of RAM and 50 GB of NVMe disk, with 100 GB recommended. The smaller figures are well below its stated minimums.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/anypoint-code-builder.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: b909c4facfb33ac940cb05532d8f0d0e93d92316
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:anypoint-code-builder
+difficulty: 2
+created: '2026-12-14'
+status: active

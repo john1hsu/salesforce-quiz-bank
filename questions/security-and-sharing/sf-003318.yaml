@@ -1,0 +1,17 @@
+id: sf-003318
+product_area: security-and-sharing
+true_statement: In DNSSEC, a DS record held in the parent zone is a hash of the child zone's key, linking the chain of trust across the delegation.
+false_statement: In DNSSEC, an RRSIG record held in the parent zone is a hash of the child zone's key, linking the chain of trust across the delegation.
+explanation: The delegation signer (DS) record carries the child key's hash in the parent. RRSIG records are signatures over record sets, not key hashes.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/dnssec.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 02f91ebb0760740da34eab3861723cf22ce52422
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:dnssec
+difficulty: 2
+created: '2026-12-14'
+status: active

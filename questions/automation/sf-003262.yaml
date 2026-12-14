@@ -1,0 +1,18 @@
+id: sf-003262
+product_area: automation
+true_statement: To put a Service Process Studio process in front of reps, admins create an Action Launcher deployment and add the Action Launcher component to the record page.
+false_statement: To put a Service Process Studio process in front of reps, admins create a Flow Orchestration deployment and add the orchestration work guide to the record page.
+explanation: Activation alone doesn't surface a process; an Action Launcher deployment and component do. Orchestration may run fulfillment, but it is not how reps launch the request.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/service-process-studio.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 2cab6c2f6252a0cb57d64ef94237d8f008174c65
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:service-process-studio
+- kt:action-launcher
+difficulty: 2
+created: '2026-12-14'
+status: active

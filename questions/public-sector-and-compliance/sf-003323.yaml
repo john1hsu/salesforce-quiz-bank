@@ -1,0 +1,17 @@
+id: sf-003323
+product_area: public-sector-and-compliance
+true_statement: At its June 2020 launch, Salesforce described Government Cloud Plus as a dedicated, isolated instance built on AWS GovCloud (US).
+false_statement: At its June 2020 launch, Salesforce described Government Cloud Plus as a dedicated, isolated instance built on Microsoft Azure Government.
+explanation: The launch announcement named AWS GovCloud (US) as the underlying infrastructure. The environment has since moved onto Hyperforce, but Azure Government was never its base.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/government-cloud-plus.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 56635ca54604be79423eea27c3a9d885f5f7049b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:government-cloud-plus
+difficulty: 2
+created: '2026-12-14'
+status: active

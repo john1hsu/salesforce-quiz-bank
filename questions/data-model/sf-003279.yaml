@@ -1,0 +1,17 @@
+id: sf-003279
+product_area: data-model
+true_statement: 'The Individual object''s Privacy Hold field is read-only: it can be filtered, grouped and sorted on, but not updated.'
+false_statement: 'The Individual object''s Privacy Hold field is editable: admins can update it directly to pause processing of a person''s data.'
+explanation: Privacy Hold, added in API 57.0, is a status flag that the API reports as non-updateable. It supports filtering, grouping and sorting only.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/individual-object.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 6477d4d52d0e2f9c8c848baffd5a2a39feaf9886
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:individual-object
+difficulty: 3
+created: '2026-12-14'
+status: active

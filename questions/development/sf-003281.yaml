@@ -1,0 +1,18 @@
+id: sf-003281
+product_area: development
+true_statement: In Lightning Web Components, connectedCallback() flows from parent to child, while renderedCallback() flows from child to parent.
+false_statement: In Lightning Web Components, connectedCallback() flows from child to parent, while renderedCallback() flows from parent to child.
+explanation: A parent connects before its children, but children finish rendering before the parent does. The false statement reverses both directions.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lwc-lifecycle-hooks.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 4216c849ceab160fc9c1d57c5f7a7d610087b35f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lwc-lifecycle-hooks
+- kt:lightning-web-components
+difficulty: 2
+created: '2026-12-14'
+status: active

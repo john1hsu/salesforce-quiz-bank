@@ -1,0 +1,18 @@
+id: sf-003277
+product_area: data-model
+true_statement: To filter on a currency amount in SOQL, use an ISO-prefixed literal such as Amount > USD5000, because convertCurrency() isn't allowed in a WHERE clause.
+false_statement: To filter on a currency amount in SOQL, use convertCurrency(Amount) > 5000 in the WHERE clause, because ISO-prefixed literals aren't allowed there.
+explanation: convertCurrency() works in the SELECT list but not in WHERE or ORDER BY. Filtering uses literals carrying an ISO code prefix instead.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/currency-type-object.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 793b7dc986b70280493691f3d633a858ce5d805f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:currency-type-object
+- kt:soql
+difficulty: 3
+created: '2026-12-14'
+status: active

@@ -1,0 +1,17 @@
+id: sf-003282
+product_area: development
+true_statement: An LWC errorCallback() catches errors from event handlers declared in an HTML template, but not from handlers attached in JavaScript.
+false_statement: An LWC errorCallback() catches errors from event handlers attached in JavaScript, but not from handlers declared in an HTML template.
+explanation: The error boundary covers descendants' lifecycle hooks and template-declared handlers. Listeners added with code fall outside it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lwc-lifecycle-hooks.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 4216c849ceab160fc9c1d57c5f7a7d610087b35f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lwc-lifecycle-hooks
+difficulty: 3
+created: '2026-12-14'
+status: active

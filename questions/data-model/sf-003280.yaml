@@ -1,0 +1,18 @@
+id: sf-003280
+product_area: data-model
+true_statement: Privacy Center cascades deletion only to master-detail children, so lookup children of an Individual can be orphaned unless the policy includes them.
+false_statement: Privacy Center cascades deletion only to lookup children, so master-detail children of an Individual can be orphaned unless the policy includes them.
+explanation: Deletion follows master-detail relationships automatically. Lookup children aren't covered by that cascade and must be added to the policy explicitly.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/individual-object.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 6477d4d52d0e2f9c8c848baffd5a2a39feaf9886
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:individual-object
+- kt:privacy-center
+difficulty: 3
+created: '2026-12-14'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003309
+product_area: platform-architecture
+true_statement: When an org's daily workflow email allocation runs out, queued alert emails for that day are dropped rather than retried the next day.
+false_statement: When an org's daily workflow email allocation runs out, queued alert emails for that day are held and sent automatically the next day.
+explanation: Unsent workflow email is discarded at the GMT day boundary and the failure goes to the debug log. Important notifications need their own retry path.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/email-limits.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: ca1a5ce00160368d75bc4696634039e8e6d1822b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:email-limits
+- kt:email-alerts
+difficulty: 2
+created: '2026-12-14'
+status: active

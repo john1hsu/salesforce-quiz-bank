@@ -1,0 +1,18 @@
+id: sf-003252
+product_area: architecture-practice
+true_statement: A PMI paper recommends running closing activities at each phase gate so every phase is formally accepted before the next one begins.
+false_statement: A PMI paper recommends running closing activities only once at the end of the project so phases are not formally accepted until the final one finishes.
+explanation: The paper treats closure as something done at every phase gate, not just at the end. On a phased rollout, each wave gets its own acceptance and handover.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/project-closure.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: ba0da03efd9877ae835b4a0d730d25eba0488a38
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:project-closure
+- kt:stage-gate-review
+difficulty: 2
+created: '2026-12-14'
+status: active

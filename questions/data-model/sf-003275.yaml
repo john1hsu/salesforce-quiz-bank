@@ -1,0 +1,18 @@
+id: sf-003275
+product_area: data-model
+true_statement: CurrencyType records can be queried in Apex but not inserted or updated with DML, so exchange-rate jobs must write rates through the API.
+false_statement: CurrencyType records can be inserted and updated with Apex DML, so exchange-rate jobs can write rates from a scheduled Apex class.
+explanation: The Apex Developer Guide lists CurrencyType among sObjects that are query-only for DML. Rate updates have to come through the SOAP or REST API, typically from an external client.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/currency-type-object.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 793b7dc986b70280493691f3d633a858ce5d805f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:currency-type-object
+- kt:apex-dml
+difficulty: 3
+created: '2026-12-14'
+status: active

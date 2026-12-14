@@ -1,0 +1,18 @@
+id: sf-003324
+product_area: public-sector-and-compliance
+true_statement: MuleSoft Government Cloud Plus disables outbound internet access from CloudHub 2.0 Private Spaces by default.
+false_statement: MuleSoft Government Cloud Plus enables outbound internet access from CloudHub 2.0 Private Spaces by default.
+explanation: The government control plane locks down egress from Private Spaces unless it is opened deliberately. That is one of several differences from commercial MuleSoft.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/government-cloud-plus.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 56635ca54604be79423eea27c3a9d885f5f7049b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:government-cloud-plus
+- kt:mulesoft-anypoint-platform
+difficulty: 3
+created: '2026-12-14'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003331
+product_area: security-and-sharing
+true_statement: Because Salesforce tracks group membership in tables, a record shared to a role group or public group needs only one share row rather than one per member.
+false_statement: Because Salesforce tracks group membership in tables, a record shared to a role group or public group needs one share row for every member of the group.
+explanation: The share points at the group, and membership tables resolve who belongs to it. That keeps share tables small even for large groups.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/role-hierarchy.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 466924b6dfd38f330715bc5079294ebcc3dde620
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:role-hierarchy
+- kt:salesforce-sharing-model
+difficulty: 3
+created: '2026-12-14'
+status: active

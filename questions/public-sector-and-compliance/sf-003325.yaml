@@ -1,0 +1,18 @@
+id: sf-003325
+product_area: public-sector-and-compliance
+true_statement: AI tooling for Salesforce Government Cloud orgs sends requests to a dedicated government endpoint whose LLMs are hosted inside Government Cloud.
+false_statement: AI tooling for Salesforce Government Cloud orgs sends requests to the commercial endpoint whose LLMs are hosted outside Government Cloud.
+explanation: Government orgs use their own AI endpoint with models kept inside the boundary, along with a narrower model list. Routing to commercial models would defeat the isolation.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/government-cloud-plus.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 56635ca54604be79423eea27c3a9d885f5f7049b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:government-cloud-plus
+- kt:agentforce
+difficulty: 2
+created: '2026-12-14'
+status: active

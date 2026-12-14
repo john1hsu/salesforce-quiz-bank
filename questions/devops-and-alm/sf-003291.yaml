@@ -1,0 +1,18 @@
+id: sf-003291
+product_area: devops-and-alm
+true_statement: Since WebdriverIO version 9, the $ and $$ commands pierce open shadow roots automatically, making the older >>> deep selector legacy.
+false_statement: Since WebdriverIO version 9, the $ and $$ commands pierce closed shadow roots automatically, making the older >>> deep selector legacy.
+explanation: Automatic piercing covers open shadow roots only. Closed declarative shadow roots are still not searched.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/webdriverio.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: a2a9b90d02b22658f348ed20e479b9f6edd6b0ef
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:webdriverio
+- kt:shadow-dom
+difficulty: 3
+created: '2026-12-14'
+status: active

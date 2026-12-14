@@ -1,0 +1,18 @@
+id: sf-003290
+product_area: devops-and-alm
+true_statement: By default, WebdriverIO tries to open a browser session over WebDriver BiDi, with classic WebDriver through a browser driver as the alternative.
+false_statement: By default, WebdriverIO tries to open a browser session over the Chrome DevTools Protocol, with WebDriver BiDi as an opt-in alternative.
+explanation: WebdriverIO prefers the bidirectional W3C protocol first and can fall back to classic WebDriver via drivers such as ChromeDriver. It does not default to DevTools.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/webdriverio.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: a2a9b90d02b22658f348ed20e479b9f6edd6b0ef
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:webdriverio
+- kt:webdriver-bidi
+difficulty: 2
+created: '2026-12-14'
+status: active

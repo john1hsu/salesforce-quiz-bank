@@ -1,0 +1,18 @@
+id: sf-003268
+product_area: clouds-and-products
+true_statement: Storing Manufacturing Cloud sales agreement metric values with up to five decimal places requires Salesforce Support to enable More Decimals on Price.
+false_statement: Storing Manufacturing Cloud sales agreement metric values with up to five decimal places requires an admin to switch on More Decimals on Price in Setup.
+explanation: The extra precision is not a self-service toggle; Salesforce Support has to turn on More Decimals on Price. Admins can't enable it themselves on the setup page.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/manufacturing-cloud.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 72ebd52c50b2e34f51c75fa63f2024d528010f03
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:manufacturing-cloud
+- kt:sales-agreements
+difficulty: 2
+created: '2026-12-14'
+status: active

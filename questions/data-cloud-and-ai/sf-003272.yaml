@@ -1,0 +1,17 @@
+id: sf-003272
+product_area: data-cloud-and-ai
+true_statement: Einstein Send Time Optimization learns from 90 days of engagement data and scores each contact for each of the 168 hours in a week.
+false_statement: Einstein Send Time Optimization learns from 30 days of engagement data and scores each contact for each of the 24 hours in a day.
+explanation: STO looks back 90 days and rates every hour of the week, which is 168 slots. A 30-day, 24-hour model would miss day-of-week patterns.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-send-time-optimization.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: c6de46ab14d9b94379701c4d58dd7501691b4884
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-send-time-optimization
+difficulty: 2
+created: '2026-12-14'
+status: active

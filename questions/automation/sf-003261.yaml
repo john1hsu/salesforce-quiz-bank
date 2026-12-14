@@ -1,0 +1,18 @@
+id: sf-003261
+product_area: automation
+true_statement: A service process definition's preprocessor is an optional Apex class that runs before the case is created, for example to reject a duplicate request.
+false_statement: A service process definition's preprocessor is an optional Apex class that runs after the fulfillment flow finishes, for example to close a duplicate request.
+explanation: The preprocessor is an early gate that runs before Salesforce creates the case. Fulfillment is handled later by a flow or orchestration, not the preprocessor.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/service-process-studio.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 2cab6c2f6252a0cb57d64ef94237d8f008174c65
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:service-process-studio
+- kt:apex
+difficulty: 2
+created: '2026-12-14'
+status: active

@@ -1,0 +1,17 @@
+id: sf-003319
+product_area: security-and-sharing
+true_statement: A validating DNSSEC resolver labels a result whose signatures fail as Bogus, while a provably unsigned answer is labelled Insecure.
+false_statement: A validating DNSSEC resolver labels a result whose signatures fail as Insecure, while a provably unsigned answer is labelled Bogus.
+explanation: Bogus means validation failed, and resolvers refuse those answers. Insecure means the zone is provably unsigned, which is a different state.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/dnssec.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 02f91ebb0760740da34eab3861723cf22ce52422
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:dnssec
+difficulty: 2
+created: '2026-12-14'
+status: active

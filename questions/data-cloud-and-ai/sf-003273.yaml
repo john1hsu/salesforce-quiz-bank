@@ -1,0 +1,18 @@
+id: sf-003273
+product_area: data-cloud-and-ai
+true_statement: 'The Einstein STO activity in Journey Builder offers two windows: the best hour in the next 24 hours, or the best hour in the next week.'
+false_statement: 'The Einstein STO activity in Journey Builder offers two windows: the best hour in the next 24 hours, or the best hour in the next 30 days.'
+explanation: The longest STO window is one week, so a contact is never held longer than that. A 30-day window isn't an option.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-send-time-optimization.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: c6de46ab14d9b94379701c4d58dd7501691b4884
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-send-time-optimization
+- kt:journey-builder
+difficulty: 2
+created: '2026-12-14'
+status: active

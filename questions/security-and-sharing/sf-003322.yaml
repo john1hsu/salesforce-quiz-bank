@@ -1,0 +1,18 @@
+id: sf-003322
+product_area: security-and-sharing
+true_statement: Emailed TLS-RPT reports must be DKIM-signed by the reporting domain, and receivers must ignore reports without a valid signature.
+false_statement: Emailed TLS-RPT reports must be S/MIME-encrypted for the receiving domain, and receivers must ignore reports that aren't encrypted.
+explanation: RFC 8460 relies on a DKIM signature to authenticate emailed reports. It doesn't require S/MIME encryption of the report.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/smtp-tls-reporting.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 7a3da7b9ec8ab809af1c944b6e206ab402499224
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:smtp-tls-reporting
+- kt:email-authentication
+difficulty: 2
+created: '2026-12-14'
+status: active

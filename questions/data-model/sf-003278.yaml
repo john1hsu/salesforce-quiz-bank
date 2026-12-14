@@ -1,0 +1,17 @@
+id: sf-003278
+product_area: data-model
+true_statement: The Individual object is available in an org only when Data Protection and Privacy has been enabled.
+false_statement: The Individual object is available in an org only when Person Accounts have been enabled.
+explanation: Individual depends on the Data Protection and Privacy setting, not on person accounts. Leads, contacts, users and person accounts can all link to it once that setting is on.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/individual-object.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 6477d4d52d0e2f9c8c848baffd5a2a39feaf9886
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:individual-object
+difficulty: 1
+created: '2026-12-14'
+status: active

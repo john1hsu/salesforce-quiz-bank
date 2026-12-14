@@ -1,0 +1,18 @@
+id: sf-003337
+product_area: architecture-practice
+true_statement: Salesforce's big object edition note allows up to 1 million records in Enterprise, Performance, Unlimited and Developer Editions, with more needing extra capacity.
+false_statement: Salesforce's big object edition note allows up to 100 million records in Enterprise, Performance, Unlimited and Developer Editions, with more needing extra capacity.
+explanation: The included big object allowance is 1 million records. Archives that grow past that need additional capacity purchased.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/archiving-strategy.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: eb04e3d628c2b4b779c73a4765402b25edf9c476
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:archiving-strategy
+- kt:big-objects
+difficulty: 2
+created: '2026-12-14'
+status: active

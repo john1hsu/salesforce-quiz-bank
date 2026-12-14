@@ -1,0 +1,17 @@
+id: sf-003257
+product_area: automation
+true_statement: Of the four Omnistudio Data Mapper types, Turbo Extract is the one that does not support formulas.
+false_statement: Of the four Omnistudio Data Mapper types, Transform is the one that does not support formulas.
+explanation: Turbo Extract gives up formulas, custom JSON and child lists in exchange for speed on single-object reads. Transform, Extract and Load all support formulas.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/omnistudio-data-mappers.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 4a0c2379757619feac14e0ecb692e56dc962fdec
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omnistudio-data-mappers
+difficulty: 2
+created: '2026-12-14'
+status: active

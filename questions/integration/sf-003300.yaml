@@ -1,0 +1,17 @@
+id: sf-003300
+product_area: integration
+true_statement: In Anypoint API Manager, SLA tiers take effect only when an SLA-based rate-limiting or throttling policy is applied to the API instance.
+false_statement: In Anypoint API Manager, SLA tiers take effect as soon as they are defined on the API instance, even with no SLA-based policy applied.
+explanation: Defining a tier alone enforces nothing. An SLA-based rate-limiting or throttling policy is what applies the tier's limits to client traffic.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/anypoint-api-manager.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: b9f773018830339397bb369536ca3937cac50528
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:anypoint-api-manager
+difficulty: 3
+created: '2026-12-14'
+status: active

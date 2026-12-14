@@ -1,0 +1,17 @@
+id: sf-003344
+product_area: automation
+true_statement: Salesforce now frames the choice between Flow and Apex around automation density rather than around who builds the automation.
+false_statement: Salesforce now frames the choice between Flow and Apex around who builds the automation rather than around automation density.
+explanation: Density covers how many automations fire per save, how many records arrive at once, and how far a save cascades. Those, not the builder's role, drive the recommendation.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/process-automation.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 82c92557919af3d3845423780ce300929c8f215e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:process-automation
+difficulty: 2
+created: '2026-12-14'
+status: active

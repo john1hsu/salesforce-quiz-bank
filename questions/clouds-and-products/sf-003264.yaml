@@ -1,0 +1,17 @@
+id: sf-003264
+product_area: clouds-and-products
+true_statement: In Automotive Cloud, each vehicle has both an Asset record and a Vehicle record, while a part such as a battery has only an Asset record.
+false_statement: In Automotive Cloud, each vehicle has only a Vehicle record, while a part such as a battery has both an Asset record and a Vehicle record.
+explanation: Every vehicle is also tracked as an Asset alongside its Vehicle record. Parts and accessories get just an Asset whose parent asset is the vehicle.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/automotive-cloud.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 1571ef1b078d26af89d575dcd2050a1afc01d371
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:automotive-cloud
+difficulty: 2
+created: '2026-12-14'
+status: active

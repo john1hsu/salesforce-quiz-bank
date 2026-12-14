@@ -1,0 +1,18 @@
+id: sf-003301
+product_area: integration
+true_statement: In Anypoint API Manager, each Mule application can link to only one API instance through autodiscovery.
+false_statement: In Anypoint API Manager, each Mule application can link to up to five API instances through autodiscovery.
+explanation: The one-app-to-one-instance rule is a documented limit, and duplicate autodiscovery references aren't supported. Grouping several APIs for a consumer is the job of API groups instead.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/anypoint-api-manager.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: b9f773018830339397bb369536ca3937cac50528
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:anypoint-api-manager
+- kt:mule-runtime-engine
+difficulty: 2
+created: '2026-12-14'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003307
+product_area: platform-architecture
+true_statement: A Batch Apex job running during a Salesforce downtime is rolled back and restarted, so its callouts should be idempotent.
+false_statement: A Batch Apex job running during a Salesforce downtime is resumed from its last committed chunk, so its callouts never repeat.
+explanation: Downtime rolls the batch back and starts it again, so any external call can happen twice. Designing callouts to be idempotent avoids duplicate side effects.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/asynchronous-processing-architecture.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 93e4187a58f0a40d4ed012ec10b3029456aec1c9
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:asynchronous-processing-architecture
+- kt:batch-apex
+difficulty: 3
+created: '2026-12-14'
+status: active

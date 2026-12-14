@@ -1,0 +1,17 @@
+id: sf-003327
+product_area: public-sector-and-compliance
+true_statement: The Designer permission sets shipped with Public Sector Solutions are meant for builders, so admins clone them with read access for ordinary users.
+false_statement: The Designer permission sets shipped with Public Sector Solutions are meant for every user, so admins assign them unchanged to caseworkers and other ordinary users.
+explanation: Designer sets carry build-level access. The admin guide suggests cloning them with read access for end users rather than handing everyone builder rights.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/public-sector-solutions.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 76d0356f32efe537f501a8adb2c15b56d1bb8776
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:public-sector-solutions
+difficulty: 2
+created: '2026-12-14'
+status: active

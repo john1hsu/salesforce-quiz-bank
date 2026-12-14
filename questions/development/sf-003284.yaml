@@ -1,0 +1,18 @@
+id: sf-003284
+product_area: development
+true_statement: A Lightning web component reaches elements passed into its slots with this.querySelector(), because slotted content belongs to the parent's tree.
+false_statement: A Lightning web component reaches elements passed into its slots with this.template.querySelector(), because slotted content belongs to its own shadow tree.
+explanation: this.template searches the component's own shadow tree. Slotted elements are owned by the parent, so the child queries them through this.querySelector().
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/shadow-dom.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 7025f4b184ba113a18931196c5dd26f2bf545e07
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:shadow-dom
+- kt:lwc-slots-and-composition
+difficulty: 3
+created: '2026-12-14'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003306
+product_area: platform-architecture
+true_statement: Scheduled Apex is scheduled asynchronously but runs with synchronous governor limits.
+false_statement: Scheduled Apex is scheduled asynchronously and runs with the higher asynchronous governor limits.
+explanation: Salesforce's architects note that scheduled Apex keeps synchronous limits even though it is queued for later. Heavy work it starts usually belongs in Batch or Queueable Apex.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/asynchronous-processing-architecture.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 93e4187a58f0a40d4ed012ec10b3029456aec1c9
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:asynchronous-processing-architecture
+- kt:asynchronous-apex
+difficulty: 3
+created: '2026-12-14'
+status: active

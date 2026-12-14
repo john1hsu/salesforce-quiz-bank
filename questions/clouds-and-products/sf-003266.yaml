@@ -1,0 +1,18 @@
+id: sf-003266
+product_area: clouds-and-products
+true_statement: Editing an active Manufacturing Cloud sales agreement moves it to the UnderRevision status until the change is approved or rejected.
+false_statement: Editing an active Manufacturing Cloud sales agreement moves it back to the Draft status until the change is approved or rejected.
+explanation: Changes to an activated agreement put it in UnderRevision, a status built for pending edits. Draft is the starting status for new agreements, not for revising active ones.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/manufacturing-cloud.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 72ebd52c50b2e34f51c75fa63f2024d528010f03
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:manufacturing-cloud
+- kt:sales-agreements
+difficulty: 2
+created: '2026-12-14'
+status: active

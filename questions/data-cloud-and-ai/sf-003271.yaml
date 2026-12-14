@@ -1,0 +1,18 @@
+id: sf-003271
+product_area: data-cloud-and-ai
+true_statement: Einstein Data Prism, which grounds Einstein Segment Creation in the Data 360 schema, is turned on automatically for that feature.
+false_statement: Einstein Data Prism, which grounds Einstein Segment Creation in the Data 360 schema, must be licensed and enabled separately by an admin for that feature.
+explanation: Data Prism switches on automatically when Einstein Segment Creation is used. It maps the natural-language request to matching tables and fields for the model.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-segment-creation.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 97647ef4a1239f9f2af809c21647914a2ffcb0bf
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-segment-creation
+- kt:einstein-data-prism
+difficulty: 2
+created: '2026-12-14'
+status: active

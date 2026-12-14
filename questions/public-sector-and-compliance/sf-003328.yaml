@@ -1,0 +1,19 @@
+id: sf-003328
+product_area: public-sector-and-compliance
+true_statement: In Public Sector Solutions, OmniStudio is a hard dependency for Document Generation, the Business Rules Engine and Decision Explainer.
+false_statement: In Public Sector Solutions, Action Plans is a hard dependency for Document Generation, the Business Rules Engine and Decision Explainer.
+explanation: Those three features need OmniStudio installed. Action Plans is a separate common-layer tool for task checklists, not their prerequisite.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/public-sector-solutions.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 76d0356f32efe537f501a8adb2c15b56d1bb8776
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:public-sector-solutions
+- kt:omnistudio
+- kt:business-rules-engine
+difficulty: 2
+created: '2026-12-14'
+status: active

@@ -1,0 +1,17 @@
+id: sf-003287
+product_area: devops-and-alm
+true_statement: Selenium's guidance says page objects shouldn't make verifications themselves, apart from checking on creation that the right page loaded.
+false_statement: Selenium's guidance says page objects should make the verifications themselves, so tests never need their own assertions about the page.
+explanation: Assertions belong in the tests, keeping page objects as reusable services. The one accepted check is confirming the expected page loaded when the object is built.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/page-object-pattern.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: b3817b5cfbb3369287bf241dd4c184b4279771dc
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:page-object-pattern
+difficulty: 2
+created: '2026-12-14'
+status: active

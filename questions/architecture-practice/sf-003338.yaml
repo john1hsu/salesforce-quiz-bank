@@ -1,0 +1,18 @@
+id: sf-003338
+product_area: architecture-practice
+true_statement: When migrated child rows can't be grouped by parent record, Salesforce's loading guidance says to run the Bulk API in serial mode to avoid lock contention.
+false_statement: When migrated child rows can't be grouped by parent record, Salesforce's loading guidance says to run the Bulk API in parallel mode with larger batches to avoid lock contention.
+explanation: Concurrent batches that touch the same parent fight over its lock. Serial mode removes that concurrency when grouping by parent isn't possible.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/data-migration-strategy.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 1ed4603dba6832d9cb6646c789873c963da0b37e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:data-migration-strategy
+- kt:record-locking
+difficulty: 2
+created: '2026-12-14'
+status: active

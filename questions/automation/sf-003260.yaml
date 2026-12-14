@@ -1,0 +1,17 @@
+id: sf-003260
+product_area: automation
+true_statement: In Service Process Studio, extended data attributes are stored as name-value pairs in a separate attribute-value object rather than as fields on Case.
+false_statement: In Service Process Studio, extended data attributes are stored as custom fields added to Case rather than in a separate attribute-value object.
+explanation: Base attributes map to Case and its related objects, while extended attributes live as name-value pairs in their own object. That avoids custom fields but makes them harder to report on.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/service-process-studio.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 2cab6c2f6252a0cb57d64ef94237d8f008174c65
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:service-process-studio
+difficulty: 2
+created: '2026-12-14'
+status: active

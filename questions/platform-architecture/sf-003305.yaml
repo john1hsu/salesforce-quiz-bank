@@ -1,0 +1,19 @@
+id: sf-003305
+product_area: platform-architecture
+true_statement: Salesforce's async flow control, which moves new queue entries to the back when one org dominates worker threads, mostly affects Batch Apex and the Bulk API.
+false_statement: Salesforce's async flow control, which moves new queue entries to the back when one org dominates worker threads, mostly affects platform event triggers and outbound messages.
+explanation: Platform event triggers and legacy outbound messages don't use that shared message queue at all. Flow control mainly bites high-volume Batch Apex and Bulk API work.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/asynchronous-processing-architecture.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 93e4187a58f0a40d4ed012ec10b3029456aec1c9
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:asynchronous-processing-architecture
+- kt:multitenancy
+- kt:batch-apex
+difficulty: 3
+created: '2026-12-14'
+status: active

@@ -1,0 +1,17 @@
+id: sf-003299
+product_area: integration
+true_statement: In Anypoint API Manager, autodiscovery suits Mule apps you own, while a proxy suits a backend you can't change, such as a vendor's service.
+false_statement: In Anypoint API Manager, a proxy suits Mule apps you own, while autodiscovery suits a backend you can't change, such as a vendor's service.
+explanation: Autodiscovery needs an API ID inside the application code, so it only works for Mule apps you control. Proxies sit in front of backends you can't modify.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/anypoint-api-manager.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: b9f773018830339397bb369536ca3937cac50528
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:anypoint-api-manager
+difficulty: 2
+created: '2026-12-14'
+status: active

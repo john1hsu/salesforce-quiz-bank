@@ -1,0 +1,18 @@
+id: sf-003335
+product_area: architecture-practice
+true_statement: Salesforce Archive policies are represented in the API by the ArchivePolicyDefinition object, available from API version 65.0.
+false_statement: Salesforce Archive policies are represented in the API by the ArchivePolicyDefinition object, available from API version 55.0.
+explanation: ArchivePolicyDefinition arrived in API version 65.0 and records each policy's scope, frequency and rules from a root entity. Earlier API versions don't expose it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/archiving-strategy.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: eb04e3d628c2b4b779c73a4765402b25edf9c476
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:archiving-strategy
+- kt:salesforce-archive
+difficulty: 3
+created: '2026-12-14'
+status: active

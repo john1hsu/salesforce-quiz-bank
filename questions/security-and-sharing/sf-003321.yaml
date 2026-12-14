@@ -1,0 +1,17 @@
+id: sf-003321
+product_area: security-and-sharing
+true_statement: If a domain publishes more than one TXT record at its TLS-RPT name that starts with the version tag, senders treat it as having no TLS-RPT policy.
+false_statement: If a domain publishes more than one TXT record at its TLS-RPT name that starts with the version tag, senders combine the rua destinations from all of them.
+explanation: Duplicate version-tagged records make the policy invalid, so no reports are sent. Several destinations belong comma-separated in one record's rua field.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/smtp-tls-reporting.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 7a3da7b9ec8ab809af1c944b6e206ab402499224
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:smtp-tls-reporting
+difficulty: 3
+created: '2026-12-14'
+status: active

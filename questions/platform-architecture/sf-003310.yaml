@@ -1,0 +1,17 @@
+id: sf-003310
+product_area: platform-architecture
+true_statement: Salesforce's single, mass and list email limits count an address every time it appears, so one address listed ten times uses ten units.
+false_statement: Salesforce's single, mass and list email limits count each distinct address once per send, so one address listed ten times uses one unit.
+explanation: Duplicates aren't collapsed when counting toward the daily limits. Repeating an address burns through the allowance faster than the message count suggests.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/email-limits.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: ca1a5ce00160368d75bc4696634039e8e6d1822b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:email-limits
+difficulty: 2
+created: '2026-12-14'
+status: active

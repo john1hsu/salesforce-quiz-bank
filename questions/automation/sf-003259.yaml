@@ -1,0 +1,18 @@
+id: sf-003259
+product_area: automation
+true_statement: In a Data Mapper Extract's options, Session Cache is the Platform Cache choice for user data and Org Cache is the choice for other data.
+false_statement: In a Data Mapper Extract's options, Org Cache is the Platform Cache choice for user data and Session Cache is the choice for other data.
+explanation: User-specific results belong in the per-user session partition, while shared data goes in org cache. The false statement reverses the two.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/omnistudio-data-mappers.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 4a0c2379757619feac14e0ecb692e56dc962fdec
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omnistudio-data-mappers
+- kt:platform-cache
+difficulty: 2
+created: '2026-12-14'
+status: active

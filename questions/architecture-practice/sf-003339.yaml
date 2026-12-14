@@ -1,0 +1,19 @@
+id: sf-003339
+product_area: architecture-practice
+true_statement: For a Bulk API 2.0 upsert, the success file returns sf__Id and sf__Created for each row, which migrations use to build a legacy-to-Salesforce cross-reference.
+false_statement: For a Bulk API 2.0 upsert, the success file returns only the external ID for each row, so migrations must query Salesforce to build a legacy-to-Salesforce cross-reference.
+explanation: Each successful row comes back with its Salesforce ID and whether it was created. That output maps legacy keys to new records without extra queries.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/data-migration-strategy.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 1ed4603dba6832d9cb6646c789873c963da0b37e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:data-migration-strategy
+- kt:bulk-api-2
+- kt:external-id-fields
+difficulty: 3
+created: '2026-12-14'
+status: active

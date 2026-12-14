@@ -1,0 +1,17 @@
+id: sf-003302
+product_area: integration
+true_statement: MuleSoft advises installing Anypoint Code Builder as the whole Anypoint Extension Pack for VS Code rather than adding its member extensions one by one.
+false_statement: MuleSoft advises installing Anypoint Code Builder by adding its member extensions one by one rather than as the whole Anypoint Extension Pack.
+explanation: The IDE is built from the extension pack, and the docs warn against installing pieces such as the DataWeave or MUnit extensions separately.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/anypoint-code-builder.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: b909c4facfb33ac940cb05532d8f0d0e93d92316
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:anypoint-code-builder
+difficulty: 1
+created: '2026-12-14'
+status: active

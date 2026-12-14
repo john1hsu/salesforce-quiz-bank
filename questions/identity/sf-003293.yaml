@@ -1,0 +1,18 @@
+id: sf-003293
+product_area: identity
+true_statement: Org-level API access is included by default in Enterprise, Performance, Unlimited and Developer Editions, while Professional Edition can buy it as an add-on.
+false_statement: Org-level API access is included by default in Professional, Performance, Unlimited and Developer Editions, while Enterprise Edition can buy it as an add-on.
+explanation: Enterprise and higher editions ship with API access. Professional Edition is the one that needs it purchased, so the false statement swaps the two editions.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/api-enabled-permission.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 7f84647f8fa89fb955a3608c19a64996105c62f7
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:api-enabled-permission
+- kt:salesforce-editions
+difficulty: 2
+created: '2026-12-14'
+status: active

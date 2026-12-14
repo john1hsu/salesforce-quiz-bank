@@ -1,0 +1,18 @@
+id: sf-003336
+product_area: architecture-practice
+true_statement: Trailhead says Salesforce Archive can process tens of millions of records a day by running archive jobs in parallel.
+false_statement: Trailhead says Salesforce Archive can process tens of thousands of records a day by running archive jobs one at a time.
+explanation: Parallel jobs let the native archive handle volumes in the tens of millions daily. It isn't limited to a slow, serial throughput.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/archiving-strategy.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: eb04e3d628c2b4b779c73a4765402b25edf9c476
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:archiving-strategy
+- kt:salesforce-archive
+difficulty: 2
+created: '2026-12-14'
+status: active

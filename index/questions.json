@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 3229,
- "active": 3229,
+ "count": 3323,
+ "active": 3323,
  "questions": [
   {
    "id": "sf-000001",
@@ -55204,6 +55204,1572 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/sandbox-types.md"
+  },
+  {
+   "id": "sf-003251",
+   "area": "architecture-practice",
+   "t": "Salesforce's project management training places closing as the fifth project phase, after initiate, plan, execute, and monitor and control.",
+   "f": "Salesforce's project management training places closing as the fourth project phase, after initiate, plan and execute, with monitoring and control following it.",
+   "x": "In that five-phase model, closing comes last, after monitor and control. Monitoring and control runs during the project, so it does not follow closure.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:project-closure"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-closure.md"
+  },
+  {
+   "id": "sf-003252",
+   "area": "architecture-practice",
+   "t": "A PMI paper recommends running closing activities at each phase gate so every phase is formally accepted before the next one begins.",
+   "f": "A PMI paper recommends running closing activities only once at the end of the project so phases are not formally accepted until the final one finishes.",
+   "x": "The paper treats closure as something done at every phase gate, not just at the end. On a phased rollout, each wave gets its own acceptance and handover.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:project-closure",
+    "kt:stage-gate-review"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-closure.md"
+  },
+  {
+   "id": "sf-003253",
+   "area": "architecture-practice",
+   "t": "Archiving a Slack project channel at closure removes it from active conversations and removes its members, but its message history stays searchable.",
+   "f": "Archiving a Slack project channel at closure removes it from active conversations and removes its members, and its message history is deleted.",
+   "x": "Trailhead's Slack module says an archived channel keeps its history searchable. Archiving hides the channel and drops members rather than erasing messages.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:project-closure"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-closure.md"
+  },
+  {
+   "id": "sf-003254",
+   "area": "architecture-practice",
+   "t": "Trailhead's project management plan templates are sized as Micro for the smallest projects, Lite for small to medium projects, and Large for bigger ones.",
+   "f": "Trailhead's project management plan templates are sized as Lite for the smallest projects, Micro for small to medium projects, and Large for bigger ones.",
+   "x": "Micro is the lightest template and Lite covers small to medium work. The false statement swaps the two, which would put the fuller template on the tiniest projects.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:project-management-plan"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-management-plan.md"
+  },
+  {
+   "id": "sf-003255",
+   "area": "architecture-practice",
+   "t": "In Trailhead's Lite plan template, budget variance is tracked against a cost baseline that is either the SOW cost or the cost fixed at the end of the architect stage.",
+   "f": "In Trailhead's Lite plan template, budget variance is tracked against a cost baseline that is either the SOW cost or the cost fixed at the end of the build stage.",
+   "x": "The baseline is set early, from the SOW or at the close of the architect stage. Waiting until build ends would leave most of the project without a baseline to measure against.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:project-management-plan",
+    "kt:statement-of-work"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-management-plan.md"
+  },
+  {
+   "id": "sf-003256",
+   "area": "architecture-practice",
+   "t": "Trailhead estimates that writing a partner project management plan takes one to two hours once the inputs have been gathered.",
+   "f": "Trailhead estimates that writing a partner project management plan takes one to two weeks once the inputs have been gathered.",
+   "x": "With the knowledge transfer and SOW review done, Trailhead puts the writing at one to two hours. The heavy lifting is gathering inputs, not drafting the template.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:project-management-plan"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-management-plan.md"
+  },
+  {
+   "id": "sf-003257",
+   "area": "automation",
+   "t": "Of the four Omnistudio Data Mapper types, Turbo Extract is the one that does not support formulas.",
+   "f": "Of the four Omnistudio Data Mapper types, Transform is the one that does not support formulas.",
+   "x": "Turbo Extract gives up formulas, custom JSON and child lists in exchange for speed on single-object reads. Transform, Extract and Load all support formulas.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omnistudio-data-mappers"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/omnistudio-data-mappers.md"
+  },
+  {
+   "id": "sf-003258",
+   "area": "automation",
+   "t": "Previewing an Omnistudio Load Data Mapper saves its record changes to Salesforce permanently.",
+   "f": "Previewing an Omnistudio Load Data Mapper runs as a dry run and rolls back its record changes afterwards.",
+   "x": "Trailhead warns that a Load preview really writes the data. It is not a sandboxed test, so preview with care.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omnistudio-data-mappers"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/omnistudio-data-mappers.md"
+  },
+  {
+   "id": "sf-003259",
+   "area": "automation",
+   "t": "In a Data Mapper Extract's options, Session Cache is the Platform Cache choice for user data and Org Cache is the choice for other data.",
+   "f": "In a Data Mapper Extract's options, Org Cache is the Platform Cache choice for user data and Session Cache is the choice for other data.",
+   "x": "User-specific results belong in the per-user session partition, while shared data goes in org cache. The false statement reverses the two.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omnistudio-data-mappers",
+    "kt:platform-cache"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/omnistudio-data-mappers.md"
+  },
+  {
+   "id": "sf-003260",
+   "area": "automation",
+   "t": "In Service Process Studio, extended data attributes are stored as name-value pairs in a separate attribute-value object rather than as fields on Case.",
+   "f": "In Service Process Studio, extended data attributes are stored as custom fields added to Case rather than in a separate attribute-value object.",
+   "x": "Base attributes map to Case and its related objects, while extended attributes live as name-value pairs in their own object. That avoids custom fields but makes them harder to report on.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:service-process-studio"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/service-process-studio.md"
+  },
+  {
+   "id": "sf-003261",
+   "area": "automation",
+   "t": "A service process definition's preprocessor is an optional Apex class that runs before the case is created, for example to reject a duplicate request.",
+   "f": "A service process definition's preprocessor is an optional Apex class that runs after the fulfillment flow finishes, for example to close a duplicate request.",
+   "x": "The preprocessor is an early gate that runs before Salesforce creates the case. Fulfillment is handled later by a flow or orchestration, not the preprocessor.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:service-process-studio",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/service-process-studio.md"
+  },
+  {
+   "id": "sf-003262",
+   "area": "automation",
+   "t": "To put a Service Process Studio process in front of reps, admins create an Action Launcher deployment and add the Action Launcher component to the record page.",
+   "f": "To put a Service Process Studio process in front of reps, admins create a Flow Orchestration deployment and add the orchestration work guide to the record page.",
+   "x": "Activation alone doesn't surface a process; an Action Launcher deployment and component do. Orchestration may run fulfillment, but it is not how reps launch the request.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:service-process-studio",
+    "kt:action-launcher"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/service-process-studio.md"
+  },
+  {
+   "id": "sf-003263",
+   "area": "clouds-and-products",
+   "t": "In Automotive Cloud, VehicleDefinition describes a typical vehicle model, while Vehicle describes one individual physical vehicle.",
+   "f": "In Automotive Cloud, Vehicle describes a typical vehicle model, while VehicleDefinition describes one individual physical vehicle.",
+   "x": "VehicleDefinition holds model-level specifications and extends Product records. Vehicle is the record for a specific car or truck, so the false statement swaps their roles.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:automotive-cloud"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/automotive-cloud.md"
+  },
+  {
+   "id": "sf-003264",
+   "area": "clouds-and-products",
+   "t": "In Automotive Cloud, each vehicle has both an Asset record and a Vehicle record, while a part such as a battery has only an Asset record.",
+   "f": "In Automotive Cloud, each vehicle has only a Vehicle record, while a part such as a battery has both an Asset record and a Vehicle record.",
+   "x": "Every vehicle is also tracked as an Asset alongside its Vehicle record. Parts and accessories get just an Asset whose parent asset is the vehicle.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:automotive-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/automotive-cloud.md"
+  },
+  {
+   "id": "sf-003265",
+   "area": "clouds-and-products",
+   "t": "In Automotive Cloud booking, OEMs and dealers can book test drives and service appointments, but customers can book only service appointments.",
+   "f": "In Automotive Cloud booking, OEMs and dealers can book test drives and service appointments, but customers can book only test drives.",
+   "x": "The Scheduler-based booking lets dealers and OEMs schedule both kinds of appointment. Customer self-booking is limited to service appointments, not test drives.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:automotive-cloud",
+    "kt:salesforce-scheduler"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/automotive-cloud.md"
+  },
+  {
+   "id": "sf-003266",
+   "area": "clouds-and-products",
+   "t": "Editing an active Manufacturing Cloud sales agreement moves it to the UnderRevision status until the change is approved or rejected.",
+   "f": "Editing an active Manufacturing Cloud sales agreement moves it back to the Draft status until the change is approved or rejected.",
+   "x": "Changes to an activated agreement put it in UnderRevision, a status built for pending edits. Draft is the starting status for new agreements, not for revising active ones.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:manufacturing-cloud",
+    "kt:sales-agreements"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/manufacturing-cloud.md"
+  },
+  {
+   "id": "sf-003267",
+   "area": "clouds-and-products",
+   "t": "A Manufacturing Cloud sales agreement can be renewed only from the Activated, UnderRevision or Expired status.",
+   "f": "A Manufacturing Cloud sales agreement can be renewed only from the Activated, UnderRevision or Canceled status.",
+   "x": "Renewal is allowed from Activated, UnderRevision or Expired agreements. Canceled agreements only accept custom-metric updates, so they cannot be renewed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:manufacturing-cloud",
+    "kt:sales-agreements"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/manufacturing-cloud.md"
+  },
+  {
+   "id": "sf-003268",
+   "area": "clouds-and-products",
+   "t": "Storing Manufacturing Cloud sales agreement metric values with up to five decimal places requires Salesforce Support to enable More Decimals on Price.",
+   "f": "Storing Manufacturing Cloud sales agreement metric values with up to five decimal places requires an admin to switch on More Decimals on Price in Setup.",
+   "x": "The extra precision is not a self-service toggle; Salesforce Support has to turn on More Decimals on Price. Admins can't enable it themselves on the setup page.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:manufacturing-cloud",
+    "kt:sales-agreements"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/manufacturing-cloud.md"
+  },
+  {
+   "id": "sf-003269",
+   "area": "data-cloud-and-ai",
+   "t": "In Einstein Segment Creation, Suggested attributes are selected by default, while Additional attributes are offered but left unselected.",
+   "f": "In Einstein Segment Creation, Additional attributes are selected by default, while Suggested attributes are offered but left unselected.",
+   "x": "Einstein pre-selects the attributes it judges most relevant, labelled Suggested. Additional ones are optional extras the marketer can tick, so the false statement reverses the defaults.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-segment-creation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-segment-creation.md"
+  },
+  {
+   "id": "sf-003270",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Segment Creation skips attributes that have fewer than 10 results in the population.",
+   "f": "Einstein Segment Creation skips attributes that have fewer than 1,000 results in the population.",
+   "x": "As a bias and quality control, Einstein ignores attributes with under 10 results. The threshold is 10, not 1,000.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-segment-creation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-segment-creation.md"
+  },
+  {
+   "id": "sf-003271",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Data Prism, which grounds Einstein Segment Creation in the Data 360 schema, is turned on automatically for that feature.",
+   "f": "Einstein Data Prism, which grounds Einstein Segment Creation in the Data 360 schema, must be licensed and enabled separately by an admin for that feature.",
+   "x": "Data Prism switches on automatically when Einstein Segment Creation is used. It maps the natural-language request to matching tables and fields for the model.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-segment-creation",
+    "kt:einstein-data-prism"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-segment-creation.md"
+  },
+  {
+   "id": "sf-003272",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Send Time Optimization learns from 90 days of engagement data and scores each contact for each of the 168 hours in a week.",
+   "f": "Einstein Send Time Optimization learns from 30 days of engagement data and scores each contact for each of the 24 hours in a day.",
+   "x": "STO looks back 90 days and rates every hour of the week, which is 168 slots. A 30-day, 24-hour model would miss day-of-week patterns.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-send-time-optimization"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-send-time-optimization.md"
+  },
+  {
+   "id": "sf-003273",
+   "area": "data-cloud-and-ai",
+   "t": "The Einstein STO activity in Journey Builder offers two windows: the best hour in the next 24 hours, or the best hour in the next week.",
+   "f": "The Einstein STO activity in Journey Builder offers two windows: the best hour in the next 24 hours, or the best hour in the next 30 days.",
+   "x": "The longest STO window is one week, so a contact is never held longer than that. A 30-day window isn't an option.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-send-time-optimization",
+    "kt:journey-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-send-time-optimization.md"
+  },
+  {
+   "id": "sf-003274",
+   "area": "data-cloud-and-ai",
+   "t": "After Einstein Send Time Optimization is activated for a business unit, activation can take up to 72 hours to finish.",
+   "f": "After Einstein Send Time Optimization is activated for a business unit, activation finishes within 1 hour.",
+   "x": "Salesforce says to allow up to 72 hours before relying on STO in journeys. It is not ready almost immediately.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-send-time-optimization"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-send-time-optimization.md"
+  },
+  {
+   "id": "sf-003275",
+   "area": "data-model",
+   "t": "CurrencyType records can be queried in Apex but not inserted or updated with DML, so exchange-rate jobs must write rates through the API.",
+   "f": "CurrencyType records can be inserted and updated with Apex DML, so exchange-rate jobs can write rates from a scheduled Apex class.",
+   "x": "The Apex Developer Guide lists CurrencyType among sObjects that are query-only for DML. Rate updates have to come through the SOAP or REST API, typically from an external client.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:currency-type-object",
+    "kt:apex-dml"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/currency-type-object.md"
+  },
+  {
+   "id": "sf-003276",
+   "area": "data-model",
+   "t": "Editing CurrencyType records through the API requires the Customize Application permission.",
+   "f": "Editing CurrencyType records through the API requires the Manage Users permission.",
+   "x": "Currency setup is an application customization, so Customize Application is the permission the object reference names. Manage Users governs user administration, not currencies.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:currency-type-object"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/currency-type-object.md"
+  },
+  {
+   "id": "sf-003277",
+   "area": "data-model",
+   "t": "To filter on a currency amount in SOQL, use an ISO-prefixed literal such as Amount > USD5000, because convertCurrency() isn't allowed in a WHERE clause.",
+   "f": "To filter on a currency amount in SOQL, use convertCurrency(Amount) > 5000 in the WHERE clause, because ISO-prefixed literals aren't allowed there.",
+   "x": "convertCurrency() works in the SELECT list but not in WHERE or ORDER BY. Filtering uses literals carrying an ISO code prefix instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:currency-type-object",
+    "kt:soql"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/currency-type-object.md"
+  },
+  {
+   "id": "sf-003278",
+   "area": "data-model",
+   "t": "The Individual object is available in an org only when Data Protection and Privacy has been enabled.",
+   "f": "The Individual object is available in an org only when Person Accounts have been enabled.",
+   "x": "Individual depends on the Data Protection and Privacy setting, not on person accounts. Leads, contacts, users and person accounts can all link to it once that setting is on.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:individual-object"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/individual-object.md"
+  },
+  {
+   "id": "sf-003279",
+   "area": "data-model",
+   "t": "The Individual object's Privacy Hold field is read-only: it can be filtered, grouped and sorted on, but not updated.",
+   "f": "The Individual object's Privacy Hold field is editable: admins can update it directly to pause processing of a person's data.",
+   "x": "Privacy Hold, added in API 57.0, is a status flag that the API reports as non-updateable. It supports filtering, grouping and sorting only.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:individual-object"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/individual-object.md"
+  },
+  {
+   "id": "sf-003280",
+   "area": "data-model",
+   "t": "Privacy Center cascades deletion only to master-detail children, so lookup children of an Individual can be orphaned unless the policy includes them.",
+   "f": "Privacy Center cascades deletion only to lookup children, so master-detail children of an Individual can be orphaned unless the policy includes them.",
+   "x": "Deletion follows master-detail relationships automatically. Lookup children aren't covered by that cascade and must be added to the policy explicitly.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:individual-object",
+    "kt:privacy-center"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/individual-object.md"
+  },
+  {
+   "id": "sf-003281",
+   "area": "development",
+   "t": "In Lightning Web Components, connectedCallback() flows from parent to child, while renderedCallback() flows from child to parent.",
+   "f": "In Lightning Web Components, connectedCallback() flows from child to parent, while renderedCallback() flows from parent to child.",
+   "x": "A parent connects before its children, but children finish rendering before the parent does. The false statement reverses both directions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lwc-lifecycle-hooks",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lwc-lifecycle-hooks.md"
+  },
+  {
+   "id": "sf-003282",
+   "area": "development",
+   "t": "An LWC errorCallback() catches errors from event handlers declared in an HTML template, but not from handlers attached in JavaScript.",
+   "f": "An LWC errorCallback() catches errors from event handlers attached in JavaScript, but not from handlers declared in an HTML template.",
+   "x": "The error boundary covers descendants' lifecycle hooks and template-declared handlers. Listeners added with code fall outside it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lwc-lifecycle-hooks"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lwc-lifecycle-hooks.md"
+  },
+  {
+   "id": "sf-003283",
+   "area": "development",
+   "t": "Marking an LWC lifecycle hook as async doesn't help, because the framework doesn't await the promise the hook returns.",
+   "f": "Marking an LWC lifecycle hook as async is recommended, because the framework awaits the promise the hook returns before rendering.",
+   "x": "The framework ignores a returned promise, so an async hook gives a false sense of ordering. Call a separate async method from the hook instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lwc-lifecycle-hooks"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lwc-lifecycle-hooks.md"
+  },
+  {
+   "id": "sf-003284",
+   "area": "development",
+   "t": "A Lightning web component reaches elements passed into its slots with this.querySelector(), because slotted content belongs to the parent's tree.",
+   "f": "A Lightning web component reaches elements passed into its slots with this.template.querySelector(), because slotted content belongs to its own shadow tree.",
+   "x": "this.template searches the component's own shadow tree. Slotted elements are owned by the parent, so the child queries them through this.querySelector().",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:shadow-dom",
+    "kt:lwc-slots-and-composition"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/shadow-dom.md"
+  },
+  {
+   "id": "sf-003285",
+   "area": "development",
+   "t": "In LWC mixed shadow mode, a synthetic-shadow component can contain native-shadow children, but not the reverse, so migration starts at leaf components.",
+   "f": "In LWC mixed shadow mode, a native-shadow component can contain synthetic-shadow children, but not the reverse, so migration starts at the root component.",
+   "x": "Native shadow is inherited downward, so nothing under a native component can be synthetic. That is why teams convert leaves first and work upward.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:shadow-dom"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/shadow-dom.md"
+  },
+  {
+   "id": "sf-003286",
+   "area": "development",
+   "t": "Light DOM Lightning web components can't be shipped in managed packages, so packaged components should stay in shadow DOM.",
+   "f": "Shadow DOM Lightning web components can't be shipped in managed packages, so packaged components should use light DOM.",
+   "x": "Light DOM exposes a component's internals and isn't allowed in managed packages. Shadow DOM remains the recommended default, including for packaged work.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:shadow-dom",
+    "kt:lwc-light-dom"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/shadow-dom.md"
+  },
+  {
+   "id": "sf-003287",
+   "area": "devops-and-alm",
+   "t": "Selenium's guidance says page objects shouldn't make verifications themselves, apart from checking on creation that the right page loaded.",
+   "f": "Selenium's guidance says page objects should make the verifications themselves, so tests never need their own assertions about the page.",
+   "x": "Assertions belong in the tests, keeping page objects as reusable services. The one accepted check is confirming the expected page loaded when the object is built.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:page-object-pattern"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/page-object-pattern.md"
+  },
+  {
+   "id": "sf-003288",
+   "area": "devops-and-alm",
+   "t": "Martin Fowler notes that he first described the page object idea under the name Window Driver, and that Selenium popularized the name page object.",
+   "f": "Martin Fowler notes that he first described the page object idea under the name Screen Recorder, and that Cypress popularized the name page object.",
+   "x": "Fowler's earlier name was Window Driver, and Selenium's community made page object the common term. Neither Screen Recorder nor Cypress is part of that history.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:page-object-pattern"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/page-object-pattern.md"
+  },
+  {
+   "id": "sf-003289",
+   "area": "devops-and-alm",
+   "t": "UTAM's design guide says to mark only the outermost element as a root, and not a component that loads only inside its parent.",
+   "f": "UTAM's design guide says to mark every component's page object as a root, including a component that loads only inside its parent.",
+   "x": "Treating a nested component as a root breaks tests if it later moves into a shadow root. Only the outermost page object should be a root.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:page-object-pattern",
+    "kt:ui-test-automation-model"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/page-object-pattern.md"
+  },
+  {
+   "id": "sf-003290",
+   "area": "devops-and-alm",
+   "t": "By default, WebdriverIO tries to open a browser session over WebDriver BiDi, with classic WebDriver through a browser driver as the alternative.",
+   "f": "By default, WebdriverIO tries to open a browser session over the Chrome DevTools Protocol, with WebDriver BiDi as an opt-in alternative.",
+   "x": "WebdriverIO prefers the bidirectional W3C protocol first and can fall back to classic WebDriver via drivers such as ChromeDriver. It does not default to DevTools.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:webdriverio",
+    "kt:webdriver-bidi"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/webdriverio.md"
+  },
+  {
+   "id": "sf-003291",
+   "area": "devops-and-alm",
+   "t": "Since WebdriverIO version 9, the $ and $$ commands pierce open shadow roots automatically, making the older >>> deep selector legacy.",
+   "f": "Since WebdriverIO version 9, the $ and $$ commands pierce closed shadow roots automatically, making the older >>> deep selector legacy.",
+   "x": "Automatic piercing covers open shadow roots only. Closed declarative shadow roots are still not searched.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:webdriverio",
+    "kt:shadow-dom"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/webdriverio.md"
+  },
+  {
+   "id": "sf-003292",
+   "area": "devops-and-alm",
+   "t": "WebdriverIO version 10 added a strict mode in which $ throws an error when a selector matches more than one element.",
+   "f": "WebdriverIO version 10 added a strict mode in which $ throws an error when a selector matches no elements on the first try.",
+   "x": "Strict mode targets ambiguous selectors that match several elements. Older suites that silently took the first match can break when it is on.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:webdriverio"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/webdriverio.md"
+  },
+  {
+   "id": "sf-003293",
+   "area": "identity",
+   "t": "Org-level API access is included by default in Enterprise, Performance, Unlimited and Developer Editions, while Professional Edition can buy it as an add-on.",
+   "f": "Org-level API access is included by default in Professional, Performance, Unlimited and Developer Editions, while Enterprise Edition can buy it as an add-on.",
+   "x": "Enterprise and higher editions ship with API access. Professional Edition is the one that needs it purchased, so the false statement swaps the two editions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:api-enabled-permission",
+    "kt:salesforce-editions"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/api-enabled-permission.md"
+  },
+  {
+   "id": "sf-003294",
+   "area": "identity",
+   "t": "An API call to a Salesforce org that has no API access fails with the API_DISABLED_FOR_ORG error.",
+   "f": "An API call to a Salesforce org that has no API access fails with the INVALID_SESSION_ID error.",
+   "x": "When the org itself lacks API access, Salesforce returns API_DISABLED_FOR_ORG. INVALID_SESSION_ID is about an expired or bad session, not a missing org entitlement.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:api-enabled-permission"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/api-enabled-permission.md"
+  },
+  {
+   "id": "sf-003295",
+   "area": "identity",
+   "t": "A security-reviewed partner app can get REST API access in Group and Professional Edition orgs through connected-app allowlisting, but Bulk API 2.0 stays unavailable there.",
+   "f": "A security-reviewed partner app can get Bulk API 2.0 access in Group and Professional Edition orgs through connected-app allowlisting, but REST API stays unavailable there.",
+   "x": "Allowlisting opens REST access for approved partner apps, and SOAP can use an API token. Bulk API 2.0 remains off in those editions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:api-enabled-permission",
+    "kt:salesforce-editions"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/api-enabled-permission.md"
+  },
+  {
+   "id": "sf-003296",
+   "area": "identity",
+   "t": "Enterprise, Unlimited and Performance Edition orgs receive five Salesforce Integration user licenses at no extra cost.",
+   "f": "Enterprise, Unlimited and Performance Edition orgs receive one Salesforce Integration user license at no extra cost.",
+   "x": "Those editions include five free Integration licenses, enough for one dedicated user per integration. The admin blog says Developer Edition orgs get one.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:api-only-user-permission",
+    "kt:salesforce-integration-user-license"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/api-only-user-permission.md"
+  },
+  {
+   "id": "sf-003297",
+   "area": "identity",
+   "t": "When an admin resets an API-only user's password, Salesforce sends no new security token, so the user must briefly move to a profile without API Only User to reset it.",
+   "f": "When an admin resets an API-only user's password, Salesforce emails a new security token automatically, so no profile change is needed to reset it.",
+   "x": "API-only users don't get a token on password reset. The workaround is a temporary profile switch, a token reset, then a switch back.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:api-only-user-permission",
+    "kt:security-token"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/api-only-user-permission.md"
+  },
+  {
+   "id": "sf-003298",
+   "area": "identity",
+   "t": "In Spring '24 the Minimum Access – API Only Integrations profile replaced the API Only Systems Integrations profile in new orgs, while existing orgs keep the old profile.",
+   "f": "In Spring '24 the Minimum Access – API Only Integrations profile replaced the API Only Systems Integrations profile in all orgs, and existing orgs had the old profile removed.",
+   "x": "The new profile is the default only for orgs created after the change. Older orgs still have the API Only Systems Integrations profile.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:api-only-user-permission",
+    "kt:profiles"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/api-only-user-permission.md"
+  },
+  {
+   "id": "sf-003299",
+   "area": "integration",
+   "t": "In Anypoint API Manager, autodiscovery suits Mule apps you own, while a proxy suits a backend you can't change, such as a vendor's service.",
+   "f": "In Anypoint API Manager, a proxy suits Mule apps you own, while autodiscovery suits a backend you can't change, such as a vendor's service.",
+   "x": "Autodiscovery needs an API ID inside the application code, so it only works for Mule apps you control. Proxies sit in front of backends you can't modify.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-api-manager"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-api-manager.md"
+  },
+  {
+   "id": "sf-003300",
+   "area": "integration",
+   "t": "In Anypoint API Manager, SLA tiers take effect only when an SLA-based rate-limiting or throttling policy is applied to the API instance.",
+   "f": "In Anypoint API Manager, SLA tiers take effect as soon as they are defined on the API instance, even with no SLA-based policy applied.",
+   "x": "Defining a tier alone enforces nothing. An SLA-based rate-limiting or throttling policy is what applies the tier's limits to client traffic.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-api-manager"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-api-manager.md"
+  },
+  {
+   "id": "sf-003301",
+   "area": "integration",
+   "t": "In Anypoint API Manager, each Mule application can link to only one API instance through autodiscovery.",
+   "f": "In Anypoint API Manager, each Mule application can link to up to five API instances through autodiscovery.",
+   "x": "The one-app-to-one-instance rule is a documented limit, and duplicate autodiscovery references aren't supported. Grouping several APIs for a consumer is the job of API groups instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-api-manager",
+    "kt:mule-runtime-engine"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-api-manager.md"
+  },
+  {
+   "id": "sf-003302",
+   "area": "integration",
+   "t": "MuleSoft advises installing Anypoint Code Builder as the whole Anypoint Extension Pack for VS Code rather than adding its member extensions one by one.",
+   "f": "MuleSoft advises installing Anypoint Code Builder by adding its member extensions one by one rather than as the whole Anypoint Extension Pack.",
+   "x": "The IDE is built from the extension pack, and the docs warn against installing pieces such as the DataWeave or MUnit extensions separately.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-code-builder"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-code-builder.md"
+  },
+  {
+   "id": "sf-003303",
+   "area": "integration",
+   "t": "Anypoint Code Builder's browser-based Cloud IDE (Beta) was scheduled for retirement on August 31, 2026, leaving the desktop IDE as the supported option.",
+   "f": "Anypoint Code Builder's desktop IDE was scheduled for retirement on August 31, 2026, leaving the browser-based Cloud IDE as the supported option.",
+   "x": "The release notes retired the browser beta and told users to download their projects to the desktop IDE. Older Trailhead text that mentions a browser version predates that.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-code-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-code-builder.md"
+  },
+  {
+   "id": "sf-003304",
+   "area": "integration",
+   "t": "Anypoint Code Builder's documented minimum hardware is 8 cores, 32 GB of RAM and 50 GB of free disk on an NVMe SSD.",
+   "f": "Anypoint Code Builder's documented minimum hardware is 4 cores, 8 GB of RAM and 10 GB of free disk on any drive.",
+   "x": "The IDE is resource-hungry, so MuleSoft lists 8 cores, 32 GB of RAM and 50 GB of NVMe disk, with 100 GB recommended. The smaller figures are well below its stated minimums.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-code-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-code-builder.md"
+  },
+  {
+   "id": "sf-003305",
+   "area": "platform-architecture",
+   "t": "Salesforce's async flow control, which moves new queue entries to the back when one org dominates worker threads, mostly affects Batch Apex and the Bulk API.",
+   "f": "Salesforce's async flow control, which moves new queue entries to the back when one org dominates worker threads, mostly affects platform event triggers and outbound messages.",
+   "x": "Platform event triggers and legacy outbound messages don't use that shared message queue at all. Flow control mainly bites high-volume Batch Apex and Bulk API work.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:asynchronous-processing-architecture",
+    "kt:multitenancy",
+    "kt:batch-apex"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/asynchronous-processing-architecture.md"
+  },
+  {
+   "id": "sf-003306",
+   "area": "platform-architecture",
+   "t": "Scheduled Apex is scheduled asynchronously but runs with synchronous governor limits.",
+   "f": "Scheduled Apex is scheduled asynchronously and runs with the higher asynchronous governor limits.",
+   "x": "Salesforce's architects note that scheduled Apex keeps synchronous limits even though it is queued for later. Heavy work it starts usually belongs in Batch or Queueable Apex.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:asynchronous-processing-architecture",
+    "kt:asynchronous-apex"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/asynchronous-processing-architecture.md"
+  },
+  {
+   "id": "sf-003307",
+   "area": "platform-architecture",
+   "t": "A Batch Apex job running during a Salesforce downtime is rolled back and restarted, so its callouts should be idempotent.",
+   "f": "A Batch Apex job running during a Salesforce downtime is resumed from its last committed chunk, so its callouts never repeat.",
+   "x": "Downtime rolls the batch back and starts it again, so any external call can happen twice. Designing callouts to be idempotent avoids duplicate side effects.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:asynchronous-processing-architecture",
+    "kt:batch-apex"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/asynchronous-processing-architecture.md"
+  },
+  {
+   "id": "sf-003308",
+   "area": "platform-architecture",
+   "t": "The workflow email allocation is 1,000 emails per standard user license per day, with an org-wide ceiling of 2,000,000.",
+   "f": "The workflow email allocation is 500 emails per standard user license per day, with an org-wide ceiling of 1,000,000.",
+   "x": "Each standard license adds 1,000 alert emails a day, up to 2,000,000 for the org. Developer Edition and trial orgs get only 15 a day.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-limits",
+    "kt:email-alerts"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/email-limits.md"
+  },
+  {
+   "id": "sf-003309",
+   "area": "platform-architecture",
+   "t": "When an org's daily workflow email allocation runs out, queued alert emails for that day are dropped rather than retried the next day.",
+   "f": "When an org's daily workflow email allocation runs out, queued alert emails for that day are held and sent automatically the next day.",
+   "x": "Unsent workflow email is discarded at the GMT day boundary and the failure goes to the debug log. Important notifications need their own retry path.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-limits",
+    "kt:email-alerts"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/email-limits.md"
+  },
+  {
+   "id": "sf-003310",
+   "area": "platform-architecture",
+   "t": "Salesforce's single, mass and list email limits count an address every time it appears, so one address listed ten times uses ten units.",
+   "f": "Salesforce's single, mass and list email limits count each distinct address once per send, so one address listed ten times uses one unit.",
+   "x": "Duplicates aren't collapsed when counting toward the daily limits. Repeating an address burns through the allowance faster than the message count suggests.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:email-limits"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/email-limits.md"
+  },
+  {
+   "id": "sf-003311",
+   "area": "public-sector-and-compliance",
+   "t": "The Federal Acquisition Regulation is codified as Chapter 1 of Title 48 of the Code of Federal Regulations, with agency supplements in later chapters.",
+   "f": "The Federal Acquisition Regulation is codified as Chapter 1 of Title 41 of the Code of Federal Regulations, with agency supplements in later chapters.",
+   "x": "Title 48 CFR is the acquisition title, and the FAR is its first chapter. Title 41 of the U.S. Code holds the statute behind the councils, not the codified FAR.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:federal-acquisition-regulation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/federal-acquisition-regulation.md"
+  },
+  {
+   "id": "sf-003312",
+   "area": "public-sector-and-compliance",
+   "t": "Under FAR Subpart 1.4, an individual deviation affects one contract action, while a class deviation affects more than one contract action.",
+   "f": "Under FAR Subpart 1.4, an individual deviation affects one contract action, while a class deviation applies only to one contractor across its contracts.",
+   "x": "The FAR distinguishes deviations by scope: one action versus several. Class deviations are how agencies first applied the overhaul changes across many actions.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:federal-acquisition-regulation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/federal-acquisition-regulation.md"
+  },
+  {
+   "id": "sf-003313",
+   "area": "public-sector-and-compliance",
+   "t": "The first Revolutionary FAR Overhaul rule package adds a sunset process that reviews FAR rules at least every four years.",
+   "f": "The first Revolutionary FAR Overhaul rule package adds a sunset process that reviews FAR rules at least every ten years.",
+   "x": "The June 2026 proposed rules include a sunset review at least every four years. Ten years isn't the interval the package sets.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:federal-acquisition-regulation"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/federal-acquisition-regulation.md"
+  },
+  {
+   "id": "sf-003314",
+   "area": "public-sector-and-compliance",
+   "t": "The State Department's acquisition handbook limits the statement of objectives approach to negotiated acquisitions rather than sealed bidding.",
+   "f": "The State Department's acquisition handbook limits the statement of objectives approach to sealed bidding rather than negotiated acquisitions.",
+   "x": "An SOO asks offerors to propose differing approaches, which must be compared and discussed. That fits negotiated procurements, not sealed bids judged on price alone.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:statement-of-objectives",
+    "kt:federal-acquisition-regulation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/statement-of-objectives.md"
+  },
+  {
+   "id": "sf-003315",
+   "area": "public-sector-and-compliance",
+   "t": "In a performance-based acquisition, the government may write the quality assurance surveillance plan itself or require offerors to propose one.",
+   "f": "In a performance-based acquisition, the government must write the quality assurance surveillance plan itself and may not ask offerors to propose one.",
+   "x": "FAR Subpart 37.6 allows either route for the QASP. Under an SOO, offerors are often asked to submit a quality plan with their proposal.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:statement-of-objectives",
+    "kt:quality-assurance-surveillance-plan"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/statement-of-objectives.md"
+  },
+  {
+   "id": "sf-003316",
+   "area": "public-sector-and-compliance",
+   "t": "The DHS requirements guide matches a statement of objectives to cases where the government wants innovative solutions, and a statement of work to a precise, well-known need.",
+   "f": "The DHS requirements guide matches a statement of work to cases where the government wants innovative solutions, and a statement of objectives to a precise, well-known need.",
+   "x": "An SOW prescribes tasks, so it suits needs the government already understands in detail. An SOO leaves the method open to invite new approaches.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:statement-of-objectives",
+    "kt:statement-of-work"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/statement-of-objectives.md"
+  },
+  {
+   "id": "sf-003317",
+   "area": "security-and-sharing",
+   "t": "DNSSEC provides origin authentication and integrity for DNS data, but no confidentiality, so queries and answers can still be read on the path.",
+   "f": "DNSSEC provides origin authentication, integrity and confidentiality for DNS data, so queries and answers can't be read on the path.",
+   "x": "RFC 4033 says DNSSEC signs data but doesn't encrypt it. Hiding client queries is the separate job of encrypted DNS.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:dnssec",
+    "kt:domain-name-system"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/dnssec.md"
+  },
+  {
+   "id": "sf-003318",
+   "area": "security-and-sharing",
+   "t": "In DNSSEC, a DS record held in the parent zone is a hash of the child zone's key, linking the chain of trust across the delegation.",
+   "f": "In DNSSEC, an RRSIG record held in the parent zone is a hash of the child zone's key, linking the chain of trust across the delegation.",
+   "x": "The delegation signer (DS) record carries the child key's hash in the parent. RRSIG records are signatures over record sets, not key hashes.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:dnssec"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/dnssec.md"
+  },
+  {
+   "id": "sf-003319",
+   "area": "security-and-sharing",
+   "t": "A validating DNSSEC resolver labels a result whose signatures fail as Bogus, while a provably unsigned answer is labelled Insecure.",
+   "f": "A validating DNSSEC resolver labels a result whose signatures fail as Insecure, while a provably unsigned answer is labelled Bogus.",
+   "x": "Bogus means validation failed, and resolvers refuse those answers. Insecure means the zone is provably unsigned, which is a different state.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:dnssec"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/dnssec.md"
+  },
+  {
+   "id": "sf-003320",
+   "area": "security-and-sharing",
+   "t": "A domain opts in to SMTP TLS Reporting by publishing a TXT record at _smtp._tls.<domain> that starts with v=TLSRPTv1 and contains a rua field.",
+   "f": "A domain opts in to SMTP TLS Reporting by publishing a TXT record at _mta-sts.<domain> that starts with v=TLSRPTv1 and contains a rua field.",
+   "x": "RFC 8460 puts the TLS-RPT record under the _smtp._tls label. The _mta-sts label belongs to the separate MTA-STS policy record.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:smtp-tls-reporting",
+    "kt:mta-sts"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/smtp-tls-reporting.md"
+  },
+  {
+   "id": "sf-003321",
+   "area": "security-and-sharing",
+   "t": "If a domain publishes more than one TXT record at its TLS-RPT name that starts with the version tag, senders treat it as having no TLS-RPT policy.",
+   "f": "If a domain publishes more than one TXT record at its TLS-RPT name that starts with the version tag, senders combine the rua destinations from all of them.",
+   "x": "Duplicate version-tagged records make the policy invalid, so no reports are sent. Several destinations belong comma-separated in one record's rua field.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:smtp-tls-reporting"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/smtp-tls-reporting.md"
+  },
+  {
+   "id": "sf-003322",
+   "area": "security-and-sharing",
+   "t": "Emailed TLS-RPT reports must be DKIM-signed by the reporting domain, and receivers must ignore reports without a valid signature.",
+   "f": "Emailed TLS-RPT reports must be S/MIME-encrypted for the receiving domain, and receivers must ignore reports that aren't encrypted.",
+   "x": "RFC 8460 relies on a DKIM signature to authenticate emailed reports. It doesn't require S/MIME encryption of the report.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:smtp-tls-reporting",
+    "kt:email-authentication"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/smtp-tls-reporting.md"
+  },
+  {
+   "id": "sf-003323",
+   "area": "public-sector-and-compliance",
+   "t": "At its June 2020 launch, Salesforce described Government Cloud Plus as a dedicated, isolated instance built on AWS GovCloud (US).",
+   "f": "At its June 2020 launch, Salesforce described Government Cloud Plus as a dedicated, isolated instance built on Microsoft Azure Government.",
+   "x": "The launch announcement named AWS GovCloud (US) as the underlying infrastructure. The environment has since moved onto Hyperforce, but Azure Government was never its base.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:government-cloud-plus"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/government-cloud-plus.md"
+  },
+  {
+   "id": "sf-003324",
+   "area": "public-sector-and-compliance",
+   "t": "MuleSoft Government Cloud Plus disables outbound internet access from CloudHub 2.0 Private Spaces by default.",
+   "f": "MuleSoft Government Cloud Plus enables outbound internet access from CloudHub 2.0 Private Spaces by default.",
+   "x": "The government control plane locks down egress from Private Spaces unless it is opened deliberately. That is one of several differences from commercial MuleSoft.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:government-cloud-plus",
+    "kt:mulesoft-anypoint-platform"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/government-cloud-plus.md"
+  },
+  {
+   "id": "sf-003325",
+   "area": "public-sector-and-compliance",
+   "t": "AI tooling for Salesforce Government Cloud orgs sends requests to a dedicated government endpoint whose LLMs are hosted inside Government Cloud.",
+   "f": "AI tooling for Salesforce Government Cloud orgs sends requests to the commercial endpoint whose LLMs are hosted outside Government Cloud.",
+   "x": "Government orgs use their own AI endpoint with models kept inside the boundary, along with a narrower model list. Routing to commercial models would defeat the isolation.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:government-cloud-plus",
+    "kt:agentforce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/government-cloud-plus.md"
+  },
+  {
+   "id": "sf-003326",
+   "area": "public-sector-and-compliance",
+   "t": "In Public Sector Solutions licensing, the authorization lifecycle runs from outreach and intake through application review and inspection to issuance and renewal.",
+   "f": "In Public Sector Solutions licensing, the authorization lifecycle runs from outreach and intake through issuance to application review, inspection and renewal.",
+   "x": "A license is issued only after the application is reviewed and any inspection or assessment is done. Issuing before review would skip the checks the lifecycle exists for.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:public-sector-solutions"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/public-sector-solutions.md"
+  },
+  {
+   "id": "sf-003327",
+   "area": "public-sector-and-compliance",
+   "t": "The Designer permission sets shipped with Public Sector Solutions are meant for builders, so admins clone them with read access for ordinary users.",
+   "f": "The Designer permission sets shipped with Public Sector Solutions are meant for every user, so admins assign them unchanged to caseworkers and other ordinary users.",
+   "x": "Designer sets carry build-level access. The admin guide suggests cloning them with read access for end users rather than handing everyone builder rights.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:public-sector-solutions"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/public-sector-solutions.md"
+  },
+  {
+   "id": "sf-003328",
+   "area": "public-sector-and-compliance",
+   "t": "In Public Sector Solutions, OmniStudio is a hard dependency for Document Generation, the Business Rules Engine and Decision Explainer.",
+   "f": "In Public Sector Solutions, Action Plans is a hard dependency for Document Generation, the Business Rules Engine and Decision Explainer.",
+   "x": "Those three features need OmniStudio installed. Action Plans is a separate common-layer tool for task checklists, not their prerequisite.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:public-sector-solutions",
+    "kt:omnistudio",
+    "kt:business-rules-engine"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/public-sector-solutions.md"
+  },
+  {
+   "id": "sf-003329",
+   "area": "security-and-sharing",
+   "t": "The role hierarchy opens record access only upward, so two users in the same role don't automatically see each other's records.",
+   "f": "The role hierarchy opens record access upward and sideways, so two users in the same role automatically see each other's records.",
+   "x": "Access flows vertically: users inherit what roles below them can see, not what peers can see. Sharing between peers needs sharing rules or other mechanisms.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:role-hierarchy",
+    "kt:salesforce-sharing-model"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/role-hierarchy.md"
+  },
+  {
+   "id": "sf-003330",
+   "area": "security-and-sharing",
+   "t": "Access inherited through the role hierarchy mirrors the subordinate's level, so a manager gets only read access to a record their subordinate can only read.",
+   "f": "Access inherited through the role hierarchy is always full edit, so a manager gets edit access to a record their subordinate can only read.",
+   "x": "Managers inherit the same level their subordinates hold, for owned and shared records alike. The hierarchy doesn't upgrade read access to edit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:role-hierarchy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/role-hierarchy.md"
+  },
+  {
+   "id": "sf-003331",
+   "area": "security-and-sharing",
+   "t": "Because Salesforce tracks group membership in tables, a record shared to a role group or public group needs only one share row rather than one per member.",
+   "f": "Because Salesforce tracks group membership in tables, a record shared to a role group or public group needs one share row for every member of the group.",
+   "x": "The share points at the group, and membership tables resolve who belongs to it. That keeps share tables small even for large groups.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:role-hierarchy",
+    "kt:salesforce-sharing-model"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/role-hierarchy.md"
+  },
+  {
+   "id": "sf-003332",
+   "area": "security-and-sharing",
+   "t": "Role hierarchy access is evaluated at runtime rather than stored as rows in an object's share table.",
+   "f": "Role hierarchy access is stored as rows in an object's share table rather than evaluated at runtime.",
+   "x": "Salesforce works out hierarchy access when a record is opened instead of writing share rows for every manager. Share tables hold grants such as owner, rule, manual and team access.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:sharing-and-visibility-architect-certification"
+   ],
+   "concepts": [
+    "kt:salesforce-sharing-model",
+    "kt:role-hierarchy"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/salesforce-sharing-model.md"
+  },
+  {
+   "id": "sf-003333",
+   "area": "security-and-sharing",
+   "t": "The Private access level, stored as None, is used only on the AccountShare object among Salesforce share objects.",
+   "f": "The Private access level, stored as None, is used only on the OpportunityShare object among Salesforce share objects.",
+   "x": "AccountShare carries child-access columns that can be set to None, which is why Private appears there. Other share objects start at Read.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:sharing-and-visibility-architect-certification"
+   ],
+   "concepts": [
+    "kt:salesforce-sharing-model"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/salesforce-sharing-model.md"
+  },
+  {
+   "id": "sf-003334",
+   "area": "security-and-sharing",
+   "t": "Criteria-based sharing rules can't be created or tested from Apex.",
+   "f": "Criteria-based sharing rules can be created and tested from Apex, unlike owner-based sharing rules.",
+   "x": "Apex has no way to create criteria-based sharing rules or exercise them in tests. Logic that needs code control belongs in Apex managed sharing instead.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:sharing-and-visibility-architect-certification"
+   ],
+   "concepts": [
+    "kt:salesforce-sharing-model",
+    "kt:sharing-rules"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/salesforce-sharing-model.md"
+  },
+  {
+   "id": "sf-003335",
+   "area": "architecture-practice",
+   "t": "Salesforce Archive policies are represented in the API by the ArchivePolicyDefinition object, available from API version 65.0.",
+   "f": "Salesforce Archive policies are represented in the API by the ArchivePolicyDefinition object, available from API version 55.0.",
+   "x": "ArchivePolicyDefinition arrived in API version 65.0 and records each policy's scope, frequency and rules from a root entity. Earlier API versions don't expose it.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:archiving-strategy",
+    "kt:salesforce-archive"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/archiving-strategy.md"
+  },
+  {
+   "id": "sf-003336",
+   "area": "architecture-practice",
+   "t": "Trailhead says Salesforce Archive can process tens of millions of records a day by running archive jobs in parallel.",
+   "f": "Trailhead says Salesforce Archive can process tens of thousands of records a day by running archive jobs one at a time.",
+   "x": "Parallel jobs let the native archive handle volumes in the tens of millions daily. It isn't limited to a slow, serial throughput.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:archiving-strategy",
+    "kt:salesforce-archive"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/archiving-strategy.md"
+  },
+  {
+   "id": "sf-003337",
+   "area": "architecture-practice",
+   "t": "Salesforce's big object edition note allows up to 1 million records in Enterprise, Performance, Unlimited and Developer Editions, with more needing extra capacity.",
+   "f": "Salesforce's big object edition note allows up to 100 million records in Enterprise, Performance, Unlimited and Developer Editions, with more needing extra capacity.",
+   "x": "The included big object allowance is 1 million records. Archives that grow past that need additional capacity purchased.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:archiving-strategy",
+    "kt:big-objects"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/archiving-strategy.md"
+  },
+  {
+   "id": "sf-003338",
+   "area": "architecture-practice",
+   "t": "When migrated child rows can't be grouped by parent record, Salesforce's loading guidance says to run the Bulk API in serial mode to avoid lock contention.",
+   "f": "When migrated child rows can't be grouped by parent record, Salesforce's loading guidance says to run the Bulk API in parallel mode with larger batches to avoid lock contention.",
+   "x": "Concurrent batches that touch the same parent fight over its lock. Serial mode removes that concurrency when grouping by parent isn't possible.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:data-migration-strategy",
+    "kt:record-locking"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/data-migration-strategy.md"
+  },
+  {
+   "id": "sf-003339",
+   "area": "architecture-practice",
+   "t": "For a Bulk API 2.0 upsert, the success file returns sf__Id and sf__Created for each row, which migrations use to build a legacy-to-Salesforce cross-reference.",
+   "f": "For a Bulk API 2.0 upsert, the success file returns only the external ID for each row, so migrations must query Salesforce to build a legacy-to-Salesforce cross-reference.",
+   "x": "Each successful row comes back with its Salesforce ID and whether it was created. That output maps legacy keys to new records without extra queries.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:data-migration-strategy",
+    "kt:bulk-api-2",
+    "kt:external-id-fields"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/data-migration-strategy.md"
+  },
+  {
+   "id": "sf-003340",
+   "area": "architecture-practice",
+   "t": "Salesforce's loading guidance advises authenticating once per load rather than per record for long data transfers.",
+   "f": "Salesforce's loading guidance advises authenticating once per record rather than per load for long data transfers.",
+   "x": "Repeated logins add overhead to every request. The guidance pairs a single authentication with GZIP compression and HTTP keep-alive.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:data-migration-strategy"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/data-migration-strategy.md"
+  },
+  {
+   "id": "sf-003341",
+   "area": "automation",
+   "t": "In Apex, the Flow.Interview start() method works only with Autolaunched and User Provisioning flows.",
+   "f": "In Apex, the Flow.Interview start() method works only with Autolaunched and Screen flows.",
+   "x": "start() runs headless interviews, so it supports Autolaunched and User Provisioning flows. Screen flows need a user interface and can't be run this way.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:autolaunched-flow",
+    "kt:apex"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/autolaunched-flow.md"
+  },
+  {
+   "id": "sf-003343",
+   "area": "automation",
+   "t": "Salesforce's automation guidance says to keep one entry point per object rather than mixing record-triggered flows and Apex triggers on the same object.",
+   "f": "Salesforce's automation guidance says to split each object's logic between record-triggered flows and Apex triggers so neither tool owns the object alone.",
+   "x": "A single entry point keeps ordering and limits predictable. Mixing tools on one object makes the save harder to reason about and debug.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:process-automation",
+    "kt:order-of-execution"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/process-automation.md"
+  },
+  {
+   "id": "sf-003344",
+   "area": "automation",
+   "t": "Salesforce now frames the choice between Flow and Apex around automation density rather than around who builds the automation.",
+   "f": "Salesforce now frames the choice between Flow and Apex around who builds the automation rather than around automation density.",
+   "x": "Density covers how many automations fire per save, how many records arrive at once, and how far a save cascades. Those, not the builder's role, drive the recommendation.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:process-automation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/process-automation.md"
+  },
+  {
+   "id": "sf-003345",
+   "area": "automation",
+   "t": "In 2021 Salesforce said approval processes weren't being retired soon, because Flow Orchestration couldn't yet replace all of their capabilities.",
+   "f": "In 2021 Salesforce said approval processes would be retired alongside Process Builder, because Flow Orchestration already replaced all of their capabilities.",
+   "x": "While consolidating triggered automation into Flow, Salesforce kept approval processes because Orchestration wasn't a full substitute yet. Only Workflow Rules and Process Builder were wound down.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:process-automation",
+    "kt:approval-processes",
+    "kt:flow-orchestrator"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/process-automation.md"
   }
  ]
 }

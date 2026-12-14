@@ -1,0 +1,18 @@
+id: sf-003297
+product_area: identity
+true_statement: When an admin resets an API-only user's password, Salesforce sends no new security token, so the user must briefly move to a profile without API Only User to reset it.
+false_statement: When an admin resets an API-only user's password, Salesforce emails a new security token automatically, so no profile change is needed to reset it.
+explanation: API-only users don't get a token on password reset. The workaround is a temporary profile switch, a token reset, then a switch back.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/api-only-user-permission.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: a7fdeb2dcddd14908e9fbca3b19603dc93c93bdc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:api-only-user-permission
+- kt:security-token
+difficulty: 3
+created: '2026-12-14'
+status: active

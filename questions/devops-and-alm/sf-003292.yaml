@@ -1,0 +1,17 @@
+id: sf-003292
+product_area: devops-and-alm
+true_statement: WebdriverIO version 10 added a strict mode in which $ throws an error when a selector matches more than one element.
+false_statement: WebdriverIO version 10 added a strict mode in which $ throws an error when a selector matches no elements on the first try.
+explanation: Strict mode targets ambiguous selectors that match several elements. Older suites that silently took the first match can break when it is on.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/webdriverio.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: a2a9b90d02b22658f348ed20e479b9f6edd6b0ef
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:webdriverio
+difficulty: 2
+created: '2026-12-14'
+status: active

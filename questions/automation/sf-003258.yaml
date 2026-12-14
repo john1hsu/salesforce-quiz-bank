@@ -1,0 +1,17 @@
+id: sf-003258
+product_area: automation
+true_statement: Previewing an Omnistudio Load Data Mapper saves its record changes to Salesforce permanently.
+false_statement: Previewing an Omnistudio Load Data Mapper runs as a dry run and rolls back its record changes afterwards.
+explanation: Trailhead warns that a Load preview really writes the data. It is not a sandboxed test, so preview with care.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/omnistudio-data-mappers.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 4a0c2379757619feac14e0ecb692e56dc962fdec
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omnistudio-data-mappers
+difficulty: 2
+created: '2026-12-14'
+status: active

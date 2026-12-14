@@ -1,0 +1,18 @@
+id: sf-003329
+product_area: security-and-sharing
+true_statement: The role hierarchy opens record access only upward, so two users in the same role don't automatically see each other's records.
+false_statement: The role hierarchy opens record access upward and sideways, so two users in the same role automatically see each other's records.
+explanation: 'Access flows vertically: users inherit what roles below them can see, not what peers can see. Sharing between peers needs sharing rules or other mechanisms.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/role-hierarchy.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 466924b6dfd38f330715bc5079294ebcc3dde620
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:role-hierarchy
+- kt:salesforce-sharing-model
+difficulty: 1
+created: '2026-12-14'
+status: active

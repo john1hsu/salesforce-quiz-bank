@@ -1,0 +1,19 @@
+id: sf-003345
+product_area: automation
+true_statement: In 2021 Salesforce said approval processes weren't being retired soon, because Flow Orchestration couldn't yet replace all of their capabilities.
+false_statement: In 2021 Salesforce said approval processes would be retired alongside Process Builder, because Flow Orchestration already replaced all of their capabilities.
+explanation: While consolidating triggered automation into Flow, Salesforce kept approval processes because Orchestration wasn't a full substitute yet. Only Workflow Rules and Process Builder were wound down.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/process-automation.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 82c92557919af3d3845423780ce300929c8f215e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:process-automation
+- kt:approval-processes
+- kt:flow-orchestrator
+difficulty: 2
+created: '2026-12-14'
+status: active

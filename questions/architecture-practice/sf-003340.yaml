@@ -1,0 +1,17 @@
+id: sf-003340
+product_area: architecture-practice
+true_statement: Salesforce's loading guidance advises authenticating once per load rather than per record for long data transfers.
+false_statement: Salesforce's loading guidance advises authenticating once per record rather than per load for long data transfers.
+explanation: Repeated logins add overhead to every request. The guidance pairs a single authentication with GZIP compression and HTTP keep-alive.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/data-migration-strategy.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: 1ed4603dba6832d9cb6646c789873c963da0b37e
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:data-migration-strategy
+difficulty: 1
+created: '2026-12-14'
+status: active

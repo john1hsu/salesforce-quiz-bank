@@ -1,0 +1,18 @@
+id: sf-003289
+product_area: devops-and-alm
+true_statement: UTAM's design guide says to mark only the outermost element as a root, and not a component that loads only inside its parent.
+false_statement: UTAM's design guide says to mark every component's page object as a root, including a component that loads only inside its parent.
+explanation: Treating a nested component as a root breaks tests if it later moves into a shadow root. Only the outermost page object should be a root.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/page-object-pattern.md
+  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
+  blob: b3817b5cfbb3369287bf241dd4c184b4279771dc
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:page-object-pattern
+- kt:ui-test-automation-model
+difficulty: 3
+created: '2026-12-14'
+status: active
