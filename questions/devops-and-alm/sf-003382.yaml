@@ -1,0 +1,19 @@
+id: sf-003382
+product_area: devops-and-alm
+true_statement: Salesforce CLI string replacements apply only when deploying source format, not with project deploy start --metadata-dir.
+false_statement: Salesforce CLI string replacements apply only when deploying with project deploy start --metadata-dir, not when deploying source format.
+explanation: Replacement happens while the CLI converts source format for deployment. A directory already in metadata format skips that step, so the rules don't run.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/metadata-string-replacement.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 7c280c41ead47d462536db7cfadb6135344d67dc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:metadata-string-replacement
+- kt:salesforce-dx
+- kt:salesforce-cli
+difficulty: 2
+created: '2026-12-15'
+status: active

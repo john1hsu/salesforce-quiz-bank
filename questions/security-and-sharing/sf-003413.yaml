@@ -1,0 +1,18 @@
+id: sf-003413
+product_area: security-and-sharing
+true_statement: Enhanced Personal Information Management hides personal fields on User records from external users, but it doesn't cover contacts or accounts.
+false_statement: Enhanced Personal Information Management hides personal fields on Contact and Account records from external users, but it doesn't cover User records.
+explanation: The feature is documented for user records only. Personal data on contacts, accounts and custom objects depends on object, record and field permissions.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/enhanced-personal-information-management.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: de3be528fc45f277e549e32738372c6f07bdc3ec
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:enhanced-personal-information-management
+- kt:experience-cloud
+difficulty: 2
+created: '2026-12-15'
+status: active

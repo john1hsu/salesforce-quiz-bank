@@ -1,0 +1,18 @@
+id: sf-003414
+product_area: security-and-sharing
+true_statement: With EPIM active, an internal user with View All Data needs the View Concealed Field Data permission to see users' personal information fields.
+false_statement: With EPIM active, an internal user with View All Data sees users' personal information fields without needing any further permission.
+explanation: Since Summer '22, broad access such as View All Users or Modify All Data no longer reveals these fields. The View Concealed Field Data permission must be held as well.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/enhanced-personal-information-management.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: de3be528fc45f277e549e32738372c6f07bdc3ec
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:enhanced-personal-information-management
+- kt:view-all-data-and-modify-all-data
+difficulty: 3
+created: '2026-12-15'
+status: active

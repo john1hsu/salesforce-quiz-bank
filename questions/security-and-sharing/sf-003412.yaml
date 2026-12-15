@@ -1,0 +1,18 @@
+id: sf-003412
+product_area: security-and-sharing
+true_statement: Enhanced Personal Information Management isn't enforced in Apex, even for queries that run WITH USER_MODE or use stripInaccessible.
+false_statement: Enhanced Personal Information Management is enforced in Apex, but only for queries that run WITH USER_MODE or use stripInaccessible.
+explanation: None of Apex's security options apply this protection. Code that returns user records to a site must blank the protected fields itself.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/enhanced-personal-information-management.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: de3be528fc45f277e549e32738372c6f07bdc3ec
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:enhanced-personal-information-management
+- kt:field-level-security
+difficulty: 3
+created: '2026-12-15'
+status: active

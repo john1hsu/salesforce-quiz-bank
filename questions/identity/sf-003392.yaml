@@ -1,0 +1,17 @@
+id: sf-003392
+product_area: identity
+true_statement: Since Summer '26, a Salesforce user's email change completes only in a valid session, so a logged-out user must log in after clicking the link.
+false_statement: Since Summer '26, a Salesforce user's email change completes as soon as the link is clicked, even when the user is logged out.
+explanation: Clicking the link without a session now leads to the login page. SSO users should sign in through their identity provider before clicking.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/user-email-verification.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: dd902e753090e3daaaa3be24b9c22a3c6a654c01
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:user-email-verification
+difficulty: 2
+created: '2026-12-15'
+status: active

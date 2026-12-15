@@ -1,0 +1,18 @@
+id: sf-003377
+product_area: development
+true_statement: When an LWC event crosses a shadow boundary, outside listeners see the host component as event.target, not the inner element that fired it.
+false_statement: When an LWC event crosses a shadow boundary, outside listeners still see the inner element that fired it as event.target, not the host component.
+explanation: Shadow DOM retargets the event to the host to hide internals. That is why data crossing shadow trees should travel in the event's detail property.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lwc-events-and-communication.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 98fd4c8a111e08fd01142ebc096a51201210b040
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lwc-events-and-communication
+- kt:shadow-dom
+difficulty: 3
+created: '2026-12-15'
+status: active

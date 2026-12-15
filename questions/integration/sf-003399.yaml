@@ -1,0 +1,18 @@
+id: sf-003399
+product_area: integration
+true_statement: Custom policies for Omni Gateway are written with Envoy's Rust WebAssembly SDK, so Mule Gateway policies can't be reused on it.
+false_statement: Custom policies for Omni Gateway are written in Java and Mule DSL, so Mule Gateway policies can be reused on it unchanged.
+explanation: 'The two gateways use different policy technologies: Rust compiled to WebAssembly for Omni, and Java with Mule DSL for Mule Gateway. Policies therefore have to be rebuilt when moving between them.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/omni-gateway.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 87d0434f1825fc6dc25e1d5f64dad96797c66767
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omni-gateway
+- kt:anypoint-mule-gateway
+difficulty: 3
+created: '2026-12-15'
+status: active

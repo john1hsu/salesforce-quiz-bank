@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 3323,
- "active": 3323,
+ "count": 3393,
+ "active": 3393,
  "questions": [
   {
    "id": "sf-000001",
@@ -56770,6 +56770,1190 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/process-automation.md"
+  },
+  {
+   "id": "sf-003346",
+   "area": "architecture-practice",
+   "t": "The Salesforce Business Analyst exam has a passing score of 72% on 60 scored questions in 105 minutes.",
+   "f": "The Salesforce Business Analyst exam has a passing score of 60% on 60 scored questions in 105 minutes.",
+   "x": "The exam guide sets the bar at 72%, with up to five extra unscored questions mixed in. A 60% score would fall short.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:business-analyst-certification"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-analyst-certification.md"
+  },
+  {
+   "id": "sf-003347",
+   "area": "architecture-practice",
+   "t": "The Salesforce Business Analyst certification has no prerequisite credential; the exam guide only describes a target level of experience.",
+   "f": "The Salesforce Business Analyst certification requires the Platform Administrator credential as a prerequisite before the exam can be taken.",
+   "x": "The guide describes a candidate with two years of analysis and two years of platform experience, but sets no entry gate. Platform Administrator is a related credential, not a required one.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:business-analyst-certification",
+    "kt:platform-administrator-certification"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-analyst-certification.md"
+  },
+  {
+   "id": "sf-003348",
+   "area": "architecture-practice",
+   "t": "The Salesforce Business Analyst exam guide lists project management and change management among the skills candidates are not expected to have.",
+   "f": "The Salesforce Business Analyst exam guide lists project management and change management among the core skills candidates are tested on.",
+   "x": "The guide puts both outside the exam's scope, along with custom code, technical solution design and return-on-investment cases. The exam centers on discovery, process and requirements work.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:business-analyst-certification",
+    "kt:business-analyst"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-analyst-certification.md"
+  },
+  {
+   "id": "sf-003349",
+   "area": "architecture-practice",
+   "t": "Trailhead says organizations with fewer than 50 users need only a minimum set of release-readiness communication activities.",
+   "f": "Trailhead says organizations with fewer than 500 users need only a minimum set of release-readiness communication activities.",
+   "x": "The lighter approach is meant for small organizations, under 50 users. At several hundred users a fuller set of release communications is expected.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:communication-plan",
+    "kt:release-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/communication-plan.md"
+  },
+  {
+   "id": "sf-003350",
+   "area": "architecture-practice",
+   "t": "As a starting cadence for a communication plan, HHS suggests team meetings at least weekly and senior management updates every two weeks.",
+   "f": "As a starting cadence for a communication plan, HHS suggests team meetings every two weeks and senior management updates every quarter.",
+   "x": "HHS pairs weekly team meetings and status reports with biweekly updates for senior management. The slower rhythm in the false version would leave both groups behind.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:communication-plan",
+    "kt:project-status-reporting"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/communication-plan.md"
+  },
+  {
+   "id": "sf-003351",
+   "area": "architecture-practice",
+   "t": "A communication plan sets message timing and channel per audience; the Cleveland State text uses the power/interest grid to set those priorities.",
+   "f": "A communication plan sets message timing and channel per audience; the Cleveland State text uses the RACI matrix to set those priorities.",
+   "x": "Cadence follows influence and need, which the power/interest grid captures. A RACI matrix assigns responsibility for work instead of ranking audiences.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:communication-plan",
+    "kt:stakeholder-mapping",
+    "kt:raci-matrix"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/communication-plan.md"
+  },
+  {
+   "id": "sf-003352",
+   "area": "automation",
+   "t": "In a screen component's Validate Input section, the error message appears when the formula evaluates to false.",
+   "f": "In a screen component's Validate Input section, the error message appears when the formula evaluates to true.",
+   "x": "A screen formula describes good data, so a false result triggers the error. Firing on true is how object validation rules work, where the formula describes bad data.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-screen-input-validation",
+    "kt:validation-rules",
+    "kt:screen-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-screen-input-validation.md"
+  },
+  {
+   "id": "sf-003353",
+   "area": "automation",
+   "t": "Flow skips a Text or Number component's input validation formula when the field is optional and the user leaves it blank.",
+   "f": "Flow runs a Text or Number component's input validation formula even when the field is optional and the user leaves it blank.",
+   "x": "Blank optional fields are never checked against the formula for types such as Text, Number, Date and Picklist. If a blank value is wrong, the field has to be marked required.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-screen-input-validation",
+    "kt:screen-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-screen-input-validation.md"
+  },
+  {
+   "id": "sf-003354",
+   "area": "automation",
+   "t": "Before Spring '24, flow builders could not add formula-based input validation to custom screen components.",
+   "f": "Before Winter '27, flow builders could not add formula-based input validation to custom screen components.",
+   "x": "Spring '24 opened Validate Input to all screen components, including custom ones and standard ones such as Lookup and Data Table. The capability is several releases older than Winter '27.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-screen-input-validation",
+    "kt:custom-flow-screen-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-screen-input-validation.md"
+  },
+  {
+   "id": "sf-003355",
+   "area": "automation",
+   "t": "In a reactive flow screen, Read Only fields stay reachable with the Tab key, while Disabled fields do not.",
+   "f": "In a reactive flow screen, Disabled fields stay reachable with the Tab key, while Read Only fields do not.",
+   "x": "Both settings lock a field, but only Read Only keeps it in the tab order. That makes the choice matter for keyboard users.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:reactive-screen-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/reactive-screen-components.md"
+  },
+  {
+   "id": "sf-003356",
+   "area": "automation",
+   "t": "In a reactive flow formula, a cross-object reference such as a selected contact's account name does not update reactively.",
+   "f": "In a reactive flow formula, a cross-object reference such as a selected contact's account name updates as soon as the selection changes.",
+   "x": "Help lists cross-object references inside formulas as non-reactive. Fields held directly by the selected record can drive changes, but values reached through a relationship cannot.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:reactive-screen-components",
+    "kt:flow-formula-resources"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/reactive-screen-components.md"
+  },
+  {
+   "id": "sf-003357",
+   "area": "automation",
+   "t": "A custom Lightning web component tells a reactive flow screen that an output changed by firing a FlowAttributeChangeEvent.",
+   "f": "A custom Lightning web component tells a reactive flow screen that an output changed by firing a FlowNavigationNextEvent.",
+   "x": "The FlowAttributeChangeEvent from lightning/flowSupport announces a changed output, so other components on the screen can react. A navigation event has a different purpose: moving through the flow.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:reactive-screen-components",
+    "kt:custom-flow-screen-components"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/reactive-screen-components.md"
+  },
+  {
+   "id": "sf-003358",
+   "area": "clouds-and-products",
+   "t": "In Consumer Goods Cloud, a Visit record must reference a Retail Store record as its place.",
+   "f": "In Consumer Goods Cloud, a Visit record must reference an Account record as its place.",
+   "x": "Visits accept only a Retail Store as the place, so stores need to be modeled as Retail Store records. Keeping them only as plain accounts leaves nothing for a visit to point to.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:consumer-goods-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/consumer-goods-cloud.md"
+  },
+  {
+   "id": "sf-003359",
+   "area": "clouds-and-products",
+   "t": "In Consumer Goods Cloud retail execution, each action plan item on a visit becomes an Assessment Task, such as a planogram or inventory check.",
+   "f": "In Consumer Goods Cloud retail execution, each action plan item on a visit becomes a Work Order, such as a planogram or inventory check.",
+   "x": "Store activities are tracked as typed Assessment Tasks, covering checks, surveys and order capture. Work orders aren't what an action plan generates for a visit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:consumer-goods-cloud",
+    "kt:action-plans"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/consumer-goods-cloud.md"
+  },
+  {
+   "id": "sf-003360",
+   "area": "clouds-and-products",
+   "t": "Salesforce says Consumer Goods Cloud brings in Sales Cloud and/or Service Cloud capabilities, so those clouds need not be bought separately.",
+   "f": "Salesforce says Consumer Goods Cloud is an add-on, so a Sales Cloud or Service Cloud license must be bought separately first.",
+   "x": "The product FAQ describes five solutions that already include the best of Sales Cloud and/or Service Cloud. It isn't an add-on that depends on a separate purchase of either.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:consumer-goods-cloud",
+    "kt:sales-cloud",
+    "kt:service-cloud"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/consumer-goods-cloud.md"
+  },
+  {
+   "id": "sf-003361",
+   "area": "clouds-and-products",
+   "t": "Life Sciences Cloud for Customer Engagement is sold as an add-on to Life Sciences Cloud Enterprise and Unlimited and to Agentforce 1 Editions.",
+   "f": "Life Sciences Cloud for Customer Engagement is included at no extra cost in every Life Sciences Cloud and Agentforce 1 Edition.",
+   "x": "Customer Engagement, the commercial product for field reps and medical science liaisons, is licensed on top of those editions. It isn't bundled into them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:life-sciences-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/life-sciences-cloud.md"
+  },
+  {
+   "id": "sf-003362",
+   "area": "clouds-and-products",
+   "t": "Salesforce's June 2026 guidance recommends installing Life Sciences Cloud Customer Engagement in its own org.",
+   "f": "Salesforce's June 2026 guidance recommends installing Life Sciences Cloud Customer Engagement in the company's existing sales org.",
+   "x": "A dedicated org is the recommended setup, which turns integration with an existing sales or service org into an early design decision. Sharing the current sales org runs against that advice.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:life-sciences-cloud"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/life-sciences-cloud.md"
+  },
+  {
+   "id": "sf-003363",
+   "area": "clouds-and-products",
+   "t": "In Life Sciences Cloud, Participant Management belongs to the Clinical Engagement product area and supports research studies.",
+   "f": "In Life Sciences Cloud, Participant Management belongs to the Customer Engagement product area and supports sales representatives.",
+   "x": "Clinical Engagement covers trial participants, sites and adverse events. Customer Engagement is the commercial area for reps, account managers and medical science liaisons.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:life-sciences-cloud"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/life-sciences-cloud.md"
+  },
+  {
+   "id": "sf-003364",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Engagement Frequency needs an audience that received at least five send-frequency variants over 28 days to produce results.",
+   "f": "Einstein Engagement Frequency needs an audience that received the same send frequency for 28 days to produce results.",
+   "x": "The model learns from variation, so at least five different sending frequencies are required within 28 days. One weekly newsletter to everyone is a single variant and yields nothing.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-engagement-frequency",
+    "kt:marketing-cloud-engagement"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-engagement-frequency.md"
+  },
+  {
+   "id": "sf-003365",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Engagement Frequency leaves transactional and test emails out of its analysis and looks only at commercial email.",
+   "f": "Einstein Engagement Frequency counts transactional and test emails in its analysis along with commercial email.",
+   "x": "Only commercial sends are analyzed, so heavy transactional traffic won't show up as message pressure. Marketers have to account for that volume themselves.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-engagement-frequency",
+    "kt:marketing-cloud-engagement"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-engagement-frequency.md"
+  },
+  {
+   "id": "sf-003366",
+   "area": "data-cloud-and-ai",
+   "t": "In Journey Builder, the Frequency Split activity sends contacts that match none of the chosen saturation paths down a default Remainder path.",
+   "f": "In Journey Builder, the Frequency Split activity removes contacts that match none of the chosen saturation paths from the journey.",
+   "x": "Unmatched contacts stay in the journey on the Remainder path. They aren't dropped, so that path needs deliberate content or an exit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-engagement-frequency",
+    "kt:journey-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-engagement-frequency.md"
+  },
+  {
+   "id": "sf-003367",
+   "area": "data-cloud-and-ai",
+   "t": "In Einstein Engagement Scoring's email personas, Window Shoppers open often but click little.",
+   "f": "In Einstein Engagement Scoring's email personas, Window Shoppers open little but click when they do.",
+   "x": "Window Shoppers read without acting, so calls to action and incentives are the things to test. Opening little but clicking when they do describes Selective Subscribers.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-engagement-scoring"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-engagement-scoring.md"
+  },
+  {
+   "id": "sf-003368",
+   "area": "data-cloud-and-ai",
+   "t": "Salesforce Help says Einstein Engagement Scoring needs at least 1,000 events in the 90 days before activation.",
+   "f": "Salesforce Help says Einstein Engagement Scoring needs at least 100,000 events in the 30 days before activation.",
+   "x": "The documented threshold is 1,000 events over the previous 90 days. First scores usually appear in 24 to 48 hours but can take much longer.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-engagement-scoring",
+    "kt:marketing-cloud-engagement"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-engagement-scoring.md"
+  },
+  {
+   "id": "sf-003369",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Engagement Scoring for email supports up to 250 business units per Enterprise ID.",
+   "f": "Einstein Engagement Scoring for email supports up to 25 business units per Enterprise ID.",
+   "x": "Salesforce Help puts the ceiling for email scoring at 250 business units under one Enterprise ID. A cap of 25 would be far too low.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-engagement-scoring",
+    "kt:marketing-cloud-engagement"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-engagement-scoring.md"
+  },
+  {
+   "id": "sf-003370",
+   "area": "data-model",
+   "t": "On the Case object, IsClosed can't be written directly; it is controlled by the case's Status value.",
+   "f": "On the Case object, IsClosed is a checkbox that an API client can write directly, whatever the case's Status value.",
+   "x": "Each Status value is defined as open or closed, and IsClosed follows from it. To close a case, code sets a closed status instead of touching IsClosed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:service-cloud-consultant-certification"
+   ],
+   "concepts": [
+    "kt:case-object"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/case-object.md"
+  },
+  {
+   "id": "sf-003371",
+   "area": "data-model",
+   "t": "Changing the contact on a Case that already has an account leaves the existing account in place until someone edits it.",
+   "f": "Changing the contact on a Case that already has an account automatically switches the account to the new contact's account.",
+   "x": "The account is filled from the contact only when AccountId is empty. An account that is already set stays put, so the two can drift apart.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:service-cloud-consultant-certification"
+   ],
+   "concepts": [
+    "kt:case-object"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/case-object.md"
+  },
+  {
+   "id": "sf-003372",
+   "area": "data-model",
+   "t": "Case milestones, case shares and case team records on a duplicate case are not carried over to the master case in a case merge.",
+   "f": "Case milestones, case shares and case team records on a duplicate case are all moved to the master case in a case merge.",
+   "x": "Those three kinds of child record stay behind when cases are merged. Since a case merge can't be undone, check them before merging.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:service-cloud-consultant-certification"
+   ],
+   "concepts": [
+    "kt:case-object",
+    "kt:merge-records",
+    "kt:entitlement-management"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/case-object.md"
+  },
+  {
+   "id": "sf-003373",
+   "area": "data-model",
+   "t": "The Active field on Product2 is false by default, so an API load must set it to true for products to be selectable.",
+   "f": "The Active field on Product2 is true by default, so an API load must set it to false to keep new products from being selectable.",
+   "x": "Products loaded without the field set end up inactive and hidden in many parts of the UI. Loads therefore have to turn it on explicitly.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:products-and-product-families"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/products-and-product-families.md"
+  },
+  {
+   "id": "sf-003374",
+   "area": "data-model",
+   "t": "Archiving a Salesforce product is permanent, because an archived product never goes to the Recycle Bin.",
+   "f": "Archiving a Salesforce product is reversible, because an archived product goes to the Recycle Bin and can be restored from there.",
+   "x": "An archived product still appears on deals that contain it but can't be brought back. Deactivation is the reversible option and the one Salesforce recommends for products in use.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:products-and-product-families",
+    "kt:recycle-bin"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/products-and-product-families.md"
+  },
+  {
+   "id": "sf-003375",
+   "area": "data-model",
+   "t": "In an org that uses forecasting, each user can have a separate quota for each product family.",
+   "f": "In an org that uses forecasting, each user can have a separate quota for each price book.",
+   "x": "Quotas can be split by product family, so hardware can be forecast apart from software. Price books hold prices and aren't the quota dimension described here.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:products-and-product-families",
+    "kt:collaborative-forecasts"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/products-and-product-families.md"
+  },
+  {
+   "id": "sf-003376",
+   "area": "development",
+   "t": "A CustomEvent dispatched by a Lightning web component has both bubbles and composed set to false by default.",
+   "f": "A CustomEvent dispatched by a Lightning web component has bubbles set to true and composed set to false by default.",
+   "x": "Both flags start as false, so only listeners on the dispatching component's host element hear the event. Bubbling has to be requested explicitly.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lwc-events-and-communication",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lwc-events-and-communication.md"
+  },
+  {
+   "id": "sf-003377",
+   "area": "development",
+   "t": "When an LWC event crosses a shadow boundary, outside listeners see the host component as event.target, not the inner element that fired it.",
+   "f": "When an LWC event crosses a shadow boundary, outside listeners still see the inner element that fired it as event.target, not the host component.",
+   "x": "Shadow DOM retargets the event to the host to hide internals. That is why data crossing shadow trees should travel in the event's detail property.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lwc-events-and-communication",
+    "kt:shadow-dom"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lwc-events-and-communication.md"
+  },
+  {
+   "id": "sf-003378",
+   "area": "development",
+   "t": "In LWC, the framework does not remove listeners a component adds to window or document; the developer must remove them.",
+   "f": "In LWC, the framework automatically removes listeners a component adds to window or document when the component is destroyed.",
+   "x": "Automatic cleanup covers only listeners on elements the template owns. Those on outside targets need manual removal, typically in disconnectedCallback().",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lwc-events-and-communication",
+    "kt:lwc-lifecycle-hooks"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lwc-events-and-communication.md"
+  },
+  {
+   "id": "sf-003379",
+   "area": "development",
+   "t": "In LWC, the slotchange event fires only when a direct child of the slot is added or removed, not for changes deeper inside slotted content.",
+   "f": "In LWC, the slotchange event fires for any change inside slotted content, including edits nested deep within a slotted element.",
+   "x": "The event watches the slot's direct children only. A change nested inside a slotted element goes unannounced.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lwc-slots-and-composition"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lwc-slots-and-composition.md"
+  },
+  {
+   "id": "sf-003380",
+   "area": "development",
+   "t": "To use scoped slots in LWC, the child component must use light DOM, while the parent can use light or shadow DOM.",
+   "f": "To use scoped slots in LWC, the parent component must use light DOM, while the child can use light or shadow DOM.",
+   "x": "Scoped slots are a light DOM feature of the child, which binds data for the parent's markup to read. The parent's own DOM mode doesn't matter.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lwc-slots-and-composition",
+    "kt:shadow-dom"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lwc-slots-and-composition.md"
+  },
+  {
+   "id": "sf-003381",
+   "area": "development",
+   "t": "If an LWC template has several unnamed slots, unnamed body markup passed by the parent goes into all of them.",
+   "f": "If an LWC template has several unnamed slots, unnamed body markup passed by the parent goes into the first one only.",
+   "x": "Every default slot in the template receives the same unnamed markup. Giving slots names is the way to direct content to one place.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lwc-slots-and-composition",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lwc-slots-and-composition.md"
+  },
+  {
+   "id": "sf-003382",
+   "area": "devops-and-alm",
+   "t": "Salesforce CLI string replacements apply only when deploying source format, not with project deploy start --metadata-dir.",
+   "f": "Salesforce CLI string replacements apply only when deploying with project deploy start --metadata-dir, not when deploying source format.",
+   "x": "Replacement happens while the CLI converts source format for deployment. A directory already in metadata format skips that step, so the rules don't run.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:metadata-string-replacement",
+    "kt:salesforce-dx",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/metadata-string-replacement.md"
+  },
+  {
+   "id": "sf-003383",
+   "area": "devops-and-alm",
+   "t": "In a replacements entry using replaceWithEnv, an unset environment variable causes an error unless allowUnsetEnvVariable is true.",
+   "f": "In a replacements entry using replaceWithEnv, an unset environment variable silently removes the string unless allowUnsetEnvVariable is false.",
+   "x": "The allowUnsetEnvVariable key defaults to false, so a missing variable stops with an error. Only after opting in does an unset variable strip the string out.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:metadata-string-replacement",
+    "kt:salesforce-dx"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/metadata-string-replacement.md"
+  },
+  {
+   "id": "sf-003384",
+   "area": "devops-and-alm",
+   "t": "Salesforce CLI string replacement changes only the files being deployed and leaves the project's source files as they were.",
+   "f": "Salesforce CLI string replacement rewrites the project's source files, so the new values must be reverted after each deployment.",
+   "x": "The swap is temporary and lives only in the deployed copy. That lets one neutral version in the repository serve several orgs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:metadata-string-replacement",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/metadata-string-replacement.md"
+  },
+  {
+   "id": "sf-003385",
+   "area": "devops-and-alm",
+   "t": "Chrome DevTools Protocol works only with Chromium-based browsers, while WebDriver BiDi is a W3C protocol meant to work across browsers.",
+   "f": "WebDriver BiDi works only with Chromium-based browsers, while Chrome DevTools Protocol is a W3C protocol meant to work across browsers.",
+   "x": "CDP is fast and low-level but tied to Chromium and not an open standard. BiDi aims to offer similar two-way control in a cross-browser W3C specification.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:webdriver-bidi"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/webdriver-bidi.md"
+  },
+  {
+   "id": "sf-003386",
+   "area": "devops-and-alm",
+   "t": "WebDriver BiDi can intercept callouts made by the browser but not Apex callouts, because those leave from Salesforce's servers.",
+   "f": "WebDriver BiDi can intercept both callouts made by the browser and Apex callouts, because both pass through the browser's network stack.",
+   "x": "Network intercepts only see traffic that goes through the browser. Apex callouts run server-side, so a UI test can't mock them this way.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:webdriver-bidi"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/webdriver-bidi.md"
+  },
+  {
+   "id": "sf-003387",
+   "area": "devops-and-alm",
+   "t": "A client opts in to WebDriver BiDi by requesting the webSocketUrl capability with the value true when it creates a session.",
+   "f": "A client opts in to WebDriver BiDi by sending a session.subscribe command over HTTP after it has created a classic session.",
+   "x": "The webSocketUrl capability asks the browser to start a WebSocket server and return its address. The session.subscribe command comes later and only chooses which events to receive.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:webdriver-bidi"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/webdriver-bidi.md"
+  },
+  {
+   "id": "sf-003388",
+   "area": "identity",
+   "t": "An integration user that needs Health Cloud Starter must be on a full Salesforce license, because the Salesforce Integration license can't hold it.",
+   "f": "An integration user that needs Health Cloud Starter can stay on the Salesforce Integration license if it also has the Salesforce API Integration permission set license.",
+   "x": "Industry Cloud permission set licenses are out of scope for the integration license, which Salesforce calls a hard platform constraint. Holding the API Integration permission set license doesn't lift it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-integration-user-license",
+    "kt:health-cloud",
+    "kt:permission-set-licenses"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/salesforce-integration-user-license.md"
+  },
+  {
+   "id": "sf-003389",
+   "area": "identity",
+   "t": "For the Marketing Cloud Connect system user, Salesforce recommends a full Salesforce license instead of a Salesforce Integration license.",
+   "f": "For the Marketing Cloud Connect system user, Salesforce recommends a Salesforce Integration license instead of a full Salesforce license.",
+   "x": "That user needs permissions to work with the UI, which an API-only license can't give. Salesforce pairs the full license with the System Administrator profile.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-integration-user-license",
+    "kt:marketing-cloud-connect"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/salesforce-integration-user-license.md"
+  },
+  {
+   "id": "sf-003390",
+   "area": "identity",
+   "t": "The Platform Integration User is an internal Salesforce account that admins can't create, edit or log in as, unlike an integration user.",
+   "f": "The Platform Integration User is an account that admins create and assign the Salesforce Integration user license to for each connected system.",
+   "x": "Every org has this built-in internal account, and admins don't manage it. An integration user, by contrast, is created by an admin for a specific system.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-integration-user-license"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/salesforce-integration-user-license.md"
+  },
+  {
+   "id": "sf-003391",
+   "area": "identity",
+   "t": "Since Winter '26, Salesforce users created before November 1, 2016 must also verify their email address before sending email.",
+   "f": "Since Winter '26, only Salesforce users created after November 1, 2016 must verify their email address before sending email.",
+   "x": "Older accounts used to be exempt, but Winter '26 extended the rule to them. Long-standing users can't send email from Salesforce until they verify.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:user-email-verification",
+    "kt:email-administration"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/user-email-verification.md"
+  },
+  {
+   "id": "sf-003392",
+   "area": "identity",
+   "t": "Since Summer '26, a Salesforce user's email change completes only in a valid session, so a logged-out user must log in after clicking the link.",
+   "f": "Since Summer '26, a Salesforce user's email change completes as soon as the link is clicked, even when the user is logged out.",
+   "x": "Clicking the link without a session now leads to the login page. SSO users should sign in through their identity provider before clicking.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:user-email-verification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/user-email-verification.md"
+  },
+  {
+   "id": "sf-003393",
+   "area": "identity",
+   "t": "An authorized email domain that bypasses user-level email verification affects only sending email, not account verification or login.",
+   "f": "An authorized email domain that bypasses user-level email verification also exempts its users from account verification and login checks.",
+   "x": "The exception is narrow: it lets users on that domain send email without verifying individually. Identity checks on the account and at login still apply.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:user-email-verification",
+    "kt:email-domain-verification"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/user-email-verification.md"
+  },
+  {
+   "id": "sf-003394",
+   "area": "integration",
+   "t": "Anypoint Studio 7 builds Mule 4 applications and cannot open Mule 3 projects.",
+   "f": "Anypoint Studio 7 builds Mule 4 applications and can also open and run Mule 3 projects.",
+   "x": "Studio 7 is tied to Mule 4. The earlier 6.x line of Studio has reached end of life, so Mule 3 projects have no home in the current version.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-studio",
+    "kt:mule-runtime-engine"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-studio.md"
+  },
+  {
+   "id": "sf-003395",
+   "area": "integration",
+   "t": "In Anypoint Studio 7, each Mule module is a Maven dependency, and Studio maintains the project's pom.xml.",
+   "f": "In Anypoint Studio 7, each Mule module is an Eclipse plugin, and Studio maintains the plugin list for the workspace.",
+   "x": "Studio 7 moved modules from Eclipse plugins to Maven dependencies. Studio creates and updates pom.xml so each project carries its own list.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-studio"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-studio.md"
+  },
+  {
+   "id": "sf-003396",
+   "area": "integration",
+   "t": "Anypoint Studio 7.29.2 runs on JDK 25 itself but uses JDK 17 to run Mule projects.",
+   "f": "Anypoint Studio 7.29.2 runs on JDK 17 itself but uses JDK 25 to run Mule projects.",
+   "x": "Two JDKs are in play: the IDE's own is version 25, while Java 17 is the supported version for Mule 4.13 applications. Mixing them up causes confusing local failures.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-studio",
+    "kt:mule-runtime-engine"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-studio.md"
+  },
+  {
+   "id": "sf-003397",
+   "area": "integration",
+   "t": "MuleSoft's Omni Gateway is built on the Envoy proxy, while Mule Gateway is embedded in the Mule runtime.",
+   "f": "MuleSoft's Mule Gateway is built on the Envoy proxy, while Omni Gateway is embedded in the Mule runtime.",
+   "x": "Omni Gateway is a standalone Envoy-based gateway that can front APIs whether or not they are built on Mule. Mule Gateway lives inside the runtime and protects a single Mule API.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omni-gateway",
+    "kt:anypoint-mule-gateway"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/omni-gateway.md"
+  },
+  {
+   "id": "sf-003398",
+   "area": "integration",
+   "t": "In Local Mode, Omni Gateway reads policies and routes from local configuration files and contacts Anypoint only to register and report usage.",
+   "f": "In Connected Mode, Omni Gateway reads policies and routes from local configuration files and contacts Anypoint only to register and report usage.",
+   "x": "Local Mode is the mostly disconnected, declarative option aimed at CI/CD pipelines. In Connected Mode, API Manager handles policies and Runtime Manager handles deployment.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omni-gateway",
+    "kt:anypoint-api-manager",
+    "kt:anypoint-runtime-manager"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/omni-gateway.md"
+  },
+  {
+   "id": "sf-003399",
+   "area": "integration",
+   "t": "Custom policies for Omni Gateway are written with Envoy's Rust WebAssembly SDK, so Mule Gateway policies can't be reused on it.",
+   "f": "Custom policies for Omni Gateway are written in Java and Mule DSL, so Mule Gateway policies can be reused on it unchanged.",
+   "x": "The two gateways use different policy technologies: Rust compiled to WebAssembly for Omni, and Java with Mule DSL for Mule Gateway. Policies therefore have to be rebuilt when moving between them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:omni-gateway",
+    "kt:anypoint-mule-gateway"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/omni-gateway.md"
+  },
+  {
+   "id": "sf-003400",
+   "area": "platform-architecture",
+   "t": "A DNS name that has a CNAME record should hold no other data, which is why a root domain usually can't be a plain CNAME.",
+   "f": "A DNS name that has a CNAME record can also hold NS and MX records, which is why a root domain is usually set up as a plain CNAME.",
+   "x": "A CNAME makes the whole name an alias, so nothing else may sit beside it. A root domain has to hold its zone's own records, hence the need for alias records or CNAME flattening.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:domain-name-system",
+    "kt:custom-domains"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/domain-name-system.md"
+  },
+  {
+   "id": "sf-003401",
+   "area": "platform-architecture",
+   "t": "Before an org's instance refresh or site switch, DNS TTLs should be lowered at least 48 hours ahead of the maintenance window.",
+   "f": "Before an org's instance refresh or site switch, DNS TTLs should be raised at least 48 hours ahead of the maintenance window.",
+   "x": "A short TTL makes caches drop the old IP address quickly after the move, and the new value needs time to spread first. Raising it would keep clients on the old address longer.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:domain-name-system",
+    "kt:instance-refresh-and-org-migration",
+    "kt:disaster-recovery-and-site-switching"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/domain-name-system.md"
+  },
+  {
+   "id": "sf-003402",
+   "area": "platform-architecture",
+   "t": "DNS TTL for a Salesforce org's address can't be set in Salesforce; the customer's network team controls it on local DNS servers and caches.",
+   "f": "DNS TTL for a Salesforce org's address is set by an admin on the My Domain page in Setup, which overrides local DNS servers and caches.",
+   "x": "Setup has no control for this value. Network staff adjust it on the customer's own DNS servers and upstream caches, so involve them early in a planned move.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:domain-name-system",
+    "kt:my-domain"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/domain-name-system.md"
+  },
+  {
+   "id": "sf-003403",
+   "area": "platform-architecture",
+   "t": "A managed package that hasn't passed the AppExchange security review shares its governor limits with the org's own custom code.",
+   "f": "A managed package that hasn't passed the AppExchange security review still gets its own governor limits, because it has a namespace.",
+   "x": "Certification earns the separate allotment; having a namespace isn't enough. Usage by an uncertified package draws on the same budget as local code.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:per-namespace-governor-limits",
+    "kt:governor-limits",
+    "kt:appexchange-security-review"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/per-namespace-governor-limits.md"
+  },
+  {
+   "id": "sf-003404",
+   "area": "platform-architecture",
+   "t": "Salesforce's managed packages guide says one Apex transaction can reference only 10 unique namespaces, including those reached through triggers.",
+   "f": "Salesforce's managed packages guide says one Apex transaction can reference only 10 unique namespaces, excluding those reached through triggers.",
+   "x": "Namespaces pulled in indirectly by triggers count toward the 10. The limits page is less clear on the number, so 10 is the safe design ceiling.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:per-namespace-governor-limits",
+    "kt:governor-limits"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/per-namespace-governor-limits.md"
+  },
+  {
+   "id": "sf-003405",
+   "area": "platform-architecture",
+   "t": "A second-generation managed package belongs to exactly one namespace, and that association can't be changed later.",
+   "f": "A second-generation managed package belongs to exactly one namespace, and that association can be changed in a new major version.",
+   "x": "The link between package and namespace is permanent, whatever the version. That makes namespace planning an early decision for ISVs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:per-namespace-governor-limits",
+    "kt:second-generation-managed-packages"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/per-namespace-governor-limits.md"
+  },
+  {
+   "id": "sf-003406",
+   "area": "public-sector-and-compliance",
+   "t": "In U.S. federal contracting, a bid protest filed with the GAO triggers an automatic stay, while a protest filed in court does not.",
+   "f": "In U.S. federal contracting, a bid protest filed in court triggers an automatic stay, while a protest filed with the GAO does not.",
+   "x": "The stay comes with Government Accountability Office protests, not with those at the Court of Federal Claims. Project plans should leave slack between award and kickoff for that reason.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:government-procurement"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/government-procurement.md"
+  },
+  {
+   "id": "sf-003407",
+   "area": "public-sector-and-compliance",
+   "t": "The WTO Agreement on Government Procurement is plurilateral, so it binds only the WTO members that have joined it.",
+   "f": "The WTO Agreement on Government Procurement is multilateral, so it binds every WTO member automatically.",
+   "x": "Membership of the WTO alone doesn't bring a country under the agreement. Its 22 parties cover 49 WTO members, and even they apply it only to what their schedules list.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:government-procurement"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/government-procurement.md"
+  },
+  {
+   "id": "sf-003408",
+   "area": "public-sector-and-compliance",
+   "t": "The Competition in Contracting Act allows seven exceptions to full and open competition, such as a single responsible source or unusual urgency.",
+   "f": "The Competition in Contracting Act allows just one exception to full and open competition: when competing the work would compromise national security.",
+   "x": "The 1984 law lists seven exceptions, national security being only one of them, and they are used often: about 35% of fiscal 2025 contract dollars were noncompetitive.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:government-procurement"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/government-procurement.md"
+  },
+  {
+   "id": "sf-003409",
+   "area": "public-sector-and-compliance",
+   "t": "In a quality assurance surveillance plan, the acceptable quality level is the allowed deviation from a performance standard.",
+   "f": "In a quality assurance surveillance plan, the acceptable quality level is the schedule on which a performance standard is inspected.",
+   "x": "The AQL states how far results may miss the standard, such as a report no more than one day late. How often work is checked is covered by the surveillance method and frequency.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:quality-assurance-surveillance-plan",
+    "kt:performance-work-statement"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/quality-assurance-surveillance-plan.md"
+  },
+  {
+   "id": "sf-003410",
+   "area": "public-sector-and-compliance",
+   "t": "Under a QASP, 100 percent inspection suits infrequent tasks or stringent needs such as safety, while random sampling suits frequent recurring tasks.",
+   "f": "Under a QASP, random sampling suits infrequent tasks or stringent needs such as safety, while 100 percent inspection suits frequent recurring tasks.",
+   "x": "Checking everything is affordable only when a task is rare or the stakes are high. Sampling needs enough repeated instances to give a statistically valid result.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:quality-assurance-surveillance-plan"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/quality-assurance-surveillance-plan.md"
+  },
+  {
+   "id": "sf-003411",
+   "area": "public-sector-and-compliance",
+   "t": "A contracting officer's representative can inspect and document a contractor's work but can't direct the contractor or authorize changes.",
+   "f": "A contracting officer's representative can inspect a contractor's work, direct the contractor and authorize changes to contract scope.",
+   "x": "The COR's role is to observe and record. Commitments and scope changes are outside that authority, so a delivery team shouldn't treat a COR request as approval.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:quality-assurance-surveillance-plan"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/quality-assurance-surveillance-plan.md"
+  },
+  {
+   "id": "sf-003412",
+   "area": "security-and-sharing",
+   "t": "Enhanced Personal Information Management isn't enforced in Apex, even for queries that run WITH USER_MODE or use stripInaccessible.",
+   "f": "Enhanced Personal Information Management is enforced in Apex, but only for queries that run WITH USER_MODE or use stripInaccessible.",
+   "x": "None of Apex's security options apply this protection. Code that returns user records to a site must blank the protected fields itself.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:enhanced-personal-information-management",
+    "kt:field-level-security"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/enhanced-personal-information-management.md"
+  },
+  {
+   "id": "sf-003413",
+   "area": "security-and-sharing",
+   "t": "Enhanced Personal Information Management hides personal fields on User records from external users, but it doesn't cover contacts or accounts.",
+   "f": "Enhanced Personal Information Management hides personal fields on Contact and Account records from external users, but it doesn't cover User records.",
+   "x": "The feature is documented for user records only. Personal data on contacts, accounts and custom objects depends on object, record and field permissions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:enhanced-personal-information-management",
+    "kt:experience-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/enhanced-personal-information-management.md"
+  },
+  {
+   "id": "sf-003414",
+   "area": "security-and-sharing",
+   "t": "With EPIM active, an internal user with View All Data needs the View Concealed Field Data permission to see users' personal information fields.",
+   "f": "With EPIM active, an internal user with View All Data sees users' personal information fields without needing any further permission.",
+   "x": "Since Summer '22, broad access such as View All Users or Modify All Data no longer reveals these fields. The View Concealed Field Data permission must be held as well.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:enhanced-personal-information-management",
+    "kt:view-all-data-and-modify-all-data"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/enhanced-personal-information-management.md"
+  },
+  {
+   "id": "sf-003415",
+   "area": "security-and-sharing",
+   "t": "In an external account hierarchy, child account data is shared with the highest role at each level above, not with every user in the parent account.",
+   "f": "In an external account hierarchy, child account data is shared with every user in the parent account, whatever external role they hold.",
+   "x": "Only the top role at each level gains the rolled-up access. Users in lower roles of the parent account need another route, such as sharing rules.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:external-account-hierarchies",
+    "kt:role-hierarchy",
+    "kt:sharing-rules"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/external-account-hierarchies.md"
   }
  ]
 }

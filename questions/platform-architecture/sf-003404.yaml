@@ -1,0 +1,18 @@
+id: sf-003404
+product_area: platform-architecture
+true_statement: Salesforce's managed packages guide says one Apex transaction can reference only 10 unique namespaces, including those reached through triggers.
+false_statement: Salesforce's managed packages guide says one Apex transaction can reference only 10 unique namespaces, excluding those reached through triggers.
+explanation: Namespaces pulled in indirectly by triggers count toward the 10. The limits page is less clear on the number, so 10 is the safe design ceiling.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/per-namespace-governor-limits.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: f1259f029202b5def8c7eb3ae943e3a83764fae6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:per-namespace-governor-limits
+- kt:governor-limits
+difficulty: 3
+created: '2026-12-15'
+status: active

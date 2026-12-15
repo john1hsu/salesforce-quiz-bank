@@ -1,0 +1,19 @@
+id: sf-003352
+product_area: automation
+true_statement: In a screen component's Validate Input section, the error message appears when the formula evaluates to false.
+false_statement: In a screen component's Validate Input section, the error message appears when the formula evaluates to true.
+explanation: A screen formula describes good data, so a false result triggers the error. Firing on true is how object validation rules work, where the formula describes bad data.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-screen-input-validation.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: c680ec75480bbc78cf1cf80b16570f183fa7ee93
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-screen-input-validation
+- kt:validation-rules
+- kt:screen-flow
+difficulty: 2
+created: '2026-12-15'
+status: active

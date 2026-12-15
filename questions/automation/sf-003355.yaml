@@ -1,0 +1,17 @@
+id: sf-003355
+product_area: automation
+true_statement: In a reactive flow screen, Read Only fields stay reachable with the Tab key, while Disabled fields do not.
+false_statement: In a reactive flow screen, Disabled fields stay reachable with the Tab key, while Read Only fields do not.
+explanation: Both settings lock a field, but only Read Only keeps it in the tab order. That makes the choice matter for keyboard users.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/reactive-screen-components.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: dbd362a9812b2476bb5e95e66752b9abc21c0cc1
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:reactive-screen-components
+difficulty: 2
+created: '2026-12-15'
+status: active

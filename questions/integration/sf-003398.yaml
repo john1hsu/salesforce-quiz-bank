@@ -1,0 +1,19 @@
+id: sf-003398
+product_area: integration
+true_statement: In Local Mode, Omni Gateway reads policies and routes from local configuration files and contacts Anypoint only to register and report usage.
+false_statement: In Connected Mode, Omni Gateway reads policies and routes from local configuration files and contacts Anypoint only to register and report usage.
+explanation: Local Mode is the mostly disconnected, declarative option aimed at CI/CD pipelines. In Connected Mode, API Manager handles policies and Runtime Manager handles deployment.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/omni-gateway.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 87d0434f1825fc6dc25e1d5f64dad96797c66767
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omni-gateway
+- kt:anypoint-api-manager
+- kt:anypoint-runtime-manager
+difficulty: 2
+created: '2026-12-15'
+status: active

@@ -1,0 +1,17 @@
+id: sf-003390
+product_area: identity
+true_statement: The Platform Integration User is an internal Salesforce account that admins can't create, edit or log in as, unlike an integration user.
+false_statement: The Platform Integration User is an account that admins create and assign the Salesforce Integration user license to for each connected system.
+explanation: Every org has this built-in internal account, and admins don't manage it. An integration user, by contrast, is created by an admin for a specific system.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/salesforce-integration-user-license.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: ba80cfa47104a510c2e12b0850a1dc4e05d1758f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-integration-user-license
+difficulty: 1
+created: '2026-12-15'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003383
+product_area: devops-and-alm
+true_statement: In a replacements entry using replaceWithEnv, an unset environment variable causes an error unless allowUnsetEnvVariable is true.
+false_statement: In a replacements entry using replaceWithEnv, an unset environment variable silently removes the string unless allowUnsetEnvVariable is false.
+explanation: The allowUnsetEnvVariable key defaults to false, so a missing variable stops with an error. Only after opting in does an unset variable strip the string out.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/metadata-string-replacement.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 7c280c41ead47d462536db7cfadb6135344d67dc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:metadata-string-replacement
+- kt:salesforce-dx
+difficulty: 3
+created: '2026-12-15'
+status: active

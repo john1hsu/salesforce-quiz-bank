@@ -1,0 +1,18 @@
+id: sf-003378
+product_area: development
+true_statement: In LWC, the framework does not remove listeners a component adds to window or document; the developer must remove them.
+false_statement: In LWC, the framework automatically removes listeners a component adds to window or document when the component is destroyed.
+explanation: Automatic cleanup covers only listeners on elements the template owns. Those on outside targets need manual removal, typically in disconnectedCallback().
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lwc-events-and-communication.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 98fd4c8a111e08fd01142ebc096a51201210b040
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lwc-events-and-communication
+- kt:lwc-lifecycle-hooks
+difficulty: 2
+created: '2026-12-15'
+status: active

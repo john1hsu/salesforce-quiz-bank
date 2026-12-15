@@ -1,0 +1,19 @@
+id: sf-003371
+product_area: data-model
+true_statement: Changing the contact on a Case that already has an account leaves the existing account in place until someone edits it.
+false_statement: Changing the contact on a Case that already has an account automatically switches the account to the new contact's account.
+explanation: The account is filled from the contact only when AccountId is empty. An account that is already set stays put, so the two can drift apart.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/case-object.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: e2c7697ccff79adb7a98b1db9c624ef16559ccb0
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:service-cloud-consultant-certification
+concepts:
+- kt:case-object
+difficulty: 2
+created: '2026-12-15'
+status: active

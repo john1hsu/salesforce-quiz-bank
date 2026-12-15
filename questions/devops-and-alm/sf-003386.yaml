@@ -1,0 +1,17 @@
+id: sf-003386
+product_area: devops-and-alm
+true_statement: WebDriver BiDi can intercept callouts made by the browser but not Apex callouts, because those leave from Salesforce's servers.
+false_statement: WebDriver BiDi can intercept both callouts made by the browser and Apex callouts, because both pass through the browser's network stack.
+explanation: Network intercepts only see traffic that goes through the browser. Apex callouts run server-side, so a UI test can't mock them this way.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/webdriver-bidi.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 0c9a4675b3c0d941a32b6bc94787a7945767ab03
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:webdriver-bidi
+difficulty: 2
+created: '2026-12-15'
+status: active

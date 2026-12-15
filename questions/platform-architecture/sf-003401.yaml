@@ -1,0 +1,19 @@
+id: sf-003401
+product_area: platform-architecture
+true_statement: Before an org's instance refresh or site switch, DNS TTLs should be lowered at least 48 hours ahead of the maintenance window.
+false_statement: Before an org's instance refresh or site switch, DNS TTLs should be raised at least 48 hours ahead of the maintenance window.
+explanation: A short TTL makes caches drop the old IP address quickly after the move, and the new value needs time to spread first. Raising it would keep clients on the old address longer.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/domain-name-system.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: a7eb370021480733ad714f5daea72b76b3b5eda9
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:domain-name-system
+- kt:instance-refresh-and-org-migration
+- kt:disaster-recovery-and-site-switching
+difficulty: 2
+created: '2026-12-15'
+status: active

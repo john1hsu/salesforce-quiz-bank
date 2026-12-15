@@ -1,0 +1,17 @@
+id: sf-003379
+product_area: development
+true_statement: In LWC, the slotchange event fires only when a direct child of the slot is added or removed, not for changes deeper inside slotted content.
+false_statement: In LWC, the slotchange event fires for any change inside slotted content, including edits nested deep within a slotted element.
+explanation: The event watches the slot's direct children only. A change nested inside a slotted element goes unannounced.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lwc-slots-and-composition.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 9a6a9ecfaa222d74227cc94811ab5485e4cb8cd9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lwc-slots-and-composition
+difficulty: 3
+created: '2026-12-15'
+status: active

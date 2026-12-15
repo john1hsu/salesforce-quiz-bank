@@ -1,0 +1,17 @@
+id: sf-003362
+product_area: clouds-and-products
+true_statement: Salesforce's June 2026 guidance recommends installing Life Sciences Cloud Customer Engagement in its own org.
+false_statement: Salesforce's June 2026 guidance recommends installing Life Sciences Cloud Customer Engagement in the company's existing sales org.
+explanation: A dedicated org is the recommended setup, which turns integration with an existing sales or service org into an early design decision. Sharing the current sales org runs against that advice.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/life-sciences-cloud.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 46764f23f88cf965cb06a20ccb4e12d68de623bb
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:life-sciences-cloud
+difficulty: 3
+created: '2026-12-15'
+status: active

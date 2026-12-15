@@ -1,0 +1,19 @@
+id: sf-003415
+product_area: security-and-sharing
+true_statement: In an external account hierarchy, child account data is shared with the highest role at each level above, not with every user in the parent account.
+false_statement: In an external account hierarchy, child account data is shared with every user in the parent account, whatever external role they hold.
+explanation: Only the top role at each level gains the rolled-up access. Users in lower roles of the parent account need another route, such as sharing rules.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/external-account-hierarchies.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 115aed604fc11e3cf3af01fd64b0ac913492152a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:external-account-hierarchies
+- kt:role-hierarchy
+- kt:sharing-rules
+difficulty: 3
+created: '2026-12-15'
+status: active

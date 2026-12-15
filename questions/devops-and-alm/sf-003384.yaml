@@ -1,0 +1,18 @@
+id: sf-003384
+product_area: devops-and-alm
+true_statement: Salesforce CLI string replacement changes only the files being deployed and leaves the project's source files as they were.
+false_statement: Salesforce CLI string replacement rewrites the project's source files, so the new values must be reverted after each deployment.
+explanation: The swap is temporary and lives only in the deployed copy. That lets one neutral version in the repository serve several orgs.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/metadata-string-replacement.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 7c280c41ead47d462536db7cfadb6135344d67dc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:metadata-string-replacement
+- kt:salesforce-cli
+difficulty: 1
+created: '2026-12-15'
+status: active

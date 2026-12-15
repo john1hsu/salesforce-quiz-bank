@@ -1,0 +1,18 @@
+id: sf-003368
+product_area: data-cloud-and-ai
+true_statement: Salesforce Help says Einstein Engagement Scoring needs at least 1,000 events in the 90 days before activation.
+false_statement: Salesforce Help says Einstein Engagement Scoring needs at least 100,000 events in the 30 days before activation.
+explanation: The documented threshold is 1,000 events over the previous 90 days. First scores usually appear in 24 to 48 hours but can take much longer.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-engagement-scoring.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 0c10fe547c5d5ae11457f8f388f86afb03883682
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-engagement-scoring
+- kt:marketing-cloud-engagement
+difficulty: 2
+created: '2026-12-15'
+status: active

@@ -1,0 +1,19 @@
+id: sf-003370
+product_area: data-model
+true_statement: On the Case object, IsClosed can't be written directly; it is controlled by the case's Status value.
+false_statement: On the Case object, IsClosed is a checkbox that an API client can write directly, whatever the case's Status value.
+explanation: Each Status value is defined as open or closed, and IsClosed follows from it. To close a case, code sets a closed status instead of touching IsClosed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/case-object.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: e2c7697ccff79adb7a98b1db9c624ef16559ccb0
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:service-cloud-consultant-certification
+concepts:
+- kt:case-object
+difficulty: 2
+created: '2026-12-15'
+status: active

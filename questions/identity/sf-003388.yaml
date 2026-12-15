@@ -1,0 +1,19 @@
+id: sf-003388
+product_area: identity
+true_statement: An integration user that needs Health Cloud Starter must be on a full Salesforce license, because the Salesforce Integration license can't hold it.
+false_statement: An integration user that needs Health Cloud Starter can stay on the Salesforce Integration license if it also has the Salesforce API Integration permission set license.
+explanation: Industry Cloud permission set licenses are out of scope for the integration license, which Salesforce calls a hard platform constraint. Holding the API Integration permission set license doesn't lift it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/salesforce-integration-user-license.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: ba80cfa47104a510c2e12b0850a1dc4e05d1758f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-integration-user-license
+- kt:health-cloud
+- kt:permission-set-licenses
+difficulty: 2
+created: '2026-12-15'
+status: active

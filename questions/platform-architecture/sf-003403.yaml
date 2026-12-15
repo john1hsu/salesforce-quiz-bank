@@ -1,0 +1,19 @@
+id: sf-003403
+product_area: platform-architecture
+true_statement: A managed package that hasn't passed the AppExchange security review shares its governor limits with the org's own custom code.
+false_statement: A managed package that hasn't passed the AppExchange security review still gets its own governor limits, because it has a namespace.
+explanation: Certification earns the separate allotment; having a namespace isn't enough. Usage by an uncertified package draws on the same budget as local code.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/per-namespace-governor-limits.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: f1259f029202b5def8c7eb3ae943e3a83764fae6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:per-namespace-governor-limits
+- kt:governor-limits
+- kt:appexchange-security-review
+difficulty: 3
+created: '2026-12-15'
+status: active

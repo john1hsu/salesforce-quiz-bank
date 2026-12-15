@@ -1,0 +1,18 @@
+id: sf-003391
+product_area: identity
+true_statement: Since Winter '26, Salesforce users created before November 1, 2016 must also verify their email address before sending email.
+false_statement: Since Winter '26, only Salesforce users created after November 1, 2016 must verify their email address before sending email.
+explanation: Older accounts used to be exempt, but Winter '26 extended the rule to them. Long-standing users can't send email from Salesforce until they verify.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/user-email-verification.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: dd902e753090e3daaaa3be24b9c22a3c6a654c01
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:user-email-verification
+- kt:email-administration
+difficulty: 2
+created: '2026-12-15'
+status: active

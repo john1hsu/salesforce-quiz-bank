@@ -1,0 +1,18 @@
+id: sf-003376
+product_area: development
+true_statement: A CustomEvent dispatched by a Lightning web component has both bubbles and composed set to false by default.
+false_statement: A CustomEvent dispatched by a Lightning web component has bubbles set to true and composed set to false by default.
+explanation: Both flags start as false, so only listeners on the dispatching component's host element hear the event. Bubbling has to be requested explicitly.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lwc-events-and-communication.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 98fd4c8a111e08fd01142ebc096a51201210b040
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lwc-events-and-communication
+- kt:lightning-web-components
+difficulty: 2
+created: '2026-12-15'
+status: active

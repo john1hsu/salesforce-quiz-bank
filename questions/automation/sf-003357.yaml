@@ -1,0 +1,18 @@
+id: sf-003357
+product_area: automation
+true_statement: A custom Lightning web component tells a reactive flow screen that an output changed by firing a FlowAttributeChangeEvent.
+false_statement: A custom Lightning web component tells a reactive flow screen that an output changed by firing a FlowNavigationNextEvent.
+explanation: 'The FlowAttributeChangeEvent from lightning/flowSupport announces a changed output, so other components on the screen can react. A navigation event has a different purpose: moving through the flow.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/reactive-screen-components.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: dbd362a9812b2476bb5e95e66752b9abc21c0cc1
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:reactive-screen-components
+- kt:custom-flow-screen-components
+difficulty: 3
+created: '2026-12-15'
+status: active

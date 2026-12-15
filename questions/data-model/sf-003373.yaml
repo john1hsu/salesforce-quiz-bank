@@ -1,0 +1,17 @@
+id: sf-003373
+product_area: data-model
+true_statement: The Active field on Product2 is false by default, so an API load must set it to true for products to be selectable.
+false_statement: The Active field on Product2 is true by default, so an API load must set it to false to keep new products from being selectable.
+explanation: Products loaded without the field set end up inactive and hidden in many parts of the UI. Loads therefore have to turn it on explicitly.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/products-and-product-families.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: ead4fc6938f7c3e76c90e16ba37dfefe2b33cbd8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:products-and-product-families
+difficulty: 2
+created: '2026-12-15'
+status: active

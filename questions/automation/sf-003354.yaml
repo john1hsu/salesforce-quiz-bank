@@ -1,0 +1,18 @@
+id: sf-003354
+product_area: automation
+true_statement: Before Spring '24, flow builders could not add formula-based input validation to custom screen components.
+false_statement: Before Winter '27, flow builders could not add formula-based input validation to custom screen components.
+explanation: Spring '24 opened Validate Input to all screen components, including custom ones and standard ones such as Lookup and Data Table. The capability is several releases older than Winter '27.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-screen-input-validation.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: c680ec75480bbc78cf1cf80b16570f183fa7ee93
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-screen-input-validation
+- kt:custom-flow-screen-components
+difficulty: 2
+created: '2026-12-15'
+status: active

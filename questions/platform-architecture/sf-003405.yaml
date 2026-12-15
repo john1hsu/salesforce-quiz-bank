@@ -1,0 +1,18 @@
+id: sf-003405
+product_area: platform-architecture
+true_statement: A second-generation managed package belongs to exactly one namespace, and that association can't be changed later.
+false_statement: A second-generation managed package belongs to exactly one namespace, and that association can be changed in a new major version.
+explanation: The link between package and namespace is permanent, whatever the version. That makes namespace planning an early decision for ISVs.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/per-namespace-governor-limits.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: f1259f029202b5def8c7eb3ae943e3a83764fae6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:per-namespace-governor-limits
+- kt:second-generation-managed-packages
+difficulty: 2
+created: '2026-12-15'
+status: active

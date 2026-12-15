@@ -1,0 +1,18 @@
+id: sf-003364
+product_area: data-cloud-and-ai
+true_statement: Einstein Engagement Frequency needs an audience that received at least five send-frequency variants over 28 days to produce results.
+false_statement: Einstein Engagement Frequency needs an audience that received the same send frequency for 28 days to produce results.
+explanation: The model learns from variation, so at least five different sending frequencies are required within 28 days. One weekly newsletter to everyone is a single variant and yields nothing.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-engagement-frequency.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 55f5f74326a8198f2ec71d3ac8b9c0bb24f241e6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-engagement-frequency
+- kt:marketing-cloud-engagement
+difficulty: 2
+created: '2026-12-15'
+status: active

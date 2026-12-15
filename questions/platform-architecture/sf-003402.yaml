@@ -1,0 +1,18 @@
+id: sf-003402
+product_area: platform-architecture
+true_statement: DNS TTL for a Salesforce org's address can't be set in Salesforce; the customer's network team controls it on local DNS servers and caches.
+false_statement: DNS TTL for a Salesforce org's address is set by an admin on the My Domain page in Setup, which overrides local DNS servers and caches.
+explanation: Setup has no control for this value. Network staff adjust it on the customer's own DNS servers and upstream caches, so involve them early in a planned move.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/domain-name-system.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: a7eb370021480733ad714f5daea72b76b3b5eda9
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:domain-name-system
+- kt:my-domain
+difficulty: 2
+created: '2026-12-15'
+status: active

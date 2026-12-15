@@ -1,0 +1,17 @@
+id: sf-003395
+product_area: integration
+true_statement: In Anypoint Studio 7, each Mule module is a Maven dependency, and Studio maintains the project's pom.xml.
+false_statement: In Anypoint Studio 7, each Mule module is an Eclipse plugin, and Studio maintains the plugin list for the workspace.
+explanation: Studio 7 moved modules from Eclipse plugins to Maven dependencies. Studio creates and updates pom.xml so each project carries its own list.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/anypoint-studio.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 903bc5e019e74b773e3e49382ce6544b0c77e5cc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:anypoint-studio
+difficulty: 2
+created: '2026-12-15'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003393
+product_area: identity
+true_statement: An authorized email domain that bypasses user-level email verification affects only sending email, not account verification or login.
+false_statement: An authorized email domain that bypasses user-level email verification also exempts its users from account verification and login checks.
+explanation: 'The exception is narrow: it lets users on that domain send email without verifying individually. Identity checks on the account and at login still apply.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/user-email-verification.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: dd902e753090e3daaaa3be24b9c22a3c6a654c01
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:user-email-verification
+- kt:email-domain-verification
+difficulty: 3
+created: '2026-12-15'
+status: active

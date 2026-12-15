@@ -1,0 +1,17 @@
+id: sf-003387
+product_area: devops-and-alm
+true_statement: A client opts in to WebDriver BiDi by requesting the webSocketUrl capability with the value true when it creates a session.
+false_statement: A client opts in to WebDriver BiDi by sending a session.subscribe command over HTTP after it has created a classic session.
+explanation: The webSocketUrl capability asks the browser to start a WebSocket server and return its address. The session.subscribe command comes later and only chooses which events to receive.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/webdriver-bidi.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 0c9a4675b3c0d941a32b6bc94787a7945767ab03
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:webdriver-bidi
+difficulty: 3
+created: '2026-12-15'
+status: active

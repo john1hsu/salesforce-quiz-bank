@@ -1,0 +1,18 @@
+id: sf-003356
+product_area: automation
+true_statement: In a reactive flow formula, a cross-object reference such as a selected contact's account name does not update reactively.
+false_statement: In a reactive flow formula, a cross-object reference such as a selected contact's account name updates as soon as the selection changes.
+explanation: Help lists cross-object references inside formulas as non-reactive. Fields held directly by the selected record can drive changes, but values reached through a relationship cannot.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/reactive-screen-components.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: dbd362a9812b2476bb5e95e66752b9abc21c0cc1
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:reactive-screen-components
+- kt:flow-formula-resources
+difficulty: 3
+created: '2026-12-15'
+status: active

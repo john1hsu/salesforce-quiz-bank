@@ -1,0 +1,18 @@
+id: sf-003366
+product_area: data-cloud-and-ai
+true_statement: In Journey Builder, the Frequency Split activity sends contacts that match none of the chosen saturation paths down a default Remainder path.
+false_statement: In Journey Builder, the Frequency Split activity removes contacts that match none of the chosen saturation paths from the journey.
+explanation: Unmatched contacts stay in the journey on the Remainder path. They aren't dropped, so that path needs deliberate content or an exit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-engagement-frequency.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 55f5f74326a8198f2ec71d3ac8b9c0bb24f241e6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-engagement-frequency
+- kt:journey-builder
+difficulty: 2
+created: '2026-12-15'
+status: active

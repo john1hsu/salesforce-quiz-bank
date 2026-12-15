@@ -1,0 +1,18 @@
+id: sf-003380
+product_area: development
+true_statement: To use scoped slots in LWC, the child component must use light DOM, while the parent can use light or shadow DOM.
+false_statement: To use scoped slots in LWC, the parent component must use light DOM, while the child can use light or shadow DOM.
+explanation: Scoped slots are a light DOM feature of the child, which binds data for the parent's markup to read. The parent's own DOM mode doesn't matter.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lwc-slots-and-composition.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 9a6a9ecfaa222d74227cc94811ab5485e4cb8cd9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lwc-slots-and-composition
+- kt:shadow-dom
+difficulty: 3
+created: '2026-12-15'
+status: active

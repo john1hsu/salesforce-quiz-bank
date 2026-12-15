@@ -1,0 +1,18 @@
+id: sf-003396
+product_area: integration
+true_statement: Anypoint Studio 7.29.2 runs on JDK 25 itself but uses JDK 17 to run Mule projects.
+false_statement: Anypoint Studio 7.29.2 runs on JDK 17 itself but uses JDK 25 to run Mule projects.
+explanation: 'Two JDKs are in play: the IDE''s own is version 25, while Java 17 is the supported version for Mule 4.13 applications. Mixing them up causes confusing local failures.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/anypoint-studio.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 903bc5e019e74b773e3e49382ce6544b0c77e5cc
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:anypoint-studio
+- kt:mule-runtime-engine
+difficulty: 3
+created: '2026-12-15'
+status: active

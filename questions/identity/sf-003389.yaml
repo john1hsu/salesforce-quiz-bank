@@ -1,0 +1,18 @@
+id: sf-003389
+product_area: identity
+true_statement: For the Marketing Cloud Connect system user, Salesforce recommends a full Salesforce license instead of a Salesforce Integration license.
+false_statement: For the Marketing Cloud Connect system user, Salesforce recommends a Salesforce Integration license instead of a full Salesforce license.
+explanation: That user needs permissions to work with the UI, which an API-only license can't give. Salesforce pairs the full license with the System Administrator profile.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/salesforce-integration-user-license.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: ba80cfa47104a510c2e12b0850a1dc4e05d1758f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-integration-user-license
+- kt:marketing-cloud-connect
+difficulty: 2
+created: '2026-12-15'
+status: active

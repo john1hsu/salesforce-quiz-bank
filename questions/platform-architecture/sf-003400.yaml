@@ -1,0 +1,18 @@
+id: sf-003400
+product_area: platform-architecture
+true_statement: A DNS name that has a CNAME record should hold no other data, which is why a root domain usually can't be a plain CNAME.
+false_statement: A DNS name that has a CNAME record can also hold NS and MX records, which is why a root domain is usually set up as a plain CNAME.
+explanation: A CNAME makes the whole name an alias, so nothing else may sit beside it. A root domain has to hold its zone's own records, hence the need for alias records or CNAME flattening.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/domain-name-system.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: a7eb370021480733ad714f5daea72b76b3b5eda9
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:domain-name-system
+- kt:custom-domains
+difficulty: 2
+created: '2026-12-15'
+status: active

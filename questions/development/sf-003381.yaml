@@ -1,0 +1,18 @@
+id: sf-003381
+product_area: development
+true_statement: If an LWC template has several unnamed slots, unnamed body markup passed by the parent goes into all of them.
+false_statement: If an LWC template has several unnamed slots, unnamed body markup passed by the parent goes into the first one only.
+explanation: Every default slot in the template receives the same unnamed markup. Giving slots names is the way to direct content to one place.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lwc-slots-and-composition.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 9a6a9ecfaa222d74227cc94811ab5485e4cb8cd9
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lwc-slots-and-composition
+- kt:lightning-web-components
+difficulty: 2
+created: '2026-12-15'
+status: active

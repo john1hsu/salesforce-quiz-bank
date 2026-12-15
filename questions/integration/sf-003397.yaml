@@ -1,0 +1,18 @@
+id: sf-003397
+product_area: integration
+true_statement: MuleSoft's Omni Gateway is built on the Envoy proxy, while Mule Gateway is embedded in the Mule runtime.
+false_statement: MuleSoft's Mule Gateway is built on the Envoy proxy, while Omni Gateway is embedded in the Mule runtime.
+explanation: Omni Gateway is a standalone Envoy-based gateway that can front APIs whether or not they are built on Mule. Mule Gateway lives inside the runtime and protects a single Mule API.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/omni-gateway.md
+  commit: c47410037fb3af1f050efdbc1c59d50c9868e9ef
+  blob: 87d0434f1825fc6dc25e1d5f64dad96797c66767
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:omni-gateway
+- kt:anypoint-mule-gateway
+difficulty: 1
+created: '2026-12-15'
+status: active
