@@ -1,0 +1,18 @@
+id: sf-003440
+product_area: data-model
+true_statement: Salesforce's formula tip sheet lists a maximum compiled size of 15,000 bytes for a formula field, the same in every edition.
+false_statement: Salesforce's formula tip sheet lists a maximum compiled size for a formula field that rises by edition, reaching 15,000 bytes only in Unlimited.
+explanation: The tip sheet gives one compiled-size figure for all editions. The error message in your own org states the maximum that is actually enforced.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/formula-field-compile-size-limit.md
+  commit: 061f56e3953ebdec6beb25f995e1bcf34307552f
+  blob: fe5a4953ba12fe1fd5613f932ccf964bddde1939
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:formula-field-compile-size-limit
+- kt:formula-fields
+difficulty: 2
+created: '2026-12-16'
+status: active

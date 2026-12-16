@@ -1,0 +1,18 @@
+id: sf-003473
+product_area: platform-architecture
+true_statement: Beta elastic limits add extra async Apex capacity equal to the org's licensed 24-hour limit or 2,000,000 executions, whichever is smaller.
+false_statement: Beta elastic limits add extra async Apex capacity equal to the org's licensed 24-hour limit or 2,000,000 executions, whichever is greater.
+explanation: The smaller figure applies, so an org licensed for 250,000 gets another 250,000, and only very large orgs reach the 2,000,000 cap.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/elastic-limits-for-asynchronous-apex.md
+  commit: 061f56e3953ebdec6beb25f995e1bcf34307552f
+  blob: 7c2b3f6d32c81cdccb1f2a1bf1dcce6b24af0652
+verified_release: Winter '27
+feature_status: beta
+concepts:
+- kt:elastic-limits-for-asynchronous-apex
+- kt:daily-asynchronous-apex-execution-limit
+difficulty: 3
+created: '2026-12-16'
+status: active

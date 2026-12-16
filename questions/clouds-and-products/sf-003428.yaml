@@ -1,0 +1,19 @@
+id: sf-003428
+product_area: clouds-and-products
+true_statement: In an Actionable Relationship Center graph, a parent node can have at most 10 child nodes.
+false_statement: In an Actionable Relationship Center graph, a parent node can have at most 50 child nodes.
+explanation: Each parent node is capped at 10 child nodes, so wide relationship models need to be trimmed or split across graphs. Fifty is well over the limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/actionable-relationship-center.md
+  commit: 061f56e3953ebdec6beb25f995e1bcf34307552f
+  blob: 9c2d66ca6ea381f8f1ac7aec311b3e1c3b7db236
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:agentforce-financial-services-accredited-professional
+concepts:
+- kt:actionable-relationship-center
+difficulty: 2
+created: '2026-12-16'
+status: active

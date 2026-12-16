@@ -1,0 +1,18 @@
+id: sf-003425
+product_area: automation
+true_statement: A required component on a flow screen is enforced only once it is visible, so a hidden required component doesn't block the user.
+false_statement: A required component on a flow screen is enforced even while it is hidden, so the user is blocked until its visibility conditions are met.
+explanation: Flow ignores the Required setting while a component is hidden by its visibility conditions. The setting takes effect when the component appears.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-screen-component-visibility.md
+  commit: 061f56e3953ebdec6beb25f995e1bcf34307552f
+  blob: 8271d2b5d9e616f503530d39773a24c885d0c3ab
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-screen-component-visibility
+- kt:screen-flow
+difficulty: 2
+created: '2026-12-16'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003458
+product_area: identity
+true_statement: At most 100 OAuth 2.0 connected apps can be registered through Salesforce's dynamic client registration endpoint.
+false_statement: At most 10,000 OAuth 2.0 connected apps can be registered through Salesforce's dynamic client registration endpoint.
+explanation: The cap of 100 makes the endpoint a poor match for a developer portal with an open-ended number of clients.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/dynamic-client-registration.md
+  commit: 061f56e3953ebdec6beb25f995e1bcf34307552f
+  blob: 662e2d0249c0614a8cfb502cce70dd19cb8884ba
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dynamic-client-registration
+- kt:connected-apps
+difficulty: 2
+created: '2026-12-16'
+status: active

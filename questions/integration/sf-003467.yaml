@@ -1,0 +1,18 @@
+id: sf-003467
+product_area: integration
+true_statement: The Health Cloud Developer Guide's mappings to standard objects cover messages from systems based on HL7 v2.3.
+false_statement: The Health Cloud Developer Guide's mappings to standard objects cover messages from systems based on HL7 v2.8.
+explanation: Salesforce publishes its segment mappings against version 2.3, so a feed in a later version needs its own mapping review. MuleSoft's connector handles later versions, which is a separate matter.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/hl7-v2.md
+  commit: 061f56e3953ebdec6beb25f995e1bcf34307552f
+  blob: 15f1a6e1c1c71fccc640e53ee683a3af54dc6f46
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:hl7-v2
+- kt:health-cloud
+difficulty: 2
+created: '2026-12-16'
+status: active

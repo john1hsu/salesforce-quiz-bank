@@ -1,0 +1,18 @@
+id: sf-003441
+product_area: data-model
+true_statement: Formulas evaluated in Apex keep the 3,900-character text limit but are exempt from the compiled size limit.
+false_statement: Formulas evaluated in Apex keep the compiled size limit but are exempt from the 3,900-character text limit.
+explanation: Apex formula evaluation drops only the compile cap, which makes it an option for dynamic expressions that don't need to be a field. The text length limit still applies.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/formula-field-compile-size-limit.md
+  commit: 061f56e3953ebdec6beb25f995e1bcf34307552f
+  blob: fe5a4953ba12fe1fd5613f932ccf964bddde1939
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:formula-field-compile-size-limit
+- kt:apex
+difficulty: 3
+created: '2026-12-16'
+status: active

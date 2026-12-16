@@ -1,0 +1,18 @@
+id: sf-003427
+product_area: automation
+true_statement: When a flow screen visibility condition's value is a comma-separated list, Flow treats each item as a valid match.
+false_statement: When a flow screen visibility condition's value is a comma-separated list, Flow matches only the whole string, commas included.
+explanation: Each item in the list counts as its own match. To match a single value that contains a comma, the whole value has to be wrapped in double quotes.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-screen-component-visibility.md
+  commit: 061f56e3953ebdec6beb25f995e1bcf34307552f
+  blob: 8271d2b5d9e616f503530d39773a24c885d0c3ab
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-screen-component-visibility
+- kt:screen-flow
+difficulty: 2
+created: '2026-12-16'
+status: active

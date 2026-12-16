@@ -1,0 +1,17 @@
+id: sf-003469
+product_area: integration
+true_statement: In HL7 v2, segment codes that start with Z are reserved for locally defined segments.
+false_statement: In HL7 v2, segment codes that start with O are reserved for locally defined segments.
+explanation: Z-segments carry site-specific content the standard doesn't describe. Codes such as OBR and OBX are standard segments for observation requests and observations.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/hl7-v2.md
+  commit: 061f56e3953ebdec6beb25f995e1bcf34307552f
+  blob: 15f1a6e1c1c71fccc640e53ee683a3af54dc6f46
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:hl7-v2
+difficulty: 2
+created: '2026-12-16'
+status: active

@@ -1,0 +1,17 @@
+id: sf-003432
+product_area: clouds-and-products
+true_statement: In Education Cloud, a student with both a major and a minor has two LearnerProgram records.
+false_statement: In Education Cloud, a student with both a major and a minor has one LearnerProgram record that lists both plans.
+explanation: Each LearnerProgram record ties one student to one program plan, so every major or minor gets its own record.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/education-cloud.md
+  commit: 061f56e3953ebdec6beb25f995e1bcf34307552f
+  blob: 587732bb1f8ee590cbb0d075c935edef25aa9534
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:education-cloud
+difficulty: 2
+created: '2026-12-16'
+status: active

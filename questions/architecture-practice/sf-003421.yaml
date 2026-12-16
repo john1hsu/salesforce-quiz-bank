@@ -1,0 +1,18 @@
+id: sf-003421
+product_area: architecture-practice
+true_statement: A PMI paper treats just-in-case padding as an estimating error and says to estimate for normal conditions, with risk allowances added separately.
+false_statement: A PMI paper recommends just-in-case padding on every activity as the standard way to cover risk, instead of a separate risk allowance.
+explanation: Padding hides risk inside activity figures. The paper calls for estimates based on normal conditions, with any allowance for risk shown on its own.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/project-estimation.md
+  commit: 061f56e3953ebdec6beb25f995e1bcf34307552f
+  blob: 9b6d6d014f9977cb224ced94537dc2550c21daf4
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:project-estimation
+- kt:risk-and-assumption-logs
+difficulty: 2
+created: '2026-12-16'
+status: active

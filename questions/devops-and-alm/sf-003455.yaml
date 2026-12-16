@@ -1,0 +1,18 @@
+id: sf-003455
+product_area: devops-and-alm
+true_statement: An org using the beta Install Request Approvers feature can have up to 100 approvers.
+false_statement: An org using the beta Install Request Approvers feature can have up to 5 approvers.
+explanation: The approver list holds as many as 100 users, and at least one must remain while the feature is on.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/install-request-approvals.md
+  commit: 061f56e3953ebdec6beb25f995e1bcf34307552f
+  blob: 9727b5934099b7ba69354a7a2af1a592f83c3538
+verified_release: Winter '27
+feature_status: beta
+concepts:
+- kt:install-request-approvals
+- kt:agentexchange
+difficulty: 2
+created: '2026-12-16'
+status: active

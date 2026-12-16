@@ -1,0 +1,20 @@
+id: sf-003450
+product_area: development
+true_statement: On the Omnistudio standard data model, guest users cannot use Save for Later in an Omniscript.
+false_statement: On the Omnistudio standard data model, guest users can use Save for Later in an Omniscript just as logged-in users can.
+explanation: Save for Later has gaps on the standard data model, and guest access is one of them. Public forms that need saved progress have to plan for a login.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/omniscripts.md
+  commit: 061f56e3953ebdec6beb25f995e1bcf34307552f
+  blob: 7ced20ca8df1687b6ff9825ae7c4baf5741cd490
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:omnistudio-developer-certification
+- kt:omnistudio-consultant-certification
+concepts:
+- kt:omniscripts
+difficulty: 2
+created: '2026-12-16'
+status: active

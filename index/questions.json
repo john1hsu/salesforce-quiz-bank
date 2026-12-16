@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 3393,
- "active": 3393,
+ "count": 3453,
+ "active": 3453,
  "questions": [
   {
    "id": "sf-000001",
@@ -57954,6 +57954,1027 @@
    "difficulty": 3,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/external-account-hierarchies.md"
+  },
+  {
+   "id": "sf-003416",
+   "area": "architecture-practice",
+   "t": "In the Salesforce Adaptive Methodology, a waterfall part confirms customer approval of scope and design, and an agile part lets teams build the most important work first.",
+   "f": "In the Salesforce Adaptive Methodology, an agile part confirms customer approval of scope and design, and a waterfall part then builds every item in one fixed sequence.",
+   "x": "Salesforce's blend uses plan-driven steps to get scope and design agreed, then agile sprints so teams can tackle top priorities first. The false statement reverses which tradition does which job.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
+   "concepts": [
+    "kt:hybrid-delivery",
+    "kt:waterfall-delivery",
+    "kt:agile-delivery"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/hybrid-delivery.md"
+  },
+  {
+   "id": "sf-003417",
+   "area": "architecture-practice",
+   "t": "In hybrid delivery, Water-Scrum-Fall leaves integration and testing to a final waterfall phase, while Waterfall-Agile tests alongside the build.",
+   "f": "In hybrid delivery, Waterfall-Agile leaves integration and testing to a final waterfall phase, while Water-Scrum-Fall tests alongside the build.",
+   "x": "Both patterns plan in waterfall style, but only Waterfall-Agile keeps testing inside the agile part. With Water-Scrum-Fall, integration defects may not show up until close to cutover.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
+   "concepts": [
+    "kt:hybrid-delivery",
+    "kt:scrum"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/hybrid-delivery.md"
+  },
+  {
+   "id": "sf-003418",
+   "area": "architecture-practice",
+   "t": "For agile work, GAO advises contracts to ask for frequent deliverables instead of milestones set several months apart.",
+   "f": "For agile work, GAO advises contracts to set milestones several months apart instead of asking for frequent deliverables.",
+   "x": "A contract has to match the delivery rhythm, so GAO favours frequent deliverables and oversight reviews lined up with agile practice. Widely spaced milestones suit plan-driven work.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
+   "concepts": [
+    "kt:hybrid-delivery",
+    "kt:statement-of-work"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/hybrid-delivery.md"
+  },
+  {
+   "id": "sf-003419",
+   "area": "architecture-practice",
+   "t": "In three-point estimating, the PERT mean weights the most likely value four times: (P + 4L + O) / 6.",
+   "f": "In three-point estimating, the PERT mean weights all three values equally: (P + L + O) / 3.",
+   "x": "PERT counts the most likely value four times and the optimistic and pessimistic values once each, then divides by six. A plain average of the three would give the extremes too much pull.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:project-estimation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-estimation.md"
+  },
+  {
+   "id": "sf-003420",
+   "area": "architecture-practice",
+   "t": "GAO advises using expert opinion sparingly as an estimating technique, because it lacks objectivity.",
+   "f": "GAO advises using bottom-up estimates sparingly as an estimating technique, because they lack objectivity.",
+   "x": "Asking experienced people helps when no data exists, but the result is subjective. Bottom-up estimating has different drawbacks: it is slow, and small errors can add up.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:project-estimation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-estimation.md"
+  },
+  {
+   "id": "sf-003421",
+   "area": "architecture-practice",
+   "t": "A PMI paper treats just-in-case padding as an estimating error and says to estimate for normal conditions, with risk allowances added separately.",
+   "f": "A PMI paper recommends just-in-case padding on every activity as the standard way to cover risk, instead of a separate risk allowance.",
+   "x": "Padding hides risk inside activity figures. The paper calls for estimates based on normal conditions, with any allowance for risk shown on its own.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:project-estimation",
+    "kt:risk-and-assumption-logs"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-estimation.md"
+  },
+  {
+   "id": "sf-003422",
+   "area": "automation",
+   "t": "In a flow, $Flow.CurrentDateTime is evaluated when the element that references it runs, while $Flow.InterviewStartTime is fixed when the flow starts.",
+   "f": "In a flow, $Flow.InterviewStartTime is evaluated when the element that references it runs, while $Flow.CurrentDateTime is fixed when the flow starts.",
+   "x": "CurrentDateTime can differ between elements because it is read at the moment each one runs. InterviewStartTime stays the same, and in a subflow it reflects when the outermost flow began.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-global-variables",
+    "kt:flow-builder"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-global-variables.md"
+  },
+  {
+   "id": "sf-003423",
+   "area": "automation",
+   "t": "When a record-triggered flow runs because a record was created, all values in $Record__Prior are null.",
+   "f": "When a record-triggered flow runs because a record was created, $Record__Prior holds the same values as $Record.",
+   "x": "A new record has no earlier version, so its prior values are null. Flows that run on create or update should test for that before comparing old and new values.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-global-variables",
+    "kt:record-triggered-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-global-variables.md"
+  },
+  {
+   "id": "sf-003424",
+   "area": "automation",
+   "t": "In a flow, the $Setup global variable can read hierarchy custom settings but not list custom settings.",
+   "f": "In a flow, the $Setup global variable can read list custom settings but not hierarchy custom settings.",
+   "x": "Only hierarchy custom settings are exposed through $Setup. List custom settings can't be reached that way, so the false statement swaps the two types.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-global-variables",
+    "kt:custom-settings"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-global-variables.md"
+  },
+  {
+   "id": "sf-003425",
+   "area": "automation",
+   "t": "A required component on a flow screen is enforced only once it is visible, so a hidden required component doesn't block the user.",
+   "f": "A required component on a flow screen is enforced even while it is hidden, so the user is blocked until its visibility conditions are met.",
+   "x": "Flow ignores the Required setting while a component is hidden by its visibility conditions. The setting takes effect when the component appears.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-screen-component-visibility",
+    "kt:screen-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-screen-component-visibility.md"
+  },
+  {
+   "id": "sf-003426",
+   "area": "automation",
+   "t": "A flow screen component's visibility condition can traverse up to three object fields, as in Contact.Account.Owner.",
+   "f": "A flow screen component's visibility condition can traverse only one object field, so Contact.Account.Owner is out of reach.",
+   "x": "Conditions may cross as many as three object fields. They work only if the lookup already holds a value when the user enters the screen.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-screen-component-visibility",
+    "kt:screen-flow"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-screen-component-visibility.md"
+  },
+  {
+   "id": "sf-003427",
+   "area": "automation",
+   "t": "When a flow screen visibility condition's value is a comma-separated list, Flow treats each item as a valid match.",
+   "f": "When a flow screen visibility condition's value is a comma-separated list, Flow matches only the whole string, commas included.",
+   "x": "Each item in the list counts as its own match. To match a single value that contains a comma, the whole value has to be wrapped in double quotes.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flow-screen-component-visibility",
+    "kt:screen-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-screen-component-visibility.md"
+  },
+  {
+   "id": "sf-003428",
+   "area": "clouds-and-products",
+   "t": "In an Actionable Relationship Center graph, a parent node can have at most 10 child nodes.",
+   "f": "In an Actionable Relationship Center graph, a parent node can have at most 50 child nodes.",
+   "x": "Each parent node is capped at 10 child nodes, so wide relationship models need to be trimmed or split across graphs. Fifty is well over the limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:agentforce-financial-services-accredited-professional"
+   ],
+   "concepts": [
+    "kt:actionable-relationship-center"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/actionable-relationship-center.md"
+  },
+  {
+   "id": "sf-003429",
+   "area": "clouds-and-products",
+   "t": "Each card in an Actionable Relationship Center graph can show up to 4 fields.",
+   "f": "Each card in an Actionable Relationship Center graph can show up to 15 fields.",
+   "x": "Cards are meant to be compact, with a maximum of 4 fields. Extra details can go in the companion ARC Details Panel.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:agentforce-financial-services-accredited-professional"
+   ],
+   "concepts": [
+    "kt:actionable-relationship-center"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/actionable-relationship-center.md"
+  },
+  {
+   "id": "sf-003430",
+   "area": "clouds-and-products",
+   "t": "Actionable Relationship Center works only on desktop, which makes it a poor fit for mobile-first teams.",
+   "f": "Actionable Relationship Center works on desktop and in the mobile app, which makes it a good fit for mobile-first teams.",
+   "x": "ARC graphs are supported on desktop only. Teams that work mainly on phones or tablets need another way to see related records.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:agentforce-financial-services-accredited-professional"
+   ],
+   "concepts": [
+    "kt:actionable-relationship-center"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/actionable-relationship-center.md"
+  },
+  {
+   "id": "sf-003431",
+   "area": "clouds-and-products",
+   "t": "Once Education Cloud is enabled in an org's Setup, it can't be turned off, so it should be tried first in a sandbox or trial org.",
+   "f": "Once Education Cloud is enabled in an org's Setup, an admin can turn it off again from the same page, so it is safe to try in production.",
+   "x": "Enabling Education Cloud is a one-way switch. A sandbox or trial org is the place to evaluate it before touching production.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:education-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/education-cloud.md"
+  },
+  {
+   "id": "sf-003432",
+   "area": "clouds-and-products",
+   "t": "In Education Cloud, a student with both a major and a minor has two LearnerProgram records.",
+   "f": "In Education Cloud, a student with both a major and a minor has one LearnerProgram record that lists both plans.",
+   "x": "Each LearnerProgram record ties one student to one program plan, so every major or minor gets its own record.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:education-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/education-cloud.md"
+  },
+  {
+   "id": "sf-003433",
+   "area": "clouds-and-products",
+   "t": "Since March 2023, new Salesforce education customers have used the platform-native Education Cloud instead of the Education Data Architecture managed package.",
+   "f": "Since March 2023, new Salesforce education customers have used the Education Data Architecture managed package instead of the platform-native Education Cloud.",
+   "x": "Education Cloud is built into the platform with its own API objects. Education Data Architecture is the older managed package that new customers are no longer directed to.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:education-cloud",
+    "kt:education-data-architecture"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/education-cloud.md"
+  },
+  {
+   "id": "sf-003434",
+   "area": "data-cloud-and-ai",
+   "t": "The Einstein Copy Insights subject line tester can compare up to 10 draft subject lines side by side.",
+   "f": "The Einstein Copy Insights subject line tester can compare only 2 draft subject lines side by side.",
+   "x": "A marketer can enter one draft or compare as many as 10 at once. Each draft can be up to 80 characters long.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-copy-insights"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-copy-insights.md"
+  },
+  {
+   "id": "sf-003435",
+   "area": "data-cloud-and-ai",
+   "t": "The Einstein Copy Insights subject line tester stays hidden until the enterprise opts in to global models, which accounts are opted out of at first.",
+   "f": "The Einstein Copy Insights subject line tester appears as soon as Copy Insights is activated, because accounts are opted in to global models at first.",
+   "x": "Activating Copy Insights shows the dashboards, but the tester relies on global models. Accounts start opted out, so someone has to opt the enterprise in.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-copy-insights"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-copy-insights.md"
+  },
+  {
+   "id": "sf-003436",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Copy Insights needs at least 10 different subject lines, each sent to at least 30 subscribers, within a 30-day period.",
+   "f": "Einstein Copy Insights needs at least 100 different subject lines, each sent to at least 1,000 subscribers, within a 30-day period.",
+   "x": "Salesforce Help sets the minimum at 10 subject lines with 30 subscribers each, and all 10 must share the same two- or three-word phrase. The larger figures overstate the requirement.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-copy-insights"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-copy-insights.md"
+  },
+  {
+   "id": "sf-003437",
+   "area": "data-cloud-and-ai",
+   "t": "In NLP, natural language understanding turns unstructured text into structured meaning, while natural language generation produces language from a structured form.",
+   "f": "In NLP, natural language generation turns unstructured text into structured meaning, while natural language understanding produces language from a structured form.",
+   "x": "Understanding goes from text to meaning a program can act on, and generation goes the other way. The false statement swaps the two halves.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:natural-language-processing"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/natural-language-processing.md"
+  },
+  {
+   "id": "sf-003438",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Language, the Salesforce API set for sentiment, intent and entity recognition, is being retired and couldn't be renewed after May 1, 2024.",
+   "f": "Einstein Language, the Salesforce API set for sentiment, intent and entity recognition, remains open for renewal and is recommended for new designs.",
+   "x": "Salesforce ended renewals after May 1, 2024, and existing subscriptions only run out their term. New designs should use another solution.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:natural-language-processing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/natural-language-processing.md"
+  },
+  {
+   "id": "sf-003439",
+   "area": "data-cloud-and-ai",
+   "t": "In text analysis, lemmatization considers a word's part of speech, so it can tell tree \"leaves\" from \"leaves\" meaning departs.",
+   "f": "In text analysis, tokenization considers a word's part of speech, so it can tell tree \"leaves\" from \"leaves\" meaning departs.",
+   "x": "Lemmatization reduces a word to its base form using its part of speech. Tokenization only splits text into words, word parts or characters.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:natural-language-processing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/natural-language-processing.md"
+  },
+  {
+   "id": "sf-003440",
+   "area": "data-model",
+   "t": "Salesforce's formula tip sheet lists a maximum compiled size of 15,000 bytes for a formula field, the same in every edition.",
+   "f": "Salesforce's formula tip sheet lists a maximum compiled size for a formula field that rises by edition, reaching 15,000 bytes only in Unlimited.",
+   "x": "The tip sheet gives one compiled-size figure for all editions. The error message in your own org states the maximum that is actually enforced.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:formula-field-compile-size-limit",
+    "kt:formula-fields"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/formula-field-compile-size-limit.md"
+  },
+  {
+   "id": "sf-003441",
+   "area": "data-model",
+   "t": "Formulas evaluated in Apex keep the 3,900-character text limit but are exempt from the compiled size limit.",
+   "f": "Formulas evaluated in Apex keep the compiled size limit but are exempt from the 3,900-character text limit.",
+   "x": "Apex formula evaluation drops only the compile cap, which makes it an option for dynamic expressions that don't need to be a field. The text length limit still applies.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:formula-field-compile-size-limit",
+    "kt:apex"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/formula-field-compile-size-limit.md"
+  },
+  {
+   "id": "sf-003442",
+   "area": "data-model",
+   "t": "Removing comments and white space from a formula reduces its text length but has no effect on its compiled size.",
+   "f": "Removing comments and white space from a formula reduces its compiled size but has no effect on its text length.",
+   "x": "Comments and spaces count toward the text an admin types, not toward the generated query. Cutting compiled size takes fewer field references or a different approach.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:formula-field-compile-size-limit",
+    "kt:formula-fields"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/formula-field-compile-size-limit.md"
+  },
+  {
+   "id": "sf-003443",
+   "area": "data-model",
+   "t": "The last three characters of an 18-character Salesforce record ID encode the capitalization of the first 15.",
+   "f": "The last three characters of an 18-character Salesforce record ID identify the org in which the record was created.",
+   "x": "The suffix records which of the first 15 characters are uppercase, so tools that ignore case can still tell IDs apart. It can be computed without looking anything up in the org.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:record-id-formats"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/record-id-formats.md"
+  },
+  {
+   "id": "sf-003444",
+   "area": "data-model",
+   "t": "Salesforce reports show 15-character record IDs, while Data Loader and API calls return the 18-character form.",
+   "f": "Salesforce reports show 18-character record IDs, while Data Loader and API calls return the 15-character form.",
+   "x": "Reports read the database directly and show the shorter, case-sensitive ID. Joining a report to a Data Loader export fails until one side is converted.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:record-id-formats",
+    "kt:data-loader"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/record-id-formats.md"
+  },
+  {
+   "id": "sf-003445",
+   "area": "data-model",
+   "t": "Several Salesforce objects can share the same three-character key prefix, so a prefix doesn't always identify one object.",
+   "f": "Every Salesforce object has its own three-character key prefix, so a prefix always identifies exactly one object.",
+   "x": "Prefixes are a useful hint, but they aren't guaranteed to be unique. In Apex, calling getSObjectType() on the ID is a better way to find its object.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:record-id-formats",
+    "kt:apex-schema-describe-methods"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/record-id-formats.md"
+  },
+  {
+   "id": "sf-003446",
+   "area": "development",
+   "t": "In an Omnistudio Flexcard, a flyout's data source runs only when the flyout opens.",
+   "f": "In an Omnistudio Flexcard, a flyout's data source runs as soon as the parent card loads.",
+   "x": "A flyout waits until the user opens it before it fetches its data. The parent card's load doesn't trigger that call.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flexcards"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/flexcards.md"
+  },
+  {
+   "id": "sf-003447",
+   "area": "development",
+   "t": "If the flexcard-name in a custom LWC matches no active Flexcard, deployment still succeeds and the error appears only when the page runs.",
+   "f": "If the flexcard-name in a custom LWC matches no active Flexcard, deployment fails with an error that names the missing card.",
+   "x": "The name isn't checked at deployment, so a typo or inactive card surfaces only at runtime. Testing the page after deployment is the way to catch it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flexcards",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/flexcards.md"
+  },
+  {
+   "id": "sf-003448",
+   "area": "development",
+   "t": "Custom permissions set on a Flexcard only hide it in the UI; field-level security is what governs access to its data.",
+   "f": "Custom permissions set on a Flexcard govern access to its data, so they take the place of field-level security.",
+   "x": "A custom permission on a card affects display only, and a blank setting shows the card to everyone. Protecting the data itself is the job of field-level security.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:flexcards",
+    "kt:custom-permissions",
+    "kt:field-level-security"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/flexcards.md"
+  },
+  {
+   "id": "sf-003449",
+   "area": "development",
+   "t": "Salesforce Help says to keep a single Omniscript to at most 750 elements.",
+   "f": "Salesforce Help says to keep a single Omniscript to at most 5,000 elements.",
+   "x": "The recommended ceiling is 750 elements in one script, with nested blocks limited to 10 levels. A 5,000-element script would be far past that guidance.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:omnistudio-developer-certification",
+    "kt:omnistudio-consultant-certification"
+   ],
+   "concepts": [
+    "kt:omniscripts"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/omniscripts.md"
+  },
+  {
+   "id": "sf-003450",
+   "area": "development",
+   "t": "On the Omnistudio standard data model, guest users cannot use Save for Later in an Omniscript.",
+   "f": "On the Omnistudio standard data model, guest users can use Save for Later in an Omniscript just as logged-in users can.",
+   "x": "Save for Later has gaps on the standard data model, and guest access is one of them. Public forms that need saved progress have to plan for a login.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:omnistudio-developer-certification",
+    "kt:omnistudio-consultant-certification"
+   ],
+   "concepts": [
+    "kt:omniscripts"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/omniscripts.md"
+  },
+  {
+   "id": "sf-003451",
+   "area": "development",
+   "t": "Salesforce's forms guide lists jump navigation between steps as available in Omniscript but unavailable in Screen Flow.",
+   "f": "Salesforce's forms guide lists jump navigation between steps as available in Screen Flow but unavailable in Omniscript.",
+   "x": "Moving directly from one step to another is an Omniscript strength in the guide's comparison. Screen Flow has the edge on cost, since it needs no Industries package.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:omnistudio-developer-certification",
+    "kt:omnistudio-consultant-certification"
+   ],
+   "concepts": [
+    "kt:omniscripts",
+    "kt:screen-flow"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/omniscripts.md"
+  },
+  {
+   "id": "sf-003452",
+   "area": "devops-and-alm",
+   "t": "In VS Code, deploy conflict detection is always on for source-tracked orgs, but for untracked orgs it must be switched on in the settings.",
+   "f": "In VS Code, deploy conflict detection is always on for untracked orgs, but for source-tracked orgs it must be switched on in the settings.",
+   "x": "Scratch orgs and source-tracked sandboxes get the check automatically. Untracked orgs rely on the Detect Conflicts At Sync setting, which is off until someone selects it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:deployment-conflict-detection",
+    "kt:source-tracking"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/deployment-conflict-detection.md"
+  },
+  {
+   "id": "sf-003453",
+   "area": "devops-and-alm",
+   "t": "Detect Conflicts on Deploy flags a file when the org's copy was modified after the last successful deploy or retrieve of that file to the local project.",
+   "f": "Detect Conflicts on Deploy flags a file when it exists in the org but is missing from the local project.",
+   "x": "The test compares times for files that exist in both places. A component found on one side only is never reported as a conflict.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:deployment-conflict-detection"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/deployment-conflict-detection.md"
+  },
+  {
+   "id": "sf-003454",
+   "area": "devops-and-alm",
+   "t": "A Salesforce CLI deploy to production gives no conflict warning, because production orgs are never source-tracked.",
+   "f": "A Salesforce CLI deploy to production stops on conflicts unless --ignore-conflicts is used, because production orgs are source-tracked.",
+   "x": "The CLI checks for conflicts only in tracked orgs, and production is never one of them. The --ignore-conflicts flag therefore has no effect there.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:deployment-conflict-detection",
+    "kt:salesforce-cli",
+    "kt:source-tracking"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/deployment-conflict-detection.md"
+  },
+  {
+   "id": "sf-003455",
+   "area": "devops-and-alm",
+   "t": "An org using the beta Install Request Approvers feature can have up to 100 approvers.",
+   "f": "An org using the beta Install Request Approvers feature can have up to 5 approvers.",
+   "x": "The approver list holds as many as 100 users, and at least one must remain while the feature is on.",
+   "release": "Winter '27",
+   "featureStatus": "beta",
+   "certs": [],
+   "concepts": [
+    "kt:install-request-approvals",
+    "kt:agentexchange"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/install-request-approvals.md"
+  },
+  {
+   "id": "sf-003456",
+   "area": "devops-and-alm",
+   "t": "An install request approver who is deactivated stays on the approver list but stops receiving requests.",
+   "f": "An install request approver who is deactivated is removed from the approver list automatically.",
+   "x": "Deactivated users, and those who lose the download permission, remain listed without getting notifications. Admins need to review the list so requests don't go unseen.",
+   "release": "Winter '27",
+   "featureStatus": "beta",
+   "certs": [],
+   "concepts": [
+    "kt:install-request-approvals",
+    "kt:agentexchange"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/install-request-approvals.md"
+  },
+  {
+   "id": "sf-003457",
+   "area": "devops-and-alm",
+   "t": "If the approver list is empty when Install Request Approvers is turned on, Salesforce adds the person who turned it on as the first approver.",
+   "f": "If the approver list is empty when Install Request Approvers is turned on, Salesforce adds every System Administrator as an approver.",
+   "x": "Only the user who switches the feature on is added automatically. Other eligible users have to be chosen with Add Approver.",
+   "release": "Winter '27",
+   "featureStatus": "beta",
+   "certs": [],
+   "concepts": [
+    "kt:install-request-approvals",
+    "kt:agentexchange"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/install-request-approvals.md"
+  },
+  {
+   "id": "sf-003458",
+   "area": "identity",
+   "t": "At most 100 OAuth 2.0 connected apps can be registered through Salesforce's dynamic client registration endpoint.",
+   "f": "At most 10,000 OAuth 2.0 connected apps can be registered through Salesforce's dynamic client registration endpoint.",
+   "x": "The cap of 100 makes the endpoint a poor match for a developer portal with an open-ended number of clients.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dynamic-client-registration",
+    "kt:connected-apps"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/dynamic-client-registration.md"
+  },
+  {
+   "id": "sf-003459",
+   "area": "identity",
+   "t": "Salesforce-hosted MCP servers don't support dynamic client registration, so an admin must create an external client app.",
+   "f": "Salesforce-hosted MCP servers support dynamic client registration, so AI clients can register themselves without an admin.",
+   "x": "Hosted MCP servers rule out self-registration to keep control central. An administrator has to set up an external client app first.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dynamic-client-registration",
+    "kt:salesforce-hosted-mcp-servers"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/dynamic-client-registration.md"
+  },
+  {
+   "id": "sf-003460",
+   "area": "identity",
+   "t": "Regenerating a connected app's initial access token for dynamic client registration invalidates the previous token.",
+   "f": "Regenerating a connected app's initial access token for dynamic client registration leaves the previous token valid alongside the new one.",
+   "x": "Only the newest initial access token works. Every gateway that used the old one must be updated after a regeneration.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dynamic-client-registration",
+    "kt:connected-apps"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/dynamic-client-registration.md"
+  },
+  {
+   "id": "sf-003461",
+   "area": "identity",
+   "t": "A My Domain login page logo can be up to 100 KB and 250 x 125 pixels.",
+   "f": "A My Domain login page logo can be up to 5 MB and 1,000 x 500 pixels.",
+   "x": "The logo must be a small .jpg, .gif or .png file within 100 KB and 250 x 125 pixels. Larger artwork has to be resized first.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:login-page-branding",
+    "kt:my-domain"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/login-page-branding.md"
+  },
+  {
+   "id": "sf-003462",
+   "area": "identity",
+   "t": "On Experience Cloud, the Visualforce Page login page type is available only for Aura sites, aside from LWR sites that used one before Summer '23.",
+   "f": "On Experience Cloud, the Visualforce Page login page type is available only for LWR sites, aside from Aura sites that used one before Summer '23.",
+   "x": "Custom-coded Visualforce login pages belong to Aura sites. Older LWR sites may keep theirs, but can't go back to it after switching away.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:login-page-branding",
+    "kt:experience-cloud"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/login-page-branding.md"
+  },
+  {
+   "id": "sf-003463",
+   "area": "identity",
+   "t": "An Experience Cloud experience ID, used to switch login branding at run time, must be alphanumeric and at most 30 characters.",
+   "f": "An Experience Cloud experience ID, used to switch login branding at run time, must be numeric and at most 15 digits.",
+   "x": "The expid value can mix letters and numbers, such as a brand name, up to 30 characters. Salesforce puts it in place of the {expid} placeholder in logo or right-frame URLs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:login-page-branding",
+    "kt:experience-cloud"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/login-page-branding.md"
+  },
+  {
+   "id": "sf-003464",
+   "area": "integration",
+   "t": "From Mule 4.1.0, Mule Gateway's Gatekeeper defaults to flexible mode, which uses cached policies if Anypoint Platform can't be reached.",
+   "f": "From Mule 4.1.0, Mule Gateway's Gatekeeper defaults to strict mode, which blocks traffic if Anypoint Platform can't be reached.",
+   "x": "Flexible has been the default since 4.1.0, and it blocks only when there is no policy cache. Strict was the default in Mule 4.0.0.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-mule-gateway"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-mule-gateway.md"
+  },
+  {
+   "id": "sf-003465",
+   "area": "integration",
+   "t": "Anypoint Mule Gateway runs in Connected Mode only, while Omni Gateway also offers a Local Mode.",
+   "f": "Omni Gateway runs in Connected Mode only, while Anypoint Mule Gateway also offers a Local Mode.",
+   "x": "Local Mode is an Omni Gateway option. Mule Gateway depends on API Manager to supply its policies, so it has only Connected Mode.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-mule-gateway",
+    "kt:omni-gateway"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-mule-gateway.md"
+  },
+  {
+   "id": "sf-003466",
+   "area": "integration",
+   "t": "Policy changes made in API Manager reach a Mule Gateway application without a redeploy or restart.",
+   "f": "Policy changes made in API Manager reach a Mule Gateway application only after it is redeployed or restarted.",
+   "x": "Policies are injected into the running application and updated there. Teams can tighten throttling or security without an outage.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:anypoint-mule-gateway",
+    "kt:anypoint-api-manager"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-mule-gateway.md"
+  },
+  {
+   "id": "sf-003467",
+   "area": "integration",
+   "t": "The Health Cloud Developer Guide's mappings to standard objects cover messages from systems based on HL7 v2.3.",
+   "f": "The Health Cloud Developer Guide's mappings to standard objects cover messages from systems based on HL7 v2.8.",
+   "x": "Salesforce publishes its segment mappings against version 2.3, so a feed in a later version needs its own mapping review. MuleSoft's connector handles later versions, which is a separate matter.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:hl7-v2",
+    "kt:health-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/hl7-v2.md"
+  },
+  {
+   "id": "sf-003468",
+   "area": "integration",
+   "t": "In HL7 v2 enhanced mode, an accept acknowledgment means only that the message was safely stored, not that the application processed it.",
+   "f": "In HL7 v2 enhanced mode, an accept acknowledgment means that the receiving application has fully processed the message.",
+   "x": "Enhanced mode keeps the accept acknowledgment apart from the application result. Application errors have to be tracked separately.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:hl7-v2"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/hl7-v2.md"
+  },
+  {
+   "id": "sf-003469",
+   "area": "integration",
+   "t": "In HL7 v2, segment codes that start with Z are reserved for locally defined segments.",
+   "f": "In HL7 v2, segment codes that start with O are reserved for locally defined segments.",
+   "x": "Z-segments carry site-specific content the standard doesn't describe. Codes such as OBR and OBX are standard segments for observation requests and observations.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:hl7-v2"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/hl7-v2.md"
+  },
+  {
+   "id": "sf-003470",
+   "area": "platform-architecture",
+   "t": "Salesforce Backup & Recover Next allows three on-demand backups per day, counted across the UI, API and MCP together.",
+   "f": "Salesforce Backup & Recover Next allows three on-demand backups per day through each of the UI, API and MCP, for nine in total.",
+   "x": "The daily cap is shared, so a backup started by an agent uses up one that an admin might need before a risky data load.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:backup-and-recover-next"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/backup-and-recover-next.md"
+  },
+  {
+   "id": "sf-003471",
+   "area": "platform-architecture",
+   "t": "Salesforce Backup & Recover Next takes daily incremental backups and a fresh full backup each Sunday.",
+   "f": "Salesforce Backup & Recover Next takes daily incremental backups and a fresh full backup on the first day of each month.",
+   "x": "Sunday's full backup becomes the base for that week's incrementals. The first of the month matters for monthly retention, not for when full backups run.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:backup-and-recover-next"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/backup-and-recover-next.md"
+  },
+  {
+   "id": "sf-003472",
+   "area": "platform-architecture",
+   "t": "An AI agent using the Backup & Recover Next hosted MCP server can select records to restore but can't execute the restore.",
+   "f": "An AI agent using the Backup & Recover Next hosted MCP server can select records to restore and then execute the restore itself.",
+   "x": "The server covers listing, starting and comparing backups and choosing records. Running the restore has to happen outside MCP, for example in the product UI.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:backup-and-recover-next",
+    "kt:salesforce-hosted-mcp-servers"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/backup-and-recover-next.md"
+  },
+  {
+   "id": "sf-003473",
+   "area": "platform-architecture",
+   "t": "Beta elastic limits add extra async Apex capacity equal to the org's licensed 24-hour limit or 2,000,000 executions, whichever is smaller.",
+   "f": "Beta elastic limits add extra async Apex capacity equal to the org's licensed 24-hour limit or 2,000,000 executions, whichever is greater.",
+   "x": "The smaller figure applies, so an org licensed for 250,000 gets another 250,000, and only very large orgs reach the 2,000,000 cap.",
+   "release": "Winter '27",
+   "featureStatus": "beta",
+   "certs": [],
+   "concepts": [
+    "kt:elastic-limits-for-asynchronous-apex",
+    "kt:daily-asynchronous-apex-execution-limit"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/elastic-limits-for-asynchronous-apex.md"
+  },
+  {
+   "id": "sf-003474",
+   "area": "platform-architecture",
+   "t": "With beta elastic limits on, once an org passes its standard daily async Apex limit, new batch jobs run one active job at a time.",
+   "f": "With beta elastic limits on, once an org passes its standard daily async Apex limit, new batch jobs still run five active jobs at a time.",
+   "x": "Work beyond the standard limit is throttled, and for batch that means a single active job. Normal concurrency returns when the past 24 hours' usage falls below the standard limit.",
+   "release": "Winter '27",
+   "featureStatus": "beta",
+   "certs": [],
+   "concepts": [
+    "kt:elastic-limits-for-asynchronous-apex",
+    "kt:batch-apex"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/elastic-limits-for-asynchronous-apex.md"
+  },
+  {
+   "id": "sf-003475",
+   "area": "platform-architecture",
+   "t": "Sandboxes and scratch orgs can turn on beta elastic limits for async Apex, but they get no extra capacity from it.",
+   "f": "Sandboxes and scratch orgs can turn on beta elastic limits for async Apex and get the same extra capacity as production.",
+   "x": "Only production orgs get real headroom. Nonproduction orgs can use a job limit override to lower their standard limit and rehearse throttling.",
+   "release": "Winter '27",
+   "featureStatus": "beta",
+   "certs": [],
+   "concepts": [
+    "kt:elastic-limits-for-asynchronous-apex",
+    "kt:sandbox-types"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/elastic-limits-for-asynchronous-apex.md"
   }
  ]
 }

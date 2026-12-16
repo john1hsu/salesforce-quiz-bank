@@ -1,0 +1,18 @@
+id: sf-003422
+product_area: automation
+true_statement: In a flow, $Flow.CurrentDateTime is evaluated when the element that references it runs, while $Flow.InterviewStartTime is fixed when the flow starts.
+false_statement: In a flow, $Flow.InterviewStartTime is evaluated when the element that references it runs, while $Flow.CurrentDateTime is fixed when the flow starts.
+explanation: CurrentDateTime can differ between elements because it is read at the moment each one runs. InterviewStartTime stays the same, and in a subflow it reflects when the outermost flow began.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/flow-global-variables.md
+  commit: 061f56e3953ebdec6beb25f995e1bcf34307552f
+  blob: 9abf1312cf6350c29b0123cc4ddd7389567ff847
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:flow-global-variables
+- kt:flow-builder
+difficulty: 2
+created: '2026-12-16'
+status: active

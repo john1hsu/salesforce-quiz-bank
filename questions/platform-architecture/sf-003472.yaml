@@ -1,0 +1,18 @@
+id: sf-003472
+product_area: platform-architecture
+true_statement: An AI agent using the Backup & Recover Next hosted MCP server can select records to restore but can't execute the restore.
+false_statement: An AI agent using the Backup & Recover Next hosted MCP server can select records to restore and then execute the restore itself.
+explanation: The server covers listing, starting and comparing backups and choosing records. Running the restore has to happen outside MCP, for example in the product UI.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/backup-and-recover-next.md
+  commit: 061f56e3953ebdec6beb25f995e1bcf34307552f
+  blob: e7b21860c2f9d8053fecc52cad982fc8f829056b
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:backup-and-recover-next
+- kt:salesforce-hosted-mcp-servers
+difficulty: 2
+created: '2026-12-16'
+status: active
