@@ -1,0 +1,18 @@
+id: sf-003508
+product_area: data-cloud-and-ai
+true_statement: The ApplyCaseClassificationRecommendations flow action returns a case with recommendations applied but not saved, so the flow needs an update step.
+false_statement: The ApplyCaseClassificationRecommendations flow action saves the recommended values to the case itself, so the flow needs no update step.
+explanation: The action takes a case ID and returns an in-memory case record. The flow must save it, and should run before any Route Work action with a fault path.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-case-classification.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 2a312fb216f3cf05ca61473b1cab2d4d842271ea
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-case-classification
+- kt:record-triggered-flow
+difficulty: 3
+created: '2026-12-17'
+status: active

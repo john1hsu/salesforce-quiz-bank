@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 3453,
- "active": 3453,
+ "count": 3520,
+ "active": 3520,
  "questions": [
   {
    "id": "sf-000001",
@@ -58975,6 +58975,1153 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/elastic-limits-for-asynchronous-apex.md"
+  },
+  {
+   "id": "sf-003476",
+   "area": "public-sector-and-compliance",
+   "t": "GAO says a life-cycle cost estimate includes sunk costs already spent, so an estimate starting at the next contract award is incomplete.",
+   "f": "GAO says a life-cycle cost estimate excludes sunk costs already spent, so an estimate should start at the next contract award.",
+   "x": "The LCCE counts past, present and future costs for the whole program regardless of funding source. Leaving out money already spent makes it incomplete rather than correct.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:life-cycle-cost-estimate"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/life-cycle-cost-estimate.md"
+  },
+  {
+   "id": "sf-003477",
+   "area": "public-sector-and-compliance",
+   "t": "An independent government cost estimate covers only the part of the life-cycle cost estimate that is under contract.",
+   "f": "An independent government cost estimate covers the full life cycle, including agency costs outside the contract.",
+   "x": "The IGCE checks contractor prices for the contracted portion only. Agency costs outside the contract need their own lines in the LCCE, so an IGCE can't stand in for it.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:life-cycle-cost-estimate",
+    "kt:government-procurement"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/life-cycle-cost-estimate.md"
+  },
+  {
+   "id": "sf-003478",
+   "area": "public-sector-and-compliance",
+   "t": "GAO's cost guide sets out 12 steps for building a cost estimate, from defining its purpose to updating it with actual costs.",
+   "f": "GAO's cost guide sets out 6 steps for building a cost estimate, from defining its purpose to presenting it for approval.",
+   "x": "GAO's process has 12 steps and ends with updating the estimate as actuals arrive, since it treats the estimate as a living document. Approval is not the last step.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:life-cycle-cost-estimate",
+    "kt:project-estimation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/life-cycle-cost-estimate.md"
+  },
+  {
+   "id": "sf-003479",
+   "area": "public-sector-and-compliance",
+   "t": "Under 36 CFR Part 1236, system and file backups must not serve as a federal agency's electronic recordkeeping system.",
+   "f": "Under 36 CFR Part 1236, system and file backups may serve as a federal agency's electronic recordkeeping system if kept for the retention period.",
+   "x": "Federal rules say backups lack recordkeeping functions such as scheduling and disposition, so they can't count as the recordkeeping system however long they are kept.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:records-management",
+    "kt:backup-and-recover"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/records-management.md"
+  },
+  {
+   "id": "sf-003480",
+   "area": "public-sector-and-compliance",
+   "t": "Memo M-23-07 gave U.S. federal agencies until June 30, 2024 to manage permanent records electronically to the fullest extent possible.",
+   "f": "Memo M-23-07 gave U.S. federal agencies until June 30, 2028 to manage permanent records electronically to the fullest extent possible.",
+   "x": "The OMB and NARA memo set June 30, 2024 as the deadline. After it, permanent records go to NARA in electronic form with metadata, with limited exceptions.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:records-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/records-management.md"
+  },
+  {
+   "id": "sf-003481",
+   "area": "public-sector-and-compliance",
+   "t": "NARA's Universal ERM Requirements version 3 has six sections and labels each requirement Must Have or Should Have.",
+   "f": "NARA's Universal ERM Requirements version 3 has six sections and labels each requirement Mandatory, Optional or Deprecated.",
+   "x": "The June 2023 baseline covers capture, maintenance and use, disposal, transfer, metadata and reporting, and grades each item as Must Have or Should Have. It doesn't use a three-level mandatory and optional scheme.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:records-management"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/records-management.md"
+  },
+  {
+   "id": "sf-003482",
+   "area": "security-and-sharing",
+   "t": "Apex database operations in code saved at API version 67.0 or later run in user mode by default, while earlier versions default to system mode.",
+   "f": "Apex database operations in code saved at API version 67.0 or later run in system mode by default, while earlier versions default to user mode.",
+   "x": "The default flipped to user mode at API 67.0, which makes newer code safer against IDOR. Classes saved at older versions keep system mode unless they opt in.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:insecure-direct-object-reference",
+    "kt:apex-user-mode"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/insecure-direct-object-reference.md"
+  },
+  {
+   "id": "sf-003483",
+   "area": "security-and-sharing",
+   "t": "An Apex class with @AuraEnabled methods and no sharing keyword already defaults to with sharing.",
+   "f": "An Apex class with @AuraEnabled methods and no sharing keyword defaults to without sharing.",
+   "x": "Salesforce's LWC guide says an @AuraEnabled class with no keyword runs with sharing. That still doesn't enforce object or field permissions, which need user mode or other checks.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:insecure-direct-object-reference",
+    "kt:auraenabled-annotation",
+    "kt:apex-security-with-sharing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/insecure-direct-object-reference.md"
+  },
+  {
+   "id": "sf-003484",
+   "area": "security-and-sharing",
+   "t": "If an Experience Cloud user's session expires, an @AuraEnabled method they call runs as the site's guest user.",
+   "f": "If an Experience Cloud user's session expires, an @AuraEnabled method they call still runs as that user until the page reloads.",
+   "x": "Salesforce's Lightning security guide warns that an expired session turns the caller into the site guest user. Code must be safe at that lower access level, not assume the original user.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:insecure-direct-object-reference",
+    "kt:guest-user-record-access"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/insecure-direct-object-reference.md"
+  },
+  {
+   "id": "sf-003485",
+   "area": "security-and-sharing",
+   "t": "The initial organization-wide default for the User object is Public Read Only for internal users and Private for external users.",
+   "f": "The initial organization-wide default for the User object is Private for internal users and Public Read Only for external users.",
+   "x": "Internal users start out able to read each other's user records, while external users start Private. The false version reverses the two, which would also break the rule that external access can't exceed internal.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:user-visibility-settings",
+    "kt:organization-wide-defaults"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/user-visibility-settings.md"
+  },
+  {
+   "id": "sf-003486",
+   "area": "security-and-sharing",
+   "t": "Portal User Visibility and Site User Visibility take effect only when the external organization-wide default for User is Private.",
+   "f": "Portal User Visibility and Site User Visibility take effect only when the external organization-wide default for User is Public Read Only.",
+   "x": "These settings narrow or open visibility on top of a Private external default. With Public Read Only, external users can already see each other, so the switches have no effect.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:user-visibility-settings",
+    "kt:experience-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/user-visibility-settings.md"
+  },
+  {
+   "id": "sf-003487",
+   "area": "security-and-sharing",
+   "t": "Through the API, only UserShare rows whose RowCause is Manual can be created, edited or deleted; other rows are read-only.",
+   "f": "Through the API, UserShare rows can be created with an Apex sharing reason as their RowCause, just like custom object shares.",
+   "x": "Apex sharing reasons don't apply to user records, so code can only manage manual UserShare rows. Rows from rules, hierarchy or other causes can't be changed through the API.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:user-visibility-settings",
+    "kt:manual-sharing"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/user-visibility-settings.md"
+  },
+  {
+   "id": "sf-003488",
+   "area": "architecture-practice",
+   "t": "A PMI paper argues that a scope expansion that has been approved is not scope creep, however large it is.",
+   "f": "A PMI paper argues that a scope expansion counts as scope creep once it is large enough, even if it has been approved.",
+   "x": "Creep is about growth without authorization or without assessing its effect on time, cost and resources. Size alone doesn't make an approved change creep.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:scope-creep",
+    "kt:change-order-process"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/scope-creep.md"
+  },
+  {
+   "id": "sf-003489",
+   "area": "architecture-practice",
+   "t": "A PMI paper uses the term scope kill for a change process so rigid that it rejects valid changes.",
+   "f": "A PMI paper uses the term scope kill for cancelling a project after uncontrolled scope growth has exhausted its budget.",
+   "x": "Scope kill is the opposite failure to creep: change control so tight that needed changes are refused. It doesn't describe a cancelled project.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:scope-creep"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/scope-creep.md"
+  },
+  {
+   "id": "sf-003490",
+   "area": "architecture-practice",
+   "t": "GAO linked weapon program cost and schedule growth more directly to too little systems engineering before development than to unplanned requirement changes.",
+   "f": "GAO linked weapon program cost and schedule growth more directly to unplanned requirement changes than to too little systems engineering before development.",
+   "x": "GAO-17-77 found that insufficient early systems engineering was the stronger cause. That is a warning to check whether original requirements were feasible before blaming later requests.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:scope-creep"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/scope-creep.md"
+  },
+  {
+   "id": "sf-003491",
+   "area": "architecture-practice",
+   "t": "In the HHS life cycle framework, an Authority to Operate must be obtained before the Operational Readiness Review.",
+   "f": "In the HHS life cycle framework, an Authority to Operate is obtained after the Operational Readiness Review, once go-live is approved.",
+   "x": "HHS puts security approval first: the ATO has to be in place before the final go-live gate. Treating it as a post-gate step reverses the order.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:stage-gate-review",
+    "kt:authority-to-operate"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/stage-gate-review.md"
+  },
+  {
+   "id": "sf-003492",
+   "area": "architecture-practice",
+   "t": "In the HHS framework, a governance body may delegate some stage-gate reviews to the project manager but must run four key reviews itself.",
+   "f": "In the HHS framework, a governance body may delegate every stage-gate review, including the four key reviews, to the project manager.",
+   "x": "Project Selection, Project Baseline, Preliminary Design and Operational Readiness reviews stay with the governance body. Only the other gates can be delegated.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:stage-gate-review",
+    "kt:steering-committee"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/stage-gate-review.md"
+  },
+  {
+   "id": "sf-003493",
+   "area": "architecture-practice",
+   "t": "UK guidance on agile assurance places Gate 4 at the end of Beta, and during Beta it normally reviews only material releases.",
+   "f": "UK guidance on agile assurance places Gate 4 at the end of Alpha, and during Alpha it normally reviews every release.",
+   "x": "Gate 3 closes Alpha and Gate 4 closes Beta before going live. Reviewers look at material releases rather than every release, keeping gates light for agile teams.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:stage-gate-review",
+    "kt:hybrid-delivery"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/stage-gate-review.md"
+  },
+  {
+   "id": "sf-003494",
+   "area": "automation",
+   "t": "To receive the records selected in a list view, a flow needs a text collection input variable named exactly ids.",
+   "f": "To receive the records selected in a list view, a flow needs a text collection input variable named exactly recordId.",
+   "x": "Both the Winter '27 mass quick action and the older list button pass selected Ids into a collection named ids. recordId is used for a single record, such as a related list's parent.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:bulk-screen-flows-from-list-views",
+    "kt:flow-variables"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/bulk-screen-flows-from-list-views.md"
+  },
+  {
+   "id": "sf-003495",
+   "area": "automation",
+   "t": "Salesforce Help says a custom list button can send 95 or fewer selected record Ids from a list view to a flow.",
+   "f": "Salesforce Help says a custom list button can send 200 or fewer selected record Ids from a list view to a flow.",
+   "x": "The documented ceiling for the URL-based list button is 95 Ids. That small cap is one reason large-volume changes belong in background automation.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:bulk-screen-flows-from-list-views",
+    "kt:custom-buttons-and-links"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/bulk-screen-flows-from-list-views.md"
+  },
+  {
+   "id": "sf-003496",
+   "area": "automation",
+   "t": "Change sets, the Tooling API and AppExchange packages can't add mass quick actions to a list view button layout.",
+   "f": "Change sets can add mass quick actions to a list view button layout, though the Tooling API and AppExchange packages can't.",
+   "x": "None of the three deployment routes can place a mass quick action on the list view button layout, so a manual setup step is needed in each target org.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:bulk-screen-flows-from-list-views",
+    "kt:quick-actions"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/bulk-screen-flows-from-list-views.md"
+  },
+  {
+   "id": "sf-003497",
+   "area": "automation",
+   "t": "The message of the flow Post to Chatter action can be up to 10,000 characters long.",
+   "f": "The message of the flow Post to Chatter action can be up to 1,000 characters long.",
+   "x": "The Actions Developer Guide sets the text input's limit at 10,000 characters. 1,000 understates it by a factor of ten.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:post-to-chatter-action"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/post-to-chatter-action.md"
+  },
+  {
+   "id": "sf-003498",
+   "area": "automation",
+   "t": "Since Summer '26, Chatter is turned off by default in new Salesforce orgs, so Chatter-based features must be enabled first.",
+   "f": "Since Summer '26, Chatter is turned on by default in new Salesforce orgs, while Slack-based Salesforce channels must be enabled first.",
+   "x": "Chatter became opt-in for new orgs in Summer '26, and its APIs are unavailable while it is off. Salesforce channels, based on Slack, are the ones on by default in several editions.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:post-to-chatter-action",
+    "kt:chatter"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/post-to-chatter-action.md"
+  },
+  {
+   "id": "sf-003499",
+   "area": "automation",
+   "t": "A flow can create a rich-text Chatter post with a Create Records element on Feed Item, but such posts can't include mentions.",
+   "f": "A flow can create a rich-text Chatter post with a Create Records element on Feed Item, and such posts support mentions with the @[ID] syntax.",
+   "x": "Setting IsRichText on a Feed Item allows limited HTML formatting, but mentions only work through the standard Post to Chatter action. That trade-off is why the standard action is usually preferred.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:post-to-chatter-action",
+    "kt:chatter"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/post-to-chatter-action.md"
+  },
+  {
+   "id": "sf-003500",
+   "area": "clouds-and-products",
+   "t": "In Engagement Studio, a trigger step counts only prospect activity that happened after the prospect entered the program.",
+   "f": "In Engagement Studio, a trigger step also counts prospect activity from before the prospect entered the program.",
+   "x": "Triggers listen for in-program activity within a window, so a trigger placed first has nothing to evaluate. Rules are the steps that check existing data such as score or grade.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:marketing-cloud-account-engagement-specialist-certification"
+   ],
+   "concepts": [
+    "kt:engagement-studio"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/engagement-studio.md"
+  },
+  {
+   "id": "sf-003501",
+   "area": "clouds-and-products",
+   "t": "A single Engagement Studio rule step can evaluate up to five conditions.",
+   "f": "A single Engagement Studio rule step can evaluate up to twenty conditions.",
+   "x": "Trailhead and the implementation guide cap each rule step at five conditions on data such as grade, score or list membership. Twenty overstates the limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:marketing-cloud-account-engagement-specialist-certification"
+   ],
+   "concepts": [
+    "kt:engagement-studio"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/engagement-studio.md"
+  },
+  {
+   "id": "sf-003502",
+   "area": "clouds-and-products",
+   "t": "Once an Engagement Studio program has started repeating, it can't be switched back to a one-time program.",
+   "f": "Once an Engagement Studio program has started repeating, it can be switched back to a one-time program after it is paused.",
+   "x": "The implementation guide says repeating is a one-way change after the program starts repeating. Pausing allows edits to steps but doesn't undo the repeat setting.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:marketing-cloud-account-engagement-specialist-certification"
+   ],
+   "concepts": [
+    "kt:engagement-studio",
+    "kt:marketing-cloud-account-engagement"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/engagement-studio.md"
+  },
+  {
+   "id": "sf-003503",
+   "area": "clouds-and-products",
+   "t": "In Product Catalog Management, a product bundle can contain up to 200 lines, counting the root product.",
+   "f": "In Product Catalog Management, a product bundle can contain up to 2,000 lines, counting the root product.",
+   "x": "Salesforce Help lists a 200-line bundle limit that includes the root, with nesting capped at three levels. 2,000 is ten times the documented figure.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:revenue-management-consultant-certification"
+   ],
+   "concepts": [
+    "kt:product-catalog-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/product-catalog-management.md"
+  },
+  {
+   "id": "sf-003504",
+   "area": "clouds-and-products",
+   "t": "In a static Product Catalog Management bundle, every child must also be static, included by default and have quantity changes turned off.",
+   "f": "In a static Product Catalog Management bundle, children can be configurable as long as they are included by default with quantity changes turned off.",
+   "x": "Static bundles are sold as is, so Help requires their children to be static too, as well as included by default with fixed quantities.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:revenue-management-consultant-certification"
+   ],
+   "concepts": [
+    "kt:product-catalog-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/product-catalog-management.md"
+  },
+  {
+   "id": "sf-003505",
+   "area": "clouds-and-products",
+   "t": "In a configurable bundle, group cardinality sets the minimum and maximum number of components a buyer can pick from a product group.",
+   "f": "In a configurable bundle, local cardinality sets the minimum and maximum number of components a buyer can pick from a product group.",
+   "x": "Group cardinality governs choices across a group, while local cardinality controls one component: whether it is required, included by default and open to quantity changes.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:revenue-management-consultant-certification"
+   ],
+   "concepts": [
+    "kt:product-catalog-management",
+    "kt:product-configurator"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/product-catalog-management.md"
+  },
+  {
+   "id": "sf-003506",
+   "area": "data-cloud-and-ai",
+   "t": "An Einstein Case Classification model needs at least 400 closed cases created in the past six months, with 1,000 or more being ideal.",
+   "f": "An Einstein Case Classification model needs at least 4,000 closed cases created in the past six months, with 10,000 or more being ideal.",
+   "x": "Trailhead sets the minimum at 400 recent closed cases, and each predicted field also needs 400 cases with a value. The false figures are ten times too high.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-case-classification",
+    "kt:case-object"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-case-classification.md"
+  },
+  {
+   "id": "sf-003507",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Case Classification can predict picklist, checkbox and lookup fields, but not Status, Origin or the case owner.",
+   "f": "Einstein Case Classification can predict picklist, checkbox and lookup fields, including Status, Origin and the case owner.",
+   "x": "Help excludes Status, Origin and owner from prediction, along with multi-select picklists. Routing to an owner is handled by assignment rules after values are saved.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-case-classification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-case-classification.md"
+  },
+  {
+   "id": "sf-003508",
+   "area": "data-cloud-and-ai",
+   "t": "The ApplyCaseClassificationRecommendations flow action returns a case with recommendations applied but not saved, so the flow needs an update step.",
+   "f": "The ApplyCaseClassificationRecommendations flow action saves the recommended values to the case itself, so the flow needs no update step.",
+   "x": "The action takes a case ID and returns an in-memory case record. The flow must save it, and should run before any Route Work action with a fault path.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-case-classification",
+    "kt:record-triggered-flow"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-case-classification.md"
+  },
+  {
+   "id": "sf-003509",
+   "area": "data-cloud-and-ai",
+   "t": "Provisioning Einstein Data Prism can take up to 24 hours while it scans the org's metadata and generates missing descriptions.",
+   "f": "Provisioning Einstein Data Prism can take up to 15 minutes while it scans the org's metadata and generates missing descriptions.",
+   "x": "Help says provisioning can take up to 24 hours. The 15-minute figure is how long later edits to descriptions can take to apply.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-data-prism"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-data-prism.md"
+  },
+  {
+   "id": "sf-003510",
+   "area": "data-cloud-and-ai",
+   "t": "Excluding an object in Metadata Studio only stops Einstein Data Prism from using it for grounding; it doesn't restrict access to the data.",
+   "f": "Excluding an object in Metadata Studio blocks all users and AI features from accessing that object's data.",
+   "x": "Exclusion affects only solutions that call the Data Prism API. Object, field and record access settings remain the way to restrict data.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-data-prism"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-data-prism.md"
+  },
+  {
+   "id": "sf-003511",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Data Prism isn't supported in Government Cloud Plus, and Salesforce tells admins not to turn it on there.",
+   "f": "Einstein Data Prism is supported in Government Cloud Plus, where Salesforce turns it on automatically for Agentforce.",
+   "x": "Help explicitly says the feature isn't supported in Government Cloud Plus and shouldn't be enabled. It is automatic only in integrated apps in supported orgs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-data-prism",
+    "kt:government-cloud-plus"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-data-prism.md"
+  },
+  {
+   "id": "sf-003512",
+   "area": "data-model",
+   "t": "The Lightning Experience contact hierarchy view can show at most 15 columns.",
+   "f": "The Lightning Experience contact hierarchy view can show at most 50 columns.",
+   "x": "Salesforce Help caps the contact hierarchy at 15 columns, chosen under Object Manager > Contact > Hierarchy Columns. 50 is well above the limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:contact-hierarchy",
+    "kt:object-manager"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/contact-hierarchy.md"
+  },
+  {
+   "id": "sf-003513",
+   "area": "data-model",
+   "t": "Person accounts can join contact hierarchies only after an admin turns on the Reports To field for them.",
+   "f": "Person accounts join contact hierarchies automatically, because the Reports To field is always available on them.",
+   "x": "The Winter '27 person accounts guide makes Reports To an opt-in setting for person accounts. Once on, people can report to contacts or person accounts.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:contact-hierarchy",
+    "kt:person-accounts"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/contact-hierarchy.md"
+  },
+  {
+   "id": "sf-003514",
+   "area": "data-model",
+   "t": "If a contact page layout was customized before Summer '17, an admin must add the View Contact Hierarchy action to it.",
+   "f": "If a contact page layout was customized after Summer '17, an admin must add the View Contact Hierarchy action to it.",
+   "x": "The action already appears in the Actions menu of layouts unless they were customized before Summer '17. Those older layouts need it added by hand.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:contact-hierarchy",
+    "kt:page-layouts"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/contact-hierarchy.md"
+  },
+  {
+   "id": "sf-003515",
+   "area": "data-model",
+   "t": "Setting a lead's Status to a converted value through the API doesn't convert the lead; that requires a convertLead() call.",
+   "f": "Setting a lead's Status to a converted value through the API converts the lead, creating its account and contact automatically.",
+   "x": "Status is just a picklist backed by LeadStatus. Conversion, which creates the account, contact and optional opportunity, happens only through convertLead().",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:platform-administrator-certification",
+    "kt:sales-cloud-consultant-certification"
+   ],
+   "concepts": [
+    "kt:lead-object",
+    "kt:lead-conversion"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/lead-object.md"
+  },
+  {
+   "id": "sf-003516",
+   "area": "data-model",
+   "t": "When a lead conversion creates an account, contact and opportunity, Change Data Capture sends four events, ending with the lead update.",
+   "f": "When a lead conversion creates an account, contact and opportunity, Change Data Capture sends one lead update event that contains the three new records.",
+   "x": "The CDC guide lists account create, contact create, opportunity create, then lead update in one transaction. The lead update carries the converted IDs, so subscribers can link the records.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:platform-administrator-certification",
+    "kt:sales-cloud-consultant-certification"
+   ],
+   "concepts": [
+    "kt:lead-object",
+    "kt:change-data-capture"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/lead-object.md"
+  },
+  {
+   "id": "sf-003517",
+   "area": "data-model",
+   "t": "A lead's Title field allows 128 characters, but converting the lead to a person account fails if Title holds more than 80.",
+   "f": "A lead's Title field allows 80 characters, and converting the lead to a person account fails if Title holds more than 40.",
+   "x": "The object reference gives Title 128 characters on Lead, yet person account conversion can't carry more than 80. Long titles must be shortened first.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:platform-administrator-certification",
+    "kt:sales-cloud-consultant-certification"
+   ],
+   "concepts": [
+    "kt:lead-object",
+    "kt:person-accounts"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/lead-object.md"
+  },
+  {
+   "id": "sf-003518",
+   "area": "development",
+   "t": "When FormulaEval uses a user-defined Apex class as its context, the class and every member the formula references must be global.",
+   "f": "When FormulaEval uses a user-defined Apex class as its context, the class and every member the formula references must be public.",
+   "x": "The Apex guide requires global access for a class context and its referenced fields, properties and methods. Public isn't enough.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-formula-evaluation",
+    "kt:apex-access-modifiers"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-formula-evaluation.md"
+  },
+  {
+   "id": "sf-003519",
+   "area": "development",
+   "t": "In Apex formula template mode, which uses merge-field syntax instead of & concatenation, the return type must be STRING.",
+   "f": "In Apex formula template mode, which uses merge-field syntax instead of & concatenation, the return type can be any FormulaReturnType value.",
+   "x": "parseAsTemplate() switches on merge-field templates such as {!FirstName} {!LastName}, which always produce text, so the builder requires a STRING return type.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-formula-evaluation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-formula-evaluation.md"
+  },
+  {
+   "id": "sf-003520",
+   "area": "development",
+   "t": "The functions available to formulas evaluated in Apex are the ones offered in validation rules.",
+   "f": "The functions available to formulas evaluated in Apex are the ones offered in flow formula resources.",
+   "x": "The Apex Developer Guide ties the FormulaEval function list to validation rules. Functions from other formula contexts can't be assumed to work.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:apex-formula-evaluation",
+    "kt:validation-rules"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-formula-evaluation.md"
+  },
+  {
+   "id": "sf-003521",
+   "area": "development",
+   "t": "In a light DOM Lightning web component, a stylesheet must be named *.scoped.css to limit its rules to the component's own template.",
+   "f": "In a light DOM Lightning web component, a plain *.css stylesheet is automatically limited to the component's own template.",
+   "x": "Light DOM has no shadow boundary, so a plain CSS file can style elements outside the component. The .scoped.css naming opts in to scoping.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lwc-light-dom"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lwc-light-dom.md"
+  },
+  {
+   "id": "sf-003522",
+   "area": "development",
+   "t": "Lightning Web Security and Lightning Locker don't protect a light DOM component at the top level, so it should be nested inside a shadow DOM component.",
+   "f": "Lightning Web Security protects a light DOM component at the top level, so it doesn't need a shadow DOM ancestor.",
+   "x": "At the top level, code from other namespaces can read a light DOM component's content. A shadow DOM ancestor is what lets the security layer isolate it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lwc-light-dom",
+    "kt:lightning-web-security",
+    "kt:shadow-dom"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lwc-light-dom.md"
+  },
+  {
+   "id": "sf-003523",
+   "area": "development",
+   "t": "Base Lightning components always render in shadow DOM, and Aura components can't use light DOM themselves.",
+   "f": "Base Lightning components render in light DOM when their parent does, and Aura components can opt in to light DOM.",
+   "x": "The LWC guide says base components stay in shadow DOM regardless of the parent. Aura components can't use light DOM but can contain an LWC that does.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:lwc-light-dom",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lwc-light-dom.md"
+  },
+  {
+   "id": "sf-003524",
+   "area": "devops-and-alm",
+   "t": "Salesforce says to opt in to a decomposed metadata type with sf project convert source-behavior, not by editing sourceBehaviorOptions by hand.",
+   "f": "Salesforce says to opt in to a decomposed metadata type by editing sourceBehaviorOptions by hand, and the CLI converts the files on the next retrieve.",
+   "x": "The command both updates sfdx-project.json and converts the existing local files. Editing the setting directly skips that conversion and leaves the project inconsistent.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:decomposed-metadata-types",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/decomposed-metadata-types.md"
+  },
+  {
+   "id": "sf-003525",
+   "area": "devops-and-alm",
+   "t": "The source-behavior conversion command returns an error when the default org uses source tracking, because converting local files breaks tracking.",
+   "f": "The source-behavior conversion command updates source tracking in the default org automatically, so tracked orgs need no extra steps.",
+   "x": "Changing the local layout puts tracking out of sync, so the CLI stops with an expected error. Undoing a conversion also means recreating source-tracking orgs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:decomposed-metadata-types",
+    "kt:source-tracking"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/decomposed-metadata-types.md"
+  },
+  {
+   "id": "sf-003526",
+   "area": "devops-and-alm",
+   "t": "Profiles aren't among the metadata types the Salesforce DX guide lists as decomposable, unlike permission sets.",
+   "f": "Profiles can be decomposed through a beta sourceBehaviorOptions value, just like permission sets.",
+   "x": "The opt-in beta covers permission sets, custom labels, sharing rules, workflows and external service registrations. Profiles stay as whole files and remain a common source of merge conflicts.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:decomposed-metadata-types",
+    "kt:permission-sets"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/decomposed-metadata-types.md"
+  },
+  {
+   "id": "sf-003527",
+   "area": "devops-and-alm",
+   "t": "Converting a managed 1GP version to 2GP needs one created at API version 57 or later, and promoting the converted version needs API version 64 or later.",
+   "f": "Converting a managed 1GP version to 2GP needs one created at API version 64 or later, and promoting the converted version needs API version 57 or later.",
+   "x": "Salesforce lists two separate floors: 57 for the source 1GP version to convert, and the stricter 64 to promote the result. The false statement swaps them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:package-migrations"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/package-migrations.md"
+  },
+  {
+   "id": "sf-003528",
+   "area": "devops-and-alm",
+   "t": "For a family of dependent 1GP packages, Salesforce recommends migrating leaf packages first and working down to the base package.",
+   "f": "For a family of dependent 1GP packages, Salesforce recommends migrating the base package first and working up to the leaf packages.",
+   "x": "A 1GP package can't depend on a 2GP package, so starting with packages nothing depends on keeps the family installable. Migrating the base first is possible but adds complexity.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:package-migrations",
+    "kt:package-dependencies"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/package-migrations.md"
+  },
+  {
+   "id": "sf-003529",
+   "area": "devops-and-alm",
+   "t": "Migrating subscribers with the beta push upgrade and --migrate-to-2gp has a documented limit of 5 subscriber orgs per day.",
+   "f": "Migrating subscribers with the beta push upgrade and --migrate-to-2gp has a documented limit of 500 subscriber orgs per day.",
+   "x": "The migration guide caps push-based migration at 5 orgs a day, which fits Salesforce's advice to roll out in staggered waves, sandboxes first.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:package-migrations",
+    "kt:push-upgrades"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/package-migrations.md"
+  },
+  {
+   "id": "sf-003530",
+   "area": "identity",
+   "t": "A JWE compact serialization has five dot-separated parts, ending with the ciphertext and the authentication tag.",
+   "f": "A JWE compact serialization has three dot-separated parts, ending with the ciphertext and the authentication tag.",
+   "x": "JWE compact form carries the protected header, encrypted key, IV, ciphertext and authentication tag. Three parts is the JWS layout, which doesn't hide its payload.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:json-web-encryption",
+    "kt:json-web-signature"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/json-web-encryption.md"
+  },
+  {
+   "id": "sf-003531",
+   "area": "identity",
+   "t": "For JWE in Apex, the Crypto class supports ECDH-ES key agreement with AES Key Wrap, and documents no RSA-OAEP or dir option.",
+   "f": "For JWE in Apex, the Crypto class supports RSA-OAEP key encryption and dir, and documents no ECDH-ES option.",
+   "x": "The Apex reference covers only ECDH-ES with A128KW, A192KW or A256KW, so partners must agree on that family. RSA-OAEP and direct encryption aren't offered.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:json-web-encryption",
+    "kt:apex-crypto-class"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/json-web-encryption.md"
+  },
+  {
+   "id": "sf-003532",
+   "area": "identity",
+   "t": "RFC 7518 makes A128CBC-HS256 and A256CBC-HS512 Required JWE content encryption algorithms, with A128GCM and A256GCM Recommended.",
+   "f": "RFC 7518 makes A128GCM and A256GCM Required JWE content encryption algorithms, with A128CBC-HS256 and A256CBC-HS512 Recommended.",
+   "x": "The CBC-HMAC pair is the Required baseline for enc values, while the GCM variants are Recommended and the 192-bit ones Optional. The false statement swaps the levels.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:json-web-encryption",
+    "kt:cryptography"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/json-web-encryption.md"
+  },
+  {
+   "id": "sf-003533",
+   "area": "identity",
+   "t": "RFC 4120 says Kerberos hosts must be loosely synchronized, with a clock skew tolerance typically around 5 minutes.",
+   "f": "RFC 4120 says Kerberos hosts must be loosely synchronized, with a clock skew tolerance typically around 60 minutes.",
+   "x": "Authenticators carry timestamps to block replays, so clocks must agree within a small window. RFC 4120 describes about 5 minutes as typical, configurable per server.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:kerberos"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/kerberos.md"
+  },
+  {
+   "id": "sf-003534",
+   "area": "identity",
+   "t": "In the Identity Connect design, Kerberos authenticates the user locally, and Salesforce itself receives the sign-in through SAML.",
+   "f": "In the Identity Connect design, Salesforce validates the user's Kerberos service ticket directly, so no SAML is involved.",
+   "x": "Integrated Windows Authentication covers only the hop between the user and Identity Connect. Identity Connect then passes the result to Salesforce as SAML, and a My Domain is required.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:kerberos",
+    "kt:identity-connect",
+    "kt:saml-2-0"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/kerberos.md"
+  },
+  {
+   "id": "sf-003535",
+   "area": "identity",
+   "t": "MuleSoft's Kerberos Module adds Kerberos (SPNEGO) proxy authentication to the HTTP Connector, not Kerberos authentication to the target API.",
+   "f": "MuleSoft's Kerberos Module adds Kerberos (SPNEGO) authentication to the target API, not to proxies used by the HTTP Connector.",
+   "x": "The module's documentation limits it to authenticating with a proxy. It doesn't perform Kerberos authentication for the HTTP request to the API itself.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:kerberos",
+    "kt:mule-runtime-engine"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/kerberos.md"
+  },
+  {
+   "id": "sf-003536",
+   "area": "integration",
+   "t": "In Microsoft Graph, application permissions let an app act with no user present and can be consented to only by an admin.",
+   "f": "In Microsoft Graph, application permissions let an app act with no user present and can be consented to by any user.",
+   "x": "Application permissions (app roles) reach any data they cover, so only an admin can grant them. Delegated scopes are the ones users can consent to, and they never exceed the user's own access.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:microsoft-graph",
+    "kt:oauth-2-0"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/microsoft-graph.md"
+  },
+  {
+   "id": "sf-003537",
+   "area": "integration",
+   "t": "Microsoft Graph caps write requests at 4 MB, and an oversized request fails with HTTP 413.",
+   "f": "Microsoft Graph caps write requests at 40 MB, and an oversized request fails with HTTP 429.",
+   "x": "Graph rejects requests over 4 MB (some operations allow less) with 413 Payload Too Large. HTTP 429 is the throttling response, not a size error.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:microsoft-graph"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/microsoft-graph.md"
+  },
+  {
+   "id": "sf-003538",
+   "area": "integration",
+   "t": "Microsoft started disabling Exchange Web Services in Exchange Online in October 2026 and plans to finish in April 2027.",
+   "f": "Microsoft started disabling Exchange Web Services in Exchange Online in October 2025 and finished in April 2026.",
+   "x": "The EWS shutdown runs from October 2026 to April 2027, which is why Salesforce Inbox, Lightning Sync and Einstein Activity Capture must move to Graph.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:microsoft-graph",
+    "kt:einstein-activity-capture"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/microsoft-graph.md"
+  },
+  {
+   "id": "sf-003539",
+   "area": "integration",
+   "t": "With Enhanced Email on, emails logged through the Outlook integration are stored as message records; without it, they are stored as tasks.",
+   "f": "With Enhanced Email on, emails logged through the Outlook integration are stored as tasks; without it, they are stored as message records.",
+   "x": "Enhanced Email turns logged mail into standard message records. Orgs without it fall back to saving each logged email as a task.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:outlook-integration",
+    "kt:activity-data-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/outlook-integration.md"
+  },
+  {
+   "id": "sf-003540",
+   "area": "integration",
+   "t": "Salesforce for Outlook is due to retire on January 30, 2027, with the Outlook integration replacing its side panel and Einstein Activity Capture its sync.",
+   "f": "Salesforce for Outlook is due to retire on January 28, 2028, with Lightning Sync replacing its side panel and the Outlook integration its sync.",
+   "x": "Help gives January 30, 2027 for the desktop client's retirement. The Outlook integration takes over the side panel and Einstein Activity Capture takes over syncing; some settings must be rebuilt.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:outlook-integration",
+    "kt:salesforce-for-outlook",
+    "kt:einstein-activity-capture"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/outlook-integration.md"
+  },
+  {
+   "id": "sf-003541",
+   "area": "integration",
+   "t": "For the Outlook integration's move to Nested App Authentication, a Microsoft 365 admin must grant tenant-wide consent, not a Salesforce admin.",
+   "f": "For the Outlook integration's move to Nested App Authentication, a Salesforce admin must grant consent in Setup, with no Microsoft 365 admin action needed.",
+   "x": "Microsoft is replacing legacy Exchange Online tokens, so consent happens in the Microsoft tenant. Without it, users can lose access once the old tokens can't be re-enabled.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:outlook-integration"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/outlook-integration.md"
+  },
+  {
+   "id": "sf-003542",
+   "area": "platform-architecture",
+   "t": "An Apex transaction can process at most 10,000 DML rows, and this cap is the same for synchronous and asynchronous Apex.",
+   "f": "An Apex transaction can process at most 10,000 DML rows synchronously, and the cap doubles to 20,000 for asynchronous Apex.",
+   "x": "Unlike the SOQL query limit, which rises in async, the DML row limit stays at 10,000 in both contexts. Ordinary async code doesn't raise it; Batch Apex resets it per execution.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:platform-developer-certification"
+   ],
+   "concepts": [
+    "kt:dml-statement-limits",
+    "kt:governor-limits"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/dml-statement-limits.md"
   }
  ]
 }

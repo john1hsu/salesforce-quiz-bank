@@ -1,0 +1,18 @@
+id: sf-003513
+product_area: data-model
+true_statement: Person accounts can join contact hierarchies only after an admin turns on the Reports To field for them.
+false_statement: Person accounts join contact hierarchies automatically, because the Reports To field is always available on them.
+explanation: The Winter '27 person accounts guide makes Reports To an opt-in setting for person accounts. Once on, people can report to contacts or person accounts.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/contact-hierarchy.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 3d12185ce3705f7fa18082de3be811b64417033e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:contact-hierarchy
+- kt:person-accounts
+difficulty: 2
+created: '2026-12-17'
+status: active

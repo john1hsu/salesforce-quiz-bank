@@ -1,0 +1,17 @@
+id: sf-003497
+product_area: automation
+true_statement: The message of the flow Post to Chatter action can be up to 10,000 characters long.
+false_statement: The message of the flow Post to Chatter action can be up to 1,000 characters long.
+explanation: The Actions Developer Guide sets the text input's limit at 10,000 characters. 1,000 understates it by a factor of ten.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/post-to-chatter-action.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 0ef51c341e004242a3f88a85af179b42cd4882c8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:post-to-chatter-action
+difficulty: 2
+created: '2026-12-17'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003499
+product_area: automation
+true_statement: A flow can create a rich-text Chatter post with a Create Records element on Feed Item, but such posts can't include mentions.
+false_statement: A flow can create a rich-text Chatter post with a Create Records element on Feed Item, and such posts support mentions with the @[ID] syntax.
+explanation: Setting IsRichText on a Feed Item allows limited HTML formatting, but mentions only work through the standard Post to Chatter action. That trade-off is why the standard action is usually preferred.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/post-to-chatter-action.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 0ef51c341e004242a3f88a85af179b42cd4882c8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:post-to-chatter-action
+- kt:chatter
+difficulty: 3
+created: '2026-12-17'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003530
+product_area: identity
+true_statement: A JWE compact serialization has five dot-separated parts, ending with the ciphertext and the authentication tag.
+false_statement: A JWE compact serialization has three dot-separated parts, ending with the ciphertext and the authentication tag.
+explanation: JWE compact form carries the protected header, encrypted key, IV, ciphertext and authentication tag. Three parts is the JWS layout, which doesn't hide its payload.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/json-web-encryption.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 800679441b7b64eb0233100ae17208a248e23eec
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:json-web-encryption
+- kt:json-web-signature
+difficulty: 1
+created: '2026-12-17'
+status: active

@@ -1,0 +1,17 @@
+id: sf-003541
+product_area: integration
+true_statement: For the Outlook integration's move to Nested App Authentication, a Microsoft 365 admin must grant tenant-wide consent, not a Salesforce admin.
+false_statement: For the Outlook integration's move to Nested App Authentication, a Salesforce admin must grant consent in Setup, with no Microsoft 365 admin action needed.
+explanation: Microsoft is replacing legacy Exchange Online tokens, so consent happens in the Microsoft tenant. Without it, users can lose access once the old tokens can't be re-enabled.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/outlook-integration.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: e6aec814236fbfbcbd14251f808d8b6163779172
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:outlook-integration
+difficulty: 3
+created: '2026-12-17'
+status: active

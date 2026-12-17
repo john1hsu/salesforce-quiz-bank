@@ -1,0 +1,17 @@
+id: sf-003510
+product_area: data-cloud-and-ai
+true_statement: Excluding an object in Metadata Studio only stops Einstein Data Prism from using it for grounding; it doesn't restrict access to the data.
+false_statement: Excluding an object in Metadata Studio blocks all users and AI features from accessing that object's data.
+explanation: Exclusion affects only solutions that call the Data Prism API. Object, field and record access settings remain the way to restrict data.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-data-prism.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 174f220a3aed7cf01447862151aaf00ddd1bdbf0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-data-prism
+difficulty: 2
+created: '2026-12-17'
+status: active

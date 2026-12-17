@@ -1,0 +1,19 @@
+id: sf-003503
+product_area: clouds-and-products
+true_statement: In Product Catalog Management, a product bundle can contain up to 200 lines, counting the root product.
+false_statement: In Product Catalog Management, a product bundle can contain up to 2,000 lines, counting the root product.
+explanation: Salesforce Help lists a 200-line bundle limit that includes the root, with nesting capped at three levels. 2,000 is ten times the documented figure.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/product-catalog-management.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 3cfd539a591399ecd8c190daf5e4a5d35ec9b9bd
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:revenue-management-consultant-certification
+concepts:
+- kt:product-catalog-management
+difficulty: 2
+created: '2026-12-17'
+status: active

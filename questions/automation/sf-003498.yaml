@@ -1,0 +1,18 @@
+id: sf-003498
+product_area: automation
+true_statement: Since Summer '26, Chatter is turned off by default in new Salesforce orgs, so Chatter-based features must be enabled first.
+false_statement: Since Summer '26, Chatter is turned on by default in new Salesforce orgs, while Slack-based Salesforce channels must be enabled first.
+explanation: Chatter became opt-in for new orgs in Summer '26, and its APIs are unavailable while it is off. Salesforce channels, based on Slack, are the ones on by default in several editions.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/post-to-chatter-action.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 0ef51c341e004242a3f88a85af179b42cd4882c8
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:post-to-chatter-action
+- kt:chatter
+difficulty: 2
+created: '2026-12-17'
+status: active

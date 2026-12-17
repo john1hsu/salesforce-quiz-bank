@@ -1,0 +1,18 @@
+id: sf-003479
+product_area: public-sector-and-compliance
+true_statement: Under 36 CFR Part 1236, system and file backups must not serve as a federal agency's electronic recordkeeping system.
+false_statement: Under 36 CFR Part 1236, system and file backups may serve as a federal agency's electronic recordkeeping system if kept for the retention period.
+explanation: Federal rules say backups lack recordkeeping functions such as scheduling and disposition, so they can't count as the recordkeeping system however long they are kept.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/records-management.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 2ce688eec4c9591cb41bf78e2029a751e29d0aba
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:records-management
+- kt:backup-and-recover
+difficulty: 2
+created: '2026-12-17'
+status: active

@@ -1,0 +1,17 @@
+id: sf-003537
+product_area: integration
+true_statement: Microsoft Graph caps write requests at 4 MB, and an oversized request fails with HTTP 413.
+false_statement: Microsoft Graph caps write requests at 40 MB, and an oversized request fails with HTTP 429.
+explanation: Graph rejects requests over 4 MB (some operations allow less) with 413 Payload Too Large. HTTP 429 is the throttling response, not a size error.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/microsoft-graph.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: a3e5fb88547106d0c79bd4ae8cf381dbe62cd585
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:microsoft-graph
+difficulty: 2
+created: '2026-12-17'
+status: active

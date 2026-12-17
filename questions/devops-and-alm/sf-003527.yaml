@@ -1,0 +1,17 @@
+id: sf-003527
+product_area: devops-and-alm
+true_statement: Converting a managed 1GP version to 2GP needs one created at API version 57 or later, and promoting the converted version needs API version 64 or later.
+false_statement: Converting a managed 1GP version to 2GP needs one created at API version 64 or later, and promoting the converted version needs API version 57 or later.
+explanation: 'Salesforce lists two separate floors: 57 for the source 1GP version to convert, and the stricter 64 to promote the result. The false statement swaps them.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/package-migrations.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: c2d320f66411a6eac57c46973ae02eccb80dddc4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:package-migrations
+difficulty: 3
+created: '2026-12-17'
+status: active

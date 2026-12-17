@@ -1,0 +1,18 @@
+id: sf-003523
+product_area: development
+true_statement: Base Lightning components always render in shadow DOM, and Aura components can't use light DOM themselves.
+false_statement: Base Lightning components render in light DOM when their parent does, and Aura components can opt in to light DOM.
+explanation: The LWC guide says base components stay in shadow DOM regardless of the parent. Aura components can't use light DOM but can contain an LWC that does.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lwc-light-dom.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 8cee767a3e726d05851c2a0ae16083f2b802e070
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lwc-light-dom
+- kt:lightning-web-components
+difficulty: 2
+created: '2026-12-17'
+status: active

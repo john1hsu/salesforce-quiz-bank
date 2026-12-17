@@ -1,0 +1,18 @@
+id: sf-003536
+product_area: integration
+true_statement: In Microsoft Graph, application permissions let an app act with no user present and can be consented to only by an admin.
+false_statement: In Microsoft Graph, application permissions let an app act with no user present and can be consented to by any user.
+explanation: Application permissions (app roles) reach any data they cover, so only an admin can grant them. Delegated scopes are the ones users can consent to, and they never exceed the user's own access.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/microsoft-graph.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: a3e5fb88547106d0c79bd4ae8cf381dbe62cd585
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:microsoft-graph
+- kt:oauth-2-0
+difficulty: 2
+created: '2026-12-17'
+status: active

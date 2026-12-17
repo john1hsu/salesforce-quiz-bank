@@ -1,0 +1,19 @@
+id: sf-003522
+product_area: development
+true_statement: Lightning Web Security and Lightning Locker don't protect a light DOM component at the top level, so it should be nested inside a shadow DOM component.
+false_statement: Lightning Web Security protects a light DOM component at the top level, so it doesn't need a shadow DOM ancestor.
+explanation: At the top level, code from other namespaces can read a light DOM component's content. A shadow DOM ancestor is what lets the security layer isolate it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/lwc-light-dom.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 8cee767a3e726d05851c2a0ae16083f2b802e070
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:lwc-light-dom
+- kt:lightning-web-security
+- kt:shadow-dom
+difficulty: 3
+created: '2026-12-17'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003520
+product_area: development
+true_statement: The functions available to formulas evaluated in Apex are the ones offered in validation rules.
+false_statement: The functions available to formulas evaluated in Apex are the ones offered in flow formula resources.
+explanation: The Apex Developer Guide ties the FormulaEval function list to validation rules. Functions from other formula contexts can't be assumed to work.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-formula-evaluation.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: ebc5c62ff132e3cd332bcad4f4dec82f8e915b24
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-formula-evaluation
+- kt:validation-rules
+difficulty: 3
+created: '2026-12-17'
+status: active

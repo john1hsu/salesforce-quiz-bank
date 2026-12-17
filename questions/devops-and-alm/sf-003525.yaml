@@ -1,0 +1,18 @@
+id: sf-003525
+product_area: devops-and-alm
+true_statement: The source-behavior conversion command returns an error when the default org uses source tracking, because converting local files breaks tracking.
+false_statement: The source-behavior conversion command updates source tracking in the default org automatically, so tracked orgs need no extra steps.
+explanation: Changing the local layout puts tracking out of sync, so the CLI stops with an expected error. Undoing a conversion also means recreating source-tracking orgs.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/decomposed-metadata-types.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 4cc1819fcd5ef0b67c4ed09e914efd94b837e130
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:decomposed-metadata-types
+- kt:source-tracking
+difficulty: 3
+created: '2026-12-17'
+status: active

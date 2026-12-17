@@ -1,0 +1,19 @@
+id: sf-003504
+product_area: clouds-and-products
+true_statement: In a static Product Catalog Management bundle, every child must also be static, included by default and have quantity changes turned off.
+false_statement: In a static Product Catalog Management bundle, children can be configurable as long as they are included by default with quantity changes turned off.
+explanation: Static bundles are sold as is, so Help requires their children to be static too, as well as included by default with fixed quantities.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/product-catalog-management.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 3cfd539a591399ecd8c190daf5e4a5d35ec9b9bd
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:revenue-management-consultant-certification
+concepts:
+- kt:product-catalog-management
+difficulty: 2
+created: '2026-12-17'
+status: active

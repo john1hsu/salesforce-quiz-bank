@@ -1,0 +1,18 @@
+id: sf-003506
+product_area: data-cloud-and-ai
+true_statement: An Einstein Case Classification model needs at least 400 closed cases created in the past six months, with 1,000 or more being ideal.
+false_statement: An Einstein Case Classification model needs at least 4,000 closed cases created in the past six months, with 10,000 or more being ideal.
+explanation: Trailhead sets the minimum at 400 recent closed cases, and each predicted field also needs 400 cases with a value. The false figures are ten times too high.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-case-classification.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 2a312fb216f3cf05ca61473b1cab2d4d842271ea
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-case-classification
+- kt:case-object
+difficulty: 2
+created: '2026-12-17'
+status: active

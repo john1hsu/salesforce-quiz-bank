@@ -1,0 +1,18 @@
+id: sf-003495
+product_area: automation
+true_statement: Salesforce Help says a custom list button can send 95 or fewer selected record Ids from a list view to a flow.
+false_statement: Salesforce Help says a custom list button can send 200 or fewer selected record Ids from a list view to a flow.
+explanation: The documented ceiling for the URL-based list button is 95 Ids. That small cap is one reason large-volume changes belong in background automation.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/bulk-screen-flows-from-list-views.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 54f2beb379e5ba7771a956f1d7824bc4d551129c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:bulk-screen-flows-from-list-views
+- kt:custom-buttons-and-links
+difficulty: 2
+created: '2026-12-17'
+status: active

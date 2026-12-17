@@ -1,0 +1,21 @@
+id: sf-003516
+product_area: data-model
+true_statement: When a lead conversion creates an account, contact and opportunity, Change Data Capture sends four events, ending with the lead update.
+false_statement: When a lead conversion creates an account, contact and opportunity, Change Data Capture sends one lead update event that contains the three new records.
+explanation: The CDC guide lists account create, contact create, opportunity create, then lead update in one transaction. The lead update carries the converted IDs, so subscribers can link the records.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/lead-object.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: a8cc09df6e1ab1979cb2a059f8daee9a1f67aff5
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:platform-administrator-certification
+- kt:sales-cloud-consultant-certification
+concepts:
+- kt:lead-object
+- kt:change-data-capture
+difficulty: 3
+created: '2026-12-17'
+status: active

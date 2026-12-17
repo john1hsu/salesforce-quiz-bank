@@ -1,0 +1,18 @@
+id: sf-003496
+product_area: automation
+true_statement: Change sets, the Tooling API and AppExchange packages can't add mass quick actions to a list view button layout.
+false_statement: Change sets can add mass quick actions to a list view button layout, though the Tooling API and AppExchange packages can't.
+explanation: None of the three deployment routes can place a mass quick action on the list view button layout, so a manual setup step is needed in each target org.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/bulk-screen-flows-from-list-views.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 54f2beb379e5ba7771a956f1d7824bc4d551129c
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:bulk-screen-flows-from-list-views
+- kt:quick-actions
+difficulty: 3
+created: '2026-12-17'
+status: active

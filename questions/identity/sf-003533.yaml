@@ -1,0 +1,17 @@
+id: sf-003533
+product_area: identity
+true_statement: RFC 4120 says Kerberos hosts must be loosely synchronized, with a clock skew tolerance typically around 5 minutes.
+false_statement: RFC 4120 says Kerberos hosts must be loosely synchronized, with a clock skew tolerance typically around 60 minutes.
+explanation: Authenticators carry timestamps to block replays, so clocks must agree within a small window. RFC 4120 describes about 5 minutes as typical, configurable per server.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/kerberos.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: f80e3774a9a85fd24760e5682860a3cb542f43e0
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:kerberos
+difficulty: 2
+created: '2026-12-17'
+status: active

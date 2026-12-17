@@ -1,0 +1,18 @@
+id: sf-003535
+product_area: identity
+true_statement: MuleSoft's Kerberos Module adds Kerberos (SPNEGO) proxy authentication to the HTTP Connector, not Kerberos authentication to the target API.
+false_statement: MuleSoft's Kerberos Module adds Kerberos (SPNEGO) authentication to the target API, not to proxies used by the HTTP Connector.
+explanation: The module's documentation limits it to authenticating with a proxy. It doesn't perform Kerberos authentication for the HTTP request to the API itself.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/kerberos.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: f80e3774a9a85fd24760e5682860a3cb542f43e0
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:kerberos
+- kt:mule-runtime-engine
+difficulty: 3
+created: '2026-12-17'
+status: active

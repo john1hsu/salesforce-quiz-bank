@@ -1,0 +1,18 @@
+id: sf-003529
+product_area: devops-and-alm
+true_statement: Migrating subscribers with the beta push upgrade and --migrate-to-2gp has a documented limit of 5 subscriber orgs per day.
+false_statement: Migrating subscribers with the beta push upgrade and --migrate-to-2gp has a documented limit of 500 subscriber orgs per day.
+explanation: The migration guide caps push-based migration at 5 orgs a day, which fits Salesforce's advice to roll out in staggered waves, sandboxes first.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/package-migrations.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: c2d320f66411a6eac57c46973ae02eccb80dddc4
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:package-migrations
+- kt:push-upgrades
+difficulty: 2
+created: '2026-12-17'
+status: active

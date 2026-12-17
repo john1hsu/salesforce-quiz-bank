@@ -1,0 +1,18 @@
+id: sf-003526
+product_area: devops-and-alm
+true_statement: Profiles aren't among the metadata types the Salesforce DX guide lists as decomposable, unlike permission sets.
+false_statement: Profiles can be decomposed through a beta sourceBehaviorOptions value, just like permission sets.
+explanation: The opt-in beta covers permission sets, custom labels, sharing rules, workflows and external service registrations. Profiles stay as whole files and remain a common source of merge conflicts.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/decomposed-metadata-types.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 4cc1819fcd5ef0b67c4ed09e914efd94b837e130
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:decomposed-metadata-types
+- kt:permission-sets
+difficulty: 2
+created: '2026-12-17'
+status: active

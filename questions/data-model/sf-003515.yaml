@@ -1,0 +1,21 @@
+id: sf-003515
+product_area: data-model
+true_statement: Setting a lead's Status to a converted value through the API doesn't convert the lead; that requires a convertLead() call.
+false_statement: Setting a lead's Status to a converted value through the API converts the lead, creating its account and contact automatically.
+explanation: Status is just a picklist backed by LeadStatus. Conversion, which creates the account, contact and optional opportunity, happens only through convertLead().
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/lead-object.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: a8cc09df6e1ab1979cb2a059f8daee9a1f67aff5
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:platform-administrator-certification
+- kt:sales-cloud-consultant-certification
+concepts:
+- kt:lead-object
+- kt:lead-conversion
+difficulty: 2
+created: '2026-12-17'
+status: active

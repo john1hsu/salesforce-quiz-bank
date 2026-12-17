@@ -1,0 +1,19 @@
+id: sf-003483
+product_area: security-and-sharing
+true_statement: An Apex class with @AuraEnabled methods and no sharing keyword already defaults to with sharing.
+false_statement: An Apex class with @AuraEnabled methods and no sharing keyword defaults to without sharing.
+explanation: Salesforce's LWC guide says an @AuraEnabled class with no keyword runs with sharing. That still doesn't enforce object or field permissions, which need user mode or other checks.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/insecure-direct-object-reference.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: b6faee4af235ee982709df3b95c8eaf91c7d854c
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:insecure-direct-object-reference
+- kt:auraenabled-annotation
+- kt:apex-security-with-sharing
+difficulty: 2
+created: '2026-12-17'
+status: active

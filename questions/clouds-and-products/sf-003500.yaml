@@ -1,0 +1,19 @@
+id: sf-003500
+product_area: clouds-and-products
+true_statement: In Engagement Studio, a trigger step counts only prospect activity that happened after the prospect entered the program.
+false_statement: In Engagement Studio, a trigger step also counts prospect activity from before the prospect entered the program.
+explanation: Triggers listen for in-program activity within a window, so a trigger placed first has nothing to evaluate. Rules are the steps that check existing data such as score or grade.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/engagement-studio.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: abf3ef31a1bc7757fb5232865fe2030eee066b06
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:marketing-cloud-account-engagement-specialist-certification
+concepts:
+- kt:engagement-studio
+difficulty: 2
+created: '2026-12-17'
+status: active

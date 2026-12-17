@@ -1,0 +1,18 @@
+id: sf-003531
+product_area: identity
+true_statement: For JWE in Apex, the Crypto class supports ECDH-ES key agreement with AES Key Wrap, and documents no RSA-OAEP or dir option.
+false_statement: For JWE in Apex, the Crypto class supports RSA-OAEP key encryption and dir, and documents no ECDH-ES option.
+explanation: The Apex reference covers only ECDH-ES with A128KW, A192KW or A256KW, so partners must agree on that family. RSA-OAEP and direct encryption aren't offered.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/json-web-encryption.md
+  commit: 1ede5ce44f173d9f4d03d6a68b2fa88a4b120ea5
+  blob: 800679441b7b64eb0233100ae17208a248e23eec
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:json-web-encryption
+- kt:apex-crypto-class
+difficulty: 3
+created: '2026-12-17'
+status: active
