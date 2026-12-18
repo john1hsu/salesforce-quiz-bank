@@ -1,0 +1,18 @@
+id: sf-003555
+product_area: security-and-sharing
+true_statement: A session hijacking event with a browser-fingerprint deviation score of 0.8 or more indicates two different browsers active in one session.
+false_statement: A session hijacking event with a browser-fingerprint deviation score of 0.3 or more indicates two different browsers active in one session.
+explanation: The threshold Salesforce gives for two browsers sharing a session is 0.8. A score as low as 0.3 is well below that cut-off.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/threat-detection.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: c6e9dafee1b6386bf4063db836dfa90cc50acc62
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:threat-detection
+- kt:account-takeover
+difficulty: 2
+created: '2026-12-18'
+status: active

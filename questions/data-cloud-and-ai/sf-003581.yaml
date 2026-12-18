@@ -1,0 +1,17 @@
+id: sf-003581
+product_area: data-cloud-and-ai
+true_statement: Einstein Behavior Scoring stops scoring a prospect once its lifecycle stage becomes Sales Qualified Lead, treating it as converted.
+false_statement: Einstein Behavior Scoring stops scoring a prospect once its lifecycle stage becomes Marketing Qualified Lead, treating it as converted.
+explanation: Conversion is defined by a link to an opportunity or contact role, or by reaching Sales Qualified Lead. A Marketing Qualified Lead is still being nurtured and keeps its score.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-behavior-scoring.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 2b773446dfade00099e9c66b4b499e519373aa24
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-behavior-scoring
+difficulty: 2
+created: '2026-12-18'
+status: active

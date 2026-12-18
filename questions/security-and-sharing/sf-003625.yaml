@@ -1,0 +1,18 @@
+id: sf-003625
+product_area: security-and-sharing
+true_statement: In File Upload and Download Security, the Hybrid behavior downloads Salesforce Files but runs attachments and documents in the browser.
+false_statement: In File Upload and Download Security, the Hybrid behavior runs Salesforce Files in the browser but downloads attachments and documents.
+explanation: Hybrid forces Files to download while letting attachments and documents execute in the browser. Download is the recommended setting because it always downloads, whatever the type.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/file-upload-and-download-security.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 88cfc8f9d4621694879b9d3b044bb4597a0234fb
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:file-upload-and-download-security
+- kt:content-document-model
+difficulty: 3
+created: '2026-12-18'
+status: active

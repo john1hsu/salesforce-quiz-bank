@@ -1,0 +1,19 @@
+id: sf-003599
+product_area: development
+true_statement: A SOQL for loop helps Apex stay under the heap size limit on large queries, at the cost of somewhat more CPU time.
+false_statement: A SOQL for loop helps Apex stay under the CPU time limit on large queries, at the cost of somewhat more heap.
+explanation: Only the current chunk sits in memory, so heap use stays low, but the chunked retrieval uses extra CPU time. The false statement reverses the trade-off.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/soql-for-loops.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: d56f37871b4233d385204141f69017534f42fd5f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:soql-for-loops
+- kt:apex-heap-size-limit
+- kt:apex-cpu-time-limit
+difficulty: 2
+created: '2026-12-18'
+status: active

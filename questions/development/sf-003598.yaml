@@ -1,0 +1,18 @@
+id: sf-003598
+product_area: development
+true_statement: The list form of an Apex SOQL for loop runs its body once per batch of up to 200 sObjects.
+false_statement: The list form of an Apex SOQL for loop runs its body once per batch of up to 2,000 sObjects.
+explanation: Each iteration of the list form receives a chunk of at most 200 records, which is why one DML statement per iteration stays efficient. 2,000 is not the chunk size.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/soql-for-loops.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: d56f37871b4233d385204141f69017534f42fd5f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:soql-for-loops
+- kt:bulkification
+difficulty: 2
+created: '2026-12-18'
+status: active

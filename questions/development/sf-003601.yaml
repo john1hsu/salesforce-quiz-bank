@@ -1,0 +1,17 @@
+id: sf-003601
+product_area: development
+true_statement: SQL for CRM Analytics supports only UNION ALL for combining queries, so duplicate rows are kept.
+false_statement: SQL for CRM Analytics supports only plain UNION for combining queries, so duplicate rows are removed.
+explanation: The dialect accepts UNION ALL but not a de-duplicating UNION, so duplicates survive. Branches also need matching column counts and types.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/sql-for-crm-analytics.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: fc53683b5593fd04639d14c37f1db87c4c98da6f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:sql-for-crm-analytics
+difficulty: 2
+created: '2026-12-18'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003637
+product_area: clouds-and-products
+true_statement: Experience Cloud LWR sites can drop the /s URL segment that Aura sites use.
+false_statement: Experience Cloud Aura sites can drop the /s URL segment that LWR sites use.
+explanation: The /s segment belongs to Aura site URLs, and LWR sites can leave it out. The false statement reverses which framework carries it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/experience-cloud.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 079abb6cf331636b6d4399c098a4a02f6a921a25
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:experience-cloud
+- kt:lightning-web-components
+difficulty: 2
+created: '2026-12-18'
+status: active

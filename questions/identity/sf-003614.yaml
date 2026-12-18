@@ -1,0 +1,18 @@
+id: sf-003614
+product_area: identity
+true_statement: The ExpirationDate field on the PermissionSetAssignment object is available from API version 52.0.
+false_statement: The ExpirationDate field on the PermissionSetAssignment object is available from API version 42.0.
+explanation: Time-boxed assignments are exposed in the API from version 52.0, which supports just-in-time elevation. Version 42.0 is too early.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/privileged-access-management.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 7a8394b090a6eef0a86b0f5953f9b99bf262f65f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:privileged-access-management
+- kt:permission-sets
+difficulty: 3
+created: '2026-12-18'
+status: active

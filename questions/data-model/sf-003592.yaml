@@ -1,0 +1,18 @@
+id: sf-003592
+product_area: data-model
+true_statement: In Lightning Experience, a custom link to an external URL opens in a new browser tab, while a relative path to a record ID opens in the current tab.
+false_statement: In Lightning Experience, a custom link to an external URL opens in the current tab, while a relative path to a record ID opens in a new browser tab.
+explanation: Lightning keeps users inside the app for relative Salesforce paths and sends outside sites to a new tab. The false statement swaps the two behaviours.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/custom-buttons-and-links.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 8744b41fbaf49939bd3c0c37ef3705114ccc5ecf
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:custom-buttons-and-links
+- kt:lightning-experience
+difficulty: 2
+created: '2026-12-18'
+status: active

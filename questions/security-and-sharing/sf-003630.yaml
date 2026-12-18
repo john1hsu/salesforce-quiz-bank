@@ -1,0 +1,19 @@
+id: sf-003630
+product_area: security-and-sharing
+true_statement: A single external account hierarchy holds either partner accounts or customer accounts, never a mix of the two.
+false_statement: A single external account hierarchy can mix partner accounts and customer accounts in the same tree.
+explanation: Each hierarchy has one type, Partner or Customer, and an account can belong to only one active hierarchy. Mixed trees aren't allowed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/external-account-hierarchies.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 115aed604fc11e3cf3af01fd64b0ac913492152a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:external-account-hierarchies
+- kt:partner-community-licenses
+- kt:customer-community-licenses
+difficulty: 2
+created: '2026-12-18'
+status: active

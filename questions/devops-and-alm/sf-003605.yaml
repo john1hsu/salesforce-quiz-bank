@@ -1,0 +1,17 @@
+id: sf-003605
+product_area: devops-and-alm
+true_statement: 'In a GitHub Actions workflow, secrets can''t be referenced directly in an if: condition, so they must be mapped into an environment variable first.'
+false_statement: 'In a GitHub Actions workflow, secrets can''t be passed into a step''s environment variables, so they must be referenced directly in an if: condition.'
+explanation: 'The secrets context isn''t usable directly in if: expressions, which is why the value is mapped into an env variable. Passing secrets into steps as env variables is the normal pattern.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/github-actions.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: e421987e328487f4bc146761fab474969e42007d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:github-actions
+difficulty: 3
+created: '2026-12-18'
+status: active

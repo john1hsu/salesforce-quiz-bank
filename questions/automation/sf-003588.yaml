@@ -1,0 +1,18 @@
+id: sf-003588
+product_area: automation
+true_statement: A Display Text component stays reactive to other screen components only up to 3,900 characters, with formatting such as bold counting toward it.
+false_statement: A Display Text component stays reactive to other screen components only up to 32,000 characters, with formatting such as bold counting toward it.
+explanation: Reactivity in Display Text stops past 3,900 characters, and the rich text markup counts toward that total. 32,000 characters is far beyond the documented limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/display-text-and-image-screen-components.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 905dcfc3ab76dca0028f2fdac88bc88397c98b54
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:display-text-and-image-screen-components
+- kt:reactive-screen-components
+difficulty: 3
+created: '2026-12-18'
+status: active

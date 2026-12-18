@@ -1,0 +1,17 @@
+id: sf-003570
+product_area: clouds-and-products
+true_statement: In Dynamic Revenue Orchestrator, a step with a 24-hour estimated duration and a 1-hour jeopardy threshold is flagged in jeopardy after 23 hours.
+false_statement: In Dynamic Revenue Orchestrator, a step with a 24-hour estimated duration and a 1-hour jeopardy threshold is flagged in jeopardy after 25 hours.
+explanation: The jeopardy threshold is a warning before the SLA is missed, so it is subtracted from the duration. Flagging at 25 hours would come after the SLA had already lapsed.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/dynamic-revenue-orchestrator.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 4da20d9bfa68100e16be6861999d03814e438b2e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dynamic-revenue-orchestrator
+difficulty: 2
+created: '2026-12-18'
+status: active

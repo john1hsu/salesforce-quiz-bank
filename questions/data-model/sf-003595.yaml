@@ -1,0 +1,18 @@
+id: sf-003595
+product_area: data-model
+true_statement: The SOQL fiscal date functions FISCAL_MONTH(), FISCAL_QUARTER() and FISCAL_YEAR() aren't supported once custom fiscal years are enabled.
+false_statement: The SOQL fiscal date functions FISCAL_MONTH(), FISCAL_QUARTER() and FISCAL_YEAR() are supported only once custom fiscal years are enabled.
+explanation: These functions work off a standard fiscal year's start month and stop working when custom fiscal years are turned on. They don't require custom years at all.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/fiscal-years.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 431ab31c6989f1f57915067fc8be8a5ffb4afaf0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:fiscal-years
+- kt:soql
+difficulty: 3
+created: '2026-12-18'
+status: active

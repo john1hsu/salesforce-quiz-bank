@@ -1,0 +1,17 @@
+id: sf-003585
+product_area: data-cloud-and-ai
+true_statement: 'A random forest combines many decision trees: it takes a vote for classification and averages their outputs for regression.'
+false_statement: 'A random forest combines many decision trees: it averages their outputs for classification and takes a vote for regression.'
+explanation: Classification picks a category, so the trees vote; regression predicts a number, so their outputs are averaged. The false statement swaps the two methods.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/machine-learning.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: dfbb35e8dfd1ffc8fbf6ac76359b4a63036268b6
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:machine-learning
+difficulty: 2
+created: '2026-12-18'
+status: active

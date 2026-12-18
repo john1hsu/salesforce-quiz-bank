@@ -1,0 +1,18 @@
+id: sf-003597
+product_area: data-model
+true_statement: A query on the Period object returns no rows in API version 36.0 and earlier, but returns period records from API version 37.0.
+false_statement: A query on the Period object returns no rows in API version 46.0 and earlier, but returns period records from API version 47.0.
+explanation: The change came at API 37.0, so older integrations on 36.0 or below see empty results. The false statement moves the cut-over ten versions later.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/fiscal-years.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 431ab31c6989f1f57915067fc8be8a5ffb4afaf0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:fiscal-years
+- kt:standard-objects
+difficulty: 3
+created: '2026-12-18'
+status: active

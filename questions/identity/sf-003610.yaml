@@ -1,0 +1,19 @@
+id: sf-003610
+product_area: identity
+true_statement: Microsoft Entra ID's Salesforce provisioning connector doesn't use SCIM; it signs in through the SOAP API login() call with an admin's credentials and token.
+false_statement: Microsoft Entra ID's Salesforce provisioning connector uses SCIM 2.0 with an OAuth bearer token instead of the SOAP API login() call.
+explanation: The connector authenticates with a System Administrator's username, password and security token through SOAP login(). That dependency matters because login() is being retired.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/microsoft-entra-id.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 9cf150ff435c43bb167d536811f072f57838c1a9
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:microsoft-entra-id
+- kt:user-provisioning
+- kt:soap-api
+difficulty: 3
+created: '2026-12-18'
+status: active

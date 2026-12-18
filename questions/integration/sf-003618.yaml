@@ -1,0 +1,17 @@
+id: sf-003618
+product_area: integration
+true_statement: In Salesforce for Outlook, one email can be added to several contacts plus one other record, such as an account, case or opportunity.
+false_statement: In Salesforce for Outlook, one email can be added to one contact plus several other records, such as accounts, cases or opportunities.
+explanation: The side panel lets the email relate to many contacts but only a single non-contact record. The false statement reverses which side allows several.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/salesforce-for-outlook.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: b17682e8b91f92ca7888a28f274a5b28f6c0283a
+verified_release: Winter '27
+feature_status: deprecated
+concepts:
+- kt:salesforce-for-outlook
+difficulty: 2
+created: '2026-12-18'
+status: active

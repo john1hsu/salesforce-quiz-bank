@@ -1,0 +1,18 @@
+id: sf-003544
+product_area: platform-architecture
+true_statement: After requesting a TLS certificate in Runtime Admin, the supplied CNAME records must be added within 72 hours.
+false_statement: After requesting a TLS certificate in Runtime Admin, the supplied CNAME records must be added within 7 days.
+explanation: The certificate request gives a 72-hour window to add the CNAME records. Seven days is too long; renewal then stays automatic while the records remain and an environment uses the certificate.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/runtime-admin.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 53fc29fbd31a88584c364ac66cde846e85df61c6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:runtime-admin
+- kt:managed-runtime
+difficulty: 2
+created: '2026-12-18'
+status: active

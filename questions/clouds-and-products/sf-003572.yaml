@@ -1,0 +1,18 @@
+id: sf-003572
+product_area: clouds-and-products
+true_statement: A Dynamic Revenue Orchestrator fulfillment step's scope defaults to once per plan, with once per bundle or per line item as the alternatives.
+false_statement: A Dynamic Revenue Orchestrator fulfillment step's scope defaults to once per line item, with once per plan or per bundle as the alternatives.
+explanation: Plan scope, one step instance per plan, is the default. Bundle or Line Item scope is chosen only when each bundle or line needs its own step.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/dynamic-revenue-orchestrator.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 4da20d9bfa68100e16be6861999d03814e438b2e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dynamic-revenue-orchestrator
+- kt:orders
+difficulty: 2
+created: '2026-12-18'
+status: active

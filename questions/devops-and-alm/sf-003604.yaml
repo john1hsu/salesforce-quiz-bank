@@ -1,0 +1,18 @@
+id: sf-003604
+product_area: devops-and-alm
+true_statement: GitHub Actions jobs run in parallel by default; the needs key makes one job wait for another, and dependents are skipped if it fails.
+false_statement: GitHub Actions jobs run one after another by default; the needs key makes jobs run in parallel, and dependents still run if one fails.
+explanation: Parallel execution is the default, and needs adds ordering between jobs. When a needed job fails, its dependents are skipped unless an if condition overrides that.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/github-actions.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: e421987e328487f4bc146761fab474969e42007d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:github-actions
+- kt:continuous-integration-for-salesforce
+difficulty: 2
+created: '2026-12-18'
+status: active

@@ -1,0 +1,17 @@
+id: sf-003600
+product_area: development
+true_statement: Calling JSON.serialize() on a record inside a SOQL for loop includes only the child records retrieved so far, not the full set.
+false_statement: Calling JSON.serialize() on a record inside a SOQL for loop forces retrieval of the full set of child records before serializing.
+explanation: Because child rows arrive in chunks, serialization sees only what has been fetched at that point. It doesn't trigger a full fetch, so output can be incomplete.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/soql-for-loops.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: d56f37871b4233d385204141f69017534f42fd5f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:soql-for-loops
+difficulty: 3
+created: '2026-12-18'
+status: active

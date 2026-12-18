@@ -1,0 +1,17 @@
+id: sf-003603
+product_area: development
+true_statement: In SQL for CRM Analytics, every computed expression needs an alias, and the server raises an error rather than generating one.
+false_statement: In SQL for CRM Analytics, computed expressions may omit an alias, because the server generates a default one automatically.
+explanation: 'The dialect is strict about aliases: leaving one off a computed column is an error. No default alias is created.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/sql-for-crm-analytics.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: fc53683b5593fd04639d14c37f1db87c4c98da6f
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:sql-for-crm-analytics
+difficulty: 2
+created: '2026-12-18'
+status: active

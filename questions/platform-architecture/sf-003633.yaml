@@ -1,0 +1,19 @@
+id: sf-003633
+product_area: platform-architecture
+true_statement: When Salesforce CPQ creates orders using a quote's Order By field, Salesforce puts the ceiling at 148 orders because each order inserts a calculation job.
+false_statement: When Salesforce CPQ creates orders using a quote's Order By field, Salesforce puts the ceiling at 200 orders because each order inserts a calculation job.
+explanation: Each order's price calculation job spends a DML statement, so the practical cap is 148 orders, and other automation can lower it. 200 would blow past the 150-statement limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/dml-statement-limits.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: c193538239b15fcd4ace3fbc87bd49b610977114
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:platform-developer-certification
+concepts:
+- kt:dml-statement-limits
+difficulty: 3
+created: '2026-12-18'
+status: active

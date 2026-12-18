@@ -1,0 +1,19 @@
+id: sf-003591
+product_area: data-model
+true_statement: Campaign Influence auto-association ignores campaign member status, matching any member who holds a contact role on an open opportunity.
+false_statement: Campaign Influence auto-association counts only members with a Responded status who hold a contact role on an open opportunity.
+explanation: Member status doesn't matter to auto-association; the contact role on an open opportunity is what creates the link. Closed opportunities get no new records.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/campaign-influence.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: b7f66a22d4d90a20b018489f8579c9fb37fd5588
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:campaign-influence
+- kt:contact-roles
+- kt:campaigns-and-campaign-members
+difficulty: 3
+created: '2026-12-18'
+status: active

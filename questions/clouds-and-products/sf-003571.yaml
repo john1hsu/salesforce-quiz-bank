@@ -1,0 +1,17 @@
+id: sf-003571
+product_area: clouds-and-products
+true_statement: A Dynamic Revenue Orchestrator Pause step holds the fulfillment plan until an outside task, such as a work order, finishes.
+false_statement: A Dynamic Revenue Orchestrator Milestone step holds the fulfillment plan until an outside task, such as a work order, finishes.
+explanation: Pause is the step type that waits on outside work. A Milestone is just a marker that tracks dependencies or a group of activities.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/dynamic-revenue-orchestrator.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 4da20d9bfa68100e16be6861999d03814e438b2e
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dynamic-revenue-orchestrator
+difficulty: 2
+created: '2026-12-18'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003615
+product_area: identity
+true_statement: Salesforce's privileged-user training says many organizations review all user access at least every 90 days.
+false_statement: Salesforce's privileged-user training says many organizations review all user access at least every 365 days.
+explanation: The training cites a 90-day review cycle, with inappropriate access removed straight away. A yearly cycle is much less frequent than the practice described.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/privileged-access-management.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 7a8394b090a6eef0a86b0f5953f9b99bf262f65f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:privileged-access-management
+- kt:user-management
+difficulty: 1
+created: '2026-12-18'
+status: active

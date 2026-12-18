@@ -1,0 +1,18 @@
+id: sf-003567
+product_area: automation
+true_statement: A flow Message component of type Success, Warning or Critical causes a screen reader error if it is visible as soon as the screen loads.
+false_statement: A flow Message component of type Informational causes a screen reader error if it is visible as soon as the screen loads.
+explanation: Help says to gate Success, Warning and Critical messages with a visibility condition because they error on load. Informational is the type to use for a message shown when the screen opens.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/message-screen-component.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 8a28b939eb6449825dfc6e1c27ef9cf84293d698
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:message-screen-component
+- kt:digital-accessibility
+difficulty: 3
+created: '2026-12-18'
+status: active

@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 3520,
- "active": 3520,
+ "count": 3614,
+ "active": 3614,
  "questions": [
   {
    "id": "sf-000001",
@@ -60122,6 +60122,1595 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/dml-statement-limits.md"
+  },
+  {
+   "id": "sf-003543",
+   "area": "platform-architecture",
+   "t": "In Runtime Admin, the Marketer project role can manage redirects but can't deploy bundles, read logs or change environment variables.",
+   "f": "In Runtime Admin, the Marketer project role can deploy bundles but can't manage redirects, read logs or change environment variables.",
+   "x": "Marketer is scoped to redirect management only; deploying bundles belongs to the Developer and Admin roles. The false statement swaps which ability the Marketer role holds.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:runtime-admin",
+    "kt:role-based-access-control"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/runtime-admin.md"
+  },
+  {
+   "id": "sf-003544",
+   "area": "platform-architecture",
+   "t": "After requesting a TLS certificate in Runtime Admin, the supplied CNAME records must be added within 72 hours.",
+   "f": "After requesting a TLS certificate in Runtime Admin, the supplied CNAME records must be added within 7 days.",
+   "x": "The certificate request gives a 72-hour window to add the CNAME records. Seven days is too long; renewal then stays automatic while the records remain and an environment uses the certificate.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:runtime-admin",
+    "kt:managed-runtime"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/runtime-admin.md"
+  },
+  {
+   "id": "sf-003545",
+   "area": "platform-architecture",
+   "t": "Clone Redirects in Runtime Admin replaces every redirect in the destination environment instead of merging the two sets.",
+   "f": "Clone Redirects in Runtime Admin merges the source redirects into the destination environment, keeping its existing rules.",
+   "x": "Cloning overwrites the destination's whole redirect list, so existing rules there are lost. It is not a merge, which is why the false statement is wrong.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:runtime-admin"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/runtime-admin.md"
+  },
+  {
+   "id": "sf-003546",
+   "area": "public-sector-and-compliance",
+   "t": "When a GDPR prior consultation finds the processing would break the law, the supervisory authority has up to eight weeks to advise, extendable by six.",
+   "f": "When a GDPR prior consultation finds the processing would break the law, the supervisory authority has up to four weeks to advise, extendable by two.",
+   "x": "Article 36 gives the authority eight weeks for written advice, with a possible six-week extension. Four plus two weeks understates both periods.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:data-protection-impact-assessment",
+    "kt:general-data-protection-regulation"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/data-protection-impact-assessment.md"
+  },
+  {
+   "id": "sf-003547",
+   "area": "public-sector-and-compliance",
+   "t": "The ICO says a project meeting two of the nine EU high-risk indicators, such as scoring and large scale, usually points to a DPIA.",
+   "f": "The ICO says a project meeting four of the nine EU high-risk indicators, such as scoring and large scale, usually points to a DPIA.",
+   "x": "The UK regulator's rule of thumb is two indicators together, and even one can be enough. Four sets the bar too high.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:data-protection-impact-assessment"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/data-protection-impact-assessment.md"
+  },
+  {
+   "id": "sf-003548",
+   "area": "public-sector-and-compliance",
+   "t": "A GDPR DPIA must at minimum describe the processing, assess necessity and proportionality, assess risks to individuals and set out mitigating measures.",
+   "f": "A GDPR DPIA must at minimum describe the processing, assess necessity and proportionality, assess risks to the controller and set out mitigating measures.",
+   "x": "The four required elements focus on risk to the people whose data is processed. A DPIA is about harm to individuals, not the controller's own business risk.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:data-protection-impact-assessment",
+    "kt:risk-management"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/data-protection-impact-assessment.md"
+  },
+  {
+   "id": "sf-003549",
+   "area": "public-sector-and-compliance",
+   "t": "Clause 6 of ISO/IEC 29100 lists eleven privacy principles, running from consent and choice to privacy compliance.",
+   "f": "Clause 6 of ISO/IEC 29100 lists eight privacy principles, running from consent and choice to privacy compliance.",
+   "x": "The framework sets out eleven principles, including collection limitation, data minimization, accountability and information security. Eight is the wrong count.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:iso-iec-29100"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/iso-iec-29100.md"
+  },
+  {
+   "id": "sf-003550",
+   "area": "public-sector-and-compliance",
+   "t": "The 2024 edition of ISO/IEC 29100 renamed the term \"secondary use\" to \"secondary purpose\" as part of a minor revision.",
+   "f": "The 2024 edition of ISO/IEC 29100 renamed the term \"secondary purpose\" to \"secondary use\" as part of a minor revision.",
+   "x": "The second edition swapped the older term secondary use for secondary purpose, alongside adding a normative references clause. The false statement reverses the direction of the rename.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:iso-iec-29100"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/iso-iec-29100.md"
+  },
+  {
+   "id": "sf-003551",
+   "area": "public-sector-and-compliance",
+   "t": "ISO/IEC 29100 is a privacy framework rather than a certifiable standard; ISO/IEC 27701 is the one with auditable management-system requirements.",
+   "f": "ISO/IEC 29100 is a privacy framework rather than a certifiable standard; ISO/IEC 27018 is the one with auditable management-system requirements.",
+   "x": "ISO/IEC 27701 holds the requirements and normative controls for a privacy management system. ISO/IEC 27018 is guidance for public cloud PII processors, not a full management system.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:iso-iec-29100",
+    "kt:iso-iec-27701",
+    "kt:iso-iec-27018"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/iso-iec-29100.md"
+  },
+  {
+   "id": "sf-003552",
+   "area": "security-and-sharing",
+   "t": "Salesforce's Trusted URLs for Redirects checks only the first hop outside Salesforce, so an allowlisted site with its own open redirect can still forward users anywhere.",
+   "f": "Salesforce's Trusted URLs for Redirects checks every hop in a redirect chain, so an allowlisted site with its own open redirect can't forward users anywhere else.",
+   "x": "Only the first external destination is compared with the allowlist. Later hops made by that external site are outside Salesforce's control, so a chained redirect can escape.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:open-redirect",
+    "kt:trusted-urls-for-redirects"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/open-redirect.md"
+  },
+  {
+   "id": "sf-003553",
+   "area": "security-and-sharing",
+   "t": "Untrusted-redirect restrictions on hyperlinks in Long Text Area fields apply only in Salesforce Classic, not in Lightning Experience.",
+   "f": "Untrusted-redirect restrictions on hyperlinks in Long Text Area fields apply only in Lightning Experience, not in Salesforce Classic.",
+   "x": "URL field hyperlinks are checked in both interfaces, but Long Text Area hyperlinks are checked only in Classic. The false statement flips the interface.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:open-redirect",
+    "kt:trusted-urls-for-redirects"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/open-redirect.md"
+  },
+  {
+   "id": "sf-003554",
+   "area": "security-and-sharing",
+   "t": "To prevent open redirects in LWC, Salesforce advises typed navigation such as standard__recordPage over standard__webPage with a dynamic URL.",
+   "f": "To prevent open redirects in LWC, Salesforce advises standard__webPage with a dynamic URL over typed navigation such as standard__recordPage.",
+   "x": "Typed page references point at Salesforce records, objects or nav items and don't take an arbitrary URL. standard__webPage with tainted input is exactly the risky pattern, since NavigationMixin doesn't validate destinations.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:open-redirect",
+    "kt:lightning-navigation-service"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/open-redirect.md"
+  },
+  {
+   "id": "sf-003555",
+   "area": "security-and-sharing",
+   "t": "A session hijacking event with a browser-fingerprint deviation score of 0.8 or more indicates two different browsers active in one session.",
+   "f": "A session hijacking event with a browser-fingerprint deviation score of 0.3 or more indicates two different browsers active in one session.",
+   "x": "The threshold Salesforce gives for two browsers sharing a session is 0.8. A score as low as 0.3 is well below that cut-off.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:threat-detection",
+    "kt:account-takeover"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/threat-detection.md"
+  },
+  {
+   "id": "sf-003556",
+   "area": "security-and-sharing",
+   "t": "Stored Threat Detection events are kept in standard objects for six months, whereas other real-time events are stored in big objects.",
+   "f": "Stored Threat Detection events are kept in big objects for six months, whereas other real-time events are stored in standard objects.",
+   "x": "When storage is turned on in Event Manager, the anomaly events land in standard objects with six-month retention. Other Real-Time Event Monitoring events go to big objects, so the false statement swaps the two.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:threat-detection",
+    "kt:event-monitoring"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/threat-detection.md"
+  },
+  {
+   "id": "sf-003557",
+   "area": "security-and-sharing",
+   "t": "Unlike credential stuffing and session hijacking, a Threat Detection report anomaly gets no automated remediation, so the customer must investigate.",
+   "f": "Unlike credential stuffing and session hijacking, a Threat Detection report anomaly automatically blocks the user's report exports until an admin reviews it.",
+   "x": "Credential stuffing brings an identity challenge and password reset, and session hijacking ends the session and requires MFA. Report anomalies are only flagged; nothing is blocked automatically.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:threat-detection",
+    "kt:data-breach-risk"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/threat-detection.md"
+  },
+  {
+   "id": "sf-003558",
+   "area": "architecture-practice",
+   "t": "The Salesforce Admins team's Admin Skills Kit names 14 core admin skills, from business analysis to attention to detail.",
+   "f": "The Salesforce Admins team's Admin Skills Kit names 8 core admin skills, from business analysis to attention to detail.",
+   "x": "The kit, built from surveys and focus groups, lists 14 core skills such as security management, process automation and communication. Eight is too few.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:platform-administrator-certification"
+   ],
+   "concepts": [
+    "kt:salesforce-administrator"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-administrator.md"
+  },
+  {
+   "id": "sf-003559",
+   "area": "architecture-practice",
+   "t": "Trailhead groups the admin's job into five areas: user management, data management, security, actionable analytics and product management.",
+   "f": "Trailhead groups the admin's job into five areas: user management, data management, security, actionable analytics and Apex development.",
+   "x": "The fifth area is product management: treating the org as a product and preparing users for each release. Admin work is mostly declarative, so Apex development isn't one of the five areas.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:platform-administrator-certification"
+   ],
+   "concepts": [
+    "kt:salesforce-administrator",
+    "kt:user-management",
+    "kt:data-management"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-administrator.md"
+  },
+  {
+   "id": "sf-003560",
+   "area": "architecture-practice",
+   "t": "Salesforce's admin overview suggests 6 months to a year of hands-on experience before taking the Platform Administrator exam.",
+   "f": "Salesforce's admin overview suggests 2 to 3 years of hands-on experience before taking the Platform Administrator exam.",
+   "x": "The recommended preparation for the entry admin credential is six months to a year on the platform. Two to three years overstates what Salesforce suggests.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:platform-administrator-certification"
+   ],
+   "concepts": [
+    "kt:salesforce-administrator",
+    "kt:platform-administrator-certification"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-administrator.md"
+  },
+  {
+   "id": "sf-003561",
+   "area": "architecture-practice",
+   "t": "Salesforce officially relaunched its Architecture Program in October 2025, framed around designing for the Agentic Enterprise.",
+   "f": "Salesforce officially relaunched its Architecture Program in October 2023, framed around designing for the Agentic Enterprise.",
+   "x": "The relaunch post by Christophe Coenraets came in October 2025, after the program had paused. 2023 predates the relaunch and the Agentic Enterprise framing.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-architecture-program"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-architecture-program.md"
+  },
+  {
+   "id": "sf-003562",
+   "area": "architecture-practice",
+   "t": "The Salesforce Architect Digest, published by the Architecture Program, is a monthly newsletter that readers subscribe to through LinkedIn.",
+   "f": "The Salesforce Architect Digest, published by the Architecture Program, is a weekly newsletter that readers subscribe to through LinkedIn.",
+   "x": "The Digest goes out once a month, alongside the Architecture Blog and the Think Like an Architect livestreams. It is not a weekly publication.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-architecture-program"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-architecture-program.md"
+  },
+  {
+   "id": "sf-003563",
+   "area": "architecture-practice",
+   "t": "A recurring request in Architecture Program feedback was for less \"it depends\" and more prescriptive guidance from Salesforce.",
+   "f": "A recurring request in Architecture Program feedback was for fewer prescriptive rules and more open-ended \"it depends\" trade-off discussion.",
+   "x": "Architects asked Salesforce to be more prescriptive, and that input shaped the refreshed decision guide format. The false statement reverses what the community asked for.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-architecture-program",
+    "kt:architect-decision-guides"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-architecture-program.md"
+  },
+  {
+   "id": "sf-003565",
+   "area": "automation",
+   "t": "An image uploaded as a static resource from inside a flow's Display Text component is capped at 2.5 MB.",
+   "f": "An image uploaded as a static resource from inside a flow's Display Text component is capped at 10 MB.",
+   "x": "Uploads made from the Display Text editor are limited to 2.5 MB per image, with resource names up to 80 characters. 10 MB is far above that cap.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:display-text-and-image-screen-components",
+    "kt:static-resources"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/display-text-and-image-screen-components.md"
+  },
+  {
+   "id": "sf-003566",
+   "area": "automation",
+   "t": "If a flow's Display Image component has no alt text, screen readers read out the image's file path instead.",
+   "f": "If a flow's Display Image component has no alt text, screen readers skip the image as purely decorative.",
+   "x": "An empty alt text makes assistive technology announce the file path. To have a decorative image skipped, set the alt text to the empty-string global constant.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:display-text-and-image-screen-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/display-text-and-image-screen-components.md"
+  },
+  {
+   "id": "sf-003567",
+   "area": "automation",
+   "t": "A flow Message component of type Success, Warning or Critical causes a screen reader error if it is visible as soon as the screen loads.",
+   "f": "A flow Message component of type Informational causes a screen reader error if it is visible as soon as the screen loads.",
+   "x": "Help says to gate Success, Warning and Critical messages with a visibility condition because they error on load. Informational is the type to use for a message shown when the screen opens.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:message-screen-component",
+    "kt:digital-accessibility"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/message-screen-component.md"
+  },
+  {
+   "id": "sf-003568",
+   "area": "automation",
+   "t": "The Message screen component for status banners in screen flows arrived in the Spring '26 release.",
+   "f": "The Message screen component for status banners in screen flows arrived in the Spring '24 release.",
+   "x": "Message is a recent addition, released in Spring '26. Before that, admins faked banners with Display Text and conditional visibility.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:message-screen-component",
+    "kt:screen-flow"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/message-screen-component.md"
+  },
+  {
+   "id": "sf-003569",
+   "area": "automation",
+   "t": "To show a same-screen component's value in a flow Message component, the Message Content must reference a formula resource.",
+   "f": "To show a same-screen component's value in a flow Message component, the Message Content must reference the component directly.",
+   "x": "Help directs builders to wrap the other component's value in a formula resource and reference that. Referencing the component directly in Message Content isn't the supported route.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:message-screen-component",
+    "kt:flow-formula-resources",
+    "kt:reactive-screen-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/message-screen-component.md"
+  },
+  {
+   "id": "sf-003570",
+   "area": "clouds-and-products",
+   "t": "In Dynamic Revenue Orchestrator, a step with a 24-hour estimated duration and a 1-hour jeopardy threshold is flagged in jeopardy after 23 hours.",
+   "f": "In Dynamic Revenue Orchestrator, a step with a 24-hour estimated duration and a 1-hour jeopardy threshold is flagged in jeopardy after 25 hours.",
+   "x": "The jeopardy threshold is a warning before the SLA is missed, so it is subtracted from the duration. Flagging at 25 hours would come after the SLA had already lapsed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dynamic-revenue-orchestrator"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/dynamic-revenue-orchestrator.md"
+  },
+  {
+   "id": "sf-003571",
+   "area": "clouds-and-products",
+   "t": "A Dynamic Revenue Orchestrator Pause step holds the fulfillment plan until an outside task, such as a work order, finishes.",
+   "f": "A Dynamic Revenue Orchestrator Milestone step holds the fulfillment plan until an outside task, such as a work order, finishes.",
+   "x": "Pause is the step type that waits on outside work. A Milestone is just a marker that tracks dependencies or a group of activities.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dynamic-revenue-orchestrator"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/dynamic-revenue-orchestrator.md"
+  },
+  {
+   "id": "sf-003572",
+   "area": "clouds-and-products",
+   "t": "A Dynamic Revenue Orchestrator fulfillment step's scope defaults to once per plan, with once per bundle or per line item as the alternatives.",
+   "f": "A Dynamic Revenue Orchestrator fulfillment step's scope defaults to once per line item, with once per plan or per bundle as the alternatives.",
+   "x": "Plan scope, one step instance per plan, is the default. Bundle or Line Item scope is chosen only when each bundle or line needs its own step.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:dynamic-revenue-orchestrator",
+    "kt:orders"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/dynamic-revenue-orchestrator.md"
+  },
+  {
+   "id": "sf-003573",
+   "area": "clouds-and-products",
+   "t": "Energy and Utilities Cloud isn't a billing engine; Trailhead positions it as a layer that connects existing billing, metering and CIS systems.",
+   "f": "Energy and Utilities Cloud is a billing engine; Trailhead positions it as a replacement for existing billing, metering and CIS systems.",
+   "x": "E&U Cloud sits on top of the customer information system and other back-office tools, which stay the system of record for bills and meter data. That is why integration design is central to every project.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:energy-and-utilities-cloud",
+    "kt:mulesoft-anypoint-platform"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/energy-and-utilities-cloud.md"
+  },
+  {
+   "id": "sf-003574",
+   "area": "clouds-and-products",
+   "t": "In Energy and Utilities Cloud, a ServicePoint has a service type of Electricity, Gas or Water and looks up to the Location for the premises.",
+   "f": "In Energy and Utilities Cloud, a ServicePoint has a service type of Electricity, Gas or Water and looks up to the Billing Account for the premises.",
+   "x": "The premises is represented by a Location record, and the service point is the separately metered entry point to it. Billing accounts are a separate part of the data model.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:energy-and-utilities-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/energy-and-utilities-cloud.md"
+  },
+  {
+   "id": "sf-003575",
+   "area": "clouds-and-products",
+   "t": "Salesforce added Clean Energy Program Management to Energy and Utilities Cloud in February 2024 for efficiency, electrification and EV-charging programs.",
+   "f": "Salesforce added Clean Energy Program Management to Net Zero Cloud in February 2024 for efficiency, electrification and EV-charging programs.",
+   "x": "The clean energy program features went into the utilities industry cloud. Net Zero Cloud is a neighbour focused on sustainability reporting, not customer programs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:energy-and-utilities-cloud",
+    "kt:net-zero-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/energy-and-utilities-cloud.md"
+  },
+  {
+   "id": "sf-003576",
+   "area": "clouds-and-products",
+   "t": "Salesforce's launch announcement sets the Revenue Management Consultant exam's passing score at 62%.",
+   "f": "Salesforce's launch announcement sets the Revenue Management Consultant exam's passing score at 72%.",
+   "x": "The announced format is 60 scored questions in 105 minutes with a 62% pass mark. 72% is higher than Salesforce set.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:revenue-management-consultant-certification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/revenue-management-consultant-certification.md"
+  },
+  {
+   "id": "sf-003577",
+   "area": "clouds-and-products",
+   "t": "The Salesforce Certified Revenue Management Consultant credential was launched under the name Revenue Cloud Consultant.",
+   "f": "The Salesforce Certified Revenue Management Consultant credential was launched under the name Salesforce CPQ Specialist.",
+   "x": "It began as Revenue Cloud Consultant and was renamed; both names refer to one certification. It targets Revenue Cloud on core, not the managed-package CPQ product.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:revenue-management-consultant-certification",
+    "kt:revenue-cloud"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/revenue-management-consultant-certification.md"
+  },
+  {
+   "id": "sf-003578",
+   "area": "clouds-and-products",
+   "t": "Salesforce says Revenue Management Consultant candidates generally have two to three years of product-to-cash domain experience.",
+   "f": "Salesforce says Revenue Management Consultant candidates generally have five to seven years of product-to-cash domain experience.",
+   "x": "The announcement describes the typical candidate as having two to three years in product-to-cash plus hands-on platform time. Five to seven years overstates it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:revenue-management-consultant-certification"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/revenue-management-consultant-certification.md"
+  },
+  {
+   "id": "sf-003579",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Behavior Scoring needs at least 6 months of prospect engagement data and at least 20 prospects linked to opportunities.",
+   "f": "Einstein Behavior Scoring needs at least 6 months of prospect engagement data and at least 200 prospects linked to opportunities.",
+   "x": "The considerations page sets the bar at 20 prospects tied to opportunities, alongside six months of engagement data. 200 is ten times the stated minimum.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-behavior-scoring",
+    "kt:marketing-cloud-account-engagement"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-behavior-scoring.md"
+  },
+  {
+   "id": "sf-003580",
+   "area": "data-cloud-and-ai",
+   "t": "Once Einstein Behavior Scoring is running, prospect scores are typically updated every 4 hours.",
+   "f": "Once Einstein Behavior Scoring is running, prospect scores are typically updated once a week.",
+   "x": "Scores refresh about every four hours after the first ones appear, which can take up to 24 hours. A weekly refresh is far slower than documented.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-behavior-scoring"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-behavior-scoring.md"
+  },
+  {
+   "id": "sf-003581",
+   "area": "data-cloud-and-ai",
+   "t": "Einstein Behavior Scoring stops scoring a prospect once its lifecycle stage becomes Sales Qualified Lead, treating it as converted.",
+   "f": "Einstein Behavior Scoring stops scoring a prospect once its lifecycle stage becomes Marketing Qualified Lead, treating it as converted.",
+   "x": "Conversion is defined by a link to an opportunity or contact role, or by reaching Sales Qualified Lead. A Marketing Qualified Lead is still being nurtured and keeps its score.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-behavior-scoring"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-behavior-scoring.md"
+  },
+  {
+   "id": "sf-003582",
+   "area": "data-cloud-and-ai",
+   "t": "If several versions of a Work Summaries prompt template are active, the feature uses the most recently modified active version.",
+   "f": "If several versions of a Work Summaries prompt template are active, the feature uses the earliest activated version.",
+   "x": "Prompt Builder can hold more than one active version, and Work Summaries picks the one modified most recently. It doesn't fall back to the first version activated.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-work-summaries",
+    "kt:prompt-builder"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-work-summaries.md"
+  },
+  {
+   "id": "sf-003583",
+   "area": "data-cloud-and-ai",
+   "t": "By default, Einstein Work Summaries drafts are generated when a conversation ends and the rep reviews them before saving.",
+   "f": "By default, Einstein Work Summaries drafts are generated when a conversation ends and saved automatically without rep review.",
+   "x": "Rep review before saving is the default behaviour; automatic saving is an option admins can choose. The false statement makes the option the default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-work-summaries"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-work-summaries.md"
+  },
+  {
+   "id": "sf-003584",
+   "area": "data-cloud-and-ai",
+   "t": "Reps use Einstein Work Summaries through the Work Summaries User permission set, which comes with the Einstein for Service add-on license.",
+   "f": "Reps use Einstein Work Summaries through the Work Summaries User permission set, which comes with every Service Cloud Enterprise Edition license.",
+   "x": "The permission set is bundled with the Einstein for Service add-on, so admins confirm licensing with their account team. A base Service Cloud license doesn't include it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:einstein-work-summaries",
+    "kt:permission-sets",
+    "kt:service-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/einstein-work-summaries.md"
+  },
+  {
+   "id": "sf-003585",
+   "area": "data-cloud-and-ai",
+   "t": "A random forest combines many decision trees: it takes a vote for classification and averages their outputs for regression.",
+   "f": "A random forest combines many decision trees: it averages their outputs for classification and takes a vote for regression.",
+   "x": "Classification picks a category, so the trees vote; regression predicts a number, so their outputs are averaged. The false statement swaps the two methods.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:machine-learning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/machine-learning.md"
+  },
+  {
+   "id": "sf-003586",
+   "area": "data-cloud-and-ai",
+   "t": "Learning from unlabeled data, with no known answers, is unsupervised learning, which the Salesforce Developers Blog notes is also called clustering.",
+   "f": "Learning from unlabeled data, with no known answers, is supervised learning, which the Salesforce Developers Blog notes is also called clustering.",
+   "x": "Supervised learning needs labeled examples with a verifiable answer, such as whether a lead converted. Finding structure in unlabeled data is the unsupervised kind.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:machine-learning"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/machine-learning.md"
+  },
+  {
+   "id": "sf-003587",
+   "area": "data-cloud-and-ai",
+   "t": "In Data 360 Model Builder, binary classification models report an AUC score from 0 to 1, while regression models report R-squared.",
+   "f": "In Data 360 Model Builder, regression models report an AUC score from 0 to 1, while binary classification models report R-squared.",
+   "x": "AUC measures how well a model separates two classes, so it belongs to binary models. R-squared measures fit for numeric predictions, so it belongs to regression.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:machine-learning",
+    "kt:ai-models"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/machine-learning.md"
+  },
+  {
+   "id": "sf-003588",
+   "area": "automation",
+   "t": "A Display Text component stays reactive to other screen components only up to 3,900 characters, with formatting such as bold counting toward it.",
+   "f": "A Display Text component stays reactive to other screen components only up to 32,000 characters, with formatting such as bold counting toward it.",
+   "x": "Reactivity in Display Text stops past 3,900 characters, and the rich text markup counts toward that total. 32,000 characters is far beyond the documented limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:display-text-and-image-screen-components",
+    "kt:reactive-screen-components"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/display-text-and-image-screen-components.md"
+  },
+  {
+   "id": "sf-003589",
+   "area": "data-model",
+   "t": "Customizable Campaign Influence allows up to 3 custom models in Enterprise Edition and up to 5 in Unlimited Edition.",
+   "f": "Customizable Campaign Influence allows up to 5 custom models in Enterprise Edition and up to 10 in Unlimited Edition.",
+   "x": "The custom model cap is 3 for Professional and Enterprise, 5 for Performance and Unlimited, and 1 for Developer Edition. The false statement inflates both limits.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:campaign-influence"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/campaign-influence.md"
+  },
+  {
+   "id": "sf-003590",
+   "area": "data-model",
+   "t": "Reverting from Customizable Campaign Influence to Campaign Influence 1.0 deletes all existing campaign influence records.",
+   "f": "Reverting from Customizable Campaign Influence to Campaign Influence 1.0 keeps existing campaign influence records as read-only history.",
+   "x": "Switching back to the Classic-only 1.0 version wipes the influence records rather than preserving them. Plan the move carefully, since the data doesn't survive.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:campaign-influence",
+    "kt:salesforce-classic"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/campaign-influence.md"
+  },
+  {
+   "id": "sf-003591",
+   "area": "data-model",
+   "t": "Campaign Influence auto-association ignores campaign member status, matching any member who holds a contact role on an open opportunity.",
+   "f": "Campaign Influence auto-association counts only members with a Responded status who hold a contact role on an open opportunity.",
+   "x": "Member status doesn't matter to auto-association; the contact role on an open opportunity is what creates the link. Closed opportunities get no new records.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:campaign-influence",
+    "kt:contact-roles",
+    "kt:campaigns-and-campaign-members"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/campaign-influence.md"
+  },
+  {
+   "id": "sf-003592",
+   "area": "data-model",
+   "t": "In Lightning Experience, a custom link to an external URL opens in a new browser tab, while a relative path to a record ID opens in the current tab.",
+   "f": "In Lightning Experience, a custom link to an external URL opens in the current tab, while a relative path to a record ID opens in a new browser tab.",
+   "x": "Lightning keeps users inside the app for relative Salesforce paths and sends outside sites to a new tab. The false statement swaps the two behaviours.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:custom-buttons-and-links",
+    "kt:lightning-experience"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/custom-buttons-and-links.md"
+  },
+  {
+   "id": "sf-003593",
+   "area": "data-model",
+   "t": "A Visualforce custom button set to open in a new window defaults to a window height of 600 pixels.",
+   "f": "A Visualforce custom button set to open in a new window defaults to a window height of 800 pixels.",
+   "x": "The window behaviour is configurable, and the default height for a Visualforce button's new window is 600 pixels. 800 is not the default.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:custom-buttons-and-links",
+    "kt:visualforce"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/custom-buttons-and-links.md"
+  },
+  {
+   "id": "sf-003594",
+   "area": "data-model",
+   "t": "Custom buttons for activities are defined separately on the Task and Event objects, not on a shared Activity object.",
+   "f": "Custom buttons for activities are defined once on a shared Activity object and then apply to both tasks and events.",
+   "x": "There's no single Activity object for button definitions; tasks and events each get their own. Defining once for both isn't how Salesforce handles it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:custom-buttons-and-links"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/custom-buttons-and-links.md"
+  },
+  {
+   "id": "sf-003595",
+   "area": "data-model",
+   "t": "The SOQL fiscal date functions FISCAL_MONTH(), FISCAL_QUARTER() and FISCAL_YEAR() aren't supported once custom fiscal years are enabled.",
+   "f": "The SOQL fiscal date functions FISCAL_MONTH(), FISCAL_QUARTER() and FISCAL_YEAR() are supported only once custom fiscal years are enabled.",
+   "x": "These functions work off a standard fiscal year's start month and stop working when custom fiscal years are turned on. They don't require custom years at all.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:fiscal-years",
+    "kt:soql"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/fiscal-years.md"
+  },
+  {
+   "id": "sf-003596",
+   "area": "data-model",
+   "t": "In an org whose standard fiscal year starts in March, the SOQL function FISCAL_MONTH() returns 1 for March and 12 for February.",
+   "f": "In an org whose standard fiscal year starts in March, the SOQL function FISCAL_MONTH() returns 3 for March and 2 for February.",
+   "x": "Fiscal date functions count from the org's fiscal start, so the start month is fiscal month 1. Returning the calendar month numbers would ignore the fiscal setting.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:fiscal-years",
+    "kt:soql"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/fiscal-years.md"
+  },
+  {
+   "id": "sf-003597",
+   "area": "data-model",
+   "t": "A query on the Period object returns no rows in API version 36.0 and earlier, but returns period records from API version 37.0.",
+   "f": "A query on the Period object returns no rows in API version 46.0 and earlier, but returns period records from API version 47.0.",
+   "x": "The change came at API 37.0, so older integrations on 36.0 or below see empty results. The false statement moves the cut-over ten versions later.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:fiscal-years",
+    "kt:standard-objects"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/fiscal-years.md"
+  },
+  {
+   "id": "sf-003598",
+   "area": "development",
+   "t": "The list form of an Apex SOQL for loop runs its body once per batch of up to 200 sObjects.",
+   "f": "The list form of an Apex SOQL for loop runs its body once per batch of up to 2,000 sObjects.",
+   "x": "Each iteration of the list form receives a chunk of at most 200 records, which is why one DML statement per iteration stays efficient. 2,000 is not the chunk size.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:soql-for-loops",
+    "kt:bulkification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/soql-for-loops.md"
+  },
+  {
+   "id": "sf-003599",
+   "area": "development",
+   "t": "A SOQL for loop helps Apex stay under the heap size limit on large queries, at the cost of somewhat more CPU time.",
+   "f": "A SOQL for loop helps Apex stay under the CPU time limit on large queries, at the cost of somewhat more heap.",
+   "x": "Only the current chunk sits in memory, so heap use stays low, but the chunked retrieval uses extra CPU time. The false statement reverses the trade-off.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:soql-for-loops",
+    "kt:apex-heap-size-limit",
+    "kt:apex-cpu-time-limit"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/soql-for-loops.md"
+  },
+  {
+   "id": "sf-003600",
+   "area": "development",
+   "t": "Calling JSON.serialize() on a record inside a SOQL for loop includes only the child records retrieved so far, not the full set.",
+   "f": "Calling JSON.serialize() on a record inside a SOQL for loop forces retrieval of the full set of child records before serializing.",
+   "x": "Because child rows arrive in chunks, serialization sees only what has been fetched at that point. It doesn't trigger a full fetch, so output can be incomplete.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:soql-for-loops"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/soql-for-loops.md"
+  },
+  {
+   "id": "sf-003601",
+   "area": "development",
+   "t": "SQL for CRM Analytics supports only UNION ALL for combining queries, so duplicate rows are kept.",
+   "f": "SQL for CRM Analytics supports only plain UNION for combining queries, so duplicate rows are removed.",
+   "x": "The dialect accepts UNION ALL but not a de-duplicating UNION, so duplicates survive. Branches also need matching column counts and types.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:sql-for-crm-analytics"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/sql-for-crm-analytics.md"
+  },
+  {
+   "id": "sf-003602",
+   "area": "development",
+   "t": "In CRM Analytics, counting an empty dataset returns 0 with SQL but an empty response with SAQL.",
+   "f": "In CRM Analytics, counting an empty dataset returns an empty response with SQL but 0 with SAQL.",
+   "x": "This is one of the small result differences that can break dashboards ported from SAQL to SQL. The false statement swaps which language returns 0.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:sql-for-crm-analytics",
+    "kt:saql"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/sql-for-crm-analytics.md"
+  },
+  {
+   "id": "sf-003603",
+   "area": "development",
+   "t": "In SQL for CRM Analytics, every computed expression needs an alias, and the server raises an error rather than generating one.",
+   "f": "In SQL for CRM Analytics, computed expressions may omit an alias, because the server generates a default one automatically.",
+   "x": "The dialect is strict about aliases: leaving one off a computed column is an error. No default alias is created.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:sql-for-crm-analytics"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/sql-for-crm-analytics.md"
+  },
+  {
+   "id": "sf-003604",
+   "area": "devops-and-alm",
+   "t": "GitHub Actions jobs run in parallel by default; the needs key makes one job wait for another, and dependents are skipped if it fails.",
+   "f": "GitHub Actions jobs run one after another by default; the needs key makes jobs run in parallel, and dependents still run if one fails.",
+   "x": "Parallel execution is the default, and needs adds ordering between jobs. When a needed job fails, its dependents are skipped unless an if condition overrides that.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:github-actions",
+    "kt:continuous-integration-for-salesforce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/github-actions.md"
+  },
+  {
+   "id": "sf-003605",
+   "area": "devops-and-alm",
+   "t": "In a GitHub Actions workflow, secrets can't be referenced directly in an if: condition, so they must be mapped into an environment variable first.",
+   "f": "In a GitHub Actions workflow, secrets can't be passed into a step's environment variables, so they must be referenced directly in an if: condition.",
+   "x": "The secrets context isn't usable directly in if: expressions, which is why the value is mapped into an env variable. Passing secrets into steps as env variables is the normal pattern.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:github-actions"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/github-actions.md"
+  },
+  {
+   "id": "sf-003606",
+   "area": "devops-and-alm",
+   "t": "For Salesforce CI on GitHub Actions, the Code Analyzer guide recommends the JWT bearer flow for enterprise pipelines and an SFDX auth URL for solo or prototype work.",
+   "f": "For Salesforce CI on GitHub Actions, the Code Analyzer guide recommends an SFDX auth URL for enterprise pipelines and the JWT bearer flow for solo or prototype work.",
+   "x": "JWT with a stored private key and integration user is the enterprise option. A single force:// auth URL is the lighter choice for solo developers, prototypes or temporary sandboxes.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:github-actions",
+    "kt:jwt-bearer-flow",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/github-actions.md"
+  },
+  {
+   "id": "sf-003607",
+   "area": "devops-and-alm",
+   "t": "Salesforce's Jenkins setup guide suggests setting SF_AUTOUPDATE_DISABLE=true, because CLI auto-updates can interfere with running jobs.",
+   "f": "Salesforce's Jenkins setup guide suggests setting SF_AUTOUPDATE_DISABLE=false, so the CLI auto-updates before each running job.",
+   "x": "Turning auto-update off keeps the CLI from changing underneath an in-progress build. Letting it update during jobs is the risk the guide warns about.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:jenkins",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/jenkins.md"
+  },
+  {
+   "id": "sf-003608",
+   "area": "devops-and-alm",
+   "t": "The Salesforce DX sample Jenkinsfile sets HOME to the job workspace so each job keeps its own Salesforce CLI auth files.",
+   "f": "The Salesforce DX sample Jenkinsfile sets HOME to a shared server folder so all jobs reuse one set of Salesforce CLI auth files.",
+   "x": "Pointing HOME at the workspace isolates each job's CLI authorizations. Skipping that wrapper is possible but means sharing one login across jobs.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:jenkins",
+    "kt:salesforce-cli"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/jenkins.md"
+  },
+  {
+   "id": "sf-003609",
+   "area": "devops-and-alm",
+   "t": "Jenkins declarative pipeline syntax wraps the work in a pipeline block, while scripted syntax uses node blocks with plain Groovy and optional stages.",
+   "f": "Jenkins scripted pipeline syntax wraps the work in a pipeline block, while declarative syntax uses node blocks with plain Groovy and optional stages.",
+   "x": "Declarative syntax is the structured, easier form built around pipeline, agent, stages and steps. Scripted syntax is the freer Groovy form built on node blocks.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:jenkins",
+    "kt:continuous-integration-for-salesforce"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/jenkins.md"
+  },
+  {
+   "id": "sf-003610",
+   "area": "identity",
+   "t": "Microsoft Entra ID's Salesforce provisioning connector doesn't use SCIM; it signs in through the SOAP API login() call with an admin's credentials and token.",
+   "f": "Microsoft Entra ID's Salesforce provisioning connector uses SCIM 2.0 with an OAuth bearer token instead of the SOAP API login() call.",
+   "x": "The connector authenticates with a System Administrator's username, password and security token through SOAP login(). That dependency matters because login() is being retired.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:microsoft-entra-id",
+    "kt:user-provisioning",
+    "kt:soap-api"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/microsoft-entra-id.md"
+  },
+  {
+   "id": "sf-003611",
+   "area": "identity",
+   "t": "Renaming Azure Active Directory to Microsoft Entra ID in 2023 changed no licensing, pricing, features, login URLs or APIs.",
+   "f": "Renaming Azure Active Directory to Microsoft Entra ID in 2023 required customers to move to new login URLs and API endpoints.",
+   "x": "The rebrand was a name change only, with editions becoming Entra ID Free, P1 and P2. Existing sign-in URLs and APIs kept working.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:microsoft-entra-id"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/microsoft-entra-id.md"
+  },
+  {
+   "id": "sf-003612",
+   "area": "identity",
+   "t": "Salesforce disables the SOAP API login() call by default in orgs created in Winter '26 and later, until an admin enables it.",
+   "f": "Salesforce disables the SOAP API login() call by default in orgs created in Winter '24 and later, until an admin enables it.",
+   "x": "The default-off change applies to orgs created from Winter '26. Integrations such as Entra's provisioning connector need an admin to turn it on in those orgs.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:microsoft-entra-id",
+    "kt:soap-api"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/microsoft-entra-id.md"
+  },
+  {
+   "id": "sf-003613",
+   "area": "identity",
+   "t": "Permission set assignments don't expire by default; an admin must first turn on expiration dates in User Management Settings.",
+   "f": "Permission set assignments expire after 90 days by default unless an admin turns off expiration in User Management Settings.",
+   "x": "Assignments are permanent until removed, and expiry is an opt-in setting. Once it is on, each assignment can get a time frame or a custom end date.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:privileged-access-management",
+    "kt:permission-sets"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/privileged-access-management.md"
+  },
+  {
+   "id": "sf-003614",
+   "area": "identity",
+   "t": "The ExpirationDate field on the PermissionSetAssignment object is available from API version 52.0.",
+   "f": "The ExpirationDate field on the PermissionSetAssignment object is available from API version 42.0.",
+   "x": "Time-boxed assignments are exposed in the API from version 52.0, which supports just-in-time elevation. Version 42.0 is too early.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:privileged-access-management",
+    "kt:permission-sets"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/privileged-access-management.md"
+  },
+  {
+   "id": "sf-003615",
+   "area": "identity",
+   "t": "Salesforce's privileged-user training says many organizations review all user access at least every 90 days.",
+   "f": "Salesforce's privileged-user training says many organizations review all user access at least every 365 days.",
+   "x": "The training cites a 90-day review cycle, with inappropriate access removed straight away. A yearly cycle is much less frequent than the practice described.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:privileged-access-management",
+    "kt:user-management"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/privileged-access-management.md"
+  },
+  {
+   "id": "sf-003616",
+   "area": "integration",
+   "t": "The Salesforce for Outlook side panel shows up to 10 contacts and leads from an email's From, To and Cc fields.",
+   "f": "The Salesforce for Outlook side panel shows up to 50 contacts and leads from an email's From, To and Cc fields.",
+   "x": "The side panel lists at most 10 matching contacts and leads for the selected email or event. 50 overstates the documented cap.",
+   "release": "Winter '27",
+   "featureStatus": "deprecated",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-for-outlook"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/salesforce-for-outlook.md"
+  },
+  {
+   "id": "sf-003617",
+   "area": "integration",
+   "t": "For an active Salesforce for Outlook user, events and tasks sync every 10 minutes, while contacts sync every hour.",
+   "f": "For an active Salesforce for Outlook user, contacts sync every 10 minutes, while events and tasks sync every hour.",
+   "x": "Events and tasks get the faster 10-minute cycle and contacts the hourly one, with both slowing as the user stays idle. The false statement swaps the two.",
+   "release": "Winter '27",
+   "featureStatus": "deprecated",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-for-outlook",
+    "kt:activity-data-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/salesforce-for-outlook.md"
+  },
+  {
+   "id": "sf-003618",
+   "area": "integration",
+   "t": "In Salesforce for Outlook, one email can be added to several contacts plus one other record, such as an account, case or opportunity.",
+   "f": "In Salesforce for Outlook, one email can be added to one contact plus several other records, such as accounts, cases or opportunities.",
+   "x": "The side panel lets the email relate to many contacts but only a single non-contact record. The false statement reverses which side allows several.",
+   "release": "Winter '27",
+   "featureStatus": "deprecated",
+   "certs": [],
+   "concepts": [
+    "kt:salesforce-for-outlook"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/salesforce-for-outlook.md"
+  },
+  {
+   "id": "sf-003619",
+   "area": "platform-architecture",
+   "t": "Moving Apex work from synchronous code to Queueable raises its CPU and heap budgets but leaves the transaction execution time ceiling unchanged.",
+   "f": "Moving Apex work from synchronous code to Queueable raises its CPU and heap budgets and also doubles the transaction execution time ceiling.",
+   "x": "The maximum execution time per Apex transaction is the same for synchronous and asynchronous Apex. Only budgets such as CPU time and heap grow when work goes async.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:maximum-transaction-execution-time",
+    "kt:asynchronous-apex"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/maximum-transaction-execution-time.md"
+  },
+  {
+   "id": "sf-003620",
+   "area": "platform-architecture",
+   "t": "Salesforce introduced the Apex CPU time governor in Winter '14, when it removed the Apex script statement limit.",
+   "f": "Salesforce introduced the Apex CPU time governor in Winter '14, when it removed the long-running transaction timeout.",
+   "x": "The CPU governor replaced the script statement limit and stops runaway code far sooner. The long-running transaction timeout already existed and was kept as a backstop.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:maximum-transaction-execution-time",
+    "kt:apex-cpu-time-limit"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/maximum-transaction-execution-time.md"
+  },
+  {
+   "id": "sf-003621",
+   "area": "platform-architecture",
+   "t": "When the concurrent long-running Apex cap is reached, the terminated requests are recorded in the ConcurrentLongRunningApexLimit event type.",
+   "f": "When the concurrent long-running Apex cap is reached, the terminated requests are recorded in the ApexUnexpectedException event type.",
+   "x": "A dedicated event type logs these terminations, including the request URI, user and allowed maximum. It isn't logged as an unexpected Apex exception.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:maximum-transaction-execution-time",
+    "kt:concurrent-long-running-apex-limit"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/maximum-transaction-execution-time.md"
+  },
+  {
+   "id": "sf-003622",
+   "area": "public-sector-and-compliance",
+   "t": "Section 208 of the E-Government Act of 2002, in Title II, is the provision that makes federal agencies conduct privacy impact assessments.",
+   "f": "Section 301 of the E-Government Act of 2002, in Title III, is the provision that makes federal agencies conduct privacy impact assessments.",
+   "x": "The PIA duty sits in section 208 under Title II. Title III, sections 301 to 305, is the original FISMA on information security.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:e-government-act",
+    "kt:privacy-impact-assessment",
+    "kt:fisma"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/e-government-act.md"
+  },
+  {
+   "id": "sf-003623",
+   "area": "public-sector-and-compliance",
+   "t": "Most provisions of the E-Government Act of 2002 took effect on 17 April 2003, four months after it became law.",
+   "f": "Most provisions of the E-Government Act of 2002 took effect on 1 October 2003, ten months after it became law.",
+   "x": "The Act was signed on 17 December 2002 and most of it took effect on 17 April 2003. October 2003 is the wrong effective date.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:e-government-act"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/e-government-act.md"
+  },
+  {
+   "id": "sf-003624",
+   "area": "public-sector-and-compliance",
+   "t": "OMB memorandum M-03-22, which implemented Section 208 in 2003, is archived and no longer current OMB guidance.",
+   "f": "OMB memorandum M-03-22, which implemented Section 208 in 2003, is still the current OMB guidance and has never been modified.",
+   "x": "The archived page says M-03-22 is no longer current. The Federal Privacy Council lists M-10-23 as modifying it and Circular A-130 as a current resource.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:e-government-act",
+    "kt:privacy-impact-assessment"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/e-government-act.md"
+  },
+  {
+   "id": "sf-003625",
+   "area": "security-and-sharing",
+   "t": "In File Upload and Download Security, the Hybrid behavior downloads Salesforce Files but runs attachments and documents in the browser.",
+   "f": "In File Upload and Download Security, the Hybrid behavior runs Salesforce Files in the browser but downloads attachments and documents.",
+   "x": "Hybrid forces Files to download while letting attachments and documents execute in the browser. Download is the recommended setting because it always downloads, whatever the type.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:file-upload-and-download-security",
+    "kt:content-document-model"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/file-upload-and-download-security.md"
+  },
+  {
+   "id": "sf-003626",
+   "area": "security-and-sharing",
+   "t": "Turning on the setting that blocks HTML uploads as attachments or documents doesn't affect HTML files already stored in the org.",
+   "f": "Turning on the setting that blocks HTML uploads as attachments or documents also deletes HTML files already stored in the org.",
+   "x": "The block applies only to new uploads. Existing HTML files stay, and users opening them get a prompt to open, save or cancel.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:file-upload-and-download-security"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/file-upload-and-download-security.md"
+  },
+  {
+   "id": "sf-003627",
+   "area": "security-and-sharing",
+   "t": "Salesforce always sends the X-Content-Type-Options: nosniff header on file responses, and customers can't turn it off.",
+   "f": "Salesforce sends the X-Content-Type-Options: nosniff header on file responses only after an admin turns it on in Session Settings.",
+   "x": "The nosniff header is always on, so browsers follow the declared Content-Type instead of guessing from the file bytes. There is no setting to enable or disable it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:file-upload-and-download-security",
+    "kt:cross-site-scripting"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/file-upload-and-download-security.md"
+  },
+  {
+   "id": "sf-003628",
+   "area": "security-and-sharing",
+   "t": "An external account hierarchy supports up to five levels; going deeper requires contacting a Salesforce account executive.",
+   "f": "An external account hierarchy supports up to fifteen levels; going deeper requires contacting a Salesforce account executive.",
+   "x": "Salesforce Help sets the depth at five levels for external account hierarchies. Fifteen is three times the documented limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:external-account-hierarchies"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/external-account-hierarchies.md"
+  },
+  {
+   "id": "sf-003629",
+   "area": "security-and-sharing",
+   "t": "Once external account hierarchies are turned on in an org's Digital Experiences settings, the feature can't be turned off again.",
+   "f": "External account hierarchies can be turned on and off at any time in an org's Digital Experiences settings without lasting effect.",
+   "x": "Enabling the feature is permanent for that org, which is one reason to test in a sandbox first. It also rules out account role optimization.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:external-account-hierarchies",
+    "kt:experience-cloud"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/external-account-hierarchies.md"
+  },
+  {
+   "id": "sf-003630",
+   "area": "security-and-sharing",
+   "t": "A single external account hierarchy holds either partner accounts or customer accounts, never a mix of the two.",
+   "f": "A single external account hierarchy can mix partner accounts and customer accounts in the same tree.",
+   "x": "Each hierarchy has one type, Partner or Customer, and an account can belong to only one active hierarchy. Mixed trees aren't allowed.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:external-account-hierarchies",
+    "kt:partner-community-licenses",
+    "kt:customer-community-licenses"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/external-account-hierarchies.md"
+  },
+  {
+   "id": "sf-003631",
+   "area": "platform-architecture",
+   "t": "In Apex tests, each call to System.runAs uses up one DML statement from the transaction's DML statement limit.",
+   "f": "In Apex tests, each call to System.runAs uses up one SOQL query from the transaction's SOQL query limit.",
+   "x": "The governor table lists System.runAs among the calls that consume the DML statement counter. It doesn't draw on the SOQL query limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:platform-developer-certification"
+   ],
+   "concepts": [
+    "kt:dml-statement-limits",
+    "kt:governor-limits"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/dml-statement-limits.md"
+  },
+  {
+   "id": "sf-003632",
+   "area": "platform-architecture",
+   "t": "EventBus.publish counts toward the DML statement limit only for platform events set to publish after commit; publish-immediately events have a separate cap.",
+   "f": "EventBus.publish counts toward the DML statement limit only for platform events set to publish immediately; publish-after-commit events have a separate cap.",
+   "x": "Publish-after-commit events ride the transaction's DML statement budget. Events that publish immediately have their own limit of 150 publish calls.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:platform-developer-certification"
+   ],
+   "concepts": [
+    "kt:dml-statement-limits",
+    "kt:apex-dml"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/dml-statement-limits.md"
+  },
+  {
+   "id": "sf-003633",
+   "area": "platform-architecture",
+   "t": "When Salesforce CPQ creates orders using a quote's Order By field, Salesforce puts the ceiling at 148 orders because each order inserts a calculation job.",
+   "f": "When Salesforce CPQ creates orders using a quote's Order By field, Salesforce puts the ceiling at 200 orders because each order inserts a calculation job.",
+   "x": "Each order's price calculation job spends a DML statement, so the practical cap is 148 orders, and other automation can lower it. 200 would blow past the 150-statement limit.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:platform-developer-certification"
+   ],
+   "concepts": [
+    "kt:dml-statement-limits"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/dml-statement-limits.md"
+  },
+  {
+   "id": "sf-003634",
+   "area": "automation",
+   "t": "A screen flow called as a subflow inherits its caller's running context unless it is set otherwise.",
+   "f": "A screen flow called as a subflow always runs in user context, whatever context its caller runs in.",
+   "x": "User context is the default only for a top-level screen flow. As a subflow, it takes on the parent flow's context unless the builder overrides it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:screen-flow",
+    "kt:salesforce-sharing-model"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/screen-flow.md"
+  },
+  {
+   "id": "sf-003635",
+   "area": "automation",
+   "t": "In a reactive screen flow, mapping a DateTime value into a Time field converts it to GMT, and that conversion persists across screens.",
+   "f": "In a reactive screen flow, mapping a DateTime value into a Time field converts it to the user's local time zone, and that conversion persists across screens.",
+   "x": "The reactivity guidance warns that the Time value ends up in GMT, not local time. Builders need to allow for that offset on later screens.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:screen-flow",
+    "kt:reactive-screen-components"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/screen-flow.md"
+  },
+  {
+   "id": "sf-003636",
+   "area": "automation",
+   "t": "Several ways of launching a screen flow, such as from Lightning pages or actions, depend by default on the Run Flows user permission.",
+   "f": "Several ways of launching a screen flow, such as from Lightning pages or actions, depend by default on the Manage Flows user permission.",
+   "x": "Run Flows is the permission users need to run distributed screen flows, granted through a profile or permission set. Manage Flows is for building and managing flows, not running them.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:screen-flow",
+    "kt:flow-distribution"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/screen-flow.md"
+  },
+  {
+   "id": "sf-003637",
+   "area": "clouds-and-products",
+   "t": "Experience Cloud LWR sites can drop the /s URL segment that Aura sites use.",
+   "f": "Experience Cloud Aura sites can drop the /s URL segment that LWR sites use.",
+   "x": "The /s segment belongs to Aura site URLs, and LWR sites can leave it out. The false statement reverses which framework carries it.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:experience-cloud",
+    "kt:lightning-web-components"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/experience-cloud.md"
   }
  ]
 }

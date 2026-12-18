@@ -1,0 +1,17 @@
+id: sf-003545
+product_area: platform-architecture
+true_statement: Clone Redirects in Runtime Admin replaces every redirect in the destination environment instead of merging the two sets.
+false_statement: Clone Redirects in Runtime Admin merges the source redirects into the destination environment, keeping its existing rules.
+explanation: Cloning overwrites the destination's whole redirect list, so existing rules there are lost. It is not a merge, which is why the false statement is wrong.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/runtime-admin.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 53fc29fbd31a88584c364ac66cde846e85df61c6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:runtime-admin
+difficulty: 2
+created: '2026-12-18'
+status: active

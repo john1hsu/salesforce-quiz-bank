@@ -1,0 +1,18 @@
+id: sf-003635
+product_area: automation
+true_statement: In a reactive screen flow, mapping a DateTime value into a Time field converts it to GMT, and that conversion persists across screens.
+false_statement: In a reactive screen flow, mapping a DateTime value into a Time field converts it to the user's local time zone, and that conversion persists across screens.
+explanation: The reactivity guidance warns that the Time value ends up in GMT, not local time. Builders need to allow for that offset on later screens.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/screen-flow.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: bfb0602acd2f0b6f7c06f42d8d76262a6d48b452
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:screen-flow
+- kt:reactive-screen-components
+difficulty: 3
+created: '2026-12-18'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003554
+product_area: security-and-sharing
+true_statement: To prevent open redirects in LWC, Salesforce advises typed navigation such as standard__recordPage over standard__webPage with a dynamic URL.
+false_statement: To prevent open redirects in LWC, Salesforce advises standard__webPage with a dynamic URL over typed navigation such as standard__recordPage.
+explanation: Typed page references point at Salesforce records, objects or nav items and don't take an arbitrary URL. standard__webPage with tainted input is exactly the risky pattern, since NavigationMixin doesn't validate destinations.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/open-redirect.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 950d1df272da29461069098916037d927c953ac1
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:open-redirect
+- kt:lightning-navigation-service
+difficulty: 2
+created: '2026-12-18'
+status: active

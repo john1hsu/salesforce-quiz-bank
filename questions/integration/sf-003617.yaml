@@ -1,0 +1,18 @@
+id: sf-003617
+product_area: integration
+true_statement: For an active Salesforce for Outlook user, events and tasks sync every 10 minutes, while contacts sync every hour.
+false_statement: For an active Salesforce for Outlook user, contacts sync every 10 minutes, while events and tasks sync every hour.
+explanation: Events and tasks get the faster 10-minute cycle and contacts the hourly one, with both slowing as the user stays idle. The false statement swaps the two.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/salesforce-for-outlook.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: b17682e8b91f92ca7888a28f274a5b28f6c0283a
+verified_release: Winter '27
+feature_status: deprecated
+concepts:
+- kt:salesforce-for-outlook
+- kt:activity-data-model
+difficulty: 2
+created: '2026-12-18'
+status: active

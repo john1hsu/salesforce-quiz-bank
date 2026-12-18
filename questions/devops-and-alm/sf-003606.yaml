@@ -1,0 +1,19 @@
+id: sf-003606
+product_area: devops-and-alm
+true_statement: For Salesforce CI on GitHub Actions, the Code Analyzer guide recommends the JWT bearer flow for enterprise pipelines and an SFDX auth URL for solo or prototype work.
+false_statement: For Salesforce CI on GitHub Actions, the Code Analyzer guide recommends an SFDX auth URL for enterprise pipelines and the JWT bearer flow for solo or prototype work.
+explanation: JWT with a stored private key and integration user is the enterprise option. A single force:// auth URL is the lighter choice for solo developers, prototypes or temporary sandboxes.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/github-actions.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: e421987e328487f4bc146761fab474969e42007d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:github-actions
+- kt:jwt-bearer-flow
+- kt:salesforce-cli
+difficulty: 2
+created: '2026-12-18'
+status: active

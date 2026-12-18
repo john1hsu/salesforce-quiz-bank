@@ -1,0 +1,18 @@
+id: sf-003627
+product_area: security-and-sharing
+true_statement: 'Salesforce always sends the X-Content-Type-Options: nosniff header on file responses, and customers can''t turn it off.'
+false_statement: 'Salesforce sends the X-Content-Type-Options: nosniff header on file responses only after an admin turns it on in Session Settings.'
+explanation: The nosniff header is always on, so browsers follow the declared Content-Type instead of guessing from the file bytes. There is no setting to enable or disable it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/file-upload-and-download-security.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 88cfc8f9d4621694879b9d3b044bb4597a0234fb
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:file-upload-and-download-security
+- kt:cross-site-scripting
+difficulty: 2
+created: '2026-12-18'
+status: active

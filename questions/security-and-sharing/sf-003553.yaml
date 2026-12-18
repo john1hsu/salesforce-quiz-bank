@@ -1,0 +1,18 @@
+id: sf-003553
+product_area: security-and-sharing
+true_statement: Untrusted-redirect restrictions on hyperlinks in Long Text Area fields apply only in Salesforce Classic, not in Lightning Experience.
+false_statement: Untrusted-redirect restrictions on hyperlinks in Long Text Area fields apply only in Lightning Experience, not in Salesforce Classic.
+explanation: URL field hyperlinks are checked in both interfaces, but Long Text Area hyperlinks are checked only in Classic. The false statement flips the interface.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/open-redirect.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 950d1df272da29461069098916037d927c953ac1
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:open-redirect
+- kt:trusted-urls-for-redirects
+difficulty: 3
+created: '2026-12-18'
+status: active

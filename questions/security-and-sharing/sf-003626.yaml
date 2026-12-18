@@ -1,0 +1,17 @@
+id: sf-003626
+product_area: security-and-sharing
+true_statement: Turning on the setting that blocks HTML uploads as attachments or documents doesn't affect HTML files already stored in the org.
+false_statement: Turning on the setting that blocks HTML uploads as attachments or documents also deletes HTML files already stored in the org.
+explanation: The block applies only to new uploads. Existing HTML files stay, and users opening them get a prompt to open, save or cancel.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/file-upload-and-download-security.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 88cfc8f9d4621694879b9d3b044bb4597a0234fb
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:file-upload-and-download-security
+difficulty: 2
+created: '2026-12-18'
+status: active

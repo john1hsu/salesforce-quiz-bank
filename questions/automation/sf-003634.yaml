@@ -1,0 +1,18 @@
+id: sf-003634
+product_area: automation
+true_statement: A screen flow called as a subflow inherits its caller's running context unless it is set otherwise.
+false_statement: A screen flow called as a subflow always runs in user context, whatever context its caller runs in.
+explanation: User context is the default only for a top-level screen flow. As a subflow, it takes on the parent flow's context unless the builder overrides it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/screen-flow.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: bfb0602acd2f0b6f7c06f42d8d76262a6d48b452
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:screen-flow
+- kt:salesforce-sharing-model
+difficulty: 3
+created: '2026-12-18'
+status: active

@@ -1,0 +1,19 @@
+id: sf-003569
+product_area: automation
+true_statement: To show a same-screen component's value in a flow Message component, the Message Content must reference a formula resource.
+false_statement: To show a same-screen component's value in a flow Message component, the Message Content must reference the component directly.
+explanation: Help directs builders to wrap the other component's value in a formula resource and reference that. Referencing the component directly in Message Content isn't the supported route.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/message-screen-component.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 8a28b939eb6449825dfc6e1c27ef9cf84293d698
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:message-screen-component
+- kt:flow-formula-resources
+- kt:reactive-screen-components
+difficulty: 2
+created: '2026-12-18'
+status: active

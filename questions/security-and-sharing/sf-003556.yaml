@@ -1,0 +1,18 @@
+id: sf-003556
+product_area: security-and-sharing
+true_statement: Stored Threat Detection events are kept in standard objects for six months, whereas other real-time events are stored in big objects.
+false_statement: Stored Threat Detection events are kept in big objects for six months, whereas other real-time events are stored in standard objects.
+explanation: When storage is turned on in Event Manager, the anomaly events land in standard objects with six-month retention. Other Real-Time Event Monitoring events go to big objects, so the false statement swaps the two.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/threat-detection.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: c6e9dafee1b6386bf4063db836dfa90cc50acc62
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:threat-detection
+- kt:event-monitoring
+difficulty: 3
+created: '2026-12-18'
+status: active

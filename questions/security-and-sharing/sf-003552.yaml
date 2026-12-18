@@ -1,0 +1,18 @@
+id: sf-003552
+product_area: security-and-sharing
+true_statement: Salesforce's Trusted URLs for Redirects checks only the first hop outside Salesforce, so an allowlisted site with its own open redirect can still forward users anywhere.
+false_statement: Salesforce's Trusted URLs for Redirects checks every hop in a redirect chain, so an allowlisted site with its own open redirect can't forward users anywhere else.
+explanation: Only the first external destination is compared with the allowlist. Later hops made by that external site are outside Salesforce's control, so a chained redirect can escape.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/open-redirect.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 950d1df272da29461069098916037d927c953ac1
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:open-redirect
+- kt:trusted-urls-for-redirects
+difficulty: 3
+created: '2026-12-18'
+status: active

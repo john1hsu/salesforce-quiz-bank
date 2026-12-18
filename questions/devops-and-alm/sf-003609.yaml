@@ -1,0 +1,18 @@
+id: sf-003609
+product_area: devops-and-alm
+true_statement: Jenkins declarative pipeline syntax wraps the work in a pipeline block, while scripted syntax uses node blocks with plain Groovy and optional stages.
+false_statement: Jenkins scripted pipeline syntax wraps the work in a pipeline block, while declarative syntax uses node blocks with plain Groovy and optional stages.
+explanation: Declarative syntax is the structured, easier form built around pipeline, agent, stages and steps. Scripted syntax is the freer Groovy form built on node blocks.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/jenkins.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: e4a9a10dd7d1c1716075420624c36211adb1af82
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:jenkins
+- kt:continuous-integration-for-salesforce
+difficulty: 2
+created: '2026-12-18'
+status: active

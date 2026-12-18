@@ -1,0 +1,20 @@
+id: sf-003631
+product_area: platform-architecture
+true_statement: In Apex tests, each call to System.runAs uses up one DML statement from the transaction's DML statement limit.
+false_statement: In Apex tests, each call to System.runAs uses up one SOQL query from the transaction's SOQL query limit.
+explanation: The governor table lists System.runAs among the calls that consume the DML statement counter. It doesn't draw on the SOQL query limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/dml-statement-limits.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: c193538239b15fcd4ace3fbc87bd49b610977114
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:platform-developer-certification
+concepts:
+- kt:dml-statement-limits
+- kt:governor-limits
+difficulty: 3
+created: '2026-12-18'
+status: active

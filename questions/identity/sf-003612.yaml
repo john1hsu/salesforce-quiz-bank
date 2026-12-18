@@ -1,0 +1,18 @@
+id: sf-003612
+product_area: identity
+true_statement: Salesforce disables the SOAP API login() call by default in orgs created in Winter '26 and later, until an admin enables it.
+false_statement: Salesforce disables the SOAP API login() call by default in orgs created in Winter '24 and later, until an admin enables it.
+explanation: The default-off change applies to orgs created from Winter '26. Integrations such as Entra's provisioning connector need an admin to turn it on in those orgs.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/microsoft-entra-id.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 9cf150ff435c43bb167d536811f072f57838c1a9
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:microsoft-entra-id
+- kt:soap-api
+difficulty: 2
+created: '2026-12-18'
+status: active

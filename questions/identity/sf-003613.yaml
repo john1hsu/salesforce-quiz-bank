@@ -1,0 +1,18 @@
+id: sf-003613
+product_area: identity
+true_statement: Permission set assignments don't expire by default; an admin must first turn on expiration dates in User Management Settings.
+false_statement: Permission set assignments expire after 90 days by default unless an admin turns off expiration in User Management Settings.
+explanation: Assignments are permanent until removed, and expiry is an opt-in setting. Once it is on, each assignment can get a time frame or a custom end date.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/privileged-access-management.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 7a8394b090a6eef0a86b0f5953f9b99bf262f65f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:privileged-access-management
+- kt:permission-sets
+difficulty: 2
+created: '2026-12-18'
+status: active

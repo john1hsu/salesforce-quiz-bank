@@ -1,0 +1,17 @@
+id: sf-003566
+product_area: automation
+true_statement: If a flow's Display Image component has no alt text, screen readers read out the image's file path instead.
+false_statement: If a flow's Display Image component has no alt text, screen readers skip the image as purely decorative.
+explanation: An empty alt text makes assistive technology announce the file path. To have a decorative image skipped, set the alt text to the empty-string global constant.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/display-text-and-image-screen-components.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 905dcfc3ab76dca0028f2fdac88bc88397c98b54
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:display-text-and-image-screen-components
+difficulty: 2
+created: '2026-12-18'
+status: active

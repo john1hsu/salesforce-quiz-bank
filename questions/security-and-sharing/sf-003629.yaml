@@ -1,0 +1,18 @@
+id: sf-003629
+product_area: security-and-sharing
+true_statement: Once external account hierarchies are turned on in an org's Digital Experiences settings, the feature can't be turned off again.
+false_statement: External account hierarchies can be turned on and off at any time in an org's Digital Experiences settings without lasting effect.
+explanation: Enabling the feature is permanent for that org, which is one reason to test in a sandbox first. It also rules out account role optimization.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/external-account-hierarchies.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 115aed604fc11e3cf3af01fd64b0ac913492152a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:external-account-hierarchies
+- kt:experience-cloud
+difficulty: 2
+created: '2026-12-18'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003587
+product_area: data-cloud-and-ai
+true_statement: In Data 360 Model Builder, binary classification models report an AUC score from 0 to 1, while regression models report R-squared.
+false_statement: In Data 360 Model Builder, regression models report an AUC score from 0 to 1, while binary classification models report R-squared.
+explanation: AUC measures how well a model separates two classes, so it belongs to binary models. R-squared measures fit for numeric predictions, so it belongs to regression.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/machine-learning.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: dfbb35e8dfd1ffc8fbf6ac76359b4a63036268b6
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:machine-learning
+- kt:ai-models
+difficulty: 2
+created: '2026-12-18'
+status: active

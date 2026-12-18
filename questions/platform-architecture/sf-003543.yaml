@@ -1,0 +1,18 @@
+id: sf-003543
+product_area: platform-architecture
+true_statement: In Runtime Admin, the Marketer project role can manage redirects but can't deploy bundles, read logs or change environment variables.
+false_statement: In Runtime Admin, the Marketer project role can deploy bundles but can't manage redirects, read logs or change environment variables.
+explanation: Marketer is scoped to redirect management only; deploying bundles belongs to the Developer and Admin roles. The false statement swaps which ability the Marketer role holds.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/runtime-admin.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 53fc29fbd31a88584c364ac66cde846e85df61c6
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:runtime-admin
+- kt:role-based-access-control
+difficulty: 2
+created: '2026-12-18'
+status: active

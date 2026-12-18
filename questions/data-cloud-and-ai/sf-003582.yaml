@@ -1,0 +1,18 @@
+id: sf-003582
+product_area: data-cloud-and-ai
+true_statement: If several versions of a Work Summaries prompt template are active, the feature uses the most recently modified active version.
+false_statement: If several versions of a Work Summaries prompt template are active, the feature uses the earliest activated version.
+explanation: Prompt Builder can hold more than one active version, and Work Summaries picks the one modified most recently. It doesn't fall back to the first version activated.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-work-summaries.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 470e8f3299e1fa78c2f298051362b84a06aadae0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-work-summaries
+- kt:prompt-builder
+difficulty: 3
+created: '2026-12-18'
+status: active

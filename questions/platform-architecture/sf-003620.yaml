@@ -1,0 +1,18 @@
+id: sf-003620
+product_area: platform-architecture
+true_statement: Salesforce introduced the Apex CPU time governor in Winter '14, when it removed the Apex script statement limit.
+false_statement: Salesforce introduced the Apex CPU time governor in Winter '14, when it removed the long-running transaction timeout.
+explanation: The CPU governor replaced the script statement limit and stops runaway code far sooner. The long-running transaction timeout already existed and was kept as a backstop.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/maximum-transaction-execution-time.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 056add3211e6f5738b5379c20ec67753fcdce463
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:maximum-transaction-execution-time
+- kt:apex-cpu-time-limit
+difficulty: 3
+created: '2026-12-18'
+status: active

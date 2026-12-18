@@ -1,0 +1,18 @@
+id: sf-003621
+product_area: platform-architecture
+true_statement: When the concurrent long-running Apex cap is reached, the terminated requests are recorded in the ConcurrentLongRunningApexLimit event type.
+false_statement: When the concurrent long-running Apex cap is reached, the terminated requests are recorded in the ApexUnexpectedException event type.
+explanation: A dedicated event type logs these terminations, including the request URI, user and allowed maximum. It isn't logged as an unexpected Apex exception.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/maximum-transaction-execution-time.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 056add3211e6f5738b5379c20ec67753fcdce463
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:maximum-transaction-execution-time
+- kt:concurrent-long-running-apex-limit
+difficulty: 3
+created: '2026-12-18'
+status: active

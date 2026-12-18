@@ -1,0 +1,20 @@
+id: sf-003632
+product_area: platform-architecture
+true_statement: EventBus.publish counts toward the DML statement limit only for platform events set to publish after commit; publish-immediately events have a separate cap.
+false_statement: EventBus.publish counts toward the DML statement limit only for platform events set to publish immediately; publish-after-commit events have a separate cap.
+explanation: Publish-after-commit events ride the transaction's DML statement budget. Events that publish immediately have their own limit of 150 publish calls.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/dml-statement-limits.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: c193538239b15fcd4ace3fbc87bd49b610977114
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:platform-developer-certification
+concepts:
+- kt:dml-statement-limits
+- kt:apex-dml
+difficulty: 3
+created: '2026-12-18'
+status: active

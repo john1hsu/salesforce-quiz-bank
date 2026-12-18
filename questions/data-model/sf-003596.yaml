@@ -1,0 +1,18 @@
+id: sf-003596
+product_area: data-model
+true_statement: In an org whose standard fiscal year starts in March, the SOQL function FISCAL_MONTH() returns 1 for March and 12 for February.
+false_statement: In an org whose standard fiscal year starts in March, the SOQL function FISCAL_MONTH() returns 3 for March and 2 for February.
+explanation: Fiscal date functions count from the org's fiscal start, so the start month is fiscal month 1. Returning the calendar month numbers would ignore the fiscal setting.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/fiscal-years.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 431ab31c6989f1f57915067fc8be8a5ffb4afaf0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:fiscal-years
+- kt:soql
+difficulty: 2
+created: '2026-12-18'
+status: active

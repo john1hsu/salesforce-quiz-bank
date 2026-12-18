@@ -1,0 +1,17 @@
+id: sf-003611
+product_area: identity
+true_statement: Renaming Azure Active Directory to Microsoft Entra ID in 2023 changed no licensing, pricing, features, login URLs or APIs.
+false_statement: Renaming Azure Active Directory to Microsoft Entra ID in 2023 required customers to move to new login URLs and API endpoints.
+explanation: The rebrand was a name change only, with editions becoming Entra ID Free, P1 and P2. Existing sign-in URLs and APIs kept working.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/microsoft-entra-id.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: 9cf150ff435c43bb167d536811f072f57838c1a9
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:microsoft-entra-id
+difficulty: 1
+created: '2026-12-18'
+status: active

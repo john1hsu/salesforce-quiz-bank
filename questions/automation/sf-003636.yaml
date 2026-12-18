@@ -1,0 +1,18 @@
+id: sf-003636
+product_area: automation
+true_statement: Several ways of launching a screen flow, such as from Lightning pages or actions, depend by default on the Run Flows user permission.
+false_statement: Several ways of launching a screen flow, such as from Lightning pages or actions, depend by default on the Manage Flows user permission.
+explanation: Run Flows is the permission users need to run distributed screen flows, granted through a profile or permission set. Manage Flows is for building and managing flows, not running them.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/screen-flow.md
+  commit: b220f2483f9b00f081d637460b8fbae86a0543f3
+  blob: bfb0602acd2f0b6f7c06f42d8d76262a6d48b452
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:screen-flow
+- kt:flow-distribution
+difficulty: 2
+created: '2026-12-18'
+status: active
