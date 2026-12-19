@@ -1,0 +1,17 @@
+id: sf-003669
+product_area: integration
+true_statement: To halt a running CRM Analytics dataflow or recipe job through the REST API, you send a PATCH with the command stop on the job ID.
+false_statement: To halt a running CRM Analytics dataflow or recipe job through the REST API, you send a DELETE request on the job ID.
+explanation: Jobs are started with a POST to /wave/dataflowjobs using the start command and stopped with a PATCH carrying stop. DELETE is what removes a schedule, not how a running job is halted.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/crm-analytics-rest-api.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: c2b9d2cb7306245efe38000af7214128075b3535
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:crm-analytics-rest-api
+difficulty: 2
+created: '2026-12-19'
+status: active

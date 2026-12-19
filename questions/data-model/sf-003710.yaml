@@ -1,0 +1,18 @@
+id: sf-003710
+product_area: data-model
+true_statement: A junction object can't model a many-to-many self-relationship, because its two master-detail fields can't point at the same master object.
+false_statement: A junction object can model a many-to-many self-relationship, as long as its two master-detail fields use different relationship names.
+explanation: 'Salesforce Help rules out many-to-many self-relationships: both master-detail fields on a junction must target different objects. Giving the fields different names does not lift that restriction.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/junction-object.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 80823f83cc8c2c438742e9f4761426692d81ab19
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:junction-object
+- kt:lookup-vs-master-detail
+difficulty: 2
+created: '2026-12-19'
+status: active

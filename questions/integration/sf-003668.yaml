@@ -1,0 +1,19 @@
+id: sf-003668
+product_area: integration
+true_statement: A POST to the CRM Analytics wave/query resource treats the query as SAQL unless queryLanguage is set to SQL, so SQL sent without it fails with a syntax error.
+false_statement: A POST to the CRM Analytics wave/query resource treats the query as SQL unless queryLanguage is set to SAQL, so SAQL sent without it fails with a syntax error.
+explanation: The optional queryLanguage parameter defaults to SAQL, which is why a SQL query without it is rejected as a syntax error. The false statement gets the default backwards.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/crm-analytics-rest-api.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: c2b9d2cb7306245efe38000af7214128075b3535
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:crm-analytics-rest-api
+- kt:saql
+- kt:sql-for-crm-analytics
+difficulty: 2
+created: '2026-12-19'
+status: active

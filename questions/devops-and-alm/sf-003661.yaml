@@ -1,0 +1,17 @@
+id: sf-003661
+product_area: devops-and-alm
+true_statement: B2C CLI settings resolve from command flags first, then environment variables, then a dw.json file, then instances saved with b2c setup instance.
+false_statement: B2C CLI settings resolve from a dw.json file first, then command flags, then environment variables, then instances saved with b2c setup instance.
+explanation: Flags have the highest precedence and override environment variables, which in turn override dw.json; saved instances and defaults come last. A dw.json file never outranks a flag passed on the command line.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/b2c-cli.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: f2bd11ff5da78b3072cf87f569cbfd389ab51dab
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:b2c-cli
+difficulty: 2
+created: '2026-12-19'
+status: active

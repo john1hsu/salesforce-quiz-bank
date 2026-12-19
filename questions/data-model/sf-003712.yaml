@@ -1,0 +1,18 @@
+id: sf-003712
+product_area: data-model
+true_statement: When both master-detail fields on a junction use the Read/Write sharing setting, editing a junction record needs Read/Write access to both master records.
+false_statement: When both master-detail fields on a junction use the Read/Write sharing setting, editing a junction record needs Read/Write access to the primary master record only.
+explanation: Access to a junction record combines the user's access to both masters with each field's sharing setting, so both masters must be editable. The primary master supplies owner, colour and icon, but it doesn't decide access alone.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/junction-object.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 80823f83cc8c2c438742e9f4761426692d81ab19
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:junction-object
+- kt:salesforce-sharing-model
+difficulty: 2
+created: '2026-12-19'
+status: active

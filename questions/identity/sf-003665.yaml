@@ -1,0 +1,18 @@
+id: sf-003665
+product_area: identity
+true_statement: OpenID Connect Discovery makes jwks_uri a required provider metadata value, and the URL it gives must use HTTPS.
+false_statement: OpenID Connect Discovery makes jwks_uri an optional provider metadata value, and the URL it gives may use plain HTTP.
+explanation: Discovery requires every provider to advertise its key set through jwks_uri and requires that location to be served over HTTPS. The false version wrongly treats the value as optional and allows an unencrypted URL.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/json-web-key-set.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 364cd3381b4dbdc3a09dd5b9e9c8d4be549b539f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:json-web-key-set
+- kt:openid-connect
+difficulty: 2
+created: '2026-12-19'
+status: active

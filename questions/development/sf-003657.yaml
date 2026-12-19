@@ -1,0 +1,17 @@
+id: sf-003657
+product_area: development
+true_statement: A SOQL GROUP BY ROLLUP clause accepts up to three fields, adding subtotal rows and a grand-total row.
+false_statement: A SOQL GROUP BY ROLLUP clause accepts up to five fields, adding subtotal rows and a grand-total row.
+explanation: ROLLUP is capped at three grouping fields; for subtotals on every combination of fields the reference points to GROUP BY CUBE. Five is not the documented maximum.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/soql-aggregate-functions.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 4e7074cd5d036cd1cf7708209fc89231bae1edde
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:soql-aggregate-functions
+difficulty: 2
+created: '2026-12-19'
+status: active

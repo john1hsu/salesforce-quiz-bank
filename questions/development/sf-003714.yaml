@@ -1,0 +1,17 @@
+id: sf-003714
+product_area: development
+true_statement: Because the platform tracks Apex dependencies, a custom field still referenced by active Apex code cannot be deleted.
+false_statement: Because the platform tracks Apex dependencies, a custom field still referenced by active Apex code is deleted and the code is marked invalid.
+explanation: Apex references objects and fields directly and the platform records those dependencies, blocking deletion of anything active code uses. It does not delete the field and flag the class afterwards.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 4aca2723593c462a9a996092ec7e673c62356427
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex
+difficulty: 2
+created: '2026-12-19'
+status: active

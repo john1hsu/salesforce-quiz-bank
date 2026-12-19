@@ -1,0 +1,18 @@
+id: sf-003695
+product_area: security-and-sharing
+true_statement: By Mosca's inequality, traffic captured today will be exposed if the data's required secrecy time plus the migration time exceeds the time until a quantum computer exists.
+false_statement: By Mosca's inequality, traffic captured today will be exposed only if the data's required secrecy time alone exceeds the migration time plus the time until a quantum computer exists.
+explanation: 'Mosca''s inequality is x + y > z: secrecy lifetime plus migration time compared with the time to a quantum computer. The false version moves migration time to the wrong side, which understates the risk.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/harvest-now-decrypt-later.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 93c8f57507c58b3fbde8ac82dd2a674b7bae33de
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:harvest-now-decrypt-later
+- kt:post-quantum-cryptography
+difficulty: 3
+created: '2026-12-19'
+status: active

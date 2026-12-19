@@ -1,0 +1,17 @@
+id: sf-003676
+product_area: integration
+true_statement: Salesforce to Salesforce can't publish formula or roll-up summary fields, so the subscribing org has to recalculate those values itself.
+false_statement: Salesforce to Salesforce publishes formula and roll-up summary fields with their values, so the subscribing org doesn't need to recalculate them.
+explanation: Computed fields such as formulas and roll-up summaries are excluded from what S2S can publish. The receiving org must rebuild that logic locally if it needs the values.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/salesforce-to-salesforce.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 71b7629732c96782cf4c1529c201674c54cbdbda
+verified_release: Winter '27
+feature_status: deprecated
+concepts:
+- kt:salesforce-to-salesforce
+difficulty: 2
+created: '2026-12-19'
+status: active

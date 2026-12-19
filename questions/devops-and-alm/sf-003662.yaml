@@ -1,0 +1,17 @@
+id: sf-003662
+product_area: devops-and-alm
+true_statement: In DORA's five-metric model, failed deployment recovery time is grouped with the throughput metrics rather than the instability metrics.
+false_statement: In DORA's five-metric model, failed deployment recovery time is grouped with the instability metrics rather than the throughput metrics.
+explanation: DORA puts change lead time, deployment frequency and failed deployment recovery time under throughput. Instability holds only change fail rate and deployment rework rate.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/dora-metrics.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: bd69e03330c248b37321ba35b4a14908fc20ebcf
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:dora-metrics
+difficulty: 3
+created: '2026-12-19'
+status: active

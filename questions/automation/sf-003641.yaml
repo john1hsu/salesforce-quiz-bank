@@ -1,0 +1,18 @@
+id: sf-003641
+product_area: automation
+true_statement: The Visual Picker screen component builds its tiles only from plain Choice resources; Record Choice Sets and Picklist Choice Sets aren't supported.
+false_statement: The Visual Picker screen component builds its tiles only from Record Choice Sets; plain Choice resources and Picklist Choice Sets aren't supported.
+explanation: Salesforce's own posts say the Visual Picker doesn't yet support record or picklist choice sets, so it fits a short list of choices typed into the flow. Record Choice Sets are exactly the unsupported source, so a record-driven tile list isn't possible.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/visual-picker-screen-component.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: c5835322c06b8772728c83cabe1703e6712a58aa
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:visual-picker-screen-component
+- kt:flow-choice-resources
+difficulty: 2
+created: '2026-12-19'
+status: active

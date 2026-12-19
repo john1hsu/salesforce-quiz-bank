@@ -1,0 +1,17 @@
+id: sf-003646
+product_area: clouds-and-products
+true_statement: Service Setup Assistant leaves existing support settings alone and may add a Preconfigured suffix to names it creates to avoid clashes.
+false_statement: Service Setup Assistant replaces existing support settings with its own and renames older items with a Legacy suffix to avoid clashes.
+explanation: The assistant skips rather than overwrites existing configuration, giving its own items a Preconfigured suffix when names collide. That is why mature service orgs gain little from it; it never replaces or renames what is already there.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/service-setup-assistant.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 9b8e3e0402e3d119761fbfef880ab247ec526882
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:service-setup-assistant
+difficulty: 2
+created: '2026-12-19'
+status: active

@@ -1,0 +1,17 @@
+id: sf-003671
+product_area: integration
+true_statement: Every DataWeave script imports the dw::Core module automatically, while modules such as dw::core::Strings and dw::Crypto must be imported explicitly.
+false_statement: Every DataWeave script imports the dw::Core, dw::core::Strings and dw::Crypto modules automatically, so no import directive is needed for them.
+explanation: Only dw::Core, which supplies functions like map, reduce and upper, is loaded implicitly. Other modules, including Strings, Arrays, Dates and Crypto, need an import statement in the script header.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/dataweave.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 05369d3c0a781cea897b63ee83650ec71f6e7ab3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dataweave
+difficulty: 2
+created: '2026-12-19'
+status: active

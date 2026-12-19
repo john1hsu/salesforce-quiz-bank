@@ -1,0 +1,18 @@
+id: sf-003699
+product_area: security-and-sharing
+true_statement: Redirects to the same org's URLs, including its previous My Domain URLs, are always allowed, while another org's URL must be on the trusted redirect list.
+false_statement: Redirects to another org's URLs are always allowed, while the same org's previous My Domain URLs must be added to the trusted redirect list.
+explanation: Salesforce trusts the org's own URLs automatically, old My Domain URLs included, and lets cross-org redirects through only when the other org is listed. The false version reverses which destination needs an entry.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/trusted-urls-for-redirects.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: cdb91b5c33c91937da88320acfb6ec69ec82fd46
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:trusted-urls-for-redirects
+- kt:my-domain
+difficulty: 2
+created: '2026-12-19'
+status: active

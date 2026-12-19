@@ -1,0 +1,19 @@
+id: sf-003700
+product_area: security-and-sharing
+true_statement: The redirect block mode setting for Classic defaults to off and can't be enabled at the same time as the redirection warning.
+false_statement: The redirect block mode setting for Classic defaults to on and can be enabled at the same time as the redirection warning.
+explanation: In SecuritySettings, redirectBlockModeEnabled is false by default and is mutually exclusive with redirectionWarning, so an org chooses either to warn or to block. The false version gets both the default and the combination wrong.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/trusted-urls-for-redirects.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: cdb91b5c33c91937da88320acfb6ec69ec82fd46
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:trusted-urls-for-redirects
+- kt:session-settings
+- kt:salesforce-classic
+difficulty: 2
+created: '2026-12-19'
+status: active

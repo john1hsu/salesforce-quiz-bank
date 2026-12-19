@@ -1,0 +1,18 @@
+id: sf-003677
+product_area: platform-architecture
+true_statement: In Lightning Experience, a list view can be sorted by up to five columns at once, each ascending or descending.
+false_statement: In Lightning Experience, a list view can be sorted by up to three columns at once, each ascending or descending.
+explanation: Multi-column sort, available through the Column Sort button, accepts up to five columns and keeps the setting until it is reset. Three columns understates that limit.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/list-views.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 08ebe6f62781df8fa40acffa19365877b5bc7b21
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:list-views
+- kt:lightning-experience
+difficulty: 2
+created: '2026-12-19'
+status: active

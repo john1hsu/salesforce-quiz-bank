@@ -1,0 +1,19 @@
+id: sf-003670
+product_area: integration
+true_statement: The CRM Analytics REST API is built on the Connect REST API and follows its conventions, including OAuth authorization and API versioning.
+false_statement: The CRM Analytics REST API is built on the Tooling API and follows its conventions, including OAuth authorization and API versioning.
+explanation: Salesforce documents the CRM Analytics REST API as a layer on the Connect REST API, so it inherits that API's authorization and versioning rules. The Tooling API is not its foundation.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/crm-analytics-rest-api.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: c2b9d2cb7306245efe38000af7214128075b3535
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:crm-analytics-rest-api
+- kt:connect-api
+- kt:oauth-2-0
+difficulty: 1
+created: '2026-12-19'
+status: active

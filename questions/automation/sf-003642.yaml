@@ -1,0 +1,19 @@
+id: sf-003642
+product_area: automation
+true_statement: A Visual Picker tile's icon is set on the Choice resource itself, so that choice shows the same SLDS icon wherever the flow uses it.
+false_statement: A Visual Picker tile's icon is set on each Visual Picker component, so the same choice can show a different SLDS icon on every screen.
+explanation: Summer '25 added a Customize User Interface section to Choice resources where the SLDS icon is picked, so the icon travels with the choice. The component itself doesn't hold per-screen icon settings for each option.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/visual-picker-screen-component.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: c5835322c06b8772728c83cabe1703e6712a58aa
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:visual-picker-screen-component
+- kt:flow-choice-resources
+- kt:salesforce-lightning-design-system
+difficulty: 2
+created: '2026-12-19'
+status: active

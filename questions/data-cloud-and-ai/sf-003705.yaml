@@ -1,0 +1,18 @@
+id: sf-003705
+product_area: data-cloud-and-ai
+true_statement: Data 360 streaming ingestion loads data in micro-batches every one to three minutes, between sub-second CDC-based real-time ingestion and scheduled batch.
+false_statement: Data 360 streaming ingestion loads data in micro-batches every 15 to 30 minutes, between sub-second CDC-based real-time ingestion and scheduled batch.
+explanation: Salesforce's interoperability guide places streaming ingestion at one-to-three-minute micro-batches. Real-time ingestion is faster and dearer, and batch is scheduled and cheapest; 15 to 30 minutes is not the streaming cadence.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-cloud.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 93d16c9ce064e1c662c5c3d91e16074c808f5dba
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-cloud
+- kt:change-data-capture
+difficulty: 2
+created: '2026-12-19'
+status: active

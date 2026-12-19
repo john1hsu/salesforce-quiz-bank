@@ -1,0 +1,18 @@
+id: sf-003697
+product_area: security-and-sharing
+true_statement: Europol suggests AES-256 where possible because Grover's algorithm weakens symmetric ciphers without fundamentally breaking them.
+false_statement: Europol suggests AES-256 where possible because Shor's algorithm weakens symmetric ciphers without fundamentally breaking them.
+explanation: Grover's algorithm speeds up brute-force search against symmetric keys, so longer keys like AES-256 compensate. Shor's algorithm is the one that breaks RSA and elliptic-curve public-key cryptography, not symmetric ciphers.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/harvest-now-decrypt-later.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 93c8f57507c58b3fbde8ac82dd2a674b7bae33de
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:harvest-now-decrypt-later
+- kt:cryptography
+difficulty: 2
+created: '2026-12-19'
+status: active

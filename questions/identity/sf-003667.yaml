@@ -1,0 +1,18 @@
+id: sf-003667
+product_area: identity
+true_statement: A newly created SLAS tenant's JWKS endpoint typically returns 2 keys, and after the first key rotation it returns 3 keys.
+false_statement: A newly created SLAS tenant's JWKS endpoint typically returns 1 key, and after the first key rotation it returns 2 keys.
+explanation: Salesforce documents that a new SLAS tenant starts with two published keys and carries three once its first rotation has happened. The false counts are each one too low, which would mislead anyone sizing a key cache or a kid lookup.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/identity/json-web-key-set.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 364cd3381b4dbdc3a09dd5b9e9c8d4be549b539f
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:json-web-key-set
+- kt:shopper-login-and-api-access-service
+difficulty: 2
+created: '2026-12-19'
+status: active

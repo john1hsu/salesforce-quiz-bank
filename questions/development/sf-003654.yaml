@@ -1,0 +1,17 @@
+id: sf-003654
+product_area: development
+true_statement: In the Apex Dom classes, the text inside an element is its own TEXT child node, so a document holds more nodes than elements.
+false_statement: In the Apex Dom classes, the text inside an element is stored on the ELEMENT node itself, so a document holds as many nodes as elements.
+explanation: Dom.XmlNode separates element and text nodes, so each element's text becomes a separate child node of type TEXT. Traversal code that assumes text lives on the element node will miscount nodes.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-xml-processing.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 4f38599810bfa1dca29d452ded6c74f77cc9c708
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-xml-processing
+difficulty: 2
+created: '2026-12-19'
+status: active

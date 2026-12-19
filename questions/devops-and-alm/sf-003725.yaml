@@ -1,0 +1,19 @@
+id: sf-003725
+product_area: devops-and-alm
+true_statement: In Professional and Database.com editions, sandbox source tracking can be turned on only per sandbox, and it must be re-enabled after each refresh.
+false_statement: In Professional and Database.com editions, sandbox source tracking can be turned on only through the Dev Hub org-wide setting, which survives each refresh.
+explanation: The org-wide Dev Hub option is limited to Enterprise, Performance and Unlimited editions, so other editions use the per-sandbox setting. That per-sandbox switch is lost on refresh and has to be turned on again.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/source-tracking.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: cf1481d354b46fe617d7170f3412b5f1983be881
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:source-tracking
+- kt:dev-hub
+- kt:sandbox-types
+difficulty: 3
+created: '2026-12-19'
+status: active

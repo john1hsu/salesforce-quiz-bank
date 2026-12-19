@@ -1,0 +1,18 @@
+id: sf-003683
+product_area: public-sector-and-compliance
+true_statement: OMB memo M-23-02 told federal agencies to submit a cryptographic inventory by May 4, 2023 and every year after that until 2035.
+false_statement: OMB memo M-23-02 told federal agencies to submit a cryptographic inventory by May 4, 2023 and every year after that until 2030.
+explanation: M-23-02 set May 4, 2023 as the first inventory deadline and made the submission annual through 2035. The false version ends the annual cycle in 2030, five years too early.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/cryptographic-inventory.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 45aee68a4ee8702f2a9a9944d7265988ecfa0ae2
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:cryptographic-inventory
+- kt:post-quantum-cryptography
+difficulty: 2
+created: '2026-12-19'
+status: active

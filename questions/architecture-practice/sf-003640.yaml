@@ -1,0 +1,18 @@
+id: sf-003640
+product_area: architecture-practice
+true_statement: A PMI paper warns that moving a resource off a non-critical activity for longer than that activity's float simply creates a second critical path.
+false_statement: A PMI paper warns that moving a resource off a non-critical activity for longer than that activity's float simply shortens the existing critical path.
+explanation: Once a delay uses up an activity's float, that activity's chain has zero slack and becomes critical too, giving the network a second critical path. Taking resources away can't shorten the existing path; it only erodes slack elsewhere.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/critical-path-method.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 591acb5777a801e9e27362d9de3cbc0a72a4ee4b
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:critical-path-method
+- kt:resource-capacity-planning
+difficulty: 3
+created: '2026-12-19'
+status: active

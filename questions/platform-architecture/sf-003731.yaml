@@ -1,0 +1,17 @@
+id: sf-003731
+product_area: platform-architecture
+true_statement: Salesforce Express Connect doesn't work with Hyperforce; on AWS, Salesforce suggests Direct Connect with a public virtual interface instead.
+false_statement: AWS Direct Connect doesn't work with Hyperforce; for private connectivity, Salesforce suggests Salesforce Express Connect with a public virtual interface instead.
+explanation: Salesforce's Hyperforce FAQ says Express Connect is not supported on Hyperforce and points AWS customers to Direct Connect with a public virtual interface. The false statement swaps which option is unsupported.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/hyperforce.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 6170510c17cee881b9ca8f179b32557302aa7b92
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:hyperforce
+difficulty: 3
+created: '2026-12-19'
+status: active

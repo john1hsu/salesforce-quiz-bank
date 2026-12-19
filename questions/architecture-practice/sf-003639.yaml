@@ -1,0 +1,17 @@
+id: sf-003639
+product_area: architecture-practice
+true_statement: Negative float on a CPM schedule means the calculated finish falls after the target date, so the plan as drawn can't meet its deadline.
+false_statement: Negative float on a CPM schedule means the calculated finish falls before the target date, so the plan as drawn has spare time to give away.
+explanation: Float turns negative when the network's computed finish is later than the required date, which flags a schedule that misses its deadline. Spare time before the target would show up as positive float, not negative.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/critical-path-method.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 591acb5777a801e9e27362d9de3cbc0a72a4ee4b
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:critical-path-method
+difficulty: 2
+created: '2026-12-19'
+status: active

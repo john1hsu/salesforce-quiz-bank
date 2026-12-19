@@ -1,0 +1,17 @@
+id: sf-003651
+product_area: data-model
+true_statement: Contact Point Type Consent offers both OptInPending and OptOutPending status values, but Contact Point Consent offers only OptInPending.
+false_statement: Contact Point Consent offers both OptInPending and OptOutPending status values, but Contact Point Type Consent offers only OptInPending.
+explanation: 'The pending values added in API 58.0 differ by object: only the type-level object has OptOutPending. Code that writes OptOutPending to Contact Point Consent fails, which the false statement reverses.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/consent-data-model.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 2e0302655a8edca97032c026005bf03b3f253e16
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:consent-data-model
+difficulty: 3
+created: '2026-12-19'
+status: active

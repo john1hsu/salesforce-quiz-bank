@@ -1,0 +1,17 @@
+id: sf-003659
+product_area: devops-and-alm
+true_statement: The B2C CLI, installed from the @salesforce/b2c-cli npm package as the b2c command, requires Node.js 22 or later.
+false_statement: The B2C CLI, installed from the @salesforce/b2c-cli npm package as the b2c command, requires Node.js 18 or later.
+explanation: Salesforce's launch post for the B2C CLI sets Node.js 22 as the minimum runtime. Node.js 18 is below that floor, so the tool isn't supported on it.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/b2c-cli.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: f2bd11ff5da78b3072cf87f569cbfd389ab51dab
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:b2c-cli
+difficulty: 2
+created: '2026-12-19'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003708
+product_area: data-cloud-and-ai
+true_statement: Trust Layer content-quality checks record separate scores in eight categories, including hate, violence, profanity and bias.
+false_statement: Trust Layer content-quality checks record separate scores in four categories, including hate, violence, profanity and bias.
+explanation: 'The audit data model stores content-quality scores for eight categories: toxicity, hate, identity, violence, physical, sexual, profanity and bias. Four is too few to cover that list.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-trust-layer.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: ef070e152c93350d4c3aa1ccea4a1f1cfba27792
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-trust-layer
+- kt:data-cloud
+difficulty: 3
+created: '2026-12-19'
+status: active

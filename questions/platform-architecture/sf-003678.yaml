@@ -1,0 +1,17 @@
+id: sf-003678
+product_area: platform-architecture
+true_statement: Creating, editing or deleting public list views needs Manage Public List Views, while private views need only Create and Customize List Views.
+false_statement: Creating, editing or deleting public list views needs Customize Application, while private views need only Create and Customize List Views.
+explanation: Salesforce Help separates the permission for making your own views from Manage Public List Views, which governs views others can see. Customize Application is not the permission named for public list views.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/list-views.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 08ebe6f62781df8fa40acffa19365877b5bc7b21
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:list-views
+difficulty: 2
+created: '2026-12-19'
+status: active

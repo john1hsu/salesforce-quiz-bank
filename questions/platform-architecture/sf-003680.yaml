@@ -1,0 +1,18 @@
+id: sf-003680
+product_area: platform-architecture
+true_statement: SOQL queries on custom metadata types are exempt from the per-transaction limit on the number of queries, so Apex can read them as often as needed.
+false_statement: SOQL queries on custom metadata types still count toward the per-transaction limit on the number of queries, though their rows are exempt from the 50,000-row total.
+explanation: The Apex governor table exempts custom metadata type queries from the query-count limit, so a transaction can read them as often as it needs. The false statement puts them back under the query count and invents a row-limit exemption instead.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/soql-query-limits.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 1f0835f7e2f3fb4ee59cb5966e1177d03702d49a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:soql-query-limits
+- kt:custom-metadata-types
+difficulty: 2
+created: '2026-12-19'
+status: active

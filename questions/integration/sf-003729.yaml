@@ -1,0 +1,18 @@
+id: sf-003729
+product_area: integration
+true_statement: When an external credential has several principals, those with lower sequence numbers are evaluated first.
+false_statement: When an external credential has several principals, those with higher sequence numbers are evaluated first.
+explanation: Principal sequence numbers set priority, and Salesforce checks the lowest number first. Assuming higher numbers win would put the wrong identity first.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/named-credentials.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 2f3245201749e51bd50641a02a911dc856391bc0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:named-credentials
+- kt:permission-sets
+difficulty: 3
+created: '2026-12-19'
+status: active

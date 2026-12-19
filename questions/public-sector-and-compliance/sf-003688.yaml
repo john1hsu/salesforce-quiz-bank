@@ -1,0 +1,18 @@
+id: sf-003688
+product_area: public-sector-and-compliance
+true_statement: Records form a Privacy Act system of records only when the agency actually retrieves them by a person's name or other identifier.
+false_statement: Records form a Privacy Act system of records whenever they contain a person's name or other identifier, even if the agency never retrieves them that way.
+explanation: 'The Act''s definition turns on retrieval: information must actually be pulled up by name or identifier, which is why searchable Salesforce case or contact objects usually qualify. Merely containing a name is not enough under the statute.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/privacy-act-of-1974.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 6c12201a2da6c1abbc1ed1daf5f8b34e55279dc4
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:privacy-act-of-1974
+- kt:system-of-records-notice
+difficulty: 3
+created: '2026-12-19'
+status: active

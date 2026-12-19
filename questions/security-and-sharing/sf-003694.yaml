@@ -1,0 +1,18 @@
+id: sf-003694
+product_area: security-and-sharing
+true_statement: NIST says agile protocols carry algorithm identifiers, and their algorithm negotiation must be integrity-protected to stop downgrade attacks.
+false_statement: NIST says agile protocols carry algorithm identifiers, and their algorithm negotiation must be encrypted end to end to stop replay attacks.
+explanation: Negotiable protocols like TLS 1.3 make swapping algorithms easier, but an attacker could steer the peers toward a weak option unless the negotiation is integrity-protected. The false version names the wrong protection and the wrong threat.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/crypto-agility.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 58d4cbf1bc2df4b2c15068236424962fe64d265d
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:crypto-agility
+- kt:transport-layer-security
+difficulty: 3
+created: '2026-12-19'
+status: active

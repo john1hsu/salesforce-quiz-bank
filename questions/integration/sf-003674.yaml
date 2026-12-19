@@ -1,0 +1,17 @@
+id: sf-003674
+product_area: integration
+true_statement: In Salesforce to Salesforce, changes received from the partner org are made under a special Connection User rather than under a named user.
+false_statement: In Salesforce to Salesforce, changes received from the partner org are made under the user who accepted the connection invitation.
+explanation: Once two orgs connect, incoming updates are attributed to a dedicated Connection User in the receiving org. They are not tied to the admin or any other named person who set up or accepted the connection.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/salesforce-to-salesforce.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 71b7629732c96782cf4c1529c201674c54cbdbda
+verified_release: Winter '27
+feature_status: deprecated
+concepts:
+- kt:salesforce-to-salesforce
+difficulty: 2
+created: '2026-12-19'
+status: active

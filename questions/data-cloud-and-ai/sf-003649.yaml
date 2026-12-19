@@ -1,0 +1,18 @@
+id: sf-003649
+product_area: data-cloud-and-ai
+true_statement: After an Einstein Article Recommendations background retrain, the new model replaces the old one only if it scores better, with no admin action.
+false_statement: After an Einstein Article Recommendations background retrain, the new model replaces the old one only after an admin reviews and activates it.
+explanation: Retraining happens periodically and finishes within a day, and Einstein swaps in the new model automatically when it outperforms the current one. Admins activate a model at the initial build, not after each retrain.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-article-recommendations.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 2c5ab80d2c09c15fd2946112edfb4452f01cb56d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-article-recommendations
+- kt:machine-learning
+difficulty: 2
+created: '2026-12-19'
+status: active

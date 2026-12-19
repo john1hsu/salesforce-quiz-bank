@@ -1,0 +1,18 @@
+id: sf-003726
+product_area: devops-and-alm
+true_statement: To keep the local version of a conflicting component, deploy it with --ignore-conflicts; to keep the org version, retrieve it with that flag.
+false_statement: To keep the local version of a conflicting component, retrieve it with --ignore-conflicts; to keep the org version, deploy it with that flag.
+explanation: 'The flag overwrites the target side without merging: a deploy pushes local over the org, and a retrieve pulls the org over local. Swapping the commands would overwrite the version you meant to keep.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/source-tracking.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: cf1481d354b46fe617d7170f3412b5f1983be881
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:source-tracking
+- kt:salesforce-cli
+difficulty: 2
+created: '2026-12-19'
+status: active

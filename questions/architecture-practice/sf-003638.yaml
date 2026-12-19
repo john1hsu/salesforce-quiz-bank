@@ -1,0 +1,17 @@
+id: sf-003638
+product_area: architecture-practice
+true_statement: In the critical path method, free float is how far an activity can slip without delaying any successor, so it can never exceed total float.
+false_statement: In the critical path method, free float is how far an activity can slip without delaying any successor, so it can never be less than total float.
+explanation: Total float measures slack against the project finish, while free float measures slack against the very next activities, which is the tighter constraint. Free float is therefore at most equal to total float, never larger.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/critical-path-method.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 591acb5777a801e9e27362d9de3cbc0a72a4ee4b
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:critical-path-method
+difficulty: 2
+created: '2026-12-19'
+status: active

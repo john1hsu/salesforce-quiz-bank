@@ -1,0 +1,21 @@
+id: sf-003702
+product_area: clouds-and-products
+true_statement: Territory forecasts in Sales Cloud work only for the active territory model.
+false_statement: Territory forecasts in Sales Cloud work for any territory model, including models still in planning.
+explanation: Territory forecasts depend on the territory model that is currently active. Saying any territory model can drive them overstates what the feature supports.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/sales-cloud.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 9f453f7af2c7a2da04d47c1e879d96080f13db30
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:sales-cloud-consultant-certification
+concepts:
+- kt:sales-cloud
+- kt:collaborative-forecasts
+- kt:enterprise-territory-management
+difficulty: 2
+created: '2026-12-19'
+status: active

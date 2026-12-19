@@ -1,0 +1,17 @@
+id: sf-003675
+product_area: integration
+true_statement: Through the API, a record is forwarded over Salesforce to Salesforce by creating a PartnerNetworkRecordConnection, and deleting it stops sharing the record.
+false_statement: Through the API, a record is forwarded over Salesforce to Salesforce by creating a PartnerNetworkConnection, and deleting it stops sharing the record.
+explanation: PartnerNetworkRecordConnection links one local record to a connection, so creating or deleting it starts or stops sharing that record. PartnerNetworkConnection represents the org-to-org connection itself, not an individual shared record.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/salesforce-to-salesforce.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 71b7629732c96782cf4c1529c201674c54cbdbda
+verified_release: Winter '27
+feature_status: deprecated
+concepts:
+- kt:salesforce-to-salesforce
+difficulty: 3
+created: '2026-12-19'
+status: active

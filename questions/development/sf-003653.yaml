@@ -1,0 +1,17 @@
+id: sf-003653
+product_area: development
+true_statement: Both the Apex Dom classes and XmlStreamReader can parse nested XML only up to 50 nodes deep.
+false_statement: Both the Apex Dom classes and XmlStreamReader can parse nested XML only up to 100 nodes deep.
+explanation: The Apex Developer Guide caps nesting depth at 50 levels for both the DOM and the stream readers. A limit of 100 levels is not what the documentation gives.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex-xml-processing.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 4f38599810bfa1dca29d452ded6c74f77cc9c708
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex-xml-processing
+difficulty: 2
+created: '2026-12-19'
+status: active

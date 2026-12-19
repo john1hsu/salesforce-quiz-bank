@@ -1,0 +1,18 @@
+id: sf-003730
+product_area: integration
+true_statement: Most standard profiles already have access to User External Credentials, but the guest user profile must be granted it explicitly before callouts.
+false_statement: Most standard profiles must be granted access to User External Credentials explicitly, but the guest user profile already has it before callouts.
+explanation: User External Credentials is where Salesforce stores the encrypted tokens, and callers need access to it. Standard profiles usually have it already, while the guest user profile and some custom profiles or permission sets need it added.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/named-credentials.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 2f3245201749e51bd50641a02a911dc856391bc0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:named-credentials
+- kt:permission-sets
+difficulty: 3
+created: '2026-12-19'
+status: active

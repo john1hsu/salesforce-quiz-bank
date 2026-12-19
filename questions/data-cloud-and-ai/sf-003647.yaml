@@ -1,0 +1,19 @@
+id: sf-003647
+product_area: data-cloud-and-ai
+true_statement: Building an Einstein Article Recommendations model requires at least three Knowledge articles and 1,000 closed cases; 500 attachments are only recommended.
+false_statement: Building an Einstein Article Recommendations model requires at least three Knowledge articles and 400 closed cases; 500 attachments are only recommended.
+explanation: Trailhead sets the floor at three articles and 1,000 closed cases, with 500 or more case-article attachments recommended but not required. 400 closed cases is too few for this feature.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-article-recommendations.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 2c5ab80d2c09c15fd2946112edfb4452f01cb56d
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-article-recommendations
+- kt:case-object
+- kt:knowledge-base
+difficulty: 2
+created: '2026-12-19'
+status: active

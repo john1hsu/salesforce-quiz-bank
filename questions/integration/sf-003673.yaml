@@ -1,0 +1,18 @@
+id: sf-003673
+product_area: integration
+true_statement: In Mule 4, each runtime minor version bundles a matching DataWeave version, such as DataWeave 2.4 on Mule 4.4, while Mule 3 used the DataWeave 1.x line.
+false_statement: In Mule 4, each runtime minor version bundles a matching DataWeave version, such as DataWeave 2.4 on Mule 4.4, while Mule 3 also ran the DataWeave 2.x line.
+explanation: DataWeave 2.x versions track Mule 4 minor versions one for one, up to 2.13 on Mule 4.13. Mule 3 ran DataWeave 1.0 to 1.2, so Mule 3 code needs the separate 1.0 documentation.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/dataweave.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 05369d3c0a781cea897b63ee83650ec71f6e7ab3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dataweave
+- kt:mule-runtime-engine
+difficulty: 2
+created: '2026-12-19'
+status: active

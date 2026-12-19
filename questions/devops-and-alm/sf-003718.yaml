@@ -1,0 +1,18 @@
+id: sf-003718
+product_area: devops-and-alm
+true_statement: The pushPackageDirectoriesSequentially setting is deprecated, so packages are deployed in order with separate sf project deploy start calls.
+false_statement: The pushPackageDirectoriesSequentially setting is the supported way to deploy packages in order with a single sf project deploy start call.
+explanation: That sfdx-project.json option was deprecated together with the old force:source:push command. To deploy package directories in sequence you now run one project deploy start per directory.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/salesforce-dx.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 744fe3bb4e250b64c38e8b5d2abe8b77c485fb50
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-dx
+- kt:salesforce-cli
+difficulty: 2
+created: '2026-12-19'
+status: active

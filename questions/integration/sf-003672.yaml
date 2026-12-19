@@ -1,0 +1,17 @@
+id: sf-003672
+product_area: integration
+true_statement: A DataWeave function can be called with infix notation, as in a fn b, only when it takes exactly two parameters.
+false_statement: A DataWeave function can be called with infix notation, as in a fn b, whenever it takes two or more parameters.
+explanation: Infix syntax places one argument on each side of the function name, so DataWeave allows it only for functions with exactly two parameters. Functions with three or more parameters must use the normal prefix call.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/dataweave.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 05369d3c0a781cea897b63ee83650ec71f6e7ab3
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:dataweave
+difficulty: 2
+created: '2026-12-19'
+status: active

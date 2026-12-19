@@ -1,0 +1,18 @@
+id: sf-003721
+product_area: devops-and-alm
+true_statement: Running sf org create scratch with --async returns immediately, and sf org resume scratch picks up the creation job later.
+false_statement: Running sf org create scratch with --async returns immediately, and sf org create scratch --wait must be rerun to pick up the job later.
+explanation: The --async flag hands back control at once, and a separate resume command collects the finished org. Rerunning the create command would start a new scratch org request rather than resume the original job.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/scratch-orgs.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: bd333ce0e9a018458860c14bd6a34b3b82dc9456
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:scratch-orgs
+- kt:salesforce-cli
+difficulty: 2
+created: '2026-12-19'
+status: active

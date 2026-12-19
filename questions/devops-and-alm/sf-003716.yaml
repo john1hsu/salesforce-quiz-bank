@@ -1,0 +1,17 @@
+id: sf-003716
+product_area: devops-and-alm
+true_statement: Salesforce DX tools work programmatically against orgs, so the user running them needs the API Enabled system permission.
+false_statement: Salesforce DX tools work programmatically against orgs, so the user running them needs the Author Apex system permission.
+explanation: The DX guide names API Enabled as the permission the tooling needs because every command calls the org's APIs. Author Apex governs writing Apex code and is not what DX tooling depends on.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/salesforce-dx.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 744fe3bb4e250b64c38e8b5d2abe8b77c485fb50
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-dx
+difficulty: 1
+created: '2026-12-19'
+status: active

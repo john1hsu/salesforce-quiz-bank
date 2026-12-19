@@ -1,0 +1,18 @@
+id: sf-003723
+product_area: devops-and-alm
+true_statement: A managed 2GP version created with --skip-validation has no code coverage figure, so it can't be promoted to managed-released.
+false_statement: A managed 2GP version created with --skip-validation has its code coverage computed later, so it can be promoted to managed-released.
+explanation: Skipping validation also skips the coverage calculation, and promotion requires computed coverage of at least 75%. Coverage is not filled in afterwards, so such a version stays unpromotable.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/second-generation-managed-packages.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: f7b1f20dc0b00e93d5839cc1adf6ef9ff5cc9623
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:second-generation-managed-packages
+- kt:apex-testing
+difficulty: 3
+created: '2026-12-19'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003644
+product_area: clouds-and-products
+true_statement: Service Setup Assistant isn't offered in orgs created in Spring '26 or later; those orgs set up service features through Salesforce Go instead.
+false_statement: Service Setup Assistant is offered only in orgs created in Spring '26 or later; older orgs set up service features through Salesforce Go instead.
+explanation: Salesforce Help says the assistant and the Service Setup app aren't available to orgs created from Spring '26 on, which use Salesforce Go. It's the older orgs that can still use the assistant, not the other way round.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/service-setup-assistant.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 9b8e3e0402e3d119761fbfef880ab247ec526882
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:service-setup-assistant
+- kt:salesforce-go
+difficulty: 2
+created: '2026-12-19'
+status: active

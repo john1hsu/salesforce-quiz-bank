@@ -1,0 +1,17 @@
+id: sf-003645
+product_area: clouds-and-products
+true_statement: An admin needs the Customize Application permission to turn on Service Setup Assistant and start its guided setup.
+false_statement: An admin needs the Modify All Data permission to turn on Service Setup Assistant and start its guided setup.
+explanation: Salesforce Help names Customize Application as the permission required to switch the assistant on and run it. Modify All Data is a data-access permission, not the one the setup tool asks for.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/service-setup-assistant.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 9b8e3e0402e3d119761fbfef880ab247ec526882
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:service-setup-assistant
+difficulty: 2
+created: '2026-12-19'
+status: active

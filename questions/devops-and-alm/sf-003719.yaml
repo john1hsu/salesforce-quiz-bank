@@ -1,0 +1,17 @@
+id: sf-003719
+product_area: devops-and-alm
+true_statement: The only required key in a scratch org definition file is edition; features, settings, orgName and release are optional.
+false_statement: The only required key in a scratch org definition file is orgName; edition, features, settings and release are optional.
+explanation: A scratch org definition must name the edition, such as Developer or Enterprise, and everything else is optional. orgName is merely an optional label for the org.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/scratch-orgs.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: bd333ce0e9a018458860c14bd6a34b3b82dc9456
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:scratch-orgs
+difficulty: 1
+created: '2026-12-19'
+status: active

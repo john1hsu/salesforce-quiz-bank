@@ -1,0 +1,17 @@
+id: sf-003728
+product_area: integration
+true_statement: To change an external credential principal's identity type, you must delete the principal and create it again.
+false_statement: To change an external credential principal's identity type, you edit the principal and re-authenticate it.
+explanation: A principal's name and identity type are fixed once it is created, so switching between named and per-user means deleting and recreating it. Editing the existing principal is not an option for those fields.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/integration/named-credentials.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 2f3245201749e51bd50641a02a911dc856391bc0
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:named-credentials
+difficulty: 2
+created: '2026-12-19'
+status: active

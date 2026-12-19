@@ -1,0 +1,17 @@
+id: sf-003733
+product_area: platform-architecture
+true_statement: After an org migrates to Hyperforce, existing OAuth refresh tokens stay valid, though integrations should be restarted to clear DNS caches.
+false_statement: After an org migrates to Hyperforce, existing OAuth refresh tokens are revoked, and integrations must re-authorize as well as restart to clear DNS caches.
+explanation: Salesforce's post-cutover guidance says OAuth refresh tokens remain valid after the move; the recommended step is to restart integrations so they pick up new DNS entries. Re-authorizing every integration is not required.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/hyperforce.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 6170510c17cee881b9ca8f179b32557302aa7b92
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:hyperforce
+difficulty: 2
+created: '2026-12-19'
+status: active

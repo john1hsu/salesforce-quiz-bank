@@ -1,0 +1,18 @@
+id: sf-003656
+product_area: development
+true_statement: A SOQL query that uses an aggregate function without a GROUP BY clause can't take a LIMIT clause, so SELECT MAX(CreatedDate) FROM Account LIMIT 1 is invalid.
+false_statement: A SOQL query that uses an aggregate function can take a LIMIT clause only when it has no GROUP BY clause, so SELECT MAX(CreatedDate) FROM Account LIMIT 1 is valid.
+explanation: The SOQL reference forbids LIMIT on an aggregate query that has no GROUP BY, which makes the MAX example invalid. The false statement inverts the rule and calls the invalid query valid.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/soql-aggregate-functions.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 4e7074cd5d036cd1cf7708209fc89231bae1edde
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:soql-aggregate-functions
+- kt:soql
+difficulty: 2
+created: '2026-12-19'
+status: active

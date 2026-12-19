@@ -1,0 +1,17 @@
+id: sf-003664
+product_area: devops-and-alm
+true_statement: Failed deployment recovery time replaced MTTR in DORA's metrics and counts only failures caused by a deployment, not every production outage.
+false_statement: Failed deployment recovery time replaced MTTR in DORA's metrics and counts every production outage, not only failures caused by a deployment.
+explanation: 'The newer metric is narrower than mean time to recovery: it is scoped to deployments that fail and need immediate intervention. MTTR covered any outage, which is the broader scope the false statement describes.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/dora-metrics.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: bd69e03330c248b37321ba35b4a14908fc20ebcf
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:dora-metrics
+difficulty: 2
+created: '2026-12-19'
+status: active

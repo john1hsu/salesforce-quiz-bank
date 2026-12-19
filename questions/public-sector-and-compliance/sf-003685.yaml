@@ -1,0 +1,18 @@
+id: sf-003685
+product_area: public-sector-and-compliance
+true_statement: OMB memo M-26-15 asks agencies for a continuously updated cryptographic inventory that feeds a Cryptographic Bill of Materials (CBOM).
+false_statement: OMB memo M-26-15 asks agencies for a continuously updated cryptographic inventory that feeds a Software Bill of Materials (SBOM).
+explanation: The June 2026 memo M-26-15 calls for a dynamic inventory that feeds a Cryptographic Bill of Materials. A Software Bill of Materials is a different artifact that lists software components, not cryptographic usage.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/cryptographic-inventory.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 45aee68a4ee8702f2a9a9944d7265988ecfa0ae2
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:cryptographic-inventory
+- kt:continuous-monitoring
+difficulty: 2
+created: '2026-12-19'
+status: active

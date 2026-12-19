@@ -1,0 +1,18 @@
+id: sf-003682
+product_area: platform-architecture
+true_statement: Records retrieved through Database.getQueryLocator in an Apex transaction are capped at 10,000, separately from the batch start-method allowance.
+false_statement: Records retrieved through Database.getQueryLocator in an Apex transaction are capped at 100,000, separately from the batch start-method allowance.
+explanation: The governor table sets a 10,000-record limit on query locator rows, while a QueryLocator returned by a Batch Apex start method gets its own much larger allowance. The figure is 10,000, not 100,000.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/soql-query-limits.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 1f0835f7e2f3fb4ee59cb5966e1177d03702d49a
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:soql-query-limits
+- kt:batch-apex
+difficulty: 2
+created: '2026-12-19'
+status: active

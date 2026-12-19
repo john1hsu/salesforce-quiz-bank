@@ -1,0 +1,18 @@
+id: sf-003717
+product_area: devops-and-alm
+true_statement: In DX source format, static resource archives are expanded into folders on retrieve and zipped again by the CLI on deploy.
+false_statement: In DX source format, static resource archives are kept as single zip files on retrieve and expanded by the CLI on deploy.
+explanation: Source format unpacks static resource archives so their contents can be diffed and versioned, and the CLI re-zips them when converting back for deployment. Keeping them zipped locally is the metadata-format behaviour, not source format.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/salesforce-dx.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 744fe3bb4e250b64c38e8b5d2abe8b77c485fb50
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:salesforce-dx
+- kt:metadata-api
+difficulty: 2
+created: '2026-12-19'
+status: active

@@ -1,0 +1,18 @@
+id: sf-003707
+product_area: data-cloud-and-ai
+true_statement: The Einstein Trust Layer's audit trail keeps the original unfiltered model response alongside the prompt, toxicity scores and feedback.
+false_statement: The Einstein Trust Layer's audit trail keeps only the filtered, demasked response shown to the user, alongside the prompt, toxicity scores and feedback.
+explanation: The audit trail logs each step as timestamped metadata, and that includes the raw response before any filtering. Saying it stores only the final filtered reply understates what compliance teams can review.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-trust-layer.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: ef070e152c93350d4c3aa1ccea4a1f1cfba27792
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-trust-layer
+- kt:data-cloud
+difficulty: 2
+created: '2026-12-19'
+status: active

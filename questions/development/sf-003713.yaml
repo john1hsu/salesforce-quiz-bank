@@ -1,0 +1,18 @@
+id: sf-003713
+product_area: development
+true_statement: Apex code cannot spawn threads or create temporary files, because the platform hosts and controls its execution.
+false_statement: Apex code can spawn threads for parallel work but cannot create temporary files, because the platform hosts and controls its execution.
+explanation: The Apex guide lists both spawning threads and creating temporary files among the things Apex cannot do. Parallel work has to use platform features such as asynchronous Apex, not threads.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 4aca2723593c462a9a996092ec7e673c62356427
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex
+- kt:multitenancy
+difficulty: 2
+created: '2026-12-19'
+status: active

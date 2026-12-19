@@ -1,0 +1,18 @@
+id: sf-003650
+product_area: data-model
+true_statement: Contact Point Type Consent records consent for a whole contact method such as email, while Contact Point Consent records it for one specific email address or phone number.
+false_statement: Contact Point Consent records consent for a whole contact method such as email, while Contact Point Type Consent records it for one specific email address or phone number.
+explanation: The 'Type' object works at the level of the channel type, and Contact Point Consent points at a single contact point record. The false statement swaps the two levels of precision.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/consent-data-model.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 2e0302655a8edca97032c026005bf03b3f253e16
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:consent-data-model
+- kt:individual-object
+difficulty: 1
+created: '2026-12-19'
+status: active

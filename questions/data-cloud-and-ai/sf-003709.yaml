@@ -1,0 +1,18 @@
+id: sf-003709
+product_area: data-cloud-and-ai
+true_statement: In Tableau, the Einstein Trust Layer's audit control is available only with Tableau+.
+false_statement: In Tableau, the Einstein Trust Layer's audit control is available with any Tableau Cloud Creator license.
+explanation: Tableau's documentation limits the Trust Layer audit control to Tableau+ customers. A standard Creator license does not include it, even though Tableau's AI features still run on the Trust Layer.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/einstein-trust-layer.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: ef070e152c93350d4c3aa1ccea4a1f1cfba27792
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:einstein-trust-layer
+- kt:tableau
+difficulty: 2
+created: '2026-12-19'
+status: active

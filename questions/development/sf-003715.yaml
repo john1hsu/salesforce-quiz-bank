@@ -1,0 +1,17 @@
+id: sf-003715
+product_area: development
+true_statement: For a simple integration that touches one record at a time and needs no savepoints or rollback, Salesforce says the standard SOAP API may be enough instead of Apex.
+false_statement: For a simple integration that touches one record at a time and needs no savepoints or rollback, Salesforce says a custom Apex web service is required instead of the SOAP API.
+explanation: Salesforce's guidance on when to use Apex notes that single-record API integrations without transactional control can use the standard SOAP API. Custom Apex is for cases that need more, such as logic spanning a whole transaction.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/apex.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 4aca2723593c462a9a996092ec7e673c62356427
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:apex
+difficulty: 2
+created: '2026-12-19'
+status: active

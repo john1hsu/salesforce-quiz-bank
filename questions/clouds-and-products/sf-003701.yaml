@@ -1,0 +1,21 @@
+id: sf-003701
+product_area: clouds-and-products
+true_statement: A Collaborative Forecasts forecast type can be built on Opportunity, Opportunity Product, Opportunity Split or Line Item Schedule.
+false_statement: A Collaborative Forecasts forecast type can be built only on the Opportunity object, using its Amount or Quantity as the measure.
+explanation: Forecast types combine an object, measure, date field and hierarchy, and the supported objects include Opportunity Product, Opportunity Split and Line Item Schedule as well as Opportunity. Limiting them to Opportunity alone would rule out product, split and schedule forecasts.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/clouds-and-products/sales-cloud.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 9f453f7af2c7a2da04d47c1e879d96080f13db30
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:sales-cloud-consultant-certification
+concepts:
+- kt:sales-cloud
+- kt:collaborative-forecasts
+- kt:opportunity-splits
+difficulty: 2
+created: '2026-12-19'
+status: active

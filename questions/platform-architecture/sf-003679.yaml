@@ -1,0 +1,18 @@
+id: sf-003679
+product_area: platform-architecture
+true_statement: List views set to Visible only to me can't be retrieved or deployed through the Metadata API ListView type.
+false_statement: List views set to Visible to all users can't be retrieved or deployed through the Metadata API ListView type.
+explanation: The Metadata API documentation notes that private list views are out of its reach, so only shared views travel through deployments. Views visible to all users are deployable as ListView metadata.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/list-views.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 08ebe6f62781df8fa40acffa19365877b5bc7b21
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:list-views
+- kt:metadata-api
+difficulty: 3
+created: '2026-12-19'
+status: active

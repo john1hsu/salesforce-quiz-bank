@@ -1,0 +1,17 @@
+id: sf-003658
+product_area: development
+true_statement: In SOQL, COUNT(fieldName) counts only rows where that field has a value, while COUNT() counts every matching row.
+false_statement: In SOQL, COUNT() counts only rows where the selected field has a value, while COUNT(fieldName) counts every matching row.
+explanation: All aggregates skip nulls except COUNT() and COUNT(Id), so COUNT(fieldName) ignores rows where the field is empty. The false statement swaps which form counts every row.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/development/soql-aggregate-functions.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 4e7074cd5d036cd1cf7708209fc89231bae1edde
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:soql-aggregate-functions
+difficulty: 2
+created: '2026-12-19'
+status: active

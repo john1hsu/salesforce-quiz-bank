@@ -1,0 +1,18 @@
+id: sf-003684
+product_area: public-sector-and-compliance
+true_statement: CISA says automated discovery tools can fill in a system's algorithm, software and operating system, but its impact level, HVA status and data lifetime must be entered by people.
+false_statement: CISA says automated discovery tools can fill in a system's impact level, HVA status and data lifetime, but its algorithm, software and operating system must be entered by people.
+explanation: CISA's strategy lets ACDI scans supply the technical fields such as algorithm, software and OS, while business context like FIPS 199 impact level, HVA status and data lifetime needs human input. The false version swaps which fields each side supplies.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/public-sector-and-compliance/cryptographic-inventory.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 45aee68a4ee8702f2a9a9944d7265988ecfa0ae2
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:cryptographic-inventory
+- kt:fips-199
+difficulty: 3
+created: '2026-12-19'
+status: active

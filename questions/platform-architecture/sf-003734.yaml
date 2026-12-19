@@ -1,0 +1,18 @@
+id: sf-003734
+product_area: platform-architecture
+true_statement: To reduce deadlock risk, Apex locks parent records before their child records and locks several records of the same type in ID order.
+false_statement: To reduce deadlock risk, Apex locks child records before their parent records and locks several records of the same type in ID order.
+explanation: The Apex guide describes parent-first locking plus ID ordering within a type as the platform's built-in deadlock protection. Locking children first is the reverse of the documented order.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/record-locking.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 9d2cbb847859b6e750e4764a25416d4e7c389219
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:record-locking
+- kt:transaction-control
+difficulty: 3
+created: '2026-12-19'
+status: active

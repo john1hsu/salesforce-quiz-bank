@@ -1,0 +1,18 @@
+id: sf-003732
+product_area: platform-architecture
+true_statement: Salesforce advises against requesting a Full sandbox refresh within two weeks of an org's Hyperforce migration.
+false_statement: Salesforce advises against requesting a Full sandbox refresh within two days of an org's Hyperforce migration.
+explanation: The migration preparation guide says to keep Full sandbox refresh requests at least two weeks away from the migration. Two days is far shorter than the guidance.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/platform-architecture/hyperforce.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 6170510c17cee881b9ca8f179b32557302aa7b92
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:hyperforce
+- kt:sandbox-types
+difficulty: 2
+created: '2026-12-19'
+status: active

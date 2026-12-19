@@ -1,0 +1,18 @@
+id: sf-003698
+product_area: security-and-sharing
+true_statement: Trusted URLs for Redirects checks redirect parameters such as startURL, while a direct anchor link to an outside URL is always allowed.
+false_statement: Trusted URLs for Redirects checks every anchor link to an outside URL, while redirect parameters such as startURL are always allowed.
+explanation: The control restricts redirections, such as startURL or saveURL parameters, and plain links to external sites are not checked. The false version swaps what is checked and what passes freely.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/trusted-urls-for-redirects.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: cdb91b5c33c91937da88320acfb6ec69ec82fd46
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:trusted-urls-for-redirects
+- kt:open-redirect
+difficulty: 2
+created: '2026-12-19'
+status: active

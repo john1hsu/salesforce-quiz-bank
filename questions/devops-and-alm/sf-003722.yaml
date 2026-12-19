@@ -1,0 +1,18 @@
+id: sf-003722
+product_area: devops-and-alm
+true_statement: Once a managed 2GP package is created it can't be moved to a different Dev Hub, so the owning Dev Hub must be chosen up front.
+false_statement: Once a managed 2GP package is created it can be moved to a different Dev Hub, so the owning Dev Hub can be chosen later.
+explanation: The Dev Hub that creates a managed 2GP package owns it permanently, just as its namespace is fixed. Moving a package to another Dev Hub isn't supported.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/second-generation-managed-packages.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: f7b1f20dc0b00e93d5839cc1adf6ef9ff5cc9623
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:second-generation-managed-packages
+- kt:dev-hub
+difficulty: 2
+created: '2026-12-19'
+status: active

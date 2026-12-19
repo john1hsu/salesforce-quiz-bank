@@ -1,0 +1,17 @@
+id: sf-003652
+product_area: data-model
+true_statement: On a Contact Point Type Consent record, an Engagement Channel Type is required whenever no contact point type is selected.
+false_statement: On a Contact Point Type Consent record, a Data Use Purpose is required whenever no contact point type is selected.
+explanation: When the contact point type is left blank, the record must name an Engagement Channel Type to say how consent applies. Data Use Purpose qualifies the why of consent but is not the field that fills that gap.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/consent-data-model.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 2e0302655a8edca97032c026005bf03b3f253e16
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:consent-data-model
+difficulty: 2
+created: '2026-12-19'
+status: active

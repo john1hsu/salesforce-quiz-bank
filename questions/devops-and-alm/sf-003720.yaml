@@ -1,0 +1,17 @@
+id: sf-003720
+product_area: devops-and-alm
+true_statement: For Experience Cloud in a scratch org, the definition file needs both the Communities feature and a communitiesSettings block.
+false_statement: For Experience Cloud in a scratch org, the definition file needs only the Communities feature, with no matching settings block.
+explanation: Some capabilities in a scratch org need a features entry and a matching settings entry together, and Experience Cloud is the documented example. Adding only the feature leaves it unconfigured.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/devops-and-alm/scratch-orgs.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: bd333ce0e9a018458860c14bd6a34b3b82dc9456
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:scratch-orgs
+difficulty: 2
+created: '2026-12-19'
+status: active

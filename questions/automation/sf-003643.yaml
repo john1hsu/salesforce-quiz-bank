@@ -1,0 +1,18 @@
+id: sf-003643
+product_area: automation
+true_statement: Apart from a Visual Picker Size of small, medium or large, the Visual Picker's properties largely match those of the Radio Buttons component.
+false_statement: Apart from a Visual Picker Size of small, medium or large, the Visual Picker's properties largely match those of the Data Table component.
+explanation: The Visual Picker is essentially a restyled single-choice control, so it shares most settings with Radio Buttons and adds only a tile size option. A Data Table displays rows of records, which the Visual Picker can't use as a source.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/automation/visual-picker-screen-component.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: c5835322c06b8772728c83cabe1703e6712a58aa
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:visual-picker-screen-component
+- kt:radio-buttons-screen-component
+difficulty: 1
+created: '2026-12-19'
+status: active

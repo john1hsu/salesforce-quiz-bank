@@ -1,0 +1,18 @@
+id: sf-003692
+product_area: security-and-sharing
+true_statement: NIST's crypto agility paper notes that AES followed Triple DES in 2001, yet Triple DES was only disallowed in 2024, a 23-year transition.
+false_statement: NIST's crypto agility paper notes that AES followed Triple DES in 2001, and Triple DES was disallowed by 2011, a 10-year transition.
+explanation: 'NIST uses the Triple DES retirement to show how slow algorithm changes are: AES arrived in 2001 but Triple DES lingered until 2024. The false version invents a much faster ten-year move.'
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/security-and-sharing/crypto-agility.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 58d4cbf1bc2df4b2c15068236424962fe64d265d
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:crypto-agility
+- kt:cryptography
+difficulty: 2
+created: '2026-12-19'
+status: active

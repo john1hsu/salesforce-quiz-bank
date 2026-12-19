@@ -1,0 +1,18 @@
+id: sf-003711
+product_area: data-model
+true_statement: A custom junction object can't be the master in another master-detail relationship, so it can't have detail objects of its own.
+false_statement: A custom junction object can be the master in one further master-detail relationship, so it can have a single detail object of its own.
+explanation: Help states that a custom junction object cannot act as a master, so nothing can hang off it as a detail. The false statement invents an allowance of one detail object.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/junction-object.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 80823f83cc8c2c438742e9f4761426692d81ab19
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:junction-object
+- kt:object-relationships
+difficulty: 2
+created: '2026-12-19'
+status: active

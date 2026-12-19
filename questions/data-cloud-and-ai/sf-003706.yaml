@@ -1,0 +1,19 @@
+id: sf-003706
+product_area: data-cloud-and-ai
+true_statement: Segments and insights built on Unified Individual stay empty until the first identity resolution ruleset job has completed.
+false_statement: Segments and insights built on Unified Individual use the unmerged source records until the first identity resolution ruleset job has completed.
+explanation: Unified DMOs such as Unified Individual are only created by an identity resolution run. Until the first ruleset job finishes there are no unified records, so anything built on them returns nothing rather than falling back to source data.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-cloud.md
+  commit: a7d518e1b2e461faa837c76169bbac505fce27b0
+  blob: 93d16c9ce064e1c662c5c3d91e16074c808f5dba
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-cloud
+- kt:identity-resolution
+- kt:calculated-insights
+difficulty: 2
+created: '2026-12-19'
+status: active
