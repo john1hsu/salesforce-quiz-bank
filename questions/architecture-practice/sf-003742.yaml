@@ -1,0 +1,18 @@
+id: sf-003742
+product_area: architecture-practice
+true_statement: On Heroku, an app's config vars, used for twelve-factor environment settings, are capped at 32 KB of config data in total.
+false_statement: On Heroku, an app's config vars, used for twelve-factor environment settings, are capped at 512 KB of config data in total.
+explanation: Heroku limits each app's combined config data to 32 KB, so large settings or files don't belong in config vars. The 512 KB figure overstates that cap many times over.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/twelve-factor-app.md
+  commit: 408bafd27756ab66f65469a0cb4f35037618e300
+  blob: 07140ec3d437d8c68f74b8b5b503ca142db594c5
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:twelve-factor-app
+- kt:heroku
+difficulty: 2
+created: '2026-12-20'
+status: active

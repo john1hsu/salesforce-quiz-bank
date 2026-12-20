@@ -1,0 +1,20 @@
+id: sf-003737
+product_area: data-model
+true_statement: A deleted custom field and its data are kept for up to 15 days, counting against the object's field allocation until hard-deleted.
+false_statement: A deleted custom field and its data are kept for up to 30 days, counting against the object's field allocation until hard-deleted.
+explanation: Deleted fields stay restorable for up to 15 days and keep using both the overall and per-type allocation meanwhile. Thirty days is the wrong window; in Performance and Unlimited, Purge starts the hard delete immediately.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-model/custom-fields.md
+  commit: 408bafd27756ab66f65469a0cb4f35037618e300
+  blob: 41e114027382644fc8347a0ddda9e7e61d862119
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:platform-app-builder-certification
+concepts:
+- kt:custom-fields
+supersedes: sf-000606
+difficulty: 2
+created: '2026-12-20'
+status: active

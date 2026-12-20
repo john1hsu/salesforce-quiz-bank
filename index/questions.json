@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 3711,
- "active": 3711,
+ "count": 3717,
+ "active": 3717,
  "questions": [
   {
    "id": "sf-000001",
@@ -4141,26 +4141,6 @@
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/calculated-insights.md"
   },
   {
-   "id": "sf-000243",
-   "area": "data-cloud-and-ai",
-   "t": "Data 360 streaming insights can use only Count or Sum for their measures, with up to 5 measures each.",
-   "f": "Data 360 streaming insights can use only Count or Average for their measures, with up to 5 measures each.",
-   "x": "Streaming insight measures are restricted to Count and Sum, capped at 5 per insight; Average is not one of the allowed aggregations.",
-   "release": "Winter '27",
-   "featureStatus": "current",
-   "certs": [
-    "kt:data-cloud-consultant-certification"
-   ],
-   "concepts": [
-    "kt:calculated-insights",
-    "kt:streaming-insights",
-    "kt:data-cloud-limits"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/calculated-insights.md"
-  },
-  {
    "id": "sf-000244",
    "area": "data-cloud-and-ai",
    "t": "A segment-ready calculated insight must include the primary key of the object you segment on, such as Unified Individual, as a dimension.",
@@ -4320,26 +4300,6 @@
     "kt:data-cloud"
    ],
    "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/identity-resolution.md"
-  },
-  {
-   "id": "sf-000253",
-   "area": "data-cloud-and-ai",
-   "t": "Real-time identity resolution for Web and Mobile SDK data runs in milliseconds but treats fuzzy match criteria as exact.",
-   "f": "Real-time identity resolution for Web and Mobile SDK data runs in milliseconds and applies fuzzy match criteria exactly as batch resolution does.",
-   "x": "Real-time matching trades fuzziness for speed: fuzzy criteria are evaluated as exact, with phone and email using Exact Normalized. Batch resolution is where fuzzy methods behave as configured.",
-   "release": "Winter '27",
-   "featureStatus": "current",
-   "certs": [
-    "kt:data-cloud-consultant-certification"
-   ],
-   "concepts": [
-    "kt:identity-resolution",
-    "kt:data-cloud",
-    "kt:agentforce"
-   ],
-   "difficulty": 3,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/identity-resolution.md"
   },
@@ -10436,42 +10396,6 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-lake-objects.md"
-  },
-  {
-   "id": "sf-000605",
-   "area": "data-cloud-and-ai",
-   "t": "A Data 360 data lake object API name can be up to 40 characters long and can't contain two consecutive underscores.",
-   "f": "A Data 360 data lake object API name can be up to 80 characters long and can't contain two consecutive underscores.",
-   "x": "DLO API names are limited to 40 characters of letters, digits and underscores, must start with a letter and can't use double underscores. The 80-character figure doubles the real limit.",
-   "release": "Winter '27",
-   "featureStatus": "current",
-   "certs": [
-    "kt:data-cloud-consultant-certification"
-   ],
-   "concepts": [
-    "kt:data-lake-objects"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-lake-objects.md"
-  },
-  {
-   "id": "sf-000606",
-   "area": "data-model",
-   "t": "A deleted custom field and its data are kept for up to 15 days, counting against the object's field allocation until hard-deleted.",
-   "f": "A deleted custom field and its data are kept for up to 30 days, counting against the object's field allocation until hard-deleted.",
-   "x": "Deleted fields linger for up to 15 days so they can be restored, and they still consume allocation in the meantime. Thirty days is the wrong retention window; Erase or Purge starts the hard delete sooner.",
-   "release": "Winter '27",
-   "featureStatus": "current",
-   "certs": [
-    "kt:platform-app-builder-certification"
-   ],
-   "concepts": [
-    "kt:custom-fields"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/custom-fields.md"
   },
   {
    "id": "sf-000607",
@@ -62854,24 +62778,6 @@
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-cloud.md"
   },
   {
-   "id": "sf-003706",
-   "area": "data-cloud-and-ai",
-   "t": "Segments and insights built on Unified Individual stay empty until the first identity resolution ruleset job has completed.",
-   "f": "Segments and insights built on Unified Individual use the unmerged source records until the first identity resolution ruleset job has completed.",
-   "x": "Unified DMOs such as Unified Individual are only created by an identity resolution run. Until the first ruleset job finishes there are no unified records, so anything built on them returns nothing rather than falling back to source data.",
-   "release": "Winter '27",
-   "featureStatus": "current",
-   "certs": [],
-   "concepts": [
-    "kt:data-cloud",
-    "kt:identity-resolution",
-    "kt:calculated-insights"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-cloud.md"
-  },
-  {
    "id": "sf-003707",
    "area": "data-cloud-and-ai",
    "t": "The Einstein Trust Layer's audit trail keeps the original unfiltered model response alongside the prompt, toxicity scores and feedback.",
@@ -63339,6 +63245,195 @@
    "difficulty": 3,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/record-locking.md"
+  },
+  {
+   "id": "sf-003735",
+   "area": "data-cloud-and-ai",
+   "t": "Data 360 streaming insights aggregate over time windows that can range from 1 minute to 24 hours.",
+   "f": "Data 360 streaming insights aggregate over time windows that can range from 1 second to 1 hour.",
+   "x": "Streaming insights must group by a time window, and the limits page allows windows from one minute up to a full day. Second-level windows and a one-hour ceiling are not the documented range.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:data-cloud-consultant-certification"
+   ],
+   "concepts": [
+    "kt:calculated-insights"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/calculated-insights.md"
+  },
+  {
+   "id": "sf-003736",
+   "area": "data-cloud-and-ai",
+   "t": "Real-time identity resolution for Web and Mobile SDK data runs in milliseconds but treats fuzzy match criteria as exact.",
+   "f": "Real-time identity resolution for Web and Mobile SDK data runs in milliseconds and applies fuzzy match criteria exactly as batch resolution does.",
+   "x": "Real-time matching gains speed by evaluating fuzzy match rules as exact matches. Data from other sources still waits for batch resolution, where fuzzy methods behave as configured.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:data-cloud-consultant-certification"
+   ],
+   "concepts": [
+    "kt:identity-resolution"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/identity-resolution.md"
+  },
+  {
+   "id": "sf-003737",
+   "area": "data-model",
+   "t": "A deleted custom field and its data are kept for up to 15 days, counting against the object's field allocation until hard-deleted.",
+   "f": "A deleted custom field and its data are kept for up to 30 days, counting against the object's field allocation until hard-deleted.",
+   "x": "Deleted fields stay restorable for up to 15 days and keep using both the overall and per-type allocation meanwhile. Thirty days is the wrong window; in Performance and Unlimited, Purge starts the hard delete immediately.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [
+    "kt:platform-app-builder-certification"
+   ],
+   "concepts": [
+    "kt:custom-fields"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/custom-fields.md"
+  },
+  {
+   "id": "sf-003738",
+   "area": "data-cloud-and-ai",
+   "t": "In Data 360, the Unified Individual object exists only after an identity resolution ruleset job has run, so confirm the job finished before building segments on it.",
+   "f": "In Data 360, the Unified Individual object exists as soon as source data is mapped, so segments can be built on it before any identity resolution ruleset job runs.",
+   "x": "Unified DMOs such as Unified Individual are produced by identity resolution, so a ruleset job has to complete first. Mapping data to DMOs alone does not create unified profiles.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-cloud",
+    "kt:identity-resolution"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-cloud.md"
+  },
+  {
+   "id": "sf-003739",
+   "area": "architecture-practice",
+   "t": "In a threat-modeling data-flow diagram, a data store connects only to processes, not directly to external entities or other data stores.",
+   "f": "In a threat-modeling data-flow diagram, a data store connects only to external entities, not directly to processes or other data stores.",
+   "x": "Data-flow diagrams route every read and write of a data store through a process. Linking a store straight to an external entity breaks that convention, so the false version reverses which element a store may touch.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:threat-modeling",
+    "kt:salesforce-diagrams"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/threat-modeling.md"
+  },
+  {
+   "id": "sf-003740",
+   "area": "architecture-practice",
+   "t": "OWASP lists four responses to an identified threat: mitigate it, eliminate it, transfer it to another party, or accept it.",
+   "f": "OWASP lists four responses to an identified threat: mitigate it, eliminate it, escalate it to another party, or accept it.",
+   "x": "Besides reducing or removing a threat, a team can shift it to someone else, such as a supplier or insurer, or consciously accept it. Escalation is not one of OWASP's four responses; transfer is.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:threat-modeling",
+    "kt:risk-management"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/threat-modeling.md"
+  },
+  {
+   "id": "sf-003741",
+   "area": "architecture-practice",
+   "t": "Trailhead advises threat-modeling each AI agent at the highest privilege level at which it can operate, including attempts to bypass human-in-the-loop controls.",
+   "f": "Trailhead advises threat-modeling each AI agent at the privilege level it uses most often, leaving attempts to bypass human-in-the-loop controls to testing.",
+   "x": "An agent's worst case is what an attacker would aim for, so it is modelled at its maximum privilege and with bypass attempts in scope. Modelling only the typical privilege level understates the risk.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:threat-modeling",
+    "kt:prompt-injection"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/threat-modeling.md"
+  },
+  {
+   "id": "sf-003742",
+   "area": "architecture-practice",
+   "t": "On Heroku, an app's config vars, used for twelve-factor environment settings, are capped at 32 KB of config data in total.",
+   "f": "On Heroku, an app's config vars, used for twelve-factor environment settings, are capped at 512 KB of config data in total.",
+   "x": "Heroku limits each app's combined config data to 32 KB, so large settings or files don't belong in config vars. The 512 KB figure overstates that cap many times over.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:twelve-factor-app",
+    "kt:heroku"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/twelve-factor-app.md"
+  },
+  {
+   "id": "sf-003743",
+   "area": "architecture-practice",
+   "t": "Heroku's log stream keeps only the last 1,500 lines, which expire after one week, so durable logging needs a drain to an outside service.",
+   "f": "Heroku's log stream keeps the last 150,000 lines, which expire after one week, so durable logging needs a drain to an outside service.",
+   "x": "Twelve-factor apps write logs as an event stream, and Heroku buffers only a short tail of 1,500 lines for a week. Long-term retention has to come from a log drain, not from a large built-in buffer.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:twelve-factor-app",
+    "kt:heroku"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/twelve-factor-app.md"
+  },
+  {
+   "id": "sf-003744",
+   "area": "architecture-practice",
+   "t": "Heroku made the Twelve-Factor App definition an open-source project in November 2024, maintained with the community on GitHub.",
+   "f": "Heroku made the Twelve-Factor App definition an open-source project in November 2014, maintained with the community on GitHub.",
+   "x": "The methodology became a community-maintained, living document in late 2024, after Heroku judged parts of the original text dated by containers and Kubernetes. A 2014 date is a decade too early.",
+   "release": "Winter '27",
+   "featureStatus": "concept",
+   "certs": [],
+   "concepts": [
+    "kt:twelve-factor-app",
+    "kt:heroku"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/twelve-factor-app.md"
+  },
+  {
+   "id": "sf-003745",
+   "area": "data-cloud-and-ai",
+   "t": "In Data 360 SQL, unquoted identifiers fold to lowercase, so Salesforce recommends double-quoting table and column names that contain capitals.",
+   "f": "In Data 360 SQL, unquoted identifiers fold to uppercase, so Salesforce recommends double-quoting table and column names that contain capitals.",
+   "x": "Only quoted identifiers keep their case; unquoted ones become lowercase, so a name like myTable won't match unless quoted. Folding goes to lowercase, not uppercase.",
+   "release": "Winter '27",
+   "featureStatus": "current",
+   "certs": [],
+   "concepts": [
+    "kt:data-360-sql"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/data-360-sql.md"
   }
  ]
 }

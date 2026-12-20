@@ -1,0 +1,18 @@
+id: sf-003740
+product_area: architecture-practice
+true_statement: 'OWASP lists four responses to an identified threat: mitigate it, eliminate it, transfer it to another party, or accept it.'
+false_statement: 'OWASP lists four responses to an identified threat: mitigate it, eliminate it, escalate it to another party, or accept it.'
+explanation: Besides reducing or removing a threat, a team can shift it to someone else, such as a supplier or insurer, or consciously accept it. Escalation is not one of OWASP's four responses; transfer is.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/threat-modeling.md
+  commit: 408bafd27756ab66f65469a0cb4f35037618e300
+  blob: 84b152173190b023ecaff1c5f10a6db40a12ecc2
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:threat-modeling
+- kt:risk-management
+difficulty: 1
+created: '2026-12-20'
+status: active

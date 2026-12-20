@@ -1,0 +1,17 @@
+id: sf-003745
+product_area: data-cloud-and-ai
+true_statement: In Data 360 SQL, unquoted identifiers fold to lowercase, so Salesforce recommends double-quoting table and column names that contain capitals.
+false_statement: In Data 360 SQL, unquoted identifiers fold to uppercase, so Salesforce recommends double-quoting table and column names that contain capitals.
+explanation: Only quoted identifiers keep their case; unquoted ones become lowercase, so a name like myTable won't match unless quoted. Folding goes to lowercase, not uppercase.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-360-sql.md
+  commit: 408bafd27756ab66f65469a0cb4f35037618e300
+  blob: e6786a9e18affa3106e5a949d38e6c788f1ac765
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-360-sql
+difficulty: 2
+created: '2026-12-20'
+status: active

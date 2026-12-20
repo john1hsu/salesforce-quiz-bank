@@ -1,0 +1,18 @@
+id: sf-003739
+product_area: architecture-practice
+true_statement: In a threat-modeling data-flow diagram, a data store connects only to processes, not directly to external entities or other data stores.
+false_statement: In a threat-modeling data-flow diagram, a data store connects only to external entities, not directly to processes or other data stores.
+explanation: Data-flow diagrams route every read and write of a data store through a process. Linking a store straight to an external entity breaks that convention, so the false version reverses which element a store may touch.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/threat-modeling.md
+  commit: 408bafd27756ab66f65469a0cb4f35037618e300
+  blob: 84b152173190b023ecaff1c5f10a6db40a12ecc2
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:threat-modeling
+- kt:salesforce-diagrams
+difficulty: 2
+created: '2026-12-20'
+status: active

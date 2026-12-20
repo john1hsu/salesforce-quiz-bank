@@ -1,0 +1,18 @@
+id: sf-003743
+product_area: architecture-practice
+true_statement: Heroku's log stream keeps only the last 1,500 lines, which expire after one week, so durable logging needs a drain to an outside service.
+false_statement: Heroku's log stream keeps the last 150,000 lines, which expire after one week, so durable logging needs a drain to an outside service.
+explanation: Twelve-factor apps write logs as an event stream, and Heroku buffers only a short tail of 1,500 lines for a week. Long-term retention has to come from a log drain, not from a large built-in buffer.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/twelve-factor-app.md
+  commit: 408bafd27756ab66f65469a0cb4f35037618e300
+  blob: 07140ec3d437d8c68f74b8b5b503ca142db594c5
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:twelve-factor-app
+- kt:heroku
+difficulty: 2
+created: '2026-12-20'
+status: active

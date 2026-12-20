@@ -1,0 +1,19 @@
+id: sf-003738
+product_area: data-cloud-and-ai
+true_statement: In Data 360, the Unified Individual object exists only after an identity resolution ruleset job has run, so confirm the job finished before building segments on it.
+false_statement: In Data 360, the Unified Individual object exists as soon as source data is mapped, so segments can be built on it before any identity resolution ruleset job runs.
+explanation: Unified DMOs such as Unified Individual are produced by identity resolution, so a ruleset job has to complete first. Mapping data to DMOs alone does not create unified profiles.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/data-cloud.md
+  commit: 408bafd27756ab66f65469a0cb4f35037618e300
+  blob: 37c95411e7b78ef3f7d02b3fdeee7d754e989f73
+verified_release: Winter '27
+feature_status: current
+concepts:
+- kt:data-cloud
+- kt:identity-resolution
+supersedes: sf-003706
+difficulty: 2
+created: '2026-12-20'
+status: active

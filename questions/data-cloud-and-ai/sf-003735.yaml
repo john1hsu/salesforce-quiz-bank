@@ -1,0 +1,20 @@
+id: sf-003735
+product_area: data-cloud-and-ai
+true_statement: Data 360 streaming insights aggregate over time windows that can range from 1 minute to 24 hours.
+false_statement: Data 360 streaming insights aggregate over time windows that can range from 1 second to 1 hour.
+explanation: Streaming insights must group by a time window, and the limits page allows windows from one minute up to a full day. Second-level windows and a one-hour ceiling are not the documented range.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/data-cloud-and-ai/calculated-insights.md
+  commit: 408bafd27756ab66f65469a0cb4f35037618e300
+  blob: 9d20e0772bf3636b79e20ff9648971087979451b
+verified_release: Winter '27
+feature_status: current
+certs:
+- kt:data-cloud-consultant-certification
+concepts:
+- kt:calculated-insights
+supersedes: sf-000243
+difficulty: 2
+created: '2026-12-20'
+status: active

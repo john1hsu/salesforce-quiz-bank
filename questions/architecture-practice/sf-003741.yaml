@@ -1,0 +1,18 @@
+id: sf-003741
+product_area: architecture-practice
+true_statement: Trailhead advises threat-modeling each AI agent at the highest privilege level at which it can operate, including attempts to bypass human-in-the-loop controls.
+false_statement: Trailhead advises threat-modeling each AI agent at the privilege level it uses most often, leaving attempts to bypass human-in-the-loop controls to testing.
+explanation: An agent's worst case is what an attacker would aim for, so it is modelled at its maximum privilege and with bypass attempts in scope. Modelling only the typical privilege level understates the risk.
+source:
+  repo: john1hsu/salesforce-knowledge-graph
+  path: articles/architecture-practice/threat-modeling.md
+  commit: 408bafd27756ab66f65469a0cb4f35037618e300
+  blob: 84b152173190b023ecaff1c5f10a6db40a12ecc2
+verified_release: Winter '27
+feature_status: concept
+concepts:
+- kt:threat-modeling
+- kt:prompt-injection
+difficulty: 3
+created: '2026-12-20'
+status: active
