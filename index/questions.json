@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 3717,
- "active": 3717,
+ "count": 3693,
+ "active": 3470,
  "questions": [
   {
    "id": "sf-000001",
@@ -52,7 +52,7 @@
     "kt:order-of-execution"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/record-triggered-flow.md"
   },
   {
@@ -154,7 +154,7 @@
     "kt:record-triggered-flow"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-builder.md"
   },
   {
@@ -170,7 +170,7 @@
     "kt:flow-builder"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-builder.md"
   },
   {
@@ -181,7 +181,10 @@
    "x": "The guide's density table treats fewer than 15 automations per object as low density, where Flow fits. Higher-density objects and complex cross-object logic are steered toward Apex triggers instead.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-app-builder-certification",
+    "kt:platform-administrator-certification"
+   ],
    "concepts": [
     "kt:flow-builder",
     "kt:apex-triggers"
@@ -352,7 +355,9 @@
    "x": "The default batch chunk is 200 records; a QueryLocator lets you raise it to at most 2,000. The false version inflates both numbers, and each chunk still runs as its own transaction with fresh limits.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:asynchronous-apex",
     "kt:batch-apex"
@@ -369,7 +374,9 @@
    "x": "The 50-job allowance applies to an ordinary synchronous transaction, while async contexts like batch are held to a single enqueued job. The false statement reverses which context gets which limit.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:asynchronous-apex",
     "kt:queueable-apex",
@@ -393,7 +400,7 @@
     "kt:future-methods"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/asynchronous-apex.md"
   },
   {
@@ -410,7 +417,7 @@
     "kt:scratch-orgs"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/application-lifecycle-management.md"
   },
   {
@@ -427,7 +434,7 @@
     "kt:devops-center"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/application-lifecycle-management.md"
   },
   {
@@ -444,7 +451,7 @@
     "kt:unlocked-packages"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/application-lifecycle-management.md"
   },
   {
@@ -455,7 +462,9 @@
    "x": "The per-transaction SOQL query cap is 100 in synchronous Apex and doubles to 200 in asynchronous Apex. The figure 150 belongs to the DML statement limit, not SOQL queries.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification"
+   ],
    "concepts": [
     "kt:governor-limits",
     "kt:asynchronous-apex"
@@ -478,7 +487,7 @@
     "kt:flow-builder"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/governor-limits.md"
   },
   {
@@ -494,7 +503,7 @@
     "kt:governor-limits"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/governor-limits.md"
   },
   {
@@ -809,7 +818,10 @@
    "x": "Tests are isolated from org data by default; only a few setup-style objects stay visible, and SeeAllData=true is the opt-in to see the rest. The false statement reverses the default.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification",
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:apex-testing",
     "kt:test-data-factory"
@@ -832,7 +844,7 @@
     "kt:asynchronous-apex"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-testing.md"
   },
   {
@@ -848,7 +860,7 @@
     "kt:apex-testing"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-testing.md"
   },
   {
@@ -859,7 +871,10 @@
    "x": "Trigger invocations are chunked at 200 records, so a large DML operation fires the trigger several times and Trigger.size counts only the batch at hand. 2,000 is not the trigger batch size.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification",
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:apex-triggers"
    ],
@@ -880,7 +895,7 @@
     "kt:apex-triggers"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-triggers.md"
   },
   {
@@ -896,7 +911,7 @@
     "kt:apex-triggers"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-triggers.md"
   },
   {
@@ -913,7 +928,7 @@
     "kt:sandbox-types"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/change-sets.md"
   },
   {
@@ -924,7 +939,9 @@
    "x": "Change sets share the Metadata API's per-operation limit of 10,000 files. The 5,000-file figure is wrong, and the two tools do not have different caps.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-app-builder-certification"
+   ],
    "concepts": [
     "kt:change-sets",
     "kt:metadata-api"
@@ -947,7 +964,7 @@
     "kt:apex-testing"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/change-sets.md"
   },
   {
@@ -1006,7 +1023,9 @@
    "x": "The compressed cap is 39 MB, set below the 50 MB SOAP message limit because base-64 encoding inflates the payload. 50 MB is the SOAP message limit, not the .zip cap.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:metadata-api"
    ],
@@ -1028,7 +1047,7 @@
     "kt:apex-testing"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/metadata-api.md"
   },
   {
@@ -1039,7 +1058,9 @@
    "x": "RunSpecifiedTests is stricter than an aggregate check: every class and trigger must individually reach 75% coverage from the named tests, so a high overall average is not enough.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:metadata-api",
     "kt:apex-testing"
@@ -1062,7 +1083,7 @@
     "kt:external-client-apps"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/salesforce-cli.md"
   },
   {
@@ -1079,7 +1100,7 @@
     "kt:code-analyzer"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/salesforce-cli.md"
   },
   {
@@ -1095,7 +1116,7 @@
     "kt:salesforce-cli"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/salesforce-cli.md"
   },
   {
@@ -1262,7 +1283,7 @@
     "kt:metadata-driven-architecture"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/multitenancy.md"
   },
   {
@@ -1278,7 +1299,7 @@
     "kt:multitenancy"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/multitenancy.md"
   },
   {
@@ -1295,7 +1316,7 @@
     "kt:query-optimizer-selectivity"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/multitenancy.md"
   },
   {
@@ -1313,7 +1334,7 @@
     "kt:apex-triggers"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/order-of-execution.md"
   },
   {
@@ -1330,7 +1351,7 @@
     "kt:apex-triggers"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/order-of-execution.md"
   },
   {
@@ -1341,7 +1362,9 @@
    "x": "Numbered flows 1 to 1,000 go first, then unnumbered flows by activation date, then 1,001 to 2,000. Unnumbered flows are not pushed to the very end.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification"
+   ],
    "concepts": [
     "kt:order-of-execution",
     "kt:record-triggered-flow",
@@ -1381,7 +1404,7 @@
     "kt:sandbox-templates"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/sandbox-types.md"
   },
   {
@@ -1774,7 +1797,7 @@
     "kt:approval-processes"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/process-automation.md"
   },
   {
@@ -1790,7 +1813,7 @@
     "kt:process-automation"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/process-automation.md"
   },
   {
@@ -1807,7 +1830,7 @@
     "kt:apex-triggers"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/process-automation.md"
   },
   {
@@ -1824,7 +1847,7 @@
     "kt:salesforce-sharing-model"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/screen-flow.md"
   },
   {
@@ -1835,7 +1858,9 @@
    "x": "Salesforce ties screen-flow reactivity to API version 59.0 or later; 52.0 is too early a version for the feature.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification"
+   ],
    "concepts": [
     "kt:screen-flow"
    ],
@@ -1856,7 +1881,7 @@
     "kt:screen-flow"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/screen-flow.md"
   },
   {
@@ -2127,7 +2152,10 @@
    "x": "Salesforce says a request may contain 1 to 50,000 records, which is why record-by-record code hits governor limits; 200 understates the range.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification",
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:apex",
     "kt:governor-limits"
@@ -2149,7 +2177,7 @@
     "kt:apex"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex.md"
   },
   {
@@ -2165,7 +2193,7 @@
     "kt:apex"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex.md"
   },
   {
@@ -2243,7 +2271,9 @@
    "x": "The CLI accepts a duration between 1 and 30 days and uses 7 when none is given. After expiry the org is gone for good.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:scratch-orgs",
     "kt:salesforce-cli"
@@ -2260,7 +2290,9 @@
    "x": "Enterprise Dev Hubs get 40 active and 80 daily. The 100 active and 200 daily allocation belongs to Unlimited and Performance editions.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:scratch-orgs",
     "kt:dev-hub",
@@ -2284,7 +2316,7 @@
     "kt:scratch-org-allocations"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/scratch-orgs.md"
   },
   {
@@ -2570,7 +2602,7 @@
     "kt:metadata-driven-architecture"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/salesforce-platform.md"
   },
   {
@@ -2587,7 +2619,7 @@
     "kt:metadata-driven-architecture"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/salesforce-platform.md"
   },
   {
@@ -3023,7 +3055,10 @@
    "x": "OFFSET is capped at 2,000 rows, so it isn't suited to paging through large result sets. The 50,000 figure is the per-transaction cap on records retrieved by SOQL in Apex.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification",
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:soql",
     "kt:governor-limits"
@@ -3040,7 +3075,10 @@
    "x": "From API 67.0, Apex defaults to user context, applying sharing, field-level security and object permissions. Versions 66.0 and earlier default to system mode.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification",
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:soql",
     "kt:apex"
@@ -3958,7 +3996,7 @@
     "kt:record-triggered-flow"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/workflow-rules.md"
   },
   {
@@ -5318,7 +5356,7 @@
     "kt:workflow-rules"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/workflow-rules.md"
   },
   {
@@ -6064,7 +6102,7 @@
     "kt:external-objects"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/salesforce-connect.md"
   },
   {
@@ -6083,7 +6121,7 @@
     "kt:external-objects"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/salesforce-connect.md"
   },
   {
@@ -6192,7 +6230,7 @@
     "kt:soql"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/query-optimizer-selectivity.md"
   },
   {
@@ -7489,7 +7527,7 @@
     "kt:salesforce-architect"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-certification-program.md"
   },
   {
@@ -7506,7 +7544,7 @@
     "kt:trailhead"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-certification-program.md"
   },
   {
@@ -7522,7 +7560,7 @@
     "kt:salesforce-certification-program"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-certification-program.md"
   },
   {
@@ -8414,7 +8452,7 @@
     "kt:large-data-volumes"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/skinny-tables.md"
   },
   {
@@ -8433,7 +8471,7 @@
     "kt:soql"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/skinny-tables.md"
   },
   {
@@ -8452,7 +8490,7 @@
     "kt:large-data-volumes"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/skinny-tables.md"
   },
   {
@@ -9483,7 +9521,7 @@
     "kt:platform-app-builder-certification"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/platform-app-builder-certification.md"
   },
   {
@@ -14554,7 +14592,7 @@
     "kt:cloud-computing"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/cloud-computing.md"
   },
   {
@@ -15051,7 +15089,7 @@
     "kt:standard-objects"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/content-document-model.md"
   },
   {
@@ -15068,7 +15106,7 @@
     "kt:junction-object"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/content-document-model.md"
   },
   {
@@ -15085,7 +15123,7 @@
     "kt:apex-triggers"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/content-document-model.md"
   },
   {
@@ -17900,7 +17938,7 @@
     "kt:governance-risk-and-compliance"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/governance-risk-and-compliance.md"
   },
   {
@@ -17916,7 +17954,7 @@
     "kt:governance-risk-and-compliance"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/governance-risk-and-compliance.md"
   },
   {
@@ -17932,7 +17970,7 @@
     "kt:governance-risk-and-compliance"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/governance-risk-and-compliance.md"
   },
   {
@@ -18154,7 +18192,7 @@
     "kt:total-cost-of-ownership"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/total-cost-of-ownership.md"
   },
   {
@@ -18172,7 +18210,7 @@
     "kt:build-vs-buy-decisions"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/total-cost-of-ownership.md"
   },
   {
@@ -18190,7 +18228,7 @@
     "kt:permission-set-licenses"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/total-cost-of-ownership.md"
   },
   {
@@ -19046,7 +19084,7 @@
     "kt:distributed-computing"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/distributed-computing.md"
   },
   {
@@ -19063,7 +19101,7 @@
     "kt:cap-theorem"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/distributed-computing.md"
   },
   {
@@ -19080,7 +19118,7 @@
     "kt:hyperforce"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/distributed-computing.md"
   },
   {
@@ -20232,7 +20270,7 @@
     "kt:experience-cloud"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/content-delivery-network.md"
   },
   {
@@ -20249,7 +20287,7 @@
     "kt:session-settings"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/content-delivery-network.md"
   },
   {
@@ -20266,7 +20304,7 @@
     "kt:experience-cloud"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/content-delivery-network.md"
   },
   {
@@ -21545,39 +21583,6 @@
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/instance-refresh-and-org-migration.md"
   },
   {
-   "id": "sf-001261",
-   "area": "public-sector-and-compliance",
-   "t": "Under SEC rules adopted in July 2023, a public company generally must report a material cybersecurity incident on Form 8-K within four business days of determining materiality.",
-   "f": "Under SEC rules adopted in July 2023, a public company generally must report a material cybersecurity incident on Form 8-K within thirty business days of determining materiality.",
-   "x": "The SEC's Form 8-K Item 1.05 clock is four business days, counted from the materiality determination. Thirty business days is far longer than the rule allows.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:corporate-governance",
-    "kt:data-breach-risk"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/corporate-governance.md"
-  },
-  {
-   "id": "sf-001262",
-   "area": "public-sector-and-compliance",
-   "t": "The 2023 G20/OECD Principles of Corporate Governance added guidance on sustainability and resilience, including climate-related risks, for the first time.",
-   "f": "The 2023 G20/OECD Principles of Corporate Governance removed earlier guidance on sustainability and resilience, leaving climate-related risks to national regulators.",
-   "x": "The September 2023 revision introduced a new chapter on sustainability and resilience that covers climate risk. It added that topic rather than dropping it.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:corporate-governance"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/corporate-governance.md"
-  },
-  {
    "id": "sf-001263",
    "area": "public-sector-and-compliance",
    "t": "Salesforce, Inc.'s Corporate Governance Guidelines require that its board always have at least a majority of independent directors, judged against NYSE criteria.",
@@ -21591,7 +21596,7 @@
     "kt:salesforce-inc"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/corporate-governance.md"
   },
   {
@@ -21812,7 +21817,7 @@
     "kt:requirements-gathering"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/solution-design-document.md"
   },
   {
@@ -21829,7 +21834,7 @@
     "kt:user-acceptance-testing"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/solution-design-document.md"
   },
   {
@@ -22825,23 +22830,6 @@
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/it-governance.md"
   },
   {
-   "id": "sf-001337",
-   "area": "public-sector-and-compliance",
-   "t": "The Institute of Internal Auditors published the Three Lines Model in July 2020, replacing its earlier Three Lines of Defense model.",
-   "f": "The Institute of Internal Auditors published the Three Lines of Defense model in July 2020, replacing its earlier Three Lines Model.",
-   "x": "The 2020 Three Lines Model superseded the older Three Lines of Defense. The swapped version gets the order of the two models backwards.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:organizational-governance",
-    "kt:governance-risk-and-compliance"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/organizational-governance.md"
-  },
-  {
    "id": "sf-001338",
    "area": "public-sector-and-compliance",
    "t": "In the IIA Three Lines Model, internal audit is the third line and is accountable to the governing body, independent of management.",
@@ -22854,24 +22842,7 @@
     "kt:organizational-governance"
    ],
    "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/organizational-governance.md"
-  },
-  {
-   "id": "sf-001339",
-   "area": "public-sector-and-compliance",
-   "t": "ISO 26000 on social responsibility lists organizational governance as one of its seven core subjects, and it is guidance rather than a certifiable standard.",
-   "f": "ISO 26000 on social responsibility lists organizational governance as one of its seven core subjects, and organizations can be certified against it.",
-   "x": "ISO 26000 puts governance beside subjects such as human rights and the environment. Like ISO 37000, it offers guidance and can't be certified against.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:organizational-governance",
-    "kt:corporate-governance"
-   ],
-   "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/organizational-governance.md"
   },
   {
@@ -23009,7 +22980,7 @@
     "kt:requirements-gathering"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/statement-of-work.md"
   },
   {
@@ -23025,24 +22996,7 @@
     "kt:statement-of-work"
    ],
    "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/statement-of-work.md"
-  },
-  {
-   "id": "sf-001349",
-   "area": "architecture-practice",
-   "t": "Under FAR 37.602, a statement of objectives that bidders turn into a performance work statement does not itself become part of the contract.",
-   "f": "Under FAR 37.602, a statement of objectives that bidders turn into a performance work statement becomes part of the contract alongside it.",
-   "x": "In federal performance-based acquisition, the agency may issue a statement of objectives that bidders convert into a PWS, and that statement of objectives stays outside the contract. Only the resulting PWS describes the contracted results.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:statement-of-work",
-    "kt:performance-work-statement"
-   ],
-   "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/statement-of-work.md"
   },
   {
@@ -23882,7 +23836,7 @@
     "kt:distributed-computing"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/cap-theorem.md"
   },
   {
@@ -23915,7 +23869,7 @@
     "kt:distributed-computing"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/cap-theorem.md"
   },
   {
@@ -24118,7 +24072,7 @@
     "kt:release-management"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/hypercare.md"
   },
   {
@@ -24135,7 +24089,7 @@
     "kt:user-acceptance-testing"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/hypercare.md"
   },
   {
@@ -24169,7 +24123,7 @@
     "kt:salesforce-governance"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/raci-matrix.md"
   },
   {
@@ -24185,7 +24139,7 @@
     "kt:raci-matrix"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/raci-matrix.md"
   },
   {
@@ -24202,7 +24156,7 @@
     "kt:agentforce"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/raci-matrix.md"
   },
   {
@@ -25171,7 +25125,7 @@
     "kt:governance-risk-and-compliance"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/coso-internal-control-framework.md"
   },
   {
@@ -26379,7 +26333,7 @@
     "kt:corporate-governance"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/sarbanes-oxley-act.md"
   },
   {
@@ -26951,7 +26905,7 @@
     "kt:data-architecture"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/data-management.md"
   },
   {
@@ -26968,7 +26922,7 @@
     "kt:identity-resolution"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/data-management.md"
   },
   {
@@ -27586,7 +27540,7 @@
     "kt:quality-assurance-surveillance-plan"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/performance-work-statement.md"
   },
   {
@@ -27603,7 +27557,7 @@
     "kt:quality-assurance-surveillance-plan"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/performance-work-statement.md"
   },
   {
@@ -27621,7 +27575,7 @@
     "kt:statement-of-objectives"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/performance-work-statement.md"
   },
   {
@@ -28816,7 +28770,7 @@
     "kt:iso-iec-27001"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/management.md"
   },
   {
@@ -28833,24 +28787,7 @@
     "kt:governance-risk-and-compliance"
    ],
    "difficulty": 1,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/management.md"
-  },
-  {
-   "id": "sf-001691",
-   "area": "public-sector-and-compliance",
-   "t": "ISO/IEC 38500, the first international standard for governance of IT, was published in 2008 and derived from Australia's AS 8015.",
-   "f": "ISO/IEC 38500, the first international standard for governance of IT, was published in 2008 and derived from the UK's BS 7799.",
-   "x": "The standard grew out of the Australian standard AS 8015. BS 7799 is the British information security standard behind the ISO/IEC 27000 family, not IT governance.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:management",
-    "kt:it-governance"
-   ],
-   "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/management.md"
   },
   {
@@ -29019,7 +28956,7 @@
     "kt:project-estimation"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/rough-order-of-magnitude-estimate.md"
   },
   {
@@ -29036,7 +28973,7 @@
     "kt:life-cycle-cost-estimate"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/rough-order-of-magnitude-estimate.md"
   },
   {
@@ -29053,7 +28990,7 @@
     "kt:project-estimation"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/rough-order-of-magnitude-estimate.md"
   },
   {
@@ -30179,7 +30116,7 @@
     "kt:capability-maps"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/architecture-roadmaps.md"
   },
   {
@@ -30196,7 +30133,7 @@
     "kt:togaf"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/architecture-roadmaps.md"
   },
   {
@@ -32143,55 +32080,6 @@
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/slack-api-rate-limits.md"
   },
   {
-   "id": "sf-001887",
-   "area": "platform-architecture",
-   "t": "The 1989 ACM task force described computing as three intertwined paradigms: theory, abstraction (modelling) and design.",
-   "f": "The 1989 ACM task force described computing as three intertwined paradigms: theory, programming and hardware.",
-   "x": "The report traced theory to mathematics, abstraction to the experimental scientific method and design to engineering. Programming and hardware are subject areas, not the paradigms it named.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:computer-science"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/computer-science.md"
-  },
-  {
-   "id": "sf-001888",
-   "area": "platform-architecture",
-   "t": "The CS2023 curriculum guidelines for computer science degrees were published jointly by the ACM, the IEEE Computer Society and AAAI.",
-   "f": "The CS2023 curriculum guidelines for computer science degrees were published by the ACM alone, without the IEEE Computer Society or AAAI.",
-   "x": "CS2023 was a three-society effort, and AAAI's role as a co-publisher signals how central artificial intelligence has become. It was not an ACM-only document.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:computer-science",
-    "kt:generative-ai"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/computer-science.md"
-  },
-  {
-   "id": "sf-001889",
-   "area": "platform-architecture",
-   "t": "Turing's 1936 paper 'On Computable Numbers' concluded that Hilbert's decision problem, the Entscheidungsproblem, has no solution.",
-   "f": "Turing's 1936 paper 'On Computable Numbers' gave a general procedure that solves Hilbert's decision problem, the Entscheidungsproblem.",
-   "x": "Turing showed no general procedure can decide whether an arbitrary machine behaves in a certain way, so the decision problem is unsolvable. The paper disproved, rather than supplied, such a procedure.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:computer-science"
-   ],
-   "difficulty": 1,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/computer-science.md"
-  },
-  {
    "id": "sf-001890",
    "area": "platform-architecture",
    "t": "Hyperforce Assistant's Prepare phase is a six-step checklist in which three steps run automatically from a Verify button and three are manual.",
@@ -32808,7 +32696,7 @@
     "kt:large-language-models"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/generative-ai.md"
   },
   {
@@ -33697,7 +33585,7 @@
     "kt:business-case"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-case.md"
   },
   {
@@ -33713,7 +33601,7 @@
     "kt:business-case"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-case.md"
   },
   {
@@ -33729,7 +33617,7 @@
     "kt:business-case"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-case.md"
   },
   {
@@ -34979,7 +34867,7 @@
     "kt:benefits-realization"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/lessons-learned-retrospective.md"
   },
   {
@@ -34995,7 +34883,7 @@
     "kt:lessons-learned-retrospective"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/lessons-learned-retrospective.md"
   },
   {
@@ -35012,7 +34900,7 @@
     "kt:salesforce-governance"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/lessons-learned-retrospective.md"
   },
   {
@@ -36146,7 +36034,7 @@
     "kt:benefits-realization"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/benefits-realization.md"
   },
   {
@@ -36163,7 +36051,7 @@
     "kt:salesforce-governance"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/benefits-realization.md"
   },
   {
@@ -36180,7 +36068,7 @@
     "kt:change-management-and-adoption"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/benefits-realization.md"
   },
   {
@@ -37248,7 +37136,7 @@
     "kt:role-based-access-control"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/access-control-models.md"
   },
   {
@@ -38223,38 +38111,6 @@
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/apex-heap-size-limit.md"
   },
   {
-   "id": "sf-002246",
-   "area": "platform-architecture",
-   "t": "Software engineering took its name as a discipline at the first NATO software engineering conference, held in Garmisch-Partenkirchen in October 1968.",
-   "f": "Software engineering took its name as a discipline at the first NATO software engineering conference, held in Rome in October 1969.",
-   "x": "The 1968 Garmisch conference chose the provocative title. Rome hosted the second NATO conference a year later, focused on techniques.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:software-engineering"
-   ],
-   "difficulty": 1,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/software-engineering.md"
-  },
-  {
-   "id": "sf-002247",
-   "area": "platform-architecture",
-   "t": "SWEBOK V4.0 organizes software engineering into 18 knowledge areas, up from 15 in the 2014 V3.0 edition.",
-   "f": "SWEBOK V4.0 organizes software engineering into 15 knowledge areas, up from 10 in the 2014 V3.0 edition.",
-   "x": "The current IEEE guide has 18 knowledge areas plus a standards appendix, adding areas such as architecture, operations and security to V3.0's 15.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:software-engineering"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/software-engineering.md"
-  },
-  {
    "id": "sf-002248",
    "area": "platform-architecture",
    "t": "Trailhead describes application lifecycle management in five phases: plan, build, test, deploy and monitor.",
@@ -38268,7 +38124,7 @@
     "kt:application-lifecycle-management"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/software-engineering.md"
   },
   {
@@ -39612,7 +39468,7 @@
     "kt:order-of-execution"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/record-triggered-flow.md"
   },
   {
@@ -39628,7 +39484,7 @@
     "kt:record-triggered-flow"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/record-triggered-flow.md"
   },
   {
@@ -39645,7 +39501,7 @@
     "kt:scheduled-paths"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/record-triggered-flow.md"
   },
   {
@@ -39924,7 +39780,7 @@
     "kt:kanban"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/kanban.md"
   },
   {
@@ -40885,55 +40741,6 @@
    "difficulty": 3,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/salesforce-classic.md"
-  },
-  {
-   "id": "sf-002404",
-   "area": "public-sector-and-compliance",
-   "t": "The Wharton School, founded in 1881 at the University of Pennsylvania, describes itself as the world's first collegiate business school.",
-   "f": "The Wharton School, founded in 1908 at the University of Pennsylvania, describes itself as the world's first collegiate business school.",
-   "x": "Wharton dates from 1881, funded by Joseph Wharton's gift. 1908 is the year Harvard set up its graduate business program.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:business-administration"
-   ],
-   "difficulty": 1,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/business-administration.md"
-  },
-  {
-   "id": "sf-002405",
-   "area": "public-sector-and-compliance",
-   "t": "In 1908 Harvard set up what it calls the first U.S. graduate program in business administration, a two-year degree on a five-year trial.",
-   "f": "In 1908 Harvard set up what it calls the first U.S. graduate program in business administration, a one-year degree on a ten-year trial.",
-   "x": "Harvard's program was a two-year degree placed on a five-year trial inside the Faculty of Arts and Sciences. The one-year and ten-year figures are wrong.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:business-administration"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/business-administration.md"
-  },
-  {
-   "id": "sf-002406",
-   "area": "public-sector-and-compliance",
-   "t": "Harvard Business School's second dean, Wallace B. Donham, introduced the case method in 1919, borrowing it from legal education.",
-   "f": "Harvard Business School's first dean, Edwin F. Gay, introduced the case method in 1908, borrowing it from medical education.",
-   "x": "Donham brought in the case method in 1919, adapting it from law schools. Gay was the first dean who shaped the early curriculum of accounting, law and industrial organization.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:business-administration",
-    "kt:management"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/business-administration.md"
   },
   {
    "id": "sf-002407",
@@ -41984,57 +41791,6 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/data-export-service.md"
-  },
-  {
-   "id": "sf-002468",
-   "area": "data-model",
-   "t": "Drawing on OMB Circular A-130, NIST describes the information life cycle in six stages, ending with disposition, which includes destruction and deletion.",
-   "f": "Drawing on OMB Circular A-130, NIST describes the information life cycle in four stages, ending with storage, which includes archiving and backup.",
-   "x": "The six stages are creation or collection, processing, dissemination, use, storage and disposition. Disposition, where information is destroyed or deleted, is the final stage rather than storage.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:information-management",
-    "kt:nist-risk-management-framework"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/information-management.md"
-  },
-  {
-   "id": "sf-002469",
-   "area": "data-model",
-   "t": "Under 36 CFR Part 1220, unscheduled U.S. federal records must be treated as permanent until a disposition is approved.",
-   "f": "Under 36 CFR Part 1220, unscheduled U.S. federal records may be treated as temporary and destroyed until a disposition is approved.",
-   "x": "Records without an approved schedule default to permanent so nothing evidential is lost by accident. Only scheduled temporary records may be destroyed when their retention period ends.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:information-management",
-    "kt:records-management"
-   ],
-   "difficulty": 3,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/information-management.md"
-  },
-  {
-   "id": "sf-002470",
-   "area": "data-model",
-   "t": "The U.S. federal records management regulations in 36 CFR Part 1220 state that they conform to ISO 15489-1.",
-   "f": "The U.S. federal records management regulations in 36 CFR Part 1220 state that they conform to ISO/IEC 27001.",
-   "x": "ISO 15489-1 is the international records management standard that the federal regulations align with. ISO/IEC 27001 is an information security management standard instead.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:information-management",
-    "kt:records-management"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/information-management.md"
   },
   {
    "id": "sf-002471",
@@ -43675,7 +43431,7 @@
     "kt:software-engineering"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/requirements-engineering.md"
   },
   {
@@ -43892,7 +43648,7 @@
     "kt:success-metrics-and-kpis"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/success-metrics-and-kpis.md"
   },
   {
@@ -44980,7 +44736,7 @@
     "kt:agile-delivery"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/scrum.md"
   },
   {
@@ -47039,7 +46795,7 @@
     "kt:application-containers"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/application-containers.md"
   },
   {
@@ -48199,7 +47955,7 @@
     "kt:service-oriented-architecture"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/microservices-architecture.md"
   },
   {
@@ -48864,22 +48620,6 @@
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/mass-transfer-records.md"
   },
   {
-   "id": "sf-002873",
-   "area": "architecture-practice",
-   "t": "Aspirational (stretch) OKRs are treated as a success when they reach about 60–70% of their target, unlike committed OKRs.",
-   "f": "Aspirational (stretch) OKRs are treated as a success only when they reach about 90–100% of their target, like committed OKRs.",
-   "x": "Committed OKRs are expected to land in full, while stretch OKRs are deliberately ambitious, so hitting roughly 60–70% counts as success. Requiring full delivery describes committed OKRs, not aspirational ones.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:objectives-and-key-results"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/objectives-and-key-results.md"
-  },
-  {
    "id": "sf-002874",
    "area": "architecture-practice",
    "t": "GitLab's OKR feature makes OKRs public by default and rolls a parent objective's progress up as the average of its child objectives.",
@@ -48892,7 +48632,7 @@
     "kt:objectives-and-key-results"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/objectives-and-key-results.md"
   },
   {
@@ -48909,24 +48649,8 @@
     "kt:success-metrics-and-kpis"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/objectives-and-key-results.md"
-  },
-  {
-   "id": "sf-002876",
-   "area": "architecture-practice",
-   "t": "A project-management textbook notes charters can run 50–100 pages but recommends keeping a project charter under five pages.",
-   "f": "A project-management textbook notes charters can run 50–100 pages and recommends keeping a project charter under about forty pages.",
-   "x": "The guidance favours a short charter of fewer than five pages because it is written early on partial information. Forty pages would defeat that brevity and slow approval.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:project-charter"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-charter.md"
   },
   {
    "id": "sf-002877",
@@ -48942,7 +48666,7 @@
     "kt:project-management-plan"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-charter.md"
   },
   {
@@ -48958,7 +48682,7 @@
     "kt:project-charter"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-charter.md"
   },
   {
@@ -49742,7 +49466,7 @@
     "kt:enterprise-service-bus"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/service-oriented-architecture.md"
   },
   {
@@ -49759,7 +49483,7 @@
     "kt:microservices-architecture"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/service-oriented-architecture.md"
   },
   {
@@ -50144,7 +49868,10 @@
    "x": "The Developer Limits Quick Reference sets the default statement length at 100,000 characters. Queries with many formula or currency fields may hit QUERY_TOO_COMPLICATED well before that.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification",
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:soql",
     "kt:governor-limits"
@@ -50161,7 +49888,10 @@
    "x": "Strings used in WHERE filters can run to 4,000 characters each. 255 characters is a common text-field length, not the WHERE string limit.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification",
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:soql"
    ],
@@ -50177,7 +49907,10 @@
    "x": "The documented windows are 2 minutes for execution and 30 minutes for processing results. The false statement swaps the two durations.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification",
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:soql",
     "kt:governor-limits"
@@ -50446,22 +50179,6 @@
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/value-streams.md"
   },
   {
-   "id": "sf-002966",
-   "area": "architecture-practice",
-   "t": "Under the WBS 100% rule, the children of any WBS element together contain exactly that element's work, no more and no less.",
-   "f": "Under the WBS 100% rule, the children of any WBS element must contain at least that element's work and may add related extra work.",
-   "x": "The 100% rule requires the child elements to sum precisely to their parent, so nothing is missed and nothing out of scope creeps in. Allowing extra work beneath a parent would break the rule.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:work-breakdown-structure"
-   ],
-   "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/work-breakdown-structure.md"
-  },
-  {
    "id": "sf-002967",
    "area": "architecture-practice",
    "t": "PMI places the control account above work packages, as the point where scope, budget and schedule are integrated for performance measurement.",
@@ -50474,7 +50191,7 @@
     "kt:work-breakdown-structure"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/work-breakdown-structure.md"
   },
   {
@@ -50490,7 +50207,7 @@
     "kt:work-breakdown-structure"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/work-breakdown-structure.md"
   },
   {
@@ -51608,7 +51325,7 @@
     "kt:flow-builder"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-builder.md"
   },
   {
@@ -51625,7 +51342,7 @@
     "kt:apex-triggers"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-builder.md"
   },
   {
@@ -51642,7 +51359,7 @@
     "kt:record-triggered-flow"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-builder.md"
   },
   {
@@ -51801,7 +51518,9 @@
    "x": "Returning a QueryLocator from start lets a batch job cover up to 50 million records. Five million understates that ceiling by a factor of ten.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:asynchronous-apex",
     "kt:batch-apex"
@@ -51818,7 +51537,9 @@
    "x": "Queueable Apex supports a requested delay of up to 10 minutes. For work that must wait longer, scheduling is the appropriate tool, not a Queueable delay.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:asynchronous-apex",
     "kt:queueable-apex"
@@ -51842,7 +51563,7 @@
     "kt:batch-apex"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/asynchronous-apex.md"
   },
   {
@@ -51859,7 +51580,7 @@
     "kt:well-architected-framework"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/application-lifecycle-management.md"
   },
   {
@@ -51877,7 +51598,7 @@
     "kt:source-tracking"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/application-lifecycle-management.md"
   },
   {
@@ -51894,7 +51615,7 @@
     "kt:devops-center"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/application-lifecycle-management.md"
   },
   {
@@ -51905,7 +51626,9 @@
    "x": "Triggers that fire other triggers can nest at most 16 levels deep. Two hundred is the trigger batch size, not the recursion depth.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification"
+   ],
    "concepts": [
     "kt:governor-limits",
     "kt:apex-triggers"
@@ -51922,7 +51645,9 @@
    "x": "Besides the cap of 100 callouts, the total time spent waiting on callouts in one transaction is limited to 120 seconds. Sixty seconds halves the real allowance.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification"
+   ],
    "concepts": [
     "kt:governor-limits"
    ],
@@ -52004,7 +51729,9 @@
    "x": "Apart from CPU time, a whole transaction may run for at most 10 minutes of wall-clock time. An hour is far beyond what the governor allows.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification"
+   ],
    "concepts": [
     "kt:governor-limits"
    ],
@@ -52026,24 +51753,7 @@
     "kt:user-stories"
    ],
    "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/story-point-estimation.md"
-  },
-  {
-   "id": "sf-003070",
-   "area": "architecture-practice",
-   "t": "A DHS-hosted cost-forum presentation warns that translating story points into hours, such as 1 point equals 4 hours, removes the benefit of relative sizing.",
-   "f": "A DHS-hosted cost-forum presentation recommends translating story points into hours, such as 1 point equals 4 hours, so estimates can be compared across teams.",
-   "x": "The presentation lists converting points to hours as a failure mode because it throws away relative sizing. It also says points can't be benchmarked across teams, since each team defines its own.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:story-point-estimation",
-    "kt:project-estimation"
-   ],
-   "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/story-point-estimation.md"
   },
   {
@@ -52061,7 +51771,7 @@
     "kt:agile-delivery"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/story-point-estimation.md"
   },
   {
@@ -52078,7 +51788,7 @@
     "kt:agile-delivery"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/waterfall-delivery.md"
   },
   {
@@ -52095,7 +51805,7 @@
     "kt:agile-delivery"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/waterfall-delivery.md"
   },
   {
@@ -52112,7 +51822,7 @@
     "kt:agile-delivery"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/waterfall-delivery.md"
   },
   {
@@ -52284,41 +51994,7 @@
     "kt:einstein-trust-layer"
    ],
    "difficulty": 1,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/artificial-intelligence.md"
-  },
-  {
-   "id": "sf-003085",
-   "area": "data-cloud-and-ai",
-   "t": "The 1956 Dartmouth Summer Research Project on Artificial Intelligence, organized by John McCarthy, is widely regarded as the birth of AI as a research field.",
-   "f": "The 1966 Dartmouth Summer Research Project on Artificial Intelligence, organized by John McCarthy, is widely regarded as the birth of AI as a research field.",
-   "x": "Dartmouth dates the founding workshop to 1956. Moving it a decade later misplaces the event that launched AI research.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:artificial-intelligence",
-    "kt:computer-science"
-   ],
-   "difficulty": 1,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/artificial-intelligence.md"
-  },
-  {
-   "id": "sf-003086",
-   "area": "data-cloud-and-ai",
-   "t": "On the Salesforce AI Associate exam, ethical considerations of AI carry the largest weight at 39%, ahead of data for AI at 36%.",
-   "f": "On the Salesforce AI Associate exam, AI capabilities in CRM carry the largest weight at 39%, ahead of data for AI at 36%.",
-   "x": "Ethics is the heaviest section at 39%, with data for AI at 36%. AI capabilities in CRM is the smallest section at just 8%.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:artificial-intelligence",
-    "kt:generative-ai"
-   ],
-   "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/artificial-intelligence.md"
   },
   {
@@ -53473,7 +53149,7 @@
     "kt:governor-limits"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-testing.md"
   },
   {
@@ -53490,7 +53166,7 @@
     "kt:asynchronous-apex"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-testing.md"
   },
   {
@@ -53507,7 +53183,7 @@
     "kt:apex"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-testing.md"
   },
   {
@@ -53524,7 +53200,7 @@
     "kt:apex"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-triggers.md"
   },
   {
@@ -53541,7 +53217,7 @@
     "kt:order-of-execution"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-triggers.md"
   },
   {
@@ -53558,7 +53234,7 @@
     "kt:order-of-execution"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex-triggers.md"
   },
   {
@@ -53575,7 +53251,7 @@
     "kt:application-lifecycle-management"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/change-sets.md"
   },
   {
@@ -53592,7 +53268,7 @@
     "kt:environment-strategy"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/change-sets.md"
   },
   {
@@ -53609,7 +53285,7 @@
     "kt:metadata-api"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/change-sets.md"
   },
   {
@@ -53671,7 +53347,9 @@
    "x": "The custom field cap per deployment is 45,000. The 10,000 figure is the separate limit on files per deploy or retrieve, not on custom fields.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:metadata-api",
     "kt:package-xml-manifest"
@@ -53694,7 +53372,7 @@
     "kt:risk-and-assumption-logs"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/change-order-process.md"
   },
   {
@@ -53712,24 +53390,7 @@
     "kt:change-control-board"
    ],
    "difficulty": 2,
-   "status": "active",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/change-order-process.md"
-  },
-  {
-   "id": "sf-003168",
-   "area": "architecture-practice",
-   "t": "Under FAR Subpart 43.2, a contracting officer can make written unilateral changes within the Changes clause, and the contractor must keep performing the contract as changed.",
-   "f": "Under FAR Subpart 43.2, a contracting officer can make written unilateral changes within the Changes clause, and the contractor may pause work until an equitable adjustment is agreed.",
-   "x": "FAR requires the contractor to continue performance as changed; pricing is settled afterwards through an equitable adjustment in a supplemental agreement. Pausing work until that adjustment is agreed is not what the rule allows.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:change-order-process",
-    "kt:statement-of-work"
-   ],
-   "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/change-order-process.md"
   },
   {
@@ -53746,7 +53407,7 @@
     "kt:steering-committee"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-status-reporting.md"
   },
   {
@@ -53763,7 +53424,7 @@
     "kt:project-manager"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-status-reporting.md"
   },
   {
@@ -53780,7 +53441,7 @@
     "kt:project-manager"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-status-reporting.md"
   },
   {
@@ -54031,7 +53692,7 @@
     "kt:agentforce"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/large-language-models.md"
   },
   {
@@ -54152,7 +53813,7 @@
     "kt:sql"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/relational-database.md"
   },
   {
@@ -54170,7 +53831,7 @@
     "kt:metadata-driven-architecture"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/relational-database.md"
   },
   {
@@ -54187,7 +53848,7 @@
     "kt:computer-science"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/relational-database.md"
   },
   {
@@ -54822,7 +54483,7 @@
     "kt:salesforce-cli"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/salesforce-cli.md"
   },
   {
@@ -54839,7 +54500,7 @@
     "kt:salesforce-dx"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/salesforce-cli.md"
   },
   {
@@ -54856,7 +54517,7 @@
     "kt:salesforce-dx"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/salesforce-cli.md"
   },
   {
@@ -55026,7 +54687,7 @@
     "kt:metadata-driven-architecture"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/multitenancy.md"
   },
   {
@@ -55043,7 +54704,7 @@
     "kt:metadata-driven-architecture"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/multitenancy.md"
   },
   {
@@ -55060,7 +54721,7 @@
     "kt:hyperforce"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/multitenancy.md"
   },
   {
@@ -55077,7 +54738,7 @@
     "kt:apex-triggers"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/order-of-execution.md"
   },
   {
@@ -55094,7 +54755,7 @@
     "kt:record-triggered-flow"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/order-of-execution.md"
   },
   {
@@ -55110,7 +54771,7 @@
     "kt:order-of-execution"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/order-of-execution.md"
   },
   {
@@ -55126,7 +54787,7 @@
     "kt:sandbox-types"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/sandbox-types.md"
   },
   {
@@ -55142,7 +54803,7 @@
     "kt:project-closure"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-closure.md"
   },
   {
@@ -55159,7 +54820,7 @@
     "kt:stage-gate-review"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-closure.md"
   },
   {
@@ -55175,7 +54836,7 @@
     "kt:project-closure"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-closure.md"
   },
   {
@@ -55191,7 +54852,7 @@
     "kt:project-management-plan"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-management-plan.md"
   },
   {
@@ -55208,7 +54869,7 @@
     "kt:statement-of-work"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-management-plan.md"
   },
   {
@@ -55224,7 +54885,7 @@
     "kt:project-management-plan"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-management-plan.md"
   },
   {
@@ -56134,7 +55795,7 @@
     "kt:federal-acquisition-regulation"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/federal-acquisition-regulation.md"
   },
   {
@@ -56150,7 +55811,7 @@
     "kt:federal-acquisition-regulation"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/federal-acquisition-regulation.md"
   },
   {
@@ -56166,7 +55827,7 @@
     "kt:federal-acquisition-regulation"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/federal-acquisition-regulation.md"
   },
   {
@@ -56183,7 +55844,7 @@
     "kt:federal-acquisition-regulation"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/statement-of-objectives.md"
   },
   {
@@ -56200,7 +55861,7 @@
     "kt:quality-assurance-surveillance-plan"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/statement-of-objectives.md"
   },
   {
@@ -56217,7 +55878,7 @@
     "kt:statement-of-work"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/statement-of-objectives.md"
   },
   {
@@ -56658,7 +56319,7 @@
     "kt:order-of-execution"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/process-automation.md"
   },
   {
@@ -56674,7 +56335,7 @@
     "kt:process-automation"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/process-automation.md"
   },
   {
@@ -56692,7 +56353,7 @@
     "kt:flow-orchestrator"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/process-automation.md"
   },
   {
@@ -56759,7 +56420,7 @@
     "kt:release-management"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/communication-plan.md"
   },
   {
@@ -56776,7 +56437,7 @@
     "kt:project-status-reporting"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/communication-plan.md"
   },
   {
@@ -56794,7 +56455,7 @@
     "kt:raci-matrix"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/communication-plan.md"
   },
   {
@@ -57623,7 +57284,7 @@
     "kt:custom-domains"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/domain-name-system.md"
   },
   {
@@ -57641,7 +57302,7 @@
     "kt:disaster-recovery-and-site-switching"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/domain-name-system.md"
   },
   {
@@ -57658,7 +57319,7 @@
     "kt:my-domain"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/domain-name-system.md"
   },
   {
@@ -57726,7 +57387,7 @@
     "kt:government-procurement"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/government-procurement.md"
   },
   {
@@ -57742,7 +57403,7 @@
     "kt:government-procurement"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/government-procurement.md"
   },
   {
@@ -57758,7 +57419,7 @@
     "kt:government-procurement"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/government-procurement.md"
   },
   {
@@ -57775,7 +57436,7 @@
     "kt:performance-work-statement"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/quality-assurance-surveillance-plan.md"
   },
   {
@@ -57791,7 +57452,7 @@
     "kt:quality-assurance-surveillance-plan"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/quality-assurance-surveillance-plan.md"
   },
   {
@@ -57807,7 +57468,7 @@
     "kt:quality-assurance-surveillance-plan"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/quality-assurance-surveillance-plan.md"
   },
   {
@@ -57896,7 +57557,7 @@
     "kt:agile-delivery"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/hybrid-delivery.md"
   },
   {
@@ -57915,7 +57576,7 @@
     "kt:scrum"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/hybrid-delivery.md"
   },
   {
@@ -57934,7 +57595,7 @@
     "kt:statement-of-work"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/hybrid-delivery.md"
   },
   {
@@ -57950,7 +57611,7 @@
     "kt:project-estimation"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-estimation.md"
   },
   {
@@ -57966,7 +57627,7 @@
     "kt:project-estimation"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-estimation.md"
   },
   {
@@ -57983,7 +57644,7 @@
     "kt:risk-and-assumption-logs"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/project-estimation.md"
   },
   {
@@ -58252,7 +57913,7 @@
     "kt:natural-language-processing"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/natural-language-processing.md"
   },
   {
@@ -58268,7 +57929,7 @@
     "kt:natural-language-processing"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/natural-language-processing.md"
   },
   {
@@ -58284,7 +57945,7 @@
     "kt:natural-language-processing"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/natural-language-processing.md"
   },
   {
@@ -58913,7 +58574,7 @@
     "kt:life-cycle-cost-estimate"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/life-cycle-cost-estimate.md"
   },
   {
@@ -58930,7 +58591,7 @@
     "kt:government-procurement"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/life-cycle-cost-estimate.md"
   },
   {
@@ -58947,7 +58608,7 @@
     "kt:project-estimation"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/life-cycle-cost-estimate.md"
   },
   {
@@ -58964,7 +58625,7 @@
     "kt:backup-and-recover"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/records-management.md"
   },
   {
@@ -58980,7 +58641,7 @@
     "kt:records-management"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/records-management.md"
   },
   {
@@ -58996,7 +58657,7 @@
     "kt:records-management"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/records-management.md"
   },
   {
@@ -59116,7 +58777,7 @@
     "kt:change-order-process"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/scope-creep.md"
   },
   {
@@ -59132,7 +58793,7 @@
     "kt:scope-creep"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/scope-creep.md"
   },
   {
@@ -59148,7 +58809,7 @@
     "kt:scope-creep"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/scope-creep.md"
   },
   {
@@ -59165,7 +58826,7 @@
     "kt:authority-to-operate"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/stage-gate-review.md"
   },
   {
@@ -59182,7 +58843,7 @@
     "kt:steering-committee"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/stage-gate-review.md"
   },
   {
@@ -59199,7 +58860,7 @@
     "kt:hybrid-delivery"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/stage-gate-review.md"
   },
   {
@@ -60751,7 +60412,7 @@
     "kt:machine-learning"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/machine-learning.md"
   },
   {
@@ -60767,7 +60428,7 @@
     "kt:machine-learning"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/machine-learning.md"
   },
   {
@@ -60784,7 +60445,7 @@
     "kt:ai-models"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/machine-learning.md"
   },
   {
@@ -61582,7 +61243,7 @@
     "kt:salesforce-sharing-model"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/screen-flow.md"
   },
   {
@@ -61599,7 +61260,7 @@
     "kt:reactive-screen-components"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/screen-flow.md"
   },
   {
@@ -61616,7 +61277,7 @@
     "kt:flow-distribution"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/screen-flow.md"
   },
   {
@@ -61649,7 +61310,7 @@
     "kt:critical-path-method"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/critical-path-method.md"
   },
   {
@@ -61665,7 +61326,7 @@
     "kt:critical-path-method"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/critical-path-method.md"
   },
   {
@@ -61682,7 +61343,7 @@
     "kt:resource-capacity-planning"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/critical-path-method.md"
   },
   {
@@ -62893,7 +62554,7 @@
     "kt:multitenancy"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex.md"
   },
   {
@@ -62909,7 +62570,7 @@
     "kt:apex"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex.md"
   },
   {
@@ -62925,7 +62586,7 @@
     "kt:apex"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/apex.md"
   },
   {
@@ -62991,7 +62652,7 @@
     "kt:scratch-orgs"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/scratch-orgs.md"
   },
   {
@@ -63007,7 +62668,7 @@
     "kt:scratch-orgs"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/scratch-orgs.md"
   },
   {
@@ -63024,7 +62685,7 @@
     "kt:salesforce-cli"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/scratch-orgs.md"
   },
   {

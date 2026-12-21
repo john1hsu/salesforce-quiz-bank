@@ -1,48 +1,62 @@
 {
  "totals": {
-  "active": 3717,
-  "retired": 7
+  "active": 3470,
+  "stale": 223,
+  "retired": 31
  },
  "areas": {
   "architecture-practice": {
-   "active": 318
+   "active": 240,
+   "stale": 72,
+   "retired": 6
   },
   "automation": {
-   "active": 311
+   "stale": 22,
+   "active": 289
   },
   "clouds-and-products": {
    "active": 310
   },
   "data-cloud-and-ai": {
-   "active": 309,
-   "retired": 4
+   "active": 298,
+   "retired": 6,
+   "stale": 9
   },
   "data-model": {
-   "active": 311,
-   "retired": 1
+   "active": 300,
+   "retired": 4,
+   "stale": 8
   },
   "development": {
-   "active": 314,
+   "active": 297,
+   "stale": 17,
    "retired": 1
   },
   "devops-and-alm": {
-   "active": 316
+   "active": 294,
+   "stale": 22
   },
   "identity": {
    "active": 304
   },
   "integration": {
-   "active": 306
+   "active": 302,
+   "stale": 4
   },
   "platform-architecture": {
-   "active": 304
+   "active": 261,
+   "stale": 38,
+   "retired": 5
   },
   "public-sector-and-compliance": {
-   "active": 305
+   "active": 267,
+   "stale": 30,
+   "retired": 8
   },
   "security-and-sharing": {
-   "active": 309,
-   "retired": 1
+   "active": 308,
+   "retired": 1,
+   "stale": 1
   }
  },
  "articles": {
@@ -65,7 +79,8 @@
    "active": 3
   },
   "articles/architecture-practice/architecture-roadmaps.md": {
-   "active": 3
+   "active": 1,
+   "stale": 2
   },
   "articles/architecture-practice/archiving-strategy.md": {
    "active": 6
@@ -74,7 +89,7 @@
    "active": 3
   },
   "articles/architecture-practice/benefits-realization.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/build-vs-buy-decisions.md": {
    "active": 3
@@ -89,7 +104,7 @@
    "active": 3
   },
   "articles/architecture-practice/business-case.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/business-process-mapping.md": {
    "active": 3
@@ -107,13 +122,14 @@
    "active": 3
   },
   "articles/architecture-practice/change-order-process.md": {
-   "active": 3
+   "stale": 2,
+   "retired": 1
   },
   "articles/architecture-practice/communication-plan.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/critical-path-method.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/cta-review-board.md": {
    "active": 3
@@ -161,19 +177,21 @@
    "active": 3
   },
   "articles/architecture-practice/hybrid-delivery.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/hypercare.md": {
-   "active": 3
+   "stale": 2,
+   "active": 1
   },
   "articles/architecture-practice/interface-specification-document.md": {
    "active": 3
   },
   "articles/architecture-practice/kanban.md": {
-   "active": 3
+   "active": 2,
+   "stale": 1
   },
   "articles/architecture-practice/lessons-learned-retrospective.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/licensing-strategy.md": {
    "active": 4
@@ -188,7 +206,8 @@
    "active": 3
   },
   "articles/architecture-practice/objectives-and-key-results.md": {
-   "active": 3
+   "retired": 1,
+   "stale": 2
   },
   "articles/architecture-practice/org-health-assessment.md": {
    "active": 3
@@ -197,25 +216,26 @@
    "active": 3
   },
   "articles/architecture-practice/project-charter.md": {
-   "active": 3
+   "retired": 1,
+   "stale": 2
   },
   "articles/architecture-practice/project-closure.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/project-estimation.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/project-management-plan.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/project-status-reporting.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/proof-of-concept.md": {
    "active": 3
   },
   "articles/architecture-practice/raci-matrix.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/reference-architectures.md": {
    "active": 3
@@ -230,7 +250,7 @@
    "active": 3
   },
   "articles/architecture-practice/rough-order-of-magnitude-estimate.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/salesforce-administrator.md": {
    "active": 3
@@ -248,7 +268,7 @@
    "active": 3
   },
   "articles/architecture-practice/salesforce-certification-program.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/salesforce-diagrams.md": {
    "active": 3
@@ -266,34 +286,39 @@
    "active": 3
   },
   "articles/architecture-practice/scope-creep.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/scrum.md": {
-   "active": 3
+   "stale": 1,
+   "active": 2
   },
   "articles/architecture-practice/solution-design-document.md": {
-   "active": 3
+   "stale": 2,
+   "active": 1
   },
   "articles/architecture-practice/solution-design-tradeoffs.md": {
    "active": 3
   },
   "articles/architecture-practice/stage-gate-review.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/stakeholder-mapping.md": {
    "active": 3
   },
   "articles/architecture-practice/statement-of-work.md": {
-   "active": 3
+   "stale": 2,
+   "retired": 1
   },
   "articles/architecture-practice/steering-committee.md": {
    "active": 3
   },
   "articles/architecture-practice/story-point-estimation.md": {
-   "active": 3
+   "stale": 2,
+   "retired": 1
   },
   "articles/architecture-practice/success-metrics-and-kpis.md": {
-   "active": 3
+   "stale": 1,
+   "active": 2
   },
   "articles/architecture-practice/system-architect-certification.md": {
    "active": 3
@@ -317,7 +342,7 @@
    "active": 3
   },
   "articles/architecture-practice/total-cost-of-ownership.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/twelve-factor-app.md": {
    "active": 3
@@ -341,13 +366,14 @@
    "active": 3
   },
   "articles/architecture-practice/waterfall-delivery.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/architecture-practice/well-architected-framework.md": {
    "active": 6
   },
   "articles/architecture-practice/work-breakdown-structure.md": {
-   "active": 3
+   "retired": 1,
+   "stale": 2
   },
   "articles/automation/action-button-screen-component.md": {
    "active": 3
@@ -437,7 +463,8 @@
    "active": 3
   },
   "articles/automation/flow-builder.md": {
-   "active": 6
+   "stale": 5,
+   "active": 1
   },
   "articles/automation/flow-bulkification.md": {
    "active": 3
@@ -587,7 +614,7 @@
    "active": 3
   },
   "articles/automation/process-automation.md": {
-   "active": 6
+   "stale": 6
   },
   "articles/automation/process-builder.md": {
    "active": 3
@@ -602,7 +629,7 @@
    "active": 3
   },
   "articles/automation/record-triggered-flow.md": {
-   "active": 4
+   "stale": 4
   },
   "articles/automation/repeater-screen-component.md": {
    "active": 3
@@ -617,7 +644,8 @@
    "active": 3
   },
   "articles/automation/screen-flow.md": {
-   "active": 6
+   "stale": 5,
+   "active": 1
   },
   "articles/automation/send-email-action.md": {
    "active": 3
@@ -644,7 +672,8 @@
    "active": 3
   },
   "articles/automation/workflow-rules.md": {
-   "active": 3
+   "active": 1,
+   "stale": 2
   },
   "articles/clouds-and-products/actionable-relationship-center.md": {
    "active": 3
@@ -1010,7 +1039,8 @@
    "active": 3
   },
   "articles/data-cloud-and-ai/artificial-intelligence.md": {
-   "active": 3
+   "stale": 1,
+   "retired": 2
   },
   "articles/data-cloud-and-ai/atlas-reasoning-engine.md": {
    "active": 3
@@ -1178,7 +1208,8 @@
    "active": 3
   },
   "articles/data-cloud-and-ai/generative-ai.md": {
-   "active": 3
+   "active": 2,
+   "stale": 1
   },
   "articles/data-cloud-and-ai/identity-resolution.md": {
    "active": 3,
@@ -1188,10 +1219,11 @@
    "active": 3
   },
   "articles/data-cloud-and-ai/large-language-models.md": {
-   "active": 3
+   "active": 2,
+   "stale": 1
   },
   "articles/data-cloud-and-ai/machine-learning.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/data-cloud-and-ai/model-context-protocol-in-agentforce.md": {
    "active": 3
@@ -1203,7 +1235,7 @@
    "active": 3
   },
   "articles/data-cloud-and-ai/natural-language-processing.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/data-cloud-and-ai/private-connect-for-data-360.md": {
    "active": 3
@@ -1296,7 +1328,7 @@
    "active": 3
   },
   "articles/data-model/content-document-model.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/data-model/contracts.md": {
    "active": 3
@@ -1330,7 +1362,8 @@
    "active": 3
   },
   "articles/data-model/data-management.md": {
-   "active": 3
+   "stale": 2,
+   "active": 1
   },
   "articles/data-model/data-quality.md": {
    "active": 3
@@ -1408,7 +1441,7 @@
    "active": 3
   },
   "articles/data-model/information-management.md": {
-   "active": 3
+   "retired": 3
   },
   "articles/data-model/junction-object.md": {
    "active": 6
@@ -1501,7 +1534,7 @@
    "active": 3
   },
   "articles/data-model/relational-database.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/data-model/report-types.md": {
    "active": 3
@@ -1624,19 +1657,23 @@
    "active": 3
   },
   "articles/development/apex-testing.md": {
-   "active": 6
+   "active": 1,
+   "stale": 5
   },
   "articles/development/apex-triggers.md": {
-   "active": 6
+   "active": 1,
+   "stale": 5
   },
   "articles/development/apex-xml-processing.md": {
    "active": 3
   },
   "articles/development/apex.md": {
-   "active": 6
+   "active": 1,
+   "stale": 5
   },
   "articles/development/asynchronous-apex.md": {
-   "active": 6
+   "active": 4,
+   "stale": 2
   },
   "articles/development/aura-components.md": {
    "active": 3
@@ -1877,7 +1914,7 @@
    "active": 3
   },
   "articles/devops-and-alm/application-lifecycle-management.md": {
-   "active": 6
+   "stale": 6
   },
   "articles/devops-and-alm/b2c-cli.md": {
    "active": 3
@@ -1886,7 +1923,8 @@
    "active": 3
   },
   "articles/devops-and-alm/change-sets.md": {
-   "active": 6
+   "stale": 5,
+   "active": 1
   },
   "articles/devops-and-alm/channel-order-app.md": {
    "active": 3
@@ -1970,7 +2008,8 @@
    "active": 3
   },
   "articles/devops-and-alm/metadata-api.md": {
-   "active": 4
+   "active": 3,
+   "stale": 1
   },
   "articles/devops-and-alm/metadata-coverage-report.md": {
    "active": 3
@@ -2048,7 +2087,7 @@
    "active": 4
   },
   "articles/devops-and-alm/salesforce-cli.md": {
-   "active": 6
+   "stale": 6
   },
   "articles/devops-and-alm/salesforce-data-mask.md": {
    "active": 3
@@ -2081,7 +2120,8 @@
    "active": 3
   },
   "articles/devops-and-alm/scratch-orgs.md": {
-   "active": 6
+   "active": 2,
+   "stale": 4
   },
   "articles/devops-and-alm/second-generation-managed-packages.md": {
    "active": 6
@@ -2690,7 +2730,8 @@
    "active": 3
   },
   "articles/integration/salesforce-connect.md": {
-   "active": 3
+   "active": 1,
+   "stale": 2
   },
   "articles/integration/salesforce-for-outlook.md": {
    "active": 3
@@ -2705,7 +2746,8 @@
    "active": 3
   },
   "articles/integration/service-oriented-architecture.md": {
-   "active": 3
+   "stale": 2,
+   "active": 1
   },
   "articles/integration/slack-api-rate-limits.md": {
    "active": 3
@@ -2741,7 +2783,8 @@
    "active": 3
   },
   "articles/platform-architecture/application-containers.md": {
-   "active": 3
+   "active": 2,
+   "stale": 1
   },
   "articles/platform-architecture/asynchronous-processing-architecture.md": {
    "active": 3
@@ -2756,19 +2799,21 @@
    "active": 3
   },
   "articles/platform-architecture/cap-theorem.md": {
-   "active": 3
+   "stale": 2,
+   "active": 1
   },
   "articles/platform-architecture/cloud-computing.md": {
-   "active": 3
+   "active": 2,
+   "stale": 1
   },
   "articles/platform-architecture/computer-science.md": {
-   "active": 3
+   "retired": 3
   },
   "articles/platform-architecture/concurrent-long-running-apex-limit.md": {
    "active": 3
   },
   "articles/platform-architecture/content-delivery-network.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/platform-architecture/custom-index-limits.md": {
    "active": 3
@@ -2786,7 +2831,7 @@
    "active": 3
   },
   "articles/platform-architecture/distributed-computing.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/platform-architecture/dml-statement-limits.md": {
    "active": 4
@@ -2795,7 +2840,7 @@
    "active": 3
   },
   "articles/platform-architecture/domain-name-system.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/platform-architecture/dynamic-actions.md": {
    "active": 3
@@ -2810,7 +2855,8 @@
    "active": 3
   },
   "articles/platform-architecture/governor-limits.md": {
-   "active": 6
+   "active": 4,
+   "stale": 2
   },
   "articles/platform-architecture/group-membership-locking.md": {
    "active": 3
@@ -2882,16 +2928,18 @@
    "active": 3
   },
   "articles/platform-architecture/microservices-architecture.md": {
-   "active": 3
+   "active": 2,
+   "stale": 1
   },
   "articles/platform-architecture/multitenancy.md": {
-   "active": 6
+   "stale": 6
   },
   "articles/platform-architecture/omni-channel-limits.md": {
    "active": 3
   },
   "articles/platform-architecture/order-of-execution.md": {
-   "active": 6
+   "stale": 5,
+   "active": 1
   },
   "articles/platform-architecture/org-strategy.md": {
    "active": 3
@@ -2912,7 +2960,8 @@
    "active": 3
   },
   "articles/platform-architecture/platform-app-builder-certification.md": {
-   "active": 3
+   "active": 2,
+   "stale": 1
   },
   "articles/platform-architecture/platform-as-a-service.md": {
    "active": 4
@@ -2927,7 +2976,8 @@
    "active": 3
   },
   "articles/platform-architecture/query-optimizer-selectivity.md": {
-   "active": 3
+   "active": 2,
+   "stale": 1
   },
   "articles/platform-architecture/query-plan-tool.md": {
    "active": 3
@@ -2942,7 +2992,8 @@
    "active": 3
   },
   "articles/platform-architecture/requirements-engineering.md": {
-   "active": 3
+   "active": 2,
+   "stale": 1
   },
   "articles/platform-architecture/runtime-admin.md": {
    "active": 3
@@ -2969,7 +3020,8 @@
    "active": 3
   },
   "articles/platform-architecture/salesforce-platform.md": {
-   "active": 3
+   "active": 1,
+   "stale": 2
   },
   "articles/platform-architecture/salesforce-seasonal-releases.md": {
    "active": 3
@@ -2981,7 +3033,8 @@
    "active": 3
   },
   "articles/platform-architecture/sandbox-types.md": {
-   "active": 4
+   "active": 2,
+   "stale": 2
   },
   "articles/platform-architecture/scale-center.md": {
    "active": 3
@@ -2990,13 +3043,14 @@
    "active": 3
   },
   "articles/platform-architecture/skinny-tables.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/platform-architecture/software-as-a-service.md": {
    "active": 3
   },
   "articles/platform-architecture/software-engineering.md": {
-   "active": 3
+   "retired": 2,
+   "stale": 1
   },
   "articles/platform-architecture/soql-query-limits.md": {
    "active": 3
@@ -3014,7 +3068,7 @@
    "active": 3
   },
   "articles/public-sector-and-compliance/business-administration.md": {
-   "active": 3
+   "retired": 3
   },
   "articles/public-sector-and-compliance/ccpa-and-cpra.md": {
    "active": 3
@@ -3035,10 +3089,12 @@
    "active": 3
   },
   "articles/public-sector-and-compliance/corporate-governance.md": {
-   "active": 3
+   "retired": 2,
+   "stale": 1
   },
   "articles/public-sector-and-compliance/coso-internal-control-framework.md": {
-   "active": 3
+   "active": 2,
+   "stale": 1
   },
   "articles/public-sector-and-compliance/cryptographic-inventory.md": {
    "active": 3
@@ -3080,7 +3136,7 @@
    "active": 3
   },
   "articles/public-sector-and-compliance/federal-acquisition-regulation.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/public-sector-and-compliance/fedramp-20x.md": {
    "active": 3
@@ -3119,7 +3175,7 @@
    "active": 3
   },
   "articles/public-sector-and-compliance/governance-risk-and-compliance.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/public-sector-and-compliance/government-cloud-plus.md": {
    "active": 6
@@ -3128,7 +3184,7 @@
    "active": 3
   },
   "articles/public-sector-and-compliance/government-procurement.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/public-sector-and-compliance/govramp.md": {
    "active": 3
@@ -3176,10 +3232,11 @@
    "active": 3
   },
   "articles/public-sector-and-compliance/life-cycle-cost-estimate.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/public-sector-and-compliance/management.md": {
-   "active": 3
+   "stale": 2,
+   "retired": 1
   },
   "articles/public-sector-and-compliance/mulesoft-government-cloud.md": {
    "active": 3
@@ -3212,7 +3269,8 @@
    "active": 3
   },
   "articles/public-sector-and-compliance/organizational-governance.md": {
-   "active": 3
+   "retired": 2,
+   "stale": 1
   },
   "articles/public-sector-and-compliance/oscal.md": {
    "active": 3
@@ -3224,7 +3282,7 @@
    "active": 3
   },
   "articles/public-sector-and-compliance/performance-work-statement.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/public-sector-and-compliance/plan-of-action-and-milestones.md": {
    "active": 3
@@ -3242,16 +3300,17 @@
    "active": 6
   },
   "articles/public-sector-and-compliance/quality-assurance-surveillance-plan.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/public-sector-and-compliance/records-management.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/public-sector-and-compliance/risk-management.md": {
    "active": 3
   },
   "articles/public-sector-and-compliance/sarbanes-oxley-act.md": {
-   "active": 3
+   "active": 2,
+   "stale": 1
   },
   "articles/public-sector-and-compliance/sec-rule-17a-4.md": {
    "active": 3
@@ -3287,7 +3346,7 @@
    "active": 3
   },
   "articles/public-sector-and-compliance/statement-of-objectives.md": {
-   "active": 3
+   "stale": 3
   },
   "articles/public-sector-and-compliance/system-security-plan.md": {
    "active": 3
@@ -3308,7 +3367,8 @@
    "active": 3
   },
   "articles/security-and-sharing/access-control-models.md": {
-   "active": 3
+   "active": 2,
+   "stale": 1
   },
   "articles/security-and-sharing/account-teams.md": {
    "active": 3

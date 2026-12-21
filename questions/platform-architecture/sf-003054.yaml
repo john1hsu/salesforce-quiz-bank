@@ -6,10 +6,12 @@ explanation: Triggers that fire other triggers can nest at most 16 levels deep. 
 source:
   repo: john1hsu/salesforce-knowledge-graph
   path: articles/platform-architecture/governor-limits.md
-  commit: 408bafd27756ab66f65469a0cb4f35037618e300
-  blob: fc4ee4cd458518ff4f0ef09863d5351ab6f44573
+  commit: 0aa522b5a1677d6ef6623621f456745ff8601641
+  blob: b538c860be1043401cf620863900c5aa847467c0
 verified_release: Winter '27
 feature_status: current
+certs:
+- kt:platform-developer-certification
 concepts:
 - kt:governor-limits
 - kt:apex-triggers
