@@ -6,13 +6,15 @@ explanation: Before triggers run before the save, so values set on Trigger.new p
 source:
   repo: john1hsu/salesforce-knowledge-graph
   path: articles/development/apex-triggers.md
-  commit: ee7571c675638f9605db9044cd8e6d5432c21c41
-  blob: b1377e97b677b1564b10f0ecfcae55635189ccb7
+  commit: cb4f93dddc7b6b184705d2e388d8cc17b56fd752
+  blob: 7fccdd078eb34a153921ef0cc98ce4fab214a726
 verified_release: Winter '27
 feature_status: current
+certs:
+- kt:platform-developer-certification
+- kt:platform-developer-ii-certification
 concepts:
 - kt:apex-triggers
 difficulty: 1
 created: '2026-11-09'
-status: stale
-stale_reason: 'drift: source article changed since this pair was verified'
+status: active

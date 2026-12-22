@@ -6,10 +6,12 @@ explanation: Bulk API retries the remainder of a lock-starved batch as many as 1
 source:
   repo: john1hsu/salesforce-knowledge-graph
   path: articles/platform-architecture/record-locking.md
-  commit: 3bed651e82b5943dc7a6f52de732338747658b9b
-  blob: 9d2cbb847859b6e750e4764a25416d4e7c389219
+  commit: cb4f93dddc7b6b184705d2e388d8cc17b56fd752
+  blob: f613b9c6dadb52d2b873c5a24baff06551cffae6
 verified_release: Winter '27
 feature_status: current
+certs:
+- kt:platform-data-architect-certification
 concepts:
 - kt:record-locking
 - kt:bulk-api-2

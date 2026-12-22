@@ -6,14 +6,15 @@ explanation: Conventional statistics ignore what each user can see, so the platf
 source:
   repo: john1hsu/salesforce-knowledge-graph
   path: articles/platform-architecture/multitenancy.md
-  commit: ee7571c675638f9605db9044cd8e6d5432c21c41
-  blob: ef21718d84575e6f8cea665a527acfa88c07b663
+  commit: cb4f93dddc7b6b184705d2e388d8cc17b56fd752
+  blob: 12937f1ead21447f187b39457ea5dfed6ef91d19
 verified_release: Winter '27
 feature_status: concept
+certs:
+- kt:platform-developer-certification
 concepts:
 - kt:multitenancy
 - kt:query-optimizer-selectivity
 difficulty: 3
 created: '2026-11-09'
-status: stale
-stale_reason: 'drift: source article changed since this pair was verified'
+status: active

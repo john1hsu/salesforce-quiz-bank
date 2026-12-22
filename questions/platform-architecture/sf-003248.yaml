@@ -6,14 +6,15 @@ explanation: In current versions after-save flows run just before entitlement ru
 source:
   repo: john1hsu/salesforce-knowledge-graph
   path: articles/platform-architecture/order-of-execution.md
-  commit: 6fd3919b5fb7ecd2aa58d09106c6b6e8f6ef251b
-  blob: a753a212ed1580d3eaddc63c30d1033949d8833c
+  commit: cb4f93dddc7b6b184705d2e388d8cc17b56fd752
+  blob: 58febf73ada95e378544d6abd5cfd521a6b4eca1
 verified_release: Winter '27
 feature_status: current
+certs:
+- kt:platform-developer-certification
 concepts:
 - kt:order-of-execution
 - kt:record-triggered-flow
 difficulty: 3
 created: '2026-12-13'
-status: stale
-stale_reason: 'drift: source article changed since this pair was verified'
+status: active

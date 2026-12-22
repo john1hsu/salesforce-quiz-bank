@@ -6,13 +6,15 @@ explanation: Each test method runs in its own transaction and its changes to the
 source:
   repo: john1hsu/salesforce-knowledge-graph
   path: articles/development/apex-testing.md
-  commit: 91e4077ab73c73353ea6195af532e33eeaeaaabb
-  blob: d52c3ce27e56d2ee4af95f5fff416b83eccf4ba2
+  commit: cb4f93dddc7b6b184705d2e388d8cc17b56fd752
+  blob: 27c1ea80dfff7d8789994f2f6660a2113aca9b44
 verified_release: Winter '27
 feature_status: current
+certs:
+- kt:platform-developer-certification
+- kt:platform-developer-ii-certification
 concepts:
 - kt:apex-testing
 difficulty: 2
 created: '2026-11-09'
-status: stale
-stale_reason: 'drift: source article changed since this pair was verified'
+status: active

@@ -6,10 +6,12 @@ explanation: Salesforce caps the signing certificate at 4 KB and suggests DER en
 source:
   repo: john1hsu/salesforce-knowledge-graph
   path: articles/identity/jwt-bearer-flow.md
-  commit: f49f2fed2fb2206a1b1451a3a780b0a0decda2cd
-  blob: 41ffa8206df186e4ad3175370b9281f7a19783bf
+  commit: cb4f93dddc7b6b184705d2e388d8cc17b56fd752
+  blob: 300a6b9a6997859fe5cdf91fa8ba9e970bf0feaf
 verified_release: Winter '27
 feature_status: current
+certs:
+- kt:identity-and-access-management-architect-certification
 concepts:
 - kt:jwt-bearer-flow
 - kt:external-client-apps
