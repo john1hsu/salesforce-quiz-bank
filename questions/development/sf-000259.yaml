@@ -6,14 +6,16 @@ explanation: Database.RaisesPlatformEvents is the opt-in for BatchApexErrorEvent
 source:
   repo: john1hsu/salesforce-knowledge-graph
   path: articles/development/batch-apex.md
-  commit: 3bed651e82b5943dc7a6f52de732338747658b9b
-  blob: 460a3c4378b5c86feacf3402c1d36695f94ef3ec
+  commit: 7b2aaaa8006cfde5eedc4f76945daf538d6ccf76
+  blob: 53b995e37da8ad55606b6ada077b7bb1e2554c09
 verified_release: Winter '27
 feature_status: current
+certs:
+- kt:platform-developer-certification
+- kt:platform-developer-ii-certification
 concepts:
 - kt:batch-apex
 - kt:platform-events
 difficulty: 2
 created: '2026-11-10'
-status: stale
-stale_reason: 'drift: source article changed since this pair was verified'
+status: active

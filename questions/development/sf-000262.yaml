@@ -6,15 +6,17 @@ explanation: Only non-mutating @AuraEnabled(cacheable=true) methods can be wired
 source:
   repo: john1hsu/salesforce-knowledge-graph
   path: articles/development/lightning-web-components.md
-  commit: 65d90d67b52a0075980f4839b1f4bbd8ea4824c1
-  blob: 439c5329ff54f35207a136425729b4373514352f
+  commit: 7b2aaaa8006cfde5eedc4f76945daf538d6ccf76
+  blob: 0c97a8162261987b0776b23faac249321a853930
 verified_release: Winter '27
 feature_status: current
+certs:
+- kt:platform-developer-certification
+- kt:platform-developer-ii-certification
 concepts:
 - kt:lightning-web-components
 - kt:apex
 - kt:lightning-data-service
 difficulty: 3
 created: '2026-11-10'
-status: stale
-stale_reason: 'drift: source article changed since this pair was verified'
+status: active
