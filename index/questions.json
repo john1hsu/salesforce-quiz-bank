@@ -1,7 +1,7 @@
 {
  "version": 1,
  "count": 3687,
- "active": 3415,
+ "active": 3404,
  "questions": [
   {
    "id": "sf-000001",
@@ -1591,7 +1591,9 @@
    "x": "Trailhead's org-prep guidance says to turn on person accounts first and install OmniStudio afterwards. Reversing that order goes against the recommended setup sequence.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:public-sector-solutions-consultant-certification"
+   ],
    "concepts": [
     "kt:public-sector-solutions",
     "kt:person-accounts",
@@ -1609,7 +1611,9 @@
    "x": "Eligibility and fee logic is handled by the Business Rules Engine, with Decision Explainer showing why a rule fired. Action Plans supply task checklists for inspections or reviews, not rules evaluation.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:public-sector-solutions-consultant-certification"
+   ],
    "concepts": [
     "kt:public-sector-solutions",
     "kt:business-rules-engine"
@@ -1626,7 +1630,9 @@
    "x": "The admin guide warns that unmapped application record types fall back to License and Permit Management. Grants Management is not the default bucket.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:public-sector-solutions-consultant-certification"
+   ],
    "concepts": [
     "kt:public-sector-solutions"
    ],
@@ -1753,7 +1759,9 @@
    "x": "The LDV best practices say to remove data at the rate it comes in so performance does not degrade as volume grows. Infrequent, limit-driven clean-ups are what a deliberate archiving strategy is meant to replace.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:platform-data-architect-certification"
+   ],
    "concepts": [
     "kt:archiving-strategy",
     "kt:large-data-volumes"
@@ -1770,7 +1778,9 @@
    "x": "Big objects scale to billions of records but only honour object and field permissions; sharing rules, triggers and flows are all unsupported. Claiming sharing rules and flows work is wrong.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:platform-data-architect-certification"
+   ],
    "concepts": [
     "kt:archiving-strategy",
     "kt:big-objects"
@@ -1787,7 +1797,9 @@
    "x": "Salesforce Archive keeps relationships intact by moving master-detail children along with the parent by default; lookup children must be added in the policy. The false statement swaps the two relationship types.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:platform-data-architect-certification"
+   ],
    "concepts": [
     "kt:archiving-strategy",
     "kt:salesforce-archive"
@@ -1804,7 +1816,10 @@
    "x": "The large-data-volume loading guide sets the Bulk API 2.0 threshold at 2,000 records, using REST Composite or SOAP below it. 50,000 is not the stated cutoff.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:platform-data-architect-certification",
+    "kt:certified-technical-architect"
+   ],
    "concepts": [
     "kt:data-migration-strategy",
     "kt:bulk-api-2"
@@ -1821,7 +1836,10 @@
    "x": "Insert is quickest and upsert slowest, so the guidance suggests splitting upserts into separate create and update passes where possible. The false ordering is reversed.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:platform-data-architect-certification",
+    "kt:certified-technical-architect"
+   ],
    "concepts": [
     "kt:data-migration-strategy"
    ],
@@ -1837,7 +1855,10 @@
    "x": "Public Read/Write avoids sharing calculations while data streams in; defaults are tightened to Private or Public Read Only once the load is done. Private during the load is what generates the sharing work.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:platform-data-architect-certification",
+    "kt:certified-technical-architect"
+   ],
    "concepts": [
     "kt:data-migration-strategy"
    ],
@@ -1853,7 +1874,9 @@
    "x": "Actions look like buttons but can launch only screen flows, so a screenless autolaunched flow needs a custom button. The false statement reverses which one is restricted.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification"
+   ],
    "concepts": [
     "kt:autolaunched-flow",
     "kt:screen-flow"
@@ -1870,7 +1893,9 @@
    "x": "Both autolaunched and screen flows work as subflows; record-triggered flows cannot be called from a parent flow. That is why shared logic usually lives in an autolaunched flow.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification"
+   ],
    "concepts": [
     "kt:autolaunched-flow",
     "kt:subflows",
@@ -1889,7 +1914,9 @@
    "x": "Limit breaches cannot be caught by a fault connector; the entire transaction is rolled back. The false statement treats a limit breach like an ordinary handled fault.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification"
+   ],
    "concepts": [
     "kt:autolaunched-flow",
     "kt:governor-limits"
@@ -3084,7 +3111,9 @@
    "x": "Field Generation templates surface through the record page, so the page must use Dynamic Forms with the template set on the field. Users then click the Einstein icon to get a suggestion.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:agentforce-specialist-certification"
+   ],
    "concepts": [
     "kt:prompt-builder"
    ],
@@ -3100,7 +3129,9 @@
    "x": "Grounding Apex uses an invocable method that takes a list of requests and returns a list of responses, with capabilityType tying it to the template type. It must be deployed before it shows up as a resource.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:agentforce-specialist-certification"
+   ],
    "concepts": [
     "kt:prompt-builder",
     "kt:apex"
@@ -3117,7 +3148,9 @@
    "x": "Prompt Builder needs Enterprise, Performance or Unlimited edition plus an Einstein or Agentforce add-on or Agentforce Foundations. Some template types need further add-ons.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:agentforce-specialist-certification"
+   ],
    "concepts": [
     "kt:prompt-builder",
     "kt:agentforce"
@@ -4156,7 +4189,10 @@
    "x": "Activation permanently fixes a classic process's step structure and reject or skip behaviour; deactivating doesn't reopen it. Testing in a sandbox first avoids having to rebuild the process.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification",
+    "kt:platform-app-builder-certification"
+   ],
    "concepts": [
     "kt:approval-processes",
     "kt:process-automation"
@@ -5977,12 +6013,14 @@
    "x": "The signature is dropped when the job is dequeued, so the feature guarantees at least one run per signature rather than mutual exclusion. A second copy can be queued while the first executes.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:queueable-apex"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/queueable-apex.md"
   },
   {
@@ -5993,13 +6031,15 @@
    "x": "Finalizers run after the job ends, including after an unhandled exception, and may re-enqueue the job after failures, but only five consecutive times, not ten.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:queueable-apex",
     "kt:transaction-finalizers"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/queueable-apex.md"
   },
   {
@@ -6010,13 +6050,15 @@
    "x": "Chain depth is uncapped in production; the five-job limit, counting the parent, applies to Developer Edition and Trial orgs unless stack depth is configured.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:queueable-apex",
     "kt:governor-limits"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/queueable-apex.md"
   },
   {
@@ -6255,7 +6297,7 @@
     "kt:api-request-limits"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/rest-api.md"
   },
   {
@@ -6271,7 +6313,7 @@
     "kt:rest-api"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/rest-api.md"
   },
   {
@@ -6287,7 +6329,7 @@
     "kt:rest-api"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/rest-api.md"
   },
   {
@@ -6325,7 +6367,7 @@
     "kt:external-objects"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/salesforce-connect.md"
   },
   {
@@ -6344,7 +6386,7 @@
     "kt:external-objects"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/salesforce-connect.md"
   },
   {
@@ -6362,7 +6404,7 @@
     "kt:source-tracking"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/metadata-driven-architecture.md"
   },
   {
@@ -6396,7 +6438,7 @@
     "kt:apex"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/metadata-driven-architecture.md"
   },
   {
@@ -6453,7 +6495,7 @@
     "kt:soql"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/query-optimizer-selectivity.md"
   },
   {
@@ -6503,7 +6545,7 @@
     "kt:fedramp"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/nist-sp-800-53.md"
   },
   {
@@ -6870,14 +6912,16 @@
    "x": "Flows and Apex apply business logic and return consistent results. Prompt templates generate language, such as summaries, so their output is non-deterministic.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:agentforce-specialist-certification"
+   ],
    "concepts": [
     "kt:agent-actions",
     "kt:prompt-builder",
     "kt:autolaunched-flow"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agent-actions.md"
   },
   {
@@ -6888,13 +6932,15 @@
    "x": "Because actions aren't bulkified and each gets its own transaction, Apex behind them must be bulk-safe and the agent should be told to pass all records in one call.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:agentforce-specialist-certification"
+   ],
    "concepts": [
     "kt:agent-actions",
     "kt:governor-limits"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agent-actions.md"
   },
   {
@@ -6905,13 +6951,15 @@
    "x": "The invocable method's variable definitions control which inputs are required. The builder pre-fills instructions from them, but the required setting is changed in code.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:agentforce-specialist-certification"
+   ],
    "concepts": [
     "kt:agent-actions",
     "kt:apex"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agent-actions.md"
   },
   {
@@ -7568,13 +7616,15 @@
    "x": "The Trust guide limits FedRAMP scope to the government environments. Commercial orgs are outside it, so architects must check scope per service before promising FedRAMP.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:public-sector-solutions-consultant-certification"
+   ],
    "concepts": [
     "kt:security-compliance-frameworks",
     "kt:fedramp"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/security-compliance-frameworks.md"
   },
   {
@@ -7754,7 +7804,7 @@
     "kt:salesforce-architect"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-certification-program.md"
   },
   {
@@ -7771,7 +7821,7 @@
     "kt:trailhead"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-certification-program.md"
   },
   {
@@ -7787,7 +7837,7 @@
     "kt:salesforce-certification-program"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-certification-program.md"
   },
   {
@@ -8106,7 +8156,9 @@
    "x": "Test cases match subagents by API name, so entering the display label gives a mismatch. The same API-name convention applies to expected actions.",
    "release": "Winter '27",
    "featureStatus": "beta",
-   "certs": [],
+   "certs": [
+    "kt:agentforce-specialist-certification"
+   ],
    "concepts": [
     "kt:agentforce-testing-center",
     "kt:agentforce-studio"
@@ -8123,7 +8175,9 @@
    "x": "The documented capacity is 10 concurrent test jobs in a 10-hour window. The 3-job, 24-hour figures are invented.",
    "release": "Winter '27",
    "featureStatus": "beta",
-   "certs": [],
+   "certs": [
+    "kt:agentforce-specialist-certification"
+   ],
    "concepts": [
     "kt:agentforce-testing-center"
    ],
@@ -8139,7 +8193,9 @@
    "x": "AiEvaluationDefinition, available from API 63.0, holds agent tests so they can be deployed between orgs and run in CI. BotTestDefinition is not the type used.",
    "release": "Winter '27",
    "featureStatus": "beta",
-   "certs": [],
+   "certs": [
+    "kt:agentforce-specialist-certification"
+   ],
    "concepts": [
     "kt:agentforce-testing-center",
     "kt:metadata-api"
@@ -8270,13 +8326,15 @@
    "x": "Nesting only works one way: Aura can host LWC, which is why thin Aura wrappers are used. An LWC cannot embed an Aura component.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:aura-components",
     "kt:lightning-web-components"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/aura-components.md"
   },
   {
@@ -8287,12 +8345,14 @@
    "x": "Component events travel up the containment hierarchy; application events use publish-subscribe and notify all registered handlers. The false statement swaps the two.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:aura-components"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/aura-components.md"
   },
   {
@@ -8303,13 +8363,15 @@
    "x": "Abortable actions are discarded when their component is gone. Storable actions are about caching: cached data renders first while fresh data is fetched.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:aura-components",
     "kt:apex"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/aura-components.md"
   },
   {
@@ -9335,7 +9397,7 @@
     "kt:asynchronous-apex"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/future-methods.md"
   },
   {
@@ -9371,7 +9433,7 @@
     "kt:asynchronous-apex"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/future-methods.md"
   },
   {
@@ -11452,7 +11514,7 @@
     "kt:org-strategy"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-center-of-excellence.md"
   },
   {
@@ -11469,7 +11531,7 @@
     "kt:salesforce-architect"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-center-of-excellence.md"
   },
   {
@@ -11486,7 +11548,7 @@
     "kt:salesforce-governance"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-center-of-excellence.md"
   },
   {
@@ -13144,7 +13206,7 @@
     "kt:limits-class"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/limits-class.md"
   },
   {
@@ -13161,7 +13223,7 @@
     "kt:orglimits-class"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/limits-class.md"
   },
   {
@@ -13178,7 +13240,7 @@
     "kt:governor-limits"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/limits-class.md"
   },
   {
@@ -13211,7 +13273,7 @@
     "kt:scheduled-apex"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/scheduled-apex.md"
   },
   {
@@ -13228,7 +13290,7 @@
     "kt:sandbox-types"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/scheduled-apex.md"
   },
   {
@@ -13782,7 +13844,7 @@
     "kt:fedramp"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/shared-responsibility-model.md"
   },
   {
@@ -13815,7 +13877,7 @@
     "kt:shared-responsibility-model"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/shared-responsibility-model.md"
   },
   {
@@ -13925,7 +13987,9 @@
    "x": "The unit's rule of thumb is about one admin for every 50 users, adjusted for other duties and request volume. One per 200 understates the staffing it suggests.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:salesforce-governance"
    ],
@@ -13947,7 +14011,7 @@
     "kt:salesforce-architect"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-governance.md"
   },
   {
@@ -13965,7 +14029,7 @@
     "kt:technical-debt-in-salesforce"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-governance.md"
   },
   {
@@ -14731,7 +14795,9 @@
    "x": "Below about 2,000 records, REST sObject and Composite resources fit better; above it, Bulk API 2.0's job model pays off. Waiting until 50,000 records sets the threshold far too high.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:integration-architect-certification"
+   ],
    "concepts": [
     "kt:salesforce-apis",
     "kt:bulk-api-2"
@@ -14748,7 +14814,9 @@
    "x": "Composite Graph raises the subrequest ceiling to 500, compared with 25 for plain Composite, and each graph succeeds or fails as a unit.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:integration-architect-certification"
+   ],
    "concepts": [
     "kt:salesforce-apis",
     "kt:rest-api"
@@ -14765,7 +14833,9 @@
    "x": "Salesforce keeps the older APIs running but invests in REST and Bulk API 2.0. New integrations should therefore start on the actively developed APIs.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:integration-architect-certification"
+   ],
    "concepts": [
     "kt:salesforce-apis",
     "kt:soap-api",
@@ -15738,7 +15808,7 @@
     "kt:salesforce-apis"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/soap-api.md"
   },
   {
@@ -16931,7 +17001,7 @@
     "kt:api-led-connectivity"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/api-led-connectivity.md"
   },
   {
@@ -16947,7 +17017,7 @@
     "kt:api-led-connectivity"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/api-led-connectivity.md"
   },
   {
@@ -16964,7 +17034,7 @@
     "kt:point-to-point-integration"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/api-led-connectivity.md"
   },
   {
@@ -17757,7 +17827,7 @@
     "kt:apex-testing"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/test-data-factory.md"
   },
   {
@@ -17774,7 +17844,7 @@
     "kt:seealldata"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/test-data-factory.md"
   },
   {
@@ -17791,7 +17861,7 @@
     "kt:apex-testing"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/test-data-factory.md"
   },
   {
@@ -41143,7 +41213,7 @@
     "kt:record-locking"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/approval-processes.md"
   },
   {
@@ -41160,7 +41230,7 @@
     "kt:flow-orchestrator"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/approval-processes.md"
   },
   {
@@ -41171,7 +41241,10 @@
    "x": "Salesforce documents a 2-day wait before retrying a failed delete. Thirty days greatly overstates it.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification",
+    "kt:platform-app-builder-certification"
+   ],
    "concepts": [
     "kt:approval-processes"
    ],
@@ -56260,7 +56333,7 @@
     "kt:public-sector-solutions"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/public-sector-solutions.md"
   },
   {
@@ -56276,7 +56349,7 @@
     "kt:public-sector-solutions"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/public-sector-solutions.md"
   },
   {
@@ -56294,7 +56367,7 @@
     "kt:business-rules-engine"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/public-sector-solutions.md"
   },
   {
@@ -56411,7 +56484,9 @@
    "x": "ArchivePolicyDefinition arrived in API version 65.0 and records each policy's scope, frequency and rules from a root entity. Earlier API versions don't expose it.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:platform-data-architect-certification"
+   ],
    "concepts": [
     "kt:archiving-strategy",
     "kt:salesforce-archive"
@@ -56434,7 +56509,7 @@
     "kt:salesforce-archive"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/archiving-strategy.md"
   },
   {
@@ -56445,7 +56520,9 @@
    "x": "The included big object allowance is 1 million records. Archives that grow past that need additional capacity purchased.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:platform-data-architect-certification"
+   ],
    "concepts": [
     "kt:archiving-strategy",
     "kt:big-objects"
@@ -56468,7 +56545,7 @@
     "kt:record-locking"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/data-migration-strategy.md"
   },
   {
@@ -56479,7 +56556,10 @@
    "x": "Each successful row comes back with its Salesforce ID and whether it was created. That output maps legacy keys to new records without extra queries.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:platform-data-architect-certification",
+    "kt:certified-technical-architect"
+   ],
    "concepts": [
     "kt:data-migration-strategy",
     "kt:bulk-api-2",
@@ -56502,7 +56582,7 @@
     "kt:data-migration-strategy"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/data-migration-strategy.md"
   },
   {
@@ -56519,7 +56599,7 @@
     "kt:apex"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/autolaunched-flow.md"
   },
   {
@@ -62969,7 +63049,7 @@
     "kt:named-credentials"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/named-credentials.md"
   },
   {
@@ -62986,7 +63066,7 @@
     "kt:permission-sets"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/named-credentials.md"
   },
   {
@@ -63003,7 +63083,7 @@
     "kt:permission-sets"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/named-credentials.md"
   },
   {

@@ -6,13 +6,14 @@ explanation: The signature is dropped when the job is dequeued, so the feature g
 source:
   repo: john1hsu/salesforce-knowledge-graph
   path: articles/development/queueable-apex.md
-  commit: 7581ad0b96602285af0f512d9ea7379718c7aea4
-  blob: 46f5b0df50a6e9235f7c7da9235fcd3d370bcf2b
+  commit: 56ef62cadc0d9db6bd744be5923d1539840fda64
+  blob: 426b8b15b95351caa0f14416ccd9b6e42e8b03e3
 verified_release: Winter '27
 feature_status: current
+certs:
+- kt:platform-developer-ii-certification
 concepts:
 - kt:queueable-apex
 difficulty: 3
 created: '2026-11-10'
-status: stale
-stale_reason: 'drift: source article changed since this pair was verified'
+status: active
