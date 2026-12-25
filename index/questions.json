@@ -1,7 +1,7 @@
 {
  "version": 1,
  "count": 3687,
- "active": 3404,
+ "active": 3406,
  "questions": [
   {
    "id": "sf-000001",
@@ -4242,7 +4242,9 @@
    "x": "Work rules are pass/fail filters such as skills, availability and territory; service objectives such as minimizing travel grade the survivors. The false version swaps their roles.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:field-service-consultant-certification"
+   ],
    "concepts": [
     "kt:field-service",
     "kt:field-service-scheduling-policies"
@@ -4259,7 +4261,9 @@
    "x": "The optimizer's default priority scale runs 1 to 10 with 1 as most important (a 1-100 scale is optional), so treating 10 as highest inverts it.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:field-service-consultant-certification"
+   ],
    "concepts": [
     "kt:field-service"
    ],
@@ -4275,7 +4279,9 @@
    "x": "The mobile app for iOS and Android signs workers in via the org's My Domain; an Experience Cloud site is not the login path the article describes.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:field-service-consultant-certification"
+   ],
    "concepts": [
     "kt:field-service",
     "kt:field-service-mobile-app",
@@ -4293,7 +4299,9 @@
    "x": "Query activities are switched off after 24 failures in a row, not 10, so monitoring failing automations matters before they silently stop.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:marketing-cloud-engagement-consultant-certification"
+   ],
    "concepts": [
     "kt:marketing-cloud-engagement",
     "kt:automation-studio"
@@ -4310,7 +4318,9 @@
    "x": "Synchronized data sources can only be paused after they start; deletion is not available, which is the reverse of the false claim.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:marketing-cloud-engagement-consultant-certification"
+   ],
    "concepts": [
     "kt:marketing-cloud-engagement",
     "kt:marketing-cloud-connect"
@@ -4327,7 +4337,9 @@
    "x": "Synchronizing a record is enough for it to count as a Contact Builder contact, whether or not you ever send to it, which affects contact counts.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:marketing-cloud-engagement-consultant-certification"
+   ],
    "concepts": [
     "kt:marketing-cloud-engagement",
     "kt:marketing-cloud-connect",
@@ -5962,7 +5974,9 @@
    "x": "Because custom metadata records are themselves metadata, they travel with the app. Custom settings and custom objects move only their structure, and their records must be loaded separately.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:custom-metadata-types",
     "kt:custom-settings",
@@ -5980,7 +5994,9 @@
    "x": "Apex modifies custom metadata through the Metadata namespace, which supports create and update but not delete. That missing delete is one reason custom settings still suit full CRUD needs.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:custom-metadata-types",
     "kt:apex"
@@ -5997,7 +6013,9 @@
    "x": "The 10-million-character allotment is consumed by field size, not content. Picklists and checkboxes count as 10 characters regardless of value.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:custom-metadata-types"
    ],
@@ -6757,7 +6775,9 @@
    "x": "Schedules follow the org's default time zone, so the builder's personal time zone setting has no effect and Company Information should be checked first.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-app-builder-certification"
+   ],
    "concepts": [
     "kt:schedule-triggered-flow"
    ],
@@ -6773,7 +6793,9 @@
    "x": "The org-wide daily cap takes the greater of the two figures, so large orgs get more than 250,000 interviews. Exceeding it produces a flow error email.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-app-builder-certification"
+   ],
    "concepts": [
     "kt:schedule-triggered-flow",
     "kt:governor-limits"
@@ -6790,7 +6812,9 @@
    "x": "The running user comes from the Default Workflow User in Process Automation Settings, which therefore must be filled in before the flow can run.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-app-builder-certification"
+   ],
    "concepts": [
     "kt:schedule-triggered-flow",
     "kt:process-automation-settings"
@@ -8484,13 +8508,15 @@
    "x": "Metadata Catalog entities don't support several SOQL clauses; most raise errors, but LIMIT and OFFSET are dropped quietly. That silent behaviour is the trap.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:tooling-api",
     "kt:soql"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/tooling-api.md"
   },
   {
@@ -8501,13 +8527,15 @@
    "x": "Synchronous runs are restricted to one test class; running several classes needs the asynchronous resource. The five-class allowance is invented.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:tooling-api",
     "kt:apex-testing"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/tooling-api.md"
   },
   {
@@ -8518,13 +8546,15 @@
    "x": "Tooling API calls consume the org's API request allocation. The composite resource, available from API 40.0, reduces consumption by counting several requests as one.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:tooling-api",
     "kt:api-request-limits"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/tooling-api.md"
   },
   {
@@ -8741,7 +8771,7 @@
     "kt:large-data-volumes"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/skinny-tables.md"
   },
   {
@@ -8760,7 +8790,7 @@
     "kt:soql"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/skinny-tables.md"
   },
   {
@@ -8779,7 +8809,7 @@
     "kt:large-data-volumes"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/skinny-tables.md"
   },
   {
@@ -9181,7 +9211,9 @@
    "x": "Datasets are copies that don't inherit org record access on their own. Admins must add security predicates or sharing inheritance to each dataset to restrict rows.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:crm-analytics-and-einstein-discovery-consultant-certification"
+   ],
    "concepts": [
     "kt:crm-analytics",
     "kt:salesforce-sharing-model"
@@ -9198,7 +9230,9 @@
    "x": "Of the two CRM Analytics licenses, only Plus covers Einstein Discovery; otherwise an Einstein Predictions license is needed. Growth alone doesn't include it.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:crm-analytics-and-einstein-discovery-consultant-certification"
+   ],
    "concepts": [
     "kt:crm-analytics",
     "kt:einstein-discovery"
@@ -9215,7 +9249,9 @@
    "x": "Sharing inheritance is limited to five objects: Accounts, Cases, Contacts, Leads and Opportunities. It is not offered for every standard or custom object.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:crm-analytics-and-einstein-discovery-consultant-certification"
+   ],
    "concepts": [
     "kt:crm-analytics",
     "kt:salesforce-sharing-model"
@@ -9397,7 +9433,7 @@
     "kt:asynchronous-apex"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/future-methods.md"
   },
   {
@@ -9433,7 +9469,7 @@
     "kt:asynchronous-apex"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/future-methods.md"
   },
   {
@@ -9500,7 +9536,9 @@
    "x": "Namespace prefixes are globally unique and capped at 15 alphanumeric characters with the letter and underscore rules. 40 characters is far above the allowed length.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:first-generation-managed-packages",
     "kt:namespace-registry"
@@ -9517,7 +9555,9 @@
    "x": "In 1GP each packaging org owns one package and each namespace maps to one package, so cross-package code sharing has to go through global Apex. Sharing a namespace across packages is a 2GP capability.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:first-generation-managed-packages",
     "kt:second-generation-managed-packages"
@@ -9534,7 +9574,9 @@
    "x": "Patches are deliberately narrow: they can't add or delete components, add global modifiers, new web services or new dependencies. Adding a component therefore requires a major or minor release, not a patch.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:first-generation-managed-packages"
    ],
@@ -9810,7 +9852,7 @@
     "kt:platform-app-builder-certification"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/platform-app-builder-certification.md"
   },
   {
@@ -9992,7 +10034,7 @@
     "kt:crm-analytics"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/event-monitoring.md"
   },
   {
@@ -10020,14 +10062,16 @@
    "x": "The with sharing keyword controls which records the code can see; field access still needs user mode, stripInaccessible or describe checks. The false statement swaps the two layers.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:sharing-and-visibility-architect-certification"
+   ],
    "concepts": [
     "kt:field-level-security",
     "kt:apex",
     "kt:salesforce-sharing-model"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/field-level-security.md"
   },
   {
@@ -10038,13 +10082,15 @@
    "x": "View All Fields overrides per-field settings for reading, so PermissionsRead shows true across the object. It is a read grant and does not make every field editable.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:sharing-and-visibility-architect-certification"
+   ],
    "concepts": [
     "kt:field-level-security",
     "kt:permission-sets"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/field-level-security.md"
   },
   {
@@ -10055,12 +10101,14 @@
    "x": "Formula and auto-number fields accept only the Read field permission, because their values aren't entered by users. The false statement invents an Edit-only rule that the platform doesn't have.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:sharing-and-visibility-architect-certification"
+   ],
    "concepts": [
     "kt:field-level-security"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/field-level-security.md"
   },
   {
@@ -10071,13 +10119,15 @@
    "x": "Session-based permission sets tie access to an activated session, so the permissions end when the session ends through logout, timeout or an admin. The false statement describes an ordinary standing assignment.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:sharing-and-visibility-architect-certification"
+   ],
    "concepts": [
     "kt:permission-sets",
     "kt:session-security-levels"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/permission-sets.md"
   },
   {
@@ -10088,13 +10138,15 @@
    "x": "A permission set tied to a license is meant for users on that license, so a set shared across license types should leave LicenseId blank. Setting a specific license fits only sets used by one license type or drawing on a permission set license.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:sharing-and-visibility-architect-certification"
+   ],
    "concepts": [
     "kt:permission-sets",
     "kt:permission-set-licenses"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/permission-sets.md"
   },
   {
@@ -10176,12 +10228,14 @@
    "x": "Custom profiles are available in Professional, Enterprise, Unlimited, Performance and Developer Editions. Contact Manager and Group Editions are the ones limited to the standard profiles, so the false statement reverses the editions.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:sharing-and-visibility-architect-certification"
+   ],
    "concepts": [
     "kt:profiles"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/profiles.md"
   },
   {
@@ -10192,13 +10246,15 @@
    "x": "Standard profiles lock their permissions, but a few settings such as custom app and tab settings, session settings and password policies stay editable. The false statement swaps which part is locked.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:sharing-and-visibility-architect-certification"
+   ],
    "concepts": [
     "kt:profiles",
     "kt:session-security-levels"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/profiles.md"
   },
   {
@@ -10209,12 +10265,14 @@
    "x": "A profile is bound to a user license, so switching to a profile on another license type moves the user's seat from one pool to the other. The old seat is released rather than held alongside the new one.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:sharing-and-visibility-architect-certification"
+   ],
    "concepts": [
     "kt:profiles"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/profiles.md"
   },
   {
@@ -10478,13 +10536,15 @@
    "x": "The lightningCommunity__Page target puts an exposed component in the Components panel. Theme_Layout instead makes it a theme layout for LWR sites, not a draggable component.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:experience-cloud-consultant-certification"
+   ],
    "concepts": [
     "kt:experience-builder",
     "kt:lightning-web-components"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/experience-builder.md"
   },
   {
@@ -10495,13 +10555,15 @@
    "x": "After a component is in use on a site or in a managed package, adding a required property, removing one or tightening min and max is blocked. The false version flips which change is restricted.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:experience-cloud-consultant-certification"
+   ],
    "concepts": [
     "kt:experience-builder",
     "kt:lightning-web-components"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/experience-builder.md"
   },
   {
@@ -10512,13 +10574,15 @@
    "x": "Strict CSP is the default for new sites. To reach outside hosts, admins adjust the security level and add the hosts to the allowlist; nothing is open by default.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:experience-cloud-consultant-certification"
+   ],
    "concepts": [
     "kt:experience-builder",
     "kt:experience-cloud"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/experience-builder.md"
   },
   {
@@ -11031,13 +11095,15 @@
    "x": "The required User attributes for standard JIT are Email, LastName, ProfileId and Username. FirstName is optional, like Role or Department.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:identity-and-access-management-architect-certification"
+   ],
    "concepts": [
     "kt:just-in-time-provisioning",
     "kt:single-sign-on-saml"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/just-in-time-provisioning.md"
   },
   {
@@ -11048,13 +11114,15 @@
    "x": "Account lookup uses the account number and contact lookup uses email, with multiple matches treated as an error. Account name isn't the matching key.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:identity-and-access-management-architect-certification"
+   ],
    "concepts": [
     "kt:just-in-time-provisioning",
     "kt:experience-cloud-identity"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/just-in-time-provisioning.md"
   },
   {
@@ -11065,14 +11133,16 @@
    "x": "The generated SAML JIT handler implements Auth.SamlJitHandler with createUser and updateUser methods. A registration handler is the OpenID Connect counterpart used by authentication providers.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:identity-and-access-management-architect-certification"
+   ],
    "concepts": [
     "kt:just-in-time-provisioning",
     "kt:apex",
     "kt:openid-connect-authentication-providers"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/just-in-time-provisioning.md"
   },
   {
@@ -11514,7 +11584,7 @@
     "kt:org-strategy"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-center-of-excellence.md"
   },
   {
@@ -11531,7 +11601,7 @@
     "kt:salesforce-architect"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-center-of-excellence.md"
   },
   {
@@ -11548,7 +11618,7 @@
     "kt:salesforce-governance"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-center-of-excellence.md"
   },
   {
@@ -12191,13 +12261,15 @@
    "x": "Post-destructive deletions happen once additions and updates are in, yet ahead of the test run. That ordering is why tests can catch references left behind; the false version puts the deletes after testing.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:package-xml-manifest",
     "kt:apex-testing"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/package-xml-manifest.md"
   },
   {
@@ -12208,13 +12280,15 @@
    "x": "Fields have their own metadata type, CustomField, using the object-qualified full name. CustomObject is the type for standard and custom objects themselves.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:package-xml-manifest",
     "kt:metadata-api"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/package-xml-manifest.md"
   },
   {
@@ -12225,13 +12299,15 @@
    "x": "Package-owned components are excluded by default and are added only with --include-packages. The --excluded-metadata flag drops whole metadata types; it doesn't control package metadata.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:package-xml-manifest",
     "kt:salesforce-cli"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/package-xml-manifest.md"
   },
   {
@@ -12265,7 +12341,7 @@
     "kt:big-objects"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandbox-templates.md"
   },
   {
@@ -12282,7 +12358,7 @@
     "kt:lookup-vs-master-detail"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandbox-templates.md"
   },
   {
@@ -13156,7 +13232,7 @@
     "kt:transaction-control"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/limit-exception.md"
   },
   {
@@ -13206,7 +13282,7 @@
     "kt:limits-class"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/limits-class.md"
   },
   {
@@ -13223,7 +13299,7 @@
     "kt:orglimits-class"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/limits-class.md"
   },
   {
@@ -14498,7 +14574,7 @@
     "kt:metadata-api"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-message-service.md"
   },
   {
@@ -14515,7 +14591,7 @@
     "kt:lightning-web-components"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-message-service.md"
   },
   {
@@ -14532,7 +14608,7 @@
     "kt:visualforce"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-message-service.md"
   },
   {
@@ -15500,7 +15576,7 @@
     "kt:apex"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/visualforce.md"
   },
   {
@@ -15511,7 +15587,10 @@
    "x": "Component state, field values and the controller are serialized into view state with a 170 KB ceiling, which is why developers use transient variables and narrower queries to keep it small.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification",
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:visualforce"
    ],
@@ -15534,7 +15613,7 @@
     "kt:experience-cloud"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/visualforce.md"
   },
   {
@@ -16781,7 +16860,7 @@
     "kt:lightning-locker"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-web-security.md"
   },
   {
@@ -16798,7 +16877,7 @@
     "kt:lightning-web-components"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-web-security.md"
   },
   {
@@ -16814,7 +16893,7 @@
     "kt:lightning-web-security"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-web-security.md"
   },
   {
@@ -18893,7 +18972,7 @@
     "kt:data-loader"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/data-loader.md"
   },
   {
@@ -19029,7 +19108,7 @@
     "kt:dynamic-soql"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/dynamic-soql.md"
   },
   {
@@ -19045,7 +19124,7 @@
     "kt:dynamic-soql"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/dynamic-soql.md"
   },
   {
@@ -19062,7 +19141,7 @@
     "kt:batch-apex"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/dynamic-soql.md"
   },
   {
@@ -20107,7 +20186,7 @@
     "kt:sosl"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/divisions.md"
   },
   {
@@ -20123,7 +20202,7 @@
     "kt:divisions"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/divisions.md"
   },
   {
@@ -23315,7 +23394,7 @@
     "kt:screen-flow"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/custom-flow-screen-components.md"
   },
   {
@@ -23332,7 +23411,7 @@
     "kt:screen-flow"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/custom-flow-screen-components.md"
   },
   {
@@ -23350,7 +23429,7 @@
     "kt:flow-builder"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/custom-flow-screen-components.md"
   },
   {
@@ -27415,7 +27494,7 @@
     "kt:apex"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandboxpostcopy-interface.md"
   },
   {
@@ -27432,7 +27511,7 @@
     "kt:salesforce-cli"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandboxpostcopy-interface.md"
   },
   {
@@ -27449,7 +27528,7 @@
     "kt:apex-testing"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandboxpostcopy-interface.md"
   },
   {
@@ -41284,7 +41363,7 @@
     "kt:transaction-control"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-fault-handling.md"
   },
   {
@@ -41301,7 +41380,7 @@
     "kt:flow-builder"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-fault-handling.md"
   },
   {
@@ -41393,7 +41472,7 @@
     "kt:shield-platform-encryption"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/salesforce-shield.md"
   },
   {
@@ -42264,7 +42343,9 @@
    "x": "Both parameters are class-level only, and placing them on a method fails compilation. Selection therefore works at the granularity of whole test classes.",
    "release": "Winter '27",
    "featureStatus": "beta",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:runrelevanttests-test-level",
     "kt:apex-testing"
@@ -42281,7 +42362,9 @@
    "x": "Selection is static analysis, which can't see classes resolved dynamically or injected at run time. The testFor parameter exists to link such code to its tests explicitly.",
    "release": "Winter '27",
    "featureStatus": "beta",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:runrelevanttests-test-level",
     "kt:apex-stub-api"
@@ -42298,7 +42381,9 @@
    "x": "Package tests are excluded from RunLocalTests; running them too is what RunAllTestsInOrg does. Even so, RunLocalTests grows with the org rather than with the change.",
    "release": "Winter '27",
    "featureStatus": "beta",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:runrelevanttests-test-level",
     "kt:metadata-api"
@@ -45266,7 +45351,7 @@
     "kt:developer-edition"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/trailhead.md"
   },
   {
@@ -45284,7 +45369,7 @@
     "kt:change-management-and-adoption"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/trailhead.md"
   },
   {
@@ -46344,7 +46429,7 @@
     "kt:flow-decision-element"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-builder-free-form-canvas.md"
   },
   {
@@ -46361,7 +46446,7 @@
     "kt:flow-loop-element"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-builder-free-form-canvas.md"
   },
   {
@@ -51133,7 +51218,7 @@
     "kt:salesforce-cli"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandbox-refresh.md"
   },
   {
@@ -51150,7 +51235,7 @@
     "kt:sandbox-types"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandbox-refresh.md"
   },
   {
@@ -51166,7 +51251,7 @@
     "kt:sandbox-refresh"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandbox-refresh.md"
   },
   {
@@ -62742,7 +62827,7 @@
     "kt:lookup-vs-master-detail"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/junction-object.md"
   },
   {
@@ -62759,7 +62844,7 @@
     "kt:object-relationships"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/junction-object.md"
   },
   {
@@ -62776,7 +62861,7 @@
     "kt:salesforce-sharing-model"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/junction-object.md"
   },
   {

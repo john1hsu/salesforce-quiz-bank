@@ -6,15 +6,16 @@ explanation: The generated SAML JIT handler implements Auth.SamlJitHandler with 
 source:
   repo: john1hsu/salesforce-knowledge-graph
   path: articles/identity/just-in-time-provisioning.md
-  commit: 8a98f88c1ccdb494d4aca92d582233adc7f63659
-  blob: 7b317120c3fc70e7e15e81a699f01212cb968599
+  commit: 6a188aec63111203ecae31cfb6f30cb5cf222835
+  blob: 9a97802c22155c9d2aa1589931f77c766b810742
 verified_release: Winter '27
 feature_status: current
+certs:
+- kt:identity-and-access-management-architect-certification
 concepts:
 - kt:just-in-time-provisioning
 - kt:apex
 - kt:openid-connect-authentication-providers
 difficulty: 2
 created: '2026-11-13'
-status: stale
-stale_reason: 'drift: source article changed since this pair was verified'
+status: active
