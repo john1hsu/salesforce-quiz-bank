@@ -6,10 +6,12 @@ explanation: The guide generally prefers external client apps, but it carves out
 source:
   repo: john1hsu/salesforce-knowledge-graph
   path: articles/identity/jwt-bearer-flow.md
-  commit: f49f2fed2fb2206a1b1451a3a780b0a0decda2cd
-  blob: 41ffa8206df186e4ad3175370b9281f7a19783bf
+  commit: f5a401f43c898e122a720da792b9799164e4c3ef
+  blob: 300a6b9a6997859fe5cdf91fa8ba9e970bf0feaf
 verified_release: Winter '27
 feature_status: current
+certs:
+- kt:identity-and-access-management-architect-certification
 concepts:
 - kt:jwt-bearer-flow
 - kt:salesforce-cli
@@ -17,5 +19,4 @@ concepts:
 - kt:connected-apps
 difficulty: 3
 created: '2026-11-18'
-status: stale
-stale_reason: 'drift: source article changed since this pair was verified'
+status: active

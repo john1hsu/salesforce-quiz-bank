@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 3687,
- "active": 3406,
+ "count": 3686,
+ "active": 3433,
  "questions": [
   {
    "id": "sf-000001",
@@ -8679,7 +8679,9 @@
    "x": "The provisioning guide favours one Home Org hosting Data Cloud, with companion orgs connected. Separate instances are reserved for strict autonomy, residency or compliance needs.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:org-strategy",
     "kt:data-cloud"
@@ -8696,7 +8698,9 @@
    "x": "Standardized, integrated operating models gain most from consolidation. Diversified businesses with little common process are the ones likely to keep several orgs.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:org-strategy"
    ],
@@ -8977,7 +8981,9 @@
    "x": "The guidance cautions against splitting orgs reactively over limits; such issues go to the account team first. Org splits should follow the business, technology, governance and operations factors.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:org-strategy",
     "kt:solution-design-tradeoffs"
@@ -13316,7 +13322,7 @@
     "kt:governor-limits"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/limits-class.md"
   },
   {
@@ -13349,7 +13355,7 @@
     "kt:scheduled-apex"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/scheduled-apex.md"
   },
   {
@@ -13366,7 +13372,7 @@
     "kt:sandbox-types"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/scheduled-apex.md"
   },
   {
@@ -13804,7 +13810,7 @@
     "kt:infrastructure-as-a-service"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/platform-as-a-service.md"
   },
   {
@@ -13920,7 +13926,7 @@
     "kt:fedramp"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/shared-responsibility-model.md"
   },
   {
@@ -13953,7 +13959,7 @@
     "kt:shared-responsibility-model"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/shared-responsibility-model.md"
   },
   {
@@ -14081,13 +14087,15 @@
    "x": "Once a principle is Final, changing it means issuing a new principle that supersedes it, keeping the record clear. Editing the wording of the final principle is what the guidance avoids.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:salesforce-governance",
     "kt:salesforce-architect"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-governance.md"
   },
   {
@@ -14098,14 +14106,16 @@
    "x": "Security exceptions are tracked as technical debt so they get prioritized and paid down. Shield Event Monitoring is the audit and monitoring tool, not a register of accepted deviations.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:salesforce-governance",
     "kt:security-governance",
     "kt:technical-debt-in-salesforce"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/salesforce-governance.md"
   },
   {
@@ -14574,7 +14584,7 @@
     "kt:metadata-api"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-message-service.md"
   },
   {
@@ -14591,7 +14601,7 @@
     "kt:lightning-web-components"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-message-service.md"
   },
   {
@@ -14608,7 +14618,7 @@
     "kt:visualforce"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-message-service.md"
   },
   {
@@ -14967,7 +14977,7 @@
     "kt:cloud-computing"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/cloud-computing.md"
   },
   {
@@ -15464,7 +15474,7 @@
     "kt:standard-objects"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/content-document-model.md"
   },
   {
@@ -15481,7 +15491,7 @@
     "kt:junction-object"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/content-document-model.md"
   },
   {
@@ -15498,7 +15508,7 @@
     "kt:apex-triggers"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/content-document-model.md"
   },
   {
@@ -15570,13 +15580,16 @@
    "x": "Standard controllers reuse the standard page logic and respect the user's permissions. Custom controllers are Apex classes that run in system mode, so the developer must enforce access; the false statement swaps the two.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification",
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:visualforce",
     "kt:apex"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/visualforce.md"
   },
   {
@@ -15606,14 +15619,17 @@
    "x": "The lightningStylesheets attribute styles pages in Lightning Experience and the mobile app only. Experience Cloud sites and renderAs PDF output don't get that styling.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification",
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:visualforce",
     "kt:salesforce-lightning-design-system",
     "kt:experience-cloud"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/visualforce.md"
   },
   {
@@ -15887,7 +15903,7 @@
     "kt:salesforce-apis"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/soap-api.md"
   },
   {
@@ -16860,7 +16876,7 @@
     "kt:lightning-locker"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-web-security.md"
   },
   {
@@ -16877,7 +16893,7 @@
     "kt:lightning-web-components"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-web-security.md"
   },
   {
@@ -16893,7 +16909,7 @@
     "kt:lightning-web-security"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lightning-web-security.md"
   },
   {
@@ -16956,7 +16972,9 @@
    "x": "Version 2 of the GitHub Action is the one wired to the current Code Analyzer v5 engine. Pinning v1 leaves a pipeline on the retired v4.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:continuous-integration-for-salesforce",
     "kt:code-analyzer"
@@ -16973,7 +16991,9 @@
    "x": "A headless JWT login can't answer an identity verification challenge, so stepped-up authentication on the org stops the CI login.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:continuous-integration-for-salesforce",
     "kt:jwt-bearer-flow"
@@ -16990,7 +17010,9 @@
    "x": "RunRelevantTests analyzes the payload and its dependencies to pick tests; marking a test critical, or using testFor, makes sure it always runs.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:continuous-integration-for-salesforce",
     "kt:apex-testing"
@@ -17075,12 +17097,15 @@
    "x": "System APIs form the foundation layer that unlocks data in core systems and insulates callers from their complexity. Experience APIs sit at the top and shape data for a channel instead of touching source systems.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:mulesoft-platform-architect-certification",
+    "kt:mulesoft-platform-integration-architect-certification"
+   ],
    "concepts": [
     "kt:api-led-connectivity"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/api-led-connectivity.md"
   },
   {
@@ -17091,12 +17116,15 @@
    "x": "The layers are not mandatory, and an Experience layer earns its cost only when consumers need their own contract or the Process API is likely to change. Swapping a backend system is what the System layer insulates against, not the reason for an Experience API.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:mulesoft-platform-architect-certification",
+    "kt:mulesoft-platform-integration-architect-certification"
+   ],
    "concepts": [
     "kt:api-led-connectivity"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/api-led-connectivity.md"
   },
   {
@@ -17107,13 +17135,16 @@
    "x": "Experience APIs reshape what Process APIs produce for a particular UI, device or channel, and they are deliberately decoupled from the systems of record. Calling source systems directly would recreate the point-to-point coupling the model avoids.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:mulesoft-platform-architect-certification",
+    "kt:mulesoft-platform-integration-architect-certification"
+   ],
    "concepts": [
     "kt:api-led-connectivity",
     "kt:point-to-point-integration"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/api-led-connectivity.md"
   },
   {
@@ -17906,7 +17937,7 @@
     "kt:apex-testing"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/test-data-factory.md"
   },
   {
@@ -17923,7 +17954,7 @@
     "kt:seealldata"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/test-data-factory.md"
   },
   {
@@ -17940,7 +17971,7 @@
     "kt:apex-testing"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/test-data-factory.md"
   },
   {
@@ -18071,13 +18102,15 @@
    "x": "The jti claim is a unique token identifier, and Salesforce refuses a jti it has seen before. The iat claim only records when the token was issued.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:identity-and-access-management-architect-certification"
+   ],
    "concepts": [
     "kt:jwt-bearer-flow",
     "kt:oauth-2-0"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/jwt-bearer-flow.md"
   },
   {
@@ -18088,7 +18121,9 @@
    "x": "The guide generally prefers external client apps, but it carves out Dev Hubs that create scratch orgs or sandboxes, where a connected app is recommended so the new orgs can be authorized with the Dev Hub's key.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:identity-and-access-management-architect-certification"
+   ],
    "concepts": [
     "kt:jwt-bearer-flow",
     "kt:salesforce-cli",
@@ -18096,7 +18131,7 @@
     "kt:connected-apps"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/jwt-bearer-flow.md"
   },
   {
@@ -18318,7 +18353,7 @@
     "kt:governance-risk-and-compliance"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/governance-risk-and-compliance.md"
   },
   {
@@ -18334,7 +18369,7 @@
     "kt:governance-risk-and-compliance"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/governance-risk-and-compliance.md"
   },
   {
@@ -18350,7 +18385,7 @@
     "kt:governance-risk-and-compliance"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/governance-risk-and-compliance.md"
   },
   {
@@ -18572,7 +18607,7 @@
     "kt:total-cost-of-ownership"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/total-cost-of-ownership.md"
   },
   {
@@ -18590,7 +18625,7 @@
     "kt:build-vs-buy-decisions"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/total-cost-of-ownership.md"
   },
   {
@@ -18608,7 +18643,7 @@
     "kt:permission-set-licenses"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/total-cost-of-ownership.md"
   },
   {
@@ -18972,7 +19007,7 @@
     "kt:data-loader"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/data-loader.md"
   },
   {
@@ -19103,12 +19138,14 @@
    "x": "Database.query resolves simple in-scope variables, but a field on an object fails with Variable does not exist, so the value must be copied into a local variable first.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:dynamic-soql"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/dynamic-soql.md"
   },
   {
@@ -19119,12 +19156,14 @@
    "x": "Key lookup in the bind map ignores case, which makes keys like Name and name collide and raise a QueryException rather than act as two binds.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:dynamic-soql"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/dynamic-soql.md"
   },
   {
@@ -19135,13 +19174,15 @@
    "x": "Record locking with FOR UPDATE is not allowed in a QueryLocator query. Sorting with ORDER BY is not the documented restriction.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:dynamic-soql",
     "kt:batch-apex"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/dynamic-soql.md"
   },
   {
@@ -19450,22 +19491,6 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/heroku-applink.md"
-  },
-  {
-   "id": "sf-001112",
-   "area": "platform-architecture",
-   "t": "Lamport's happened-before relation is only a partial order, because events not linked by process order or messages are concurrent.",
-   "f": "Lamport's happened-before relation is a total order, because every pair of events is linked by process order or messages.",
-   "x": "Happened-before relates events only through process order, messages and transitivity, leaving unrelated events concurrent. A total order requires an extra tie-breaking rule such as fixed process ordering.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:distributed-computing"
-   ],
-   "difficulty": 2,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/distributed-computing.md"
   },
   {
    "id": "sf-001113",
@@ -20598,7 +20623,7 @@
     "kt:pub-sub-api"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/streaming-api.md"
   },
   {
@@ -21820,7 +21845,7 @@
     "kt:metadata-api"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/platform-event-channel-member.md"
   },
   {
@@ -21838,7 +21863,7 @@
     "kt:change-data-capture"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/platform-event-channel-member.md"
   },
   {
@@ -21856,7 +21881,7 @@
     "kt:streaming-api"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/platform-event-channel-member.md"
   },
   {
@@ -22961,7 +22986,9 @@
    "x": "Domain deployment is limited to on-premises runtimes. Designs that share connector configuration through a domain don't carry over to CloudHub.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:mulesoft-platform-integration-architect-certification"
+   ],
    "concepts": [
     "kt:mule-runtime-engine",
     "kt:mulesoft-anypoint-platform"
@@ -22978,7 +23005,9 @@
    "x": "Mule's reactive engine uses each operation's declared type to schedule work, and CPU-Light is the fallback. Blocking I/O covers work like database selects and must be declared.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:mulesoft-platform-integration-architect-certification"
+   ],
    "concepts": [
     "kt:mule-runtime-engine"
    ],
@@ -22994,7 +23023,9 @@
    "x": "MuleSoft's LTS channel is a yearly February release with at least 18 months of Standard Support. Edge releases come up to three times a year and are supported only briefly.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:mulesoft-platform-integration-architect-certification"
+   ],
    "concepts": [
     "kt:mule-runtime-engine",
     "kt:anypoint-runtime-manager"
@@ -29507,7 +29538,7 @@
     "kt:lightning-service-console"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/lightning-service-console.md"
   },
   {
@@ -29524,7 +29555,7 @@
     "kt:service-cloud"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/lightning-service-console.md"
   },
   {
@@ -29541,7 +29572,7 @@
     "kt:workspace-api"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/lightning-service-console.md"
   },
   {
@@ -32473,7 +32504,7 @@
     "kt:hyperforce"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/hyperforce-assistant.md"
   },
   {
@@ -32507,7 +32538,7 @@
     "kt:trust-and-status-site"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/hyperforce-assistant.md"
   },
   {
@@ -45695,7 +45726,7 @@
     "kt:tooling-api"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-test-suites.md"
   },
   {
@@ -45712,7 +45743,7 @@
     "kt:salesforce-cli"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-test-suites.md"
   },
   {
@@ -45723,7 +45754,9 @@
    "x": "The daily async test quota is the larger of 500 or 10 × the org's test classes, doubled to 20 × in sandboxes and Developer Edition orgs. The false figures change both the floor and the multipliers.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:apex-test-suites",
     "kt:apex-testing"
@@ -49260,7 +49293,7 @@
     "kt:trailhead"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-ecosystem-roles.md"
   },
   {

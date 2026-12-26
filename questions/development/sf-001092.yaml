@@ -6,13 +6,14 @@ explanation: Key lookup in the bind map ignores case, which makes keys like Name
 source:
   repo: john1hsu/salesforce-knowledge-graph
   path: articles/development/dynamic-soql.md
-  commit: f052331c4264f1e7111e95b71a27616054c970e2
-  blob: 51158fce9a43d63401b1b37a67da1ae12510a23f
+  commit: f5a401f43c898e122a720da792b9799164e4c3ef
+  blob: 476afaae7324c0556cff1203f1012f538e86fc60
 verified_release: Winter '27
 feature_status: current
+certs:
+- kt:platform-developer-ii-certification
 concepts:
 - kt:dynamic-soql
 difficulty: 3
 created: '2026-11-19'
-status: stale
-stale_reason: 'drift: source article changed since this pair was verified'
+status: active
