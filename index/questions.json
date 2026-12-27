@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 3686,
- "active": 3433,
+ "count": 3680,
+ "active": 3437,
  "questions": [
   {
    "id": "sf-000001",
@@ -5572,7 +5572,9 @@
    "x": "Slack opens messages, modals and canvases to all apps but reserves the App Home surface for Bolt apps. The false version swaps App Home and modals.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:slack-developer-certification"
+   ],
    "concepts": [
     "kt:slack-platform"
    ],
@@ -5588,7 +5590,9 @@
    "x": "The Events API ceiling is 30,000 events per workspace per app each hour; past that Slack signals app_rate_limited. The false figure is ten times too low.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:slack-developer-certification"
+   ],
    "concepts": [
     "kt:slack-platform",
     "kt:slack-api-rate-limits"
@@ -5605,7 +5609,9 @@
    "x": "Salesforce marks the Apex SDK for Slack as Beta, so it can be discontinued without notice and production designs carry that risk. Describing it as GA is wrong.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:slack-developer-certification"
+   ],
    "concepts": [
     "kt:slack-platform",
     "kt:apex"
@@ -6886,7 +6892,9 @@
    "x": "Target dates use the milestone's hours first, then the entitlement process's hours, and only if neither is set the case or work order's own hours.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:service-cloud-consultant-certification"
+   ],
    "concepts": [
     "kt:entitlement-management",
     "kt:business-hours"
@@ -6903,7 +6911,9 @@
    "x": "No Recurrence fires once per record. Independent milestones fire whenever their criteria are met, and Sequential ones repeat in order each time criteria are met.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:service-cloud-consultant-certification"
+   ],
    "concepts": [
     "kt:entitlement-management"
    ],
@@ -6919,7 +6929,9 @@
    "x": "Each entitlement process has a single type, Case or Work Order. Work orders need a Work Order-type process, which Trailhead advises leaving inactive until its milestones are added.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:service-cloud-consultant-certification"
+   ],
    "concepts": [
     "kt:entitlement-management",
     "kt:field-service"
@@ -7716,7 +7728,9 @@
    "x": "Each group allows a single muting permission set, which disables chosen permissions for that group only. There is no allowance for several muting sets.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification"
+   ],
    "concepts": [
     "kt:permission-set-groups",
     "kt:permission-sets"
@@ -7733,7 +7747,9 @@
    "x": "Muting only affects what flows through that group; it is not a deny rule. Any other source of the same permission still grants it.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification"
+   ],
    "concepts": [
     "kt:permission-set-groups",
     "kt:profiles"
@@ -7750,7 +7766,9 @@
    "x": "Recalculation in tests consumes Apex CPU time, so large groups can push a test over the limit. Salesforce suggests calculating once in @testSetup and reusing it.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification"
+   ],
    "concepts": [
     "kt:permission-set-groups",
     "kt:apex-testing"
@@ -9274,7 +9292,9 @@
    "x": "Merging and reranking results from multiple individual retrievers is the job of an ensemble retriever. A custom SQL retriever instead runs a parameterized SQL query against Data 360 objects.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:agentforce-specialist-certification"
+   ],
    "concepts": [
     "kt:retrieval-augmented-generation-in-salesforce",
     "kt:data-cloud"
@@ -9291,7 +9311,9 @@
    "x": "Retrievers are permission-aware and drop records the user or agent can't see. The Einstein Trust Layer adds prompt-level safeguards but is not what filters retrieval results by record access.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:agentforce-specialist-certification"
+   ],
    "concepts": [
     "kt:retrieval-augmented-generation-in-salesforce",
     "kt:einstein-trust-layer"
@@ -9308,7 +9330,9 @@
    "x": "Data 360 offers vector search and hybrid search, and hybrid adds keyword matching to semantic similarity. Querying structured data with SQL is what a custom SQL retriever does, not a hybrid index.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:agentforce-specialist-certification"
+   ],
    "concepts": [
     "kt:retrieval-augmented-generation-in-salesforce",
     "kt:vector-search-in-data-cloud"
@@ -14376,7 +14400,9 @@
    "x": "The rename was terminology only: topics became subagents, Topic Selector became Agent Router, and Connected Agent became Connected Subagent. There is no Atlas Planner rename.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:agentforce-specialist-certification"
+   ],
    "concepts": [
     "kt:agentforce-subagents",
     "kt:agentforce"
@@ -14393,7 +14419,9 @@
    "x": "Context variables capture session context when the conversation starts; custom variables are populated later by actions. Filters on either decide which subagents or actions are available.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:agentforce-specialist-certification"
+   ],
    "concepts": [
     "kt:agentforce-subagents",
     "kt:agent-actions"
@@ -14410,7 +14438,9 @@
    "x": "Dropping a subagent from the router means it can't be classified directly, but another subagent can still transition to it. That makes it a deliberately gated step.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:agentforce-specialist-certification"
+   ],
    "concepts": [
     "kt:agentforce-subagents",
     "kt:agent-script"
@@ -14427,7 +14457,9 @@
    "x": "Streaming insights aggregate real-time engagement events such as web and mobile page views. Streaming profile data is not a supported source.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:data-cloud-consultant-certification"
+   ],
    "concepts": [
     "kt:streaming-insights",
     "kt:data-streams"
@@ -14444,7 +14476,9 @@
    "x": "The SQL for both is nearly identical, but streaming insights can't reference other insights. Any multi-step logic must live in a single query.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:data-cloud-consultant-certification"
+   ],
    "concepts": [
     "kt:streaming-insights",
     "kt:calculated-insights"
@@ -14461,7 +14495,9 @@
    "x": "The developer blog notes a four-day retention window for action events. A thirty-day replay window is far longer than what is kept.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:data-cloud-consultant-certification"
+   ],
    "concepts": [
     "kt:streaming-insights",
     "kt:data-actions"
@@ -15088,7 +15124,10 @@
    "x": "Only direct members get GroupMember rows; role, territory and nested-group members are represented by their group IDs. Querying GroupMember alone therefore misses inherited users.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification",
+    "kt:sharing-and-visibility-architect-certification"
+   ],
    "concepts": [
     "kt:public-groups"
    ],
@@ -15104,7 +15143,10 @@
    "x": "GroupMember has no update call; to change membership you delete one row and insert another. Inserting a duplicate just returns the existing row.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification",
+    "kt:sharing-and-visibility-architect-certification"
+   ],
    "concepts": [
     "kt:public-groups"
    ],
@@ -15120,7 +15162,10 @@
    "x": "Regular groups default to sharing upward to members' managers in the role hierarchy. Admins clear the setting when a team's records shouldn't flow to their managers.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification",
+    "kt:sharing-and-visibility-architect-certification"
+   ],
    "concepts": [
     "kt:public-groups",
     "kt:role-hierarchy"
@@ -17505,7 +17550,9 @@
    "x": "Prepare builds a picture of the business need, Conduct meets stakeholders, and Confirm checks that stated requirements match the real problem. Prioritize and Close are not stages in that model.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:business-analyst-certification"
+   ],
    "concepts": [
     "kt:requirements-gathering",
     "kt:business-analyst"
@@ -17522,7 +17569,9 @@
    "x": "Criteria are pass/fail statements of intent that testers verify. Naming a button is solutioning too early, which locks in a design before options have been weighed.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:business-analyst-certification"
+   ],
    "concepts": [
     "kt:requirements-gathering",
     "kt:user-stories"
@@ -17539,7 +17588,9 @@
    "x": "Live mapping workshops are led by the end-to-end process owner, who resolves disputes so the group can validate the map as it is drawn. The admin is a participant, not the chair.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:business-analyst-certification"
+   ],
    "concepts": [
     "kt:requirements-gathering",
     "kt:business-process-mapping"
@@ -18032,7 +18083,9 @@
    "x": "Individual work in Developer sandboxes is merged in a shared Developer Pro sandbox to build the release, then UAT runs in a Partial Copy sandbox. The false statement swaps the two stages.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:release-management",
     "kt:sandbox-types",
@@ -18050,7 +18103,9 @@
    "x": "The run list captures setup that metadata can't carry, so it isn't forgotten; the change list tracks each person's changes in their development org. The false version swaps their roles.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:release-management"
    ],
@@ -18066,7 +18121,9 @@
    "x": "Upgrade dates appear on Trust up to a year ahead, letting teams plan backward from the next two or three releases. About 3 months is when a release cycle begins, not how far ahead dates are published.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:release-management"
    ],
@@ -19493,40 +19550,6 @@
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/heroku-applink.md"
   },
   {
-   "id": "sf-001113",
-   "area": "platform-architecture",
-   "t": "Gilbert and Lynch proved that availability and atomic consistency can't both be guaranteed under message loss, in asynchronous and partially synchronous networks alike.",
-   "f": "Gilbert and Lynch proved that availability and atomic consistency can't both be guaranteed under message loss in asynchronous networks, but can be once nodes have clocks.",
-   "x": "Their CAP proof covers partially synchronous networks, where nodes have clocks, as well as fully asynchronous ones. Adding clocks does not escape the impossibility.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:distributed-computing",
-    "kt:cap-theorem"
-   ],
-   "difficulty": 3,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/distributed-computing.md"
-  },
-  {
-   "id": "sf-001114",
-   "area": "platform-architecture",
-   "t": "On Hyperforce, SalesforceDB runs one primary cluster for writes and two standby clusters that serve queries, with quorum-monitored automated failover.",
-   "f": "On Hyperforce, SalesforceDB runs two primary clusters for writes and one standby cluster that serves queries, with quorum-monitored automated failover.",
-   "x": "Salesforce's architecture describes a single write primary backed by two query-serving standbys. The false statement inverts the counts.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:distributed-computing",
-    "kt:hyperforce"
-   ],
-   "difficulty": 3,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/distributed-computing.md"
-  },
-  {
    "id": "sf-001115",
    "area": "platform-architecture",
    "t": "The Platform Administrator II exam has 60 scored questions and a passing score of 65%.",
@@ -20211,7 +20234,7 @@
     "kt:sosl"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/divisions.md"
   },
   {
@@ -20227,7 +20250,7 @@
     "kt:divisions"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/divisions.md"
   },
   {
@@ -20623,7 +20646,7 @@
     "kt:pub-sub-api"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/streaming-api.md"
   },
   {
@@ -20675,7 +20698,7 @@
     "kt:experience-cloud"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/content-delivery-network.md"
   },
   {
@@ -20692,7 +20715,7 @@
     "kt:session-settings"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/content-delivery-network.md"
   },
   {
@@ -20709,7 +20732,7 @@
     "kt:experience-cloud"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/content-delivery-network.md"
   },
   {
@@ -21845,7 +21868,7 @@
     "kt:metadata-api"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/platform-event-channel-member.md"
   },
   {
@@ -21863,7 +21886,7 @@
     "kt:change-data-capture"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/platform-event-channel-member.md"
   },
   {
@@ -21881,7 +21904,7 @@
     "kt:streaming-api"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/platform-event-channel-member.md"
   },
   {
@@ -21986,23 +22009,6 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/instance-refresh-and-org-migration.md"
-  },
-  {
-   "id": "sf-001263",
-   "area": "public-sector-and-compliance",
-   "t": "Salesforce, Inc.'s Corporate Governance Guidelines require that its board always have at least a majority of independent directors, judged against NYSE criteria.",
-   "f": "Salesforce, Inc.'s Corporate Governance Guidelines require that its board always have at least two-thirds independent directors, judged against Nasdaq criteria.",
-   "x": "The guidelines set a simple majority of independent directors as the floor and use NYSE independence standards. Two-thirds and Nasdaq are not what they specify.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:corporate-governance",
-    "kt:salesforce-inc"
-   ],
-   "difficulty": 2,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/corporate-governance.md"
   },
   {
    "id": "sf-001264",
@@ -22222,7 +22228,7 @@
     "kt:requirements-gathering"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/solution-design-document.md"
   },
   {
@@ -22239,7 +22245,7 @@
     "kt:user-acceptance-testing"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/solution-design-document.md"
   },
   {
@@ -23241,22 +23247,6 @@
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/it-governance.md"
   },
   {
-   "id": "sf-001338",
-   "area": "public-sector-and-compliance",
-   "t": "In the IIA Three Lines Model, internal audit is the third line and is accountable to the governing body, independent of management.",
-   "f": "In the IIA Three Lines Model, internal audit is the second line and reports to management alongside the compliance and security teams.",
-   "x": "The second line is management's risk expertise and challenge, such as compliance and security. Internal audit gives independent assurance as the third line, answering to the governing body.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:organizational-governance"
-   ],
-   "difficulty": 2,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/organizational-governance.md"
-  },
-  {
    "id": "sf-001340",
    "area": "security-and-sharing",
    "t": "Salesforce Security Center aggregates security metrics from child tenants into a parent tenant and can deploy versioned security policies to chosen tenants.",
@@ -23378,39 +23368,6 @@
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/licensing-strategy.md"
   },
   {
-   "id": "sf-001347",
-   "area": "architecture-practice",
-   "t": "In Trailhead's implementation sales process, the order is discovery, then a rough order of magnitude, then a proposal, and finally the statement of work.",
-   "f": "In Trailhead's implementation sales process, the order is discovery, then the statement of work, then a rough order of magnitude, and finally a proposal.",
-   "x": "Trailhead puts the SOW last: discovery comes first, a rough order of magnitude gives a cost range, and a proposal tightens the estimate before the SOW commits to deliverables. The false version moves the SOW ahead of the estimates it depends on.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:statement-of-work",
-    "kt:requirements-gathering"
-   ],
-   "difficulty": 1,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/statement-of-work.md"
-  },
-  {
-   "id": "sf-001348",
-   "area": "architecture-practice",
-   "t": "Trailhead says that when a customer wants a lower SOW price, cutting estimated hours while keeping the same scope is the lever to avoid.",
-   "f": "Trailhead says that when a customer wants a lower SOW price, offering an explicit discount while keeping the same scope is the lever to avoid.",
-   "x": "Reducing scope, lowering the hourly rate or giving an explicit discount are all legitimate ways to lower the price. Trimming hours on unchanged scope just pushes the shortfall into delivery, which is why Trailhead warns against it.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:statement-of-work"
-   ],
-   "difficulty": 2,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/statement-of-work.md"
-  },
-  {
    "id": "sf-001350",
    "area": "automation",
    "t": "To appear in Flow Builder, a custom screen component's .js-meta.xml must set isExposed to true and list lightning__FlowScreen as a target.",
@@ -23418,14 +23375,16 @@
    "x": "The lightning__FlowScreen target is what makes an exposed Lightning web component available on flow screens. lightning__RecordPage exposes it to Lightning App Builder record pages instead, not to screen flows.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification"
+   ],
    "concepts": [
     "kt:custom-flow-screen-components",
     "kt:lightning-web-components",
     "kt:screen-flow"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/custom-flow-screen-components.md"
   },
   {
@@ -23436,13 +23395,15 @@
    "x": "Salesforce documents that a hidden component's outputs are cleared to null on leaving the screen, so downstream elements can't rely on stale values. Keeping the previous values is the behaviour developers often wrongly assume.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification"
+   ],
    "concepts": [
     "kt:custom-flow-screen-components",
     "kt:screen-flow"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/custom-flow-screen-components.md"
   },
   {
@@ -28361,7 +28322,7 @@
     "kt:omni-channel"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-voice.md"
   },
   {
@@ -28378,7 +28339,7 @@
     "kt:telephony-integration-api"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-voice.md"
   },
   {
@@ -28396,7 +28357,7 @@
     "kt:amazon-connect"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-voice.md"
   },
   {
@@ -34241,7 +34202,10 @@
    "x": "Sandboxes default to a 24-hour TTL; 2,160 hours is the highest realm maximum an admin can set. Setting the TTL to 0 disables automatic deletion rather than triggering it.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:b2c-commerce-developer-certification",
+    "kt:b2c-commerce-architect-certification"
+   ],
    "concepts": [
     "kt:b2c-commerce",
     "kt:sandbox-types"
@@ -34258,7 +34222,10 @@
    "x": "Stopping a sandbox only lowers its burn rate to 0.3 credits per minute, against 1 credit per minute for a running medium sandbox. Deleting it is the only way to stop the charge entirely.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:b2c-commerce-developer-certification",
+    "kt:b2c-commerce-architect-certification"
+   ],
    "concepts": [
     "kt:b2c-commerce"
    ],
@@ -34274,7 +34241,10 @@
    "x": "Resolution runs left to right and stops at the first match, so custom cartridges placed left of app_storefront_base override it. The base is meant to be overlaid, never edited or given priority.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:b2c-commerce-developer-certification",
+    "kt:b2c-commerce-architect-certification"
+   ],
    "concepts": [
     "kt:b2c-commerce",
     "kt:storefront-reference-architecture"
@@ -35530,7 +35500,7 @@
     "kt:agentforce-guardrails"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-guardrails.md"
   },
   {
@@ -35548,7 +35518,7 @@
     "kt:agent-actions"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-guardrails.md"
   },
   {
@@ -35565,7 +35535,7 @@
     "kt:einstein-trust-layer"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-guardrails.md"
   },
   {
@@ -37630,7 +37600,7 @@
     "kt:user-stories"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/user-stories.md"
   },
   {
@@ -37647,7 +37617,7 @@
     "kt:user-acceptance-testing"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/user-stories.md"
   },
   {
@@ -37664,7 +37634,7 @@
     "kt:requirements-gathering"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/user-stories.md"
   },
   {
