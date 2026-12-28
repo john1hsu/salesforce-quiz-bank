@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 3680,
- "active": 3437,
+ "count": 3669,
+ "active": 3451,
  "questions": [
   {
    "id": "sf-000001",
@@ -13407,7 +13407,9 @@
    "x": "Binds are supplied as a map keyed by name, matched case-insensitively. There's no positional list form.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification"
+   ],
    "concepts": [
     "kt:soql-injection",
     "kt:dynamic-soql"
@@ -13424,7 +13426,9 @@
    "x": "Escaping only helps when the input sits inside a quoted string literal. An unquoted number can still carry extra clauses, so typecasting or bind variables are needed.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification"
+   ],
    "concepts": [
     "kt:soql-injection",
     "kt:apex"
@@ -13441,7 +13445,9 @@
    "x": "Injected conditions live in the WHERE clause, which WITH SECURITY_ENFORCED doesn't cover. Binds, typecasting and allowlists remain the real defenses.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification"
+   ],
    "concepts": [
     "kt:soql-injection",
     "kt:field-level-security"
@@ -14350,7 +14356,9 @@
    "x": "This OmniStudioSettings switch is one-way: once components are exposed as metadata, the setting stays on. Plan for that before enabling it.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:omnistudio-consultant-certification"
+   ],
    "concepts": [
     "kt:omnistudio",
     "kt:metadata-api"
@@ -14367,7 +14375,9 @@
    "x": "The standard model stores Omniscripts in OmniProcess, Data Mappers in OmniDataTransform and FlexCards in OmniUiCard. OmniUiCard holds FlexCards, not Data Mappers.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:omnistudio-consultant-certification"
+   ],
    "concepts": [
     "kt:omnistudio"
    ],
@@ -14383,7 +14393,9 @@
    "x": "The standard runtime disallows special characters like underscores, and removing them during migration can collide names, which the Migration Assistant's assess mode flags.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:omnistudio-consultant-certification"
+   ],
    "concepts": [
     "kt:omnistudio",
     "kt:salesforce-cli"
@@ -23414,14 +23426,16 @@
    "x": "The editor's validate() runs when the admin clicks Done and returns key/error pairs, but Flow Builder surfaces only how many errors there are. Showing the actual messages is the editor's job.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-certification"
+   ],
    "concepts": [
     "kt:custom-flow-screen-components",
     "kt:custom-property-editors",
     "kt:flow-builder"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/custom-flow-screen-components.md"
   },
   {
@@ -23482,7 +23496,9 @@
    "x": "Entry data is frozen at entry; contact data is live from Contact Builder. Comparing the two is how a split can detect an attribute that changed mid-journey, and the false version swaps their roles.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:marketing-cloud-engagement-consultant-certification"
+   ],
    "concepts": [
     "kt:journey-builder",
     "kt:contact-builder"
@@ -23499,7 +23515,9 @@
    "x": "Salesforce requires custom activities and entry events to be served over SSL on port 443 and registered through an installed package. Port 8443 is not the documented requirement.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:marketing-cloud-engagement-consultant-certification"
+   ],
    "concepts": [
     "kt:journey-builder",
     "kt:marketing-cloud-engagement"
@@ -23516,7 +23534,9 @@
    "x": "The CRM-writing activities depend on Marketing Cloud Connect, the connector between Marketing Cloud Engagement and Salesforce orgs. Automation Studio handles batch data preparation and doesn't unlock these activities.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:marketing-cloud-engagement-consultant-certification"
+   ],
    "concepts": [
     "kt:journey-builder",
     "kt:marketing-cloud-connect",
@@ -24208,7 +24228,7 @@
     "kt:distributed-computing"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/cap-theorem.md"
   },
   {
@@ -24241,7 +24261,7 @@
     "kt:distributed-computing"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/cap-theorem.md"
   },
   {
@@ -24444,7 +24464,7 @@
     "kt:release-management"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/hypercare.md"
   },
   {
@@ -24461,7 +24481,7 @@
     "kt:user-acceptance-testing"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/hypercare.md"
   },
   {
@@ -24495,7 +24515,7 @@
     "kt:salesforce-governance"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/raci-matrix.md"
   },
   {
@@ -24511,7 +24531,7 @@
     "kt:raci-matrix"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/raci-matrix.md"
   },
   {
@@ -24528,7 +24548,7 @@
     "kt:agentforce"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/raci-matrix.md"
   },
   {
@@ -25497,7 +25517,7 @@
     "kt:governance-risk-and-compliance"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/coso-internal-control-framework.md"
   },
   {
@@ -26705,7 +26725,7 @@
     "kt:corporate-governance"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/sarbanes-oxley-act.md"
   },
   {
@@ -27277,7 +27297,7 @@
     "kt:data-architecture"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/data-management.md"
   },
   {
@@ -27294,7 +27314,7 @@
     "kt:identity-resolution"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/data-management.md"
   },
   {
@@ -27486,7 +27506,7 @@
     "kt:apex"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandboxpostcopy-interface.md"
   },
   {
@@ -27503,7 +27523,7 @@
     "kt:salesforce-cli"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandboxpostcopy-interface.md"
   },
   {
@@ -27520,7 +27540,7 @@
     "kt:apex-testing"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/sandboxpostcopy-interface.md"
   },
   {
@@ -27899,58 +27919,6 @@
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/iso-iec-27018.md"
   },
   {
-   "id": "sf-001617",
-   "area": "public-sector-and-compliance",
-   "t": "A quality assurance surveillance plan is not a formal part of the contract, so if it conflicts with the contract, the contract governs.",
-   "f": "A quality assurance surveillance plan is a formal part of the contract, so if it conflicts with the contract, the QASP governs.",
-   "x": "GSA's template treats the QASP as a living monitoring document outside the contract itself; where the two disagree the contract wins. The false version makes the QASP binding and controlling.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:performance-work-statement",
-    "kt:quality-assurance-surveillance-plan"
-   ],
-   "difficulty": 2,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/performance-work-statement.md"
-  },
-  {
-   "id": "sf-001618",
-   "area": "public-sector-and-compliance",
-   "t": "Under a PWS-based services contract, the contractor's own quality-control program is the primary control, while the government monitors through the QASP.",
-   "f": "Under a PWS-based services contract, the government's QASP is the primary quality control, while the contractor's own quality-control program is only advisory.",
-   "x": "Quality control stays the contractor's job; the government's surveillance plan checks results against the PWS standards. The false version reverses those roles.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:performance-work-statement",
-    "kt:quality-assurance-surveillance-plan"
-   ],
-   "difficulty": 2,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/performance-work-statement.md"
-  },
-  {
-   "id": "sf-001619",
-   "area": "public-sector-and-compliance",
-   "t": "The FAR prescribes no mandatory format for a performance work statement or a statement of objectives.",
-   "f": "The FAR prescribes a mandatory section-by-section format for a performance work statement and a statement of objectives.",
-   "x": "The regulation sets content expectations, such as results-based requirements and measurable standards, but leaves the document layout open. DoD guidance suggests a requirements roadmap instead of a fixed template.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:performance-work-statement",
-    "kt:federal-acquisition-regulation",
-    "kt:statement-of-objectives"
-   ],
-   "difficulty": 2,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/performance-work-statement.md"
-  },
-  {
    "id": "sf-001620",
    "area": "security-and-sharing",
    "t": "Each enabled partner account gets one account role by default, and the Digital Experiences settings allow up to three.",
@@ -28316,13 +28284,15 @@
    "x": "Voice routes calls as Omni-Channel work, so they arrive in the same widget as cases and messaging. The legacy Call Center softphone is not how Voice delivers calls.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:service-cloud-consultant-certification"
+   ],
    "concepts": [
     "kt:salesforce-voice",
     "kt:omni-channel"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-voice.md"
   },
   {
@@ -28333,13 +28303,15 @@
    "x": "Hitting the call-rate limits blocks VoiceCall creation, which shows up in the InvokeTelephonyIntegrationApi Lambda output. Stopped transcription is the separate symptom of exceeding the transcription limit.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:service-cloud-consultant-certification"
+   ],
    "concepts": [
     "kt:salesforce-voice",
     "kt:telephony-integration-api"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-voice.md"
   },
   {
@@ -28350,14 +28322,16 @@
    "x": "Government Cloud orgs can use Voice with Amazon Connect or with partner telephony. Bring your own telephony is not among the variants supported there.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:service-cloud-consultant-certification"
+   ],
    "concepts": [
     "kt:salesforce-voice",
     "kt:government-cloud",
     "kt:amazon-connect"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-voice.md"
   },
   {
@@ -29129,40 +29103,6 @@
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/irs-publication-1075.md"
   },
   {
-   "id": "sf-001689",
-   "area": "public-sector-and-compliance",
-   "t": "ISO's Harmonized Structure, historically published as Annex SL, gives its management system standards identical clause numbers, order and titles.",
-   "f": "ISO's Harmonized Structure, historically published as Annex SL, shares only core terms across its management system standards, while each sets its own clause numbering.",
-   "x": "The common skeleton covers clause numbers, order, titles, shared terms and core requirements, which is what makes integrated management systems practical. The false version limits it to terminology.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:management",
-    "kt:iso-iec-27001"
-   ],
-   "difficulty": 2,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/management.md"
-  },
-  {
-   "id": "sf-001690",
-   "area": "public-sector-and-compliance",
-   "t": "ISO does not certify organizations itself; certification to a management system standard is optional and done by external certification bodies.",
-   "f": "ISO certifies organizations itself, and certification to a management system standard is mandatory for any organization that adopts one.",
-   "x": "ISO writes the standards but leaves certification to independent bodies, and organizations may adopt a standard without certifying. The false version makes ISO the certifier and certification compulsory.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:management",
-    "kt:governance-risk-and-compliance"
-   ],
-   "difficulty": 1,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/public-sector-and-compliance/management.md"
-  },
-  {
    "id": "sf-001692",
    "area": "security-and-sharing",
    "t": "The SetupAuditTrail object exposes Setup changes for at least the last 180 days, and older entries can't be recovered natively.",
@@ -29315,57 +29255,6 @@
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/data-reconciliation.md"
   },
   {
-   "id": "sf-001701",
-   "area": "architecture-practice",
-   "t": "GAO's cost guide says a rough order of magnitude estimate should never be considered a budget-quality cost estimate.",
-   "f": "GAO's cost guide says a rough order of magnitude estimate can serve as a budget-quality cost estimate once a sponsor approves it.",
-   "x": "A ROM is built quickly from few details, so GAO rules it out as a budget basis under any circumstances. Approval does not change its precision.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:rough-order-of-magnitude-estimate",
-    "kt:project-estimation"
-   ],
-   "difficulty": 1,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/rough-order-of-magnitude-estimate.md"
-  },
-  {
-   "id": "sf-001702",
-   "area": "architecture-practice",
-   "t": "Per GAO, a rough order of magnitude estimate can be produced by one person or a small group in hours, days or weeks, usually from historical data.",
-   "f": "Per GAO, a rough order of magnitude estimate needs a large estimating team working for many months, usually from detailed design.",
-   "x": "ROMs are quick and lean on past projects; the large-team, months-long effort describes GAO's full program office estimate. The false version gives the ROM the profile of that budget estimate.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:rough-order-of-magnitude-estimate",
-    "kt:life-cycle-cost-estimate"
-   ],
-   "difficulty": 2,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/rough-order-of-magnitude-estimate.md"
-  },
-  {
-   "id": "sf-001703",
-   "area": "architecture-practice",
-   "t": "GAO likens a rough order of magnitude estimate to what OMB terminology calls a conceptual estimate.",
-   "f": "GAO likens a rough order of magnitude estimate to what OMB terminology calls a definitive estimate.",
-   "x": "The ROM maps to OMB's early, conceptual estimate category because it is made when few details are known. A definitive estimate implies the precision a ROM lacks.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:rough-order-of-magnitude-estimate",
-    "kt:project-estimation"
-   ],
-   "difficulty": 3,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/rough-order-of-magnitude-estimate.md"
-  },
-  {
    "id": "sf-001704",
    "area": "automation",
    "t": "Drafting a flow with Agentforce for Flow does not consume generative AI credits, per the Spring '26 release notes.",
@@ -29494,12 +29383,14 @@
    "x": "Split view lets a rep step through a list, and each record picked from it opens in its own workspace tab. Subtabs are for related records opened from within a workspace tab.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:service-cloud-consultant-certification"
+   ],
    "concepts": [
     "kt:lightning-service-console"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/lightning-service-console.md"
   },
   {
@@ -29510,13 +29401,15 @@
    "x": "Admins can rename, rebrand and reassign the standard console app; only the Developer Name is locked. It is assigned to all standard and custom profiles by default, and that assignment is editable.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:service-cloud-consultant-certification"
+   ],
    "concepts": [
     "kt:lightning-service-console",
     "kt:service-cloud"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/lightning-service-console.md"
   },
   {
@@ -29527,13 +29420,15 @@
    "x": "The tab-control methods depend on console navigation's workspace tabs and subtabs, so they only function in console apps. Standard navigation apps have no such tabs to control.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:service-cloud-consultant-certification"
+   ],
    "concepts": [
     "kt:lightning-service-console",
     "kt:workspace-api"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/lightning-service-console.md"
   },
   {
@@ -30488,7 +30383,7 @@
     "kt:capability-maps"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/architecture-roadmaps.md"
   },
   {
@@ -30505,7 +30400,7 @@
     "kt:togaf"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/architecture-roadmaps.md"
   },
   {
@@ -32465,7 +32360,7 @@
     "kt:hyperforce"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/hyperforce-assistant.md"
   },
   {
@@ -32499,7 +32394,7 @@
     "kt:trust-and-status-site"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/hyperforce-assistant.md"
   },
   {
@@ -33068,7 +32963,7 @@
     "kt:large-language-models"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/generative-ai.md"
   },
   {
@@ -33957,7 +33852,7 @@
     "kt:business-case"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-case.md"
   },
   {
@@ -33973,7 +33868,7 @@
     "kt:business-case"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-case.md"
   },
   {
@@ -33989,7 +33884,7 @@
     "kt:business-case"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/business-case.md"
   },
   {
@@ -35235,56 +35130,6 @@
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/current-state-assessment.md"
   },
   {
-   "id": "sf-002052",
-   "area": "architecture-practice",
-   "t": "UK government guidance says a post-project review usually follows six to eighteen months after closure and compares achieved costs and benefits with the business case.",
-   "f": "UK government guidance says a post-project review usually follows within two weeks of closure and compares the delivery schedule with the sprint plan.",
-   "x": "The review is deliberately delayed so the new capability can bed in, and its yardstick is the business case. A review within weeks would come too early to see whether benefits arrived.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:lessons-learned-retrospective",
-    "kt:benefits-realization"
-   ],
-   "difficulty": 2,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/lessons-learned-retrospective.md"
-  },
-  {
-   "id": "sf-002053",
-   "area": "architecture-practice",
-   "t": "Intel's retrospective programme used a neutral trained facilitator rather than the project's own manager to run each session.",
-   "f": "Intel's retrospective programme had the project's own manager run each session, since they knew the work best.",
-   "x": "A neutral facilitator keeps the session focused on learning rather than defending decisions. Intel paired that with pre-work surveys and a separate action-planning session.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:lessons-learned-retrospective"
-   ],
-   "difficulty": 2,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/lessons-learned-retrospective.md"
-  },
-  {
-   "id": "sf-002054",
-   "area": "architecture-practice",
-   "t": "Intel credits quarterly follow-up on retrospective action plans, rather than the meeting format, with actually changing behaviour.",
-   "f": "Intel credits the retrospective meeting format, rather than any follow-up on action plans, with actually changing behaviour.",
-   "x": "Intel's early retrospectives failed because action plans sat untracked. Regular quarterly follow-up with owners and dates is what made the lessons stick.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:lessons-learned-retrospective",
-    "kt:salesforce-governance"
-   ],
-   "difficulty": 2,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/lessons-learned-retrospective.md"
-  },
-  {
    "id": "sf-002055",
    "area": "automation",
    "t": "A custom notification's title can be up to 250 characters and its body up to 750, and it can go to up to 500 recipient IDs.",
@@ -35500,7 +35345,7 @@
     "kt:agentforce-guardrails"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-guardrails.md"
   },
   {
@@ -35518,7 +35363,7 @@
     "kt:agent-actions"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-guardrails.md"
   },
   {
@@ -35535,7 +35380,7 @@
     "kt:einstein-trust-layer"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-cloud-and-ai/agentforce-guardrails.md"
   },
   {
@@ -36008,7 +35853,7 @@
     "kt:runtime-fabric"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-monitoring.md"
   },
   {
@@ -36024,7 +35869,7 @@
     "kt:anypoint-monitoring"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-monitoring.md"
   },
   {
@@ -36041,7 +35886,7 @@
     "kt:anypoint-runtime-manager"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/anypoint-monitoring.md"
   },
   {
@@ -36618,7 +36463,7 @@
     "kt:managed-runtime"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/composable-storefront.md"
   },
   {
@@ -36635,7 +36480,7 @@
     "kt:managed-runtime"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/composable-storefront.md"
   },
   {
@@ -36654,7 +36499,7 @@
     "kt:storefront-next"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/composable-storefront.md"
   },
   {
@@ -45749,7 +45594,7 @@
     "kt:sandbox-types"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/developer-edition.md"
   },
   {
@@ -45767,7 +45612,7 @@
     "kt:data-cloud"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/developer-edition.md"
   },
   {
@@ -45785,7 +45630,7 @@
     "kt:salesforce-hosted-mcp-servers"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/developer-edition.md"
   },
   {
@@ -46567,7 +46412,7 @@
     "kt:salesforce-ecosystem"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-ecosystem.md"
   },
   {
@@ -46584,7 +46429,7 @@
     "kt:salesforce-certification-program"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-ecosystem.md"
   },
   {
@@ -46601,7 +46446,7 @@
     "kt:agentexchange"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/salesforce-ecosystem.md"
   },
   {
@@ -47761,7 +47606,7 @@
     "kt:slack-platform"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/trailblazer-community.md"
   },
   {
@@ -47777,7 +47622,7 @@
     "kt:trailblazer-community"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/trailblazer-community.md"
   },
   {
@@ -47794,7 +47639,7 @@
     "kt:salesforce-mvp-program"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/trailblazer-community.md"
   },
   {
@@ -55708,7 +55553,7 @@
     "kt:lightning-web-components"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lwc-lifecycle-hooks.md"
   },
   {
@@ -55724,7 +55569,7 @@
     "kt:lwc-lifecycle-hooks"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lwc-lifecycle-hooks.md"
   },
   {
@@ -55740,7 +55585,7 @@
     "kt:lwc-lifecycle-hooks"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/development/lwc-lifecycle-hooks.md"
   },
   {
