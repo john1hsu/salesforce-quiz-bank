@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 3669,
- "active": 3457,
+ "count": 3668,
+ "active": 3485,
  "questions": [
   {
    "id": "sf-000001",
@@ -16977,7 +16977,9 @@
    "x": "The development stage has no stage branch; instead each work item gets its own feature branch, such as feature/WI-000001, as soon as work starts on it.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:branching-strategy",
     "kt:devops-center"
@@ -16994,7 +16996,9 @@
    "x": "DevOps Center links commits to work items through the branch name, so a manually created branch has to carry the work item ID for CLI commits to appear on it.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:branching-strategy",
     "kt:devops-center",
@@ -17012,7 +17016,9 @@
    "x": "Gitflow adds develop, release and hotfix branches and suits a fixed release cadence. A lone long-lived main with short feature branches describes simple feature branching instead.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:branching-strategy",
     "kt:application-lifecycle-management"
@@ -27563,7 +27569,9 @@
    "x": "Components that depend on a packaged custom object ride along implicitly when the object is added. Standard objects aren't packaged, so their custom fields, triggers and layouts must be added one by one.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:unmanaged-packages",
     "kt:first-generation-managed-packages"
@@ -27580,7 +27588,9 @@
    "x": "Only some types, such as reports, dashboards, documents and list views, are auto-renamed on conflict. A clash on an Apex class, custom object or Visualforce page stops the install.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:unmanaged-packages"
    ],
@@ -27596,7 +27606,9 @@
    "x": "The packaging guide warns that installs depend on the source org, so the uploading org should be kept for as long as the package will be installed.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:unmanaged-packages",
     "kt:application-lifecycle-management"
@@ -37452,12 +37464,14 @@
    "x": "Bill Wake's INVEST asks for Negotiable and Small stories. Small matters because smaller stories are estimated more accurately; Necessary and Specific aren't part of the acronym.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:business-analyst-certification"
+   ],
    "concepts": [
     "kt:user-stories"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/user-stories.md"
   },
   {
@@ -37468,13 +37482,15 @@
    "x": "Each story carries its own testable acceptance criteria. The definition of done applies to all work, with items like test coverage targets and clean security scans.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:business-analyst-certification"
+   ],
    "concepts": [
     "kt:user-stories",
     "kt:user-acceptance-testing"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/user-stories.md"
   },
   {
@@ -37485,13 +37501,15 @@
    "x": "The card is only a durable placeholder; the detail comes from conversation, and confirmation shows the goals were met. Jeffries meant this to set social stories apart from documentary practices like use cases.",
    "release": "Winter '27",
    "featureStatus": "concept",
-   "certs": [],
+   "certs": [
+    "kt:business-analyst-certification"
+   ],
    "concepts": [
     "kt:user-stories",
     "kt:requirements-gathering"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/user-stories.md"
   },
   {
@@ -37860,7 +37878,7 @@
     "kt:self-relationships"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/self-relationships.md"
   },
   {
@@ -37877,7 +37895,7 @@
     "kt:soql"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/self-relationships.md"
   },
   {
@@ -37894,7 +37912,7 @@
     "kt:lookup-filters"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/data-model/self-relationships.md"
   },
   {
@@ -38347,23 +38365,6 @@
    "difficulty": 3,
    "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/apex-heap-size-limit.md"
-  },
-  {
-   "id": "sf-002248",
-   "area": "platform-architecture",
-   "t": "Trailhead describes application lifecycle management in five phases: plan, build, test, deploy and monitor.",
-   "f": "Trailhead describes application lifecycle management in four phases: plan, build, test and deploy.",
-   "x": "Salesforce's ALM loop doesn't stop at deployment; monitoring production is the fifth phase. Those phases line up with SWEBOK's requirements, construction, testing, configuration and operations areas.",
-   "release": "Winter '27",
-   "featureStatus": "concept",
-   "certs": [],
-   "concepts": [
-    "kt:software-engineering",
-    "kt:application-lifecycle-management"
-   ],
-   "difficulty": 1,
-   "status": "stale",
-   "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/software-engineering.md"
   },
   {
    "id": "sf-002249",
@@ -39700,13 +39701,15 @@
    "x": "Callouts aren't allowed while a record is being saved, and that applies to both before-save and after-save paths. Reaching external data needs the asynchronous path, which runs after the transaction completes.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification"
+   ],
    "concepts": [
     "kt:record-triggered-flow",
     "kt:order-of-execution"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/record-triggered-flow.md"
   },
   {
@@ -39717,12 +39720,14 @@
    "x": "Because a triggered flow runs on every qualifying save, activating one needs View All Data. Run Flows governs launching flows, not activating triggered ones.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification"
+   ],
    "concepts": [
     "kt:record-triggered-flow"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/record-triggered-flow.md"
   },
   {
@@ -39733,13 +39738,15 @@
    "x": "Long waits on scheduled paths are fragile: deactivating the triggering user makes the interview fail when it resumes. There is no automatic switch to another running user.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification"
+   ],
    "concepts": [
     "kt:record-triggered-flow",
     "kt:scheduled-paths"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/record-triggered-flow.md"
   },
   {
@@ -39769,13 +39776,15 @@
    "x": "Event triggers default to the Automated Process user, which is why created records don't show the publisher. PlatformEventSubscriberConfig can change the running user and batch size.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-developer-ii-certification"
+   ],
    "concepts": [
     "kt:platform-events",
     "kt:apex-triggers"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/integration/platform-events.md"
   },
   {
@@ -39811,7 +39820,7 @@
     "kt:scratch-org-allocations"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/dev-hub.md"
   },
   {
@@ -39828,7 +39837,7 @@
     "kt:scratch-orgs"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/dev-hub.md"
   },
   {
@@ -39845,7 +39854,7 @@
     "kt:scratch-orgs"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/dev-hub.md"
   },
   {
@@ -39856,13 +39865,15 @@
    "x": "Beta versions are limited to non-production orgs. Running sf package version promote marks the version released so it can be installed anywhere, including production.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:unlocked-packages",
     "kt:salesforce-cli"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/unlocked-packages.md"
   },
   {
@@ -39873,12 +39884,14 @@
    "x": "Unlocked packages allow emergency edits in the org, but an upgrade may replace them. Salesforce recommends governance so such edits are reported back to developers.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:unlocked-packages"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/unlocked-packages.md"
   },
   {
@@ -39889,13 +39902,15 @@
    "x": "Because it can reference unpackaged metadata in the target org, validation moves to install time. It only succeeds where that metadata is present.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:unlocked-packages",
     "kt:dev-hub"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/unlocked-packages.md"
   },
   {
@@ -40022,7 +40037,7 @@
     "kt:kanban"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/kanban.md"
   },
   {
@@ -41049,7 +41064,7 @@
     "kt:sandbox-types"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-administration.md"
   },
   {
@@ -41065,7 +41080,7 @@
     "kt:email-administration"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/email-administration.md"
   },
   {
@@ -41144,13 +41159,16 @@
    "x": "Modify All and Modify All Data make a user an approval admin who can act on requests and edit locked records. View-level permissions only grant read access.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification",
+    "kt:platform-app-builder-certification"
+   ],
    "concepts": [
     "kt:approval-processes",
     "kt:record-locking"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/approval-processes.md"
   },
   {
@@ -41161,13 +41179,16 @@
    "x": "Flow approvals default to the Automated Process user with system context, so the submitter's permissions don't limit the process. The false statement describes user context instead.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:platform-administrator-certification",
+    "kt:platform-app-builder-certification"
+   ],
    "concepts": [
     "kt:approval-processes",
     "kt:flow-orchestrator"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/approval-processes.md"
   },
   {
@@ -41221,7 +41242,7 @@
     "kt:transaction-control"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-fault-handling.md"
   },
   {
@@ -41238,7 +41259,7 @@
     "kt:flow-builder"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/automation/flow-fault-handling.md"
   },
   {
@@ -41330,7 +41351,7 @@
     "kt:shield-platform-encryption"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/security-and-sharing/salesforce-shield.md"
   },
   {
@@ -41422,7 +41443,7 @@
     "kt:heroku"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/platform-as-a-service.md"
   },
   {
@@ -41440,7 +41461,7 @@
     "kt:shared-responsibility-model"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/platform-as-a-service.md"
   },
   {
@@ -42156,7 +42177,7 @@
     "kt:lightning-web-components"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/live-preview.md"
   },
   {
@@ -42174,7 +42195,7 @@
     "kt:salesforce-cli"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/live-preview.md"
   },
   {
@@ -42190,7 +42211,7 @@
     "kt:live-preview"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/live-preview.md"
   },
   {
@@ -42309,14 +42330,16 @@
    "x": "App access through a profile or permission set is what scopes outbound provisioning. Granting or removing that access is itself one of the events that creates a Create or Deactivate request.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:identity-and-access-management-architect-certification"
+   ],
    "concepts": [
     "kt:user-provisioning",
     "kt:connected-apps",
     "kt:permission-sets"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/user-provisioning.md"
   },
   {
@@ -42327,12 +42350,14 @@
    "x": "Salesforce offers no scheduled reconciliation; collecting and linking third-party accounts happens when the User Provisioning Wizard is run again. Teams must plan those reruns themselves.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:identity-and-access-management-architect-certification"
+   ],
    "concepts": [
     "kt:user-provisioning"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/user-provisioning.md"
   },
   {
@@ -42343,13 +42368,15 @@
    "x": "The wizard works with user records and setup data, so it needs View Setup and Configuration plus Manage Users. The permissions named in the false statement aren't the documented requirement.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:identity-and-access-management-architect-certification"
+   ],
    "concepts": [
     "kt:user-provisioning",
     "kt:user-management"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/identity/user-provisioning.md"
   },
   {
@@ -43682,7 +43709,7 @@
     "kt:software-engineering"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/platform-architecture/requirements-engineering.md"
   },
   {
@@ -43899,7 +43926,7 @@
     "kt:success-metrics-and-kpis"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/success-metrics-and-kpis.md"
   },
   {
@@ -44987,7 +45014,7 @@
     "kt:agile-delivery"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/architecture-practice/scrum.md"
   },
   {
@@ -45209,7 +45236,7 @@
     "kt:developer-edition"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/trailhead.md"
   },
   {
@@ -45227,7 +45254,7 @@
     "kt:change-management-and-adoption"
    ],
    "difficulty": 1,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/trailhead.md"
   },
   {
@@ -45547,13 +45574,15 @@
    "x": "Suite membership lives in separate TestSuiteMembership records that are inserted or deleted through the API. ApexTestSuite and TestSuiteMembership are both off-limits to Apex DML.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:apex-test-suites",
     "kt:tooling-api"
    ],
    "difficulty": 3,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-test-suites.md"
   },
   {
@@ -45564,13 +45593,15 @@
    "x": "The CLI treats suite, class and test selection as mutually exclusive options, so one run picks tests one way only. Repeating --suite-names is how several suites run together.",
    "release": "Winter '27",
    "featureStatus": "current",
-   "certs": [],
+   "certs": [
+    "kt:development-lifecycle-and-deployment-architect-certification"
+   ],
    "concepts": [
     "kt:apex-test-suites",
     "kt:salesforce-cli"
    ],
    "difficulty": 2,
-   "status": "stale",
+   "status": "active",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/apex-test-suites.md"
   },
   {
@@ -50244,7 +50275,7 @@
     "kt:person-accounts"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/financial-services-cloud.md"
   },
   {
@@ -50261,7 +50292,7 @@
     "kt:actionable-relationship-center"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/financial-services-cloud.md"
   },
   {
@@ -50279,7 +50310,7 @@
     "kt:omnistudio"
    ],
    "difficulty": 1,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/financial-services-cloud.md"
   },
   {
@@ -58390,7 +58421,7 @@
     "kt:source-tracking"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/deployment-conflict-detection.md"
   },
   {
@@ -58406,7 +58437,7 @@
     "kt:deployment-conflict-detection"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/deployment-conflict-detection.md"
   },
   {
@@ -58424,7 +58455,7 @@
     "kt:source-tracking"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/deployment-conflict-detection.md"
   },
   {
@@ -59583,7 +59614,7 @@
     "kt:salesforce-cli"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/decomposed-metadata-types.md"
   },
   {
@@ -59600,7 +59631,7 @@
     "kt:source-tracking"
    ],
    "difficulty": 3,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/decomposed-metadata-types.md"
   },
   {
@@ -59617,7 +59648,7 @@
     "kt:permission-sets"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/devops-and-alm/decomposed-metadata-types.md"
   },
   {
@@ -61612,7 +61643,7 @@
     "kt:service-setup-assistant"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/service-setup-assistant.md"
   },
   {
@@ -61628,7 +61659,7 @@
     "kt:service-setup-assistant"
    ],
    "difficulty": 2,
-   "status": "active",
+   "status": "stale",
    "source": "https://github.com/john1hsu/salesforce-knowledge-graph/blob/main/articles/clouds-and-products/service-setup-assistant.md"
   },
   {

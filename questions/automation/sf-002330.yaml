@@ -6,14 +6,15 @@ explanation: 'Long waits on scheduled paths are fragile: deactivating the trigge
 source:
   repo: john1hsu/salesforce-knowledge-graph
   path: articles/automation/record-triggered-flow.md
-  commit: 8ff9f9f81240741c42a1df2ed31015bb62ed7476
-  blob: 3ec0295bbbc6bd6d8a4362283c943617baef3931
+  commit: df20ac4dd6a3ac3bb5df0c15dc9ee742dfd7e1a6
+  blob: 8abb4df44402253362f3161908b97a2d5ee201dc
 verified_release: Winter '27
 feature_status: current
+certs:
+- kt:platform-administrator-certification
 concepts:
 - kt:record-triggered-flow
 - kt:scheduled-paths
 difficulty: 3
 created: '2026-12-02'
-status: stale
-stale_reason: 'drift: source article changed since this pair was verified'
+status: active

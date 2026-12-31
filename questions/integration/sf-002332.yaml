@@ -6,14 +6,15 @@ explanation: Event triggers default to the Automated Process user, which is why 
 source:
   repo: john1hsu/salesforce-knowledge-graph
   path: articles/integration/platform-events.md
-  commit: 408bafd27756ab66f65469a0cb4f35037618e300
-  blob: 01de9d70bd0301d35b4352c0dca4acae3576bcb8
+  commit: df20ac4dd6a3ac3bb5df0c15dc9ee742dfd7e1a6
+  blob: bfcc8ac0506ab209311c8e3e563ced83007e0deb
 verified_release: Winter '27
 feature_status: current
+certs:
+- kt:platform-developer-ii-certification
 concepts:
 - kt:platform-events
 - kt:apex-triggers
 difficulty: 2
 created: '2026-12-02'
-status: stale
-stale_reason: 'drift: source article changed since this pair was verified'
+status: active
